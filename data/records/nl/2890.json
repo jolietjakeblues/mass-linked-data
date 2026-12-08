@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Opgeleverd als <em><strong>Neptunus VL 44</strong></em> als stoomlogger voor de haringvangst aan Joost Pot, Vlaardingen. Na twee reizen op 21 oktober 1916 verkocht aan P.A. van Es &amp; Co. die haar doorverkochten aan de Gist- &amp; Spiritusfabriek. Ingericht voor de vrachtvaart. Eind 1916 kreeg zij de naam Gistfabriek I. Begin april 1917 hernoemd \"Neptunus\".</p> <p>Op reis van Rotterdam naar Londen met een lading stukgoed (haar eerste reis) trachtte de Duitse onderzeeboot 'U.C. 62' het schip op 10 mijl ten noorden van het lichtschip 'Noord Hinder' te torpederen.</p> <p>De Neptunus wist door manouvreren de torpedo te ontwijken. De bemanning ging in een sloep en moest naar de onderzeeboot roeien. Vervolgens plaatste de bemanning van de onderzeeboot enige bommen in het schip waarna het werd opgeblazen. De bemanning kwam na 29 uur bij Wester-Schouwen aan land.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: N.V. Van der Kuy &amp; Van der Ree's Machinefabriek &amp; Scheepswerf, Schiedam<br>Eignaar 1: Joost Pot (1916)<br>Eignaar 2: Van Es Rotterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Hogenboom, C.</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Stichting Maritiem Historische Databank.<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=9292\">Neptunus ID 9292.</a></li></ul></div>\n",
+ "code": "neptunus",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2022-06-15 15:33:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1917",
+ "firstyearend": null,
+ "id": "2890",
+ "lastdate": "1917-05-04",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "51.6500000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noord Hinder, 10 mijl N, Nederland",
+ "lon": "2.5666670",
+ "modified_on": "2025-06-15 12:11:41",
+ "name": "Neptunus",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "David Rafael Ruiz Blanco",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Big pile of ballast in a sandy bottom</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"en\"><p>Partially destroyed by dredging</p></div>\n",
+ "code": "lastre-ribadeo",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-02-25 11:50:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1500",
+ "firstyearend": null,
+ "id": "2471",
+ "lastdate": null,
+ "lastyear": "1700",
+ "lastyearend": null,
+ "lat": "43.5375820",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ribadeo, Lugo, Spanje",
+ "lon": "-7.0333430",
+ "modified_on": "2025-06-14 15:29:38",
+ "name": "Lastre Ribadeo",
+ "type": "wreck"
+}

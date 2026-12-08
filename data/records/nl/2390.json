@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Aroe was een patrouillevaartuig ingezet voor diverse taken. Ze was onderdeel van Divisie 3, die opereerde vanuit Tandjung Priok.</p> <p>De Aroe was vernoemd naar de Indonesische Aru-eilanden</p> <p>Gemilitariseerd in 1940 en omgebouwd tot mijnenveger Hr. Ms. HMV 1. In 1942, na de val van Java gingen alle 6 schepen van de ABS klasse verloren, nadat ze door de eigen bemanning onklaar waren gemaakt en afgezonken.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002334.png\" alt=\"vijf bootjes in het water op een rij\"> <figcaption class=\"img-description\">Vijf van de zes schepen van de Divisie III mijnenvegers op de rede van Tandjung Priok (uit Műnich, L.L. von, p.93)</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: Patrouilleboot van de <a href=\"https://www.wikiwand.com/nl/ABC-klasse\">ABC-klasse</a> 1940 omgebouwd tot mijnenveger</p> <p>Gebouwd: Droogdokmaatschappij, Tandjong Priok, 1938</p> <p>Eigenaar: Dienst der Gewestelijke vaartuigen.<br>Bewapening : dieptebommen</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>17</td></tr><tr><th scope=\"row\">Snelheid</th><td>12 knopen ~ 22 km/u (14 mijl per uur)</td></tr><tr><th scope=\"row\">Lengte</th><td>103 &frac34; voet (31,6 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>18 voet (5,5 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>6 voet (1,8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>145 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Tot zover bekend is de Aroe nooit gelicht.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Wikiwand.<br /><a href=\"https://www.wikiwand.com/nl/Lijst_van_Nederlandse_marineschepen_in_de_Tweede_Wereldoorlog#/B\">Lijst van Nederlandse marineschepen in de Tweede Wereldoorlog.</a></li><li>Wikiwand.<br /><a href=\"https://www.wikiwand.com/nl/Gouvernementsmarine\">Gouvernementsmarine.</a></li></ul></div>\n",
+ "code": "aroe",
+ "country": "Indonesië",
+ "countrycode": "ID",
+ "created_on": "2020-12-28 12:52:08",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1938",
+ "firstyearend": null,
+ "id": "2390",
+ "lastdate": "1942-03-02",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-6.0782884",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tandjung Priok, Indonesië",
+ "lon": "106.8966293",
+ "modified_on": "2025-07-06 20:19:07",
+ "name": "Hr. Ms. Aroe (HMV 1)",
+ "type": "wreck"
+}

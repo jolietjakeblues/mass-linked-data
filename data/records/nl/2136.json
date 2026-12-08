@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Dit schip is gevonden tijdens drainage werkzaamheden op kavel T23 in Oostelijk Flevoland, tussen de Rietweg en de Zeebiesweg in de gemeente Dronten. Het wrak is in 1964 verkend en in 1968 is vond de opgraving plaats. Er werd een redelijk compleet wrak van een karveel gebouwd vissersschip - van het type waterschip - aangetroffen. Waterschepen waren de grootste en belangrijkste vissersschepen van de Zuiderzee gedurende de 16de en 17de eeuw. Ze zijn voorzien van een bun gevuld met water, waar de gevangen vis levend in vervoerd kan worden. De vroegste types waterschepen werden overnaads gebouwd, maar vanaf het tweede kwart van de zestiende eeuw werden deze schepen karveel gebouwd, dat wil zeggen gladboordig. Het schip was ca. 20 meter lang en ca. 6 meter breed. Andere kenmerken van dit waterschip zijn de gebogen voorsteven, de open wegering en een kielbalk in plaats van een kielplank. Dendrochronologisch onderzoek wijst uit dat de kapdatum van het scheepshout tussen 1622 en 1634 ligt. Uit de inventaris is gebleken dat het schip rond het midden van de zeventiende eeuw is vergaan.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Een karveel gebouwd waterschip uit de zeventiende eeuw, Dronten.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00002002.jpg\" alt=\"Neergeklapte stuurboordzijde van het voorschip gezien van voor naar achter.\"> <div class=\"img-source\">Batavialand te Lelystad, Maritiem Archeologisch Depot</div> <figcaption class=\"img-description\">Neergeklapte stuurboordzijde van het voorschip gezien van voor naar achter.</figcaption> </figure></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot.<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-xq9-mgh2\">Opgravingsdocumentatie scheepswrak OT23.</a></li></ul></div>\n",
+ "code": "ot23",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-09-14 16:35:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "2136",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "52.4678600",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dronten, Nederland",
+ "lon": "5.6144200",
+ "modified_on": "2025-06-11 17:43:21",
+ "name": "OT23",
+ "type": "wreck"
+}

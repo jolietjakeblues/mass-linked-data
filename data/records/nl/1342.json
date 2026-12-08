@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In 1789 kocht de VOC kamer van Amsterdam een schip dat werd omschreven als een hoeker voor f 35.000. Het schip werd gebouwd in Engeland.<br><em><strong>De Sterreschans </strong></em>was bestemd voor intra Aziatische verkeer en voer o.a. tussen de Kaap en Batavia.<br>Op 20 mei 1793 is het schip bij Kaap de Goede Hoop aan de grond gelopen en vergaan.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95685\">Type: hoeker, </a><br><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95685\">Gebouwd: werf in Engeland, 1789</a><br><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95685\">Voortstuwing: zeil</a></p> <p><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95685\">Tonnage: 425</a><br><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95685\">Bemanning: 56</a><br><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95685\">Kapitein: Klaas Keuken (1789)</a></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Klaas Keuken</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>56</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95685\">DAS 4647.1.</a></li><li><em>SAHRA Database.</em></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024).<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished].</em></li><li>Gerrit Groenewegen.<br /><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Groenewegen.E11.Groenlandsvaarder.jpg/640px-Groenewegen.E11.Groenlandsvaarder.jpg\">Groenlandsvaarder zeylende van den wind.</a></li></ul></div>\n",
+ "code": "sterreschans",
+ "country": "Verenigd Koninkrijk",
+ "countrycode": "GB",
+ "created_on": "2020-06-08 15:29:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1789",
+ "firstyearend": null,
+ "id": "1342",
+ "lastdate": "1793-05-20",
+ "lastyear": "1793",
+ "lastyearend": null,
+ "lat": "-33.9244000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Near the Cape Castle, Cape Town, Zuid-Afrika",
+ "lon": "18.4286000",
+ "modified_on": "2024-10-15 10:47:54",
+ "name": "Sterreschans",
+ "type": "wreck"
+}

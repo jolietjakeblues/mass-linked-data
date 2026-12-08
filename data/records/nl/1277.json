@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em>Het wapen van Rotterdam </em>vertrok 16-12-1673 vanuit Goeree naar Oost Indi&euml;.</p> <p>Omdat de oorlog met de Engelsen (The Third Anglo-Dutch War 1672 - febr 1674) nog net gaande was voer men de route 'achterom' via Schotland en Ierland om het Engelse Kanaal te vermijden.</p> <p>Ze verloor ter hoogte van Shetland haar hoofdmast en moest uitwijken naar de baai van <em>Ronas Voe</em> om de schade te herstellen. Haar ligplaats werd verraden en een Engels eskader van 3 linieschepen overmeesterde het Wapen (14 maart 1674) in de baai Ronas Voe, Heylor Shetland. Dit was de laatste slag in de 3e Engelse oorlog. Feitelijk was de vrede toen al getekend.</p> <p>Het Wapen van Rotterdam werd in beslag genomen en in de Engelse marine opgenomen als <em>Arms of Rotterdam<strong>.<br></strong></em>Gesloopt, Chatam 1703.<em><strong><br></strong></em></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Rotterdam, 1666<br>Lengte: 160<br>Tonnage: 562 last<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Een onbekend aantal Nederlandse opvarenden liggen hier begraven</p> <p>The Hollanders' Graves in Heylor.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92340\">DAS 1257.3.</a></li><li><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=3127\">Arms of Rotterdam.</a></li></ul></div>\n",
+ "code": "wapen-van-rotterdam-1666",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-04-01 12:10:29",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1666",
+ "firstyearend": null,
+ "id": "1277",
+ "lastdate": null,
+ "lastyear": "1703",
+ "lastyearend": null,
+ "lat": "60.5115390",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Heylor, Shetland, Verenigd Koninkrijk",
+ "lon": "-1.4676876",
+ "modified_on": "2025-07-21 12:12:13",
+ "name": "Wapen van Rotterdam",
+ "type": "wreck"
+}

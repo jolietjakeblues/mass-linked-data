@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em><strong>De Steenhoven</strong></em> bleef na zes reizen in Indische wateren waar het oude schip nog tot 1741 gebruikt kon worden op de relatief veilige specerijroutes van Batavia naar de Banda eilanden en de Molukken.</p> <p>Op 3 januari vertrokken uit Tiga naar Banda. Door tegenwind en storm terecht gekomen voor het eiland Selayar. <br>13 januari ter hoogte: <em>van rif Bata matte aldaar gelopen en stuk geslagen door de branding en verbrand. <a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2533/file/NL-HaNA_1.04.02_2533_0970?eadID=1.04.02&amp;unitID=2533&amp;query=2533\"><strong>&sup1;</strong></a></em></p> <p>Het wrak kwam zo dicht aan de kust dat veel goederen aanspoelden en gered konden worden.&nbsp;Er waren toen 44 man aan boord zo Europeanen als inlanders.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004324.png\" alt=\"Het eiland Selayar met de stranding van de Steenhoven bij X en het VOC fort Defensie bij O\"> <div class=\"img-source\">NA_VEL_457, Het eiland Selayar met de stranding van de Steenhoven bij X en het VOC fort Defensie bij O..</div> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Middelburg, 1718<br>Lengte: 145<br>Tonnage: 425<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2533/file/NL-HaNA_1.04.02_2533_0962?eadID=1.04.02&amp;unitID=2533&amp;query=2533\">NA_1.04.02_2533_0962.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2533/file/NL-HaNA_1.04.02_2533_0970?eadID=1.04.02&amp;unitID=2533&amp;query=2533\">NL-HaNA_1.04.02_2533_0970.</a></li></ul></div>\n",
+ "code": "steenhoven",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-06-05 14:56:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1718",
+ "firstyearend": null,
+ "id": "1336",
+ "lastdate": "1741-01-13",
+ "lastyear": "1741",
+ "lastyearend": null,
+ "lat": "-5.9360952",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Battemate Salayar, Indonesië",
+ "lon": "120.4453844",
+ "modified_on": "2025-06-24 23:46:06",
+ "name": "Steenhoven",
+ "type": "wreck"
+}

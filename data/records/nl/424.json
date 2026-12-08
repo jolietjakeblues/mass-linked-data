@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De site <em>Zorrita La Tabla</em> is gedateerd tussen 1696 en 1723, vanwege de datum op een tabaksdoos (1696) en vanwege het geld dat op de site is gevonden (1723, Laird van koper uit Nederland).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001002.jpg\" alt=\"Tobacco box found at site Zorrita - La Tabla\"> <figcaption class=\"img-description\">Tabaksdoos gevonden op site Zorrita La Tabla.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000998.jpg\" alt=\"Objects from Zorrita - La Tabla\"></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000999.jpg\" alt=\"Objects from Zorrita - La Tabla\"></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001000.jpg\" alt=\"Objects from Zorrita - La Tabla\"></figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Archeologische vindplaats samengesteld uit resten van een scheepswrak met zes kanonnen. Twee zijn bedekt met een odbescherming, twee zijn gedeeltelijk bedekt voor koraalformaties en &eacute;&eacute;n is nog volledig bedekt. Er zijn ijzeren kogels en ballaststenen.</p> <p>Resten van een Nederlands scheepswrak met zes kanonnen.</p> <ul> <li>Maximale omvang van het terrein: as N - Z = 25 m; as O - W = 33 m</li> <li>Gebied: 825 m<sup>2</sup></li> </ul><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>De vindplaats werd gedeeltelijk beschadigd door archeologische opgravingen in 1994 en 1997 (11 x 6 x 0,4 m). Er is sprake van erosie van de zeebodem en biologische achteruitgang.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001003.jpg\" alt=\"Zorrita - La Tabla\"></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001004.jpg\" alt=\"Zorrita - La Tabla 1\"></figure></div>\n",
+ "code": "zorrita-la-tabla",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2013-11-28 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1696",
+ "firstyearend": null,
+ "id": "424",
+ "lastdate": null,
+ "lastyear": "1723",
+ "lastyearend": null,
+ "lat": "22.3060000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Archipiélago de los Colorados, Cuba",
+ "lon": "-84.7000000",
+ "modified_on": "2025-06-22 11:33:27",
+ "name": "Zorrita La Tabla",
+ "type": "wreck"
+}

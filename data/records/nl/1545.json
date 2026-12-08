@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Maarleveld T. (2008).<br /><em>Boten zonder geschiedenis, of wie is er bang voor een boomstamboot?.</em><br />Glavimans 10.</li></ul></div>\n",
+ "code": "dinther",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-08-18 10:13:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-1000",
+ "firstyearend": null,
+ "id": "1545",
+ "lastdate": null,
+ "lastyear": "800",
+ "lastyearend": null,
+ "lat": "51.6317590",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dinther, Nederland",
+ "lon": "5.5171931",
+ "modified_on": "2020-10-09 10:03:27",
+ "name": "Dinther- Veghel",
+ "type": "wreck"
+}

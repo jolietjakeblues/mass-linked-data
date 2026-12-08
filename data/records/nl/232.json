@@ -1,0 +1,27 @@
+{
+ "author": "Charlotte de Hoogd",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Jonge Seerp was een tweemaster kofschip met thuishaven Harlingen Friesland.</p> <p>Schipper was Johannes Leenderts afkomstig uit Harlingen.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p><iframe src=\"https://www.youtube-nocookie.com/embed/nYxhtvehKD4\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "de-jonge-seerp",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2010-11-22 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1790",
+ "firstyearend": null,
+ "id": "232",
+ "lastdate": "1791-06-11",
+ "lastyear": "1791",
+ "lastyearend": null,
+ "lat": "54.4317128",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gdansk, Polen",
+ "lon": "18.7252807",
+ "modified_on": "2025-12-13 10:01:09",
+ "name": "De Jonge Seerp",
+ "type": "wreck"
+}

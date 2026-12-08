@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het wrak <em><strong>ON 10-11</strong></em> gevonden op de grens tussen de kavels&nbsp;<em>N10 en N11 </em>in Oostelijk Flevoland in de gemeente Dronten betreft een 17de-eeuws karveel gebouwd waterschip.&nbsp;Het wrak is tweemaal verkend, in 1958 en 1981. (nooit volledig opgegraven)</p> <p>De voorste 2,5 a 3 m inclusief de voorsteven ontbreekt door het graven van de kavelsloot N 10/11.&nbsp;De lengte van het schip is ca. 16 m en de breedte is 5-5,5 m. <br><br><strong>Waterschepen<br></strong>Waterschepen waren de grootste en belangrijkste vissersschepen van de Zuiderzee gedurende de 16de en 17de eeuw.</p> <p>Ze zijn voorzien van een bun gevuld met water, waar de gevangen vis levend in vervoerd kan worden. De vroegste types waterschepen werden overnaads gebouwd, maar vanaf het tweede kwart van de zestiende eeuw werden deze schepen karveel gebouwd, dat wil zeggen gladboordig. Bij de verkenningen zijn enkele voorwerpen geborgen, waaronder een gietijzeren haardplaat.</p> <div id=\"simple-translate\"> <div> <div class=\"simple-translate-button isShow\">&nbsp;</div> <div class=\"simple-translate-panel \"> <div class=\"simple-translate-result-wrapper\"> <div class=\"simple-translate-move\" draggable=\"true\">&nbsp;</div> <div class=\"simple-translate-result-contents\">&nbsp;</div> </div> </div> </div> </div></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00004150.png\" alt=\"Een proefsleuf gegraven over het achterdek van scheepswrak ON10-11.&rsquo;.\"> <div class=\"img-source\">Batavialand, Maritiem Archeologisch Depot</div> <figcaption class=\"img-description\">Een proefsleuf gegraven over het achterdek van scheepswrak ON10-11.</figcaption> </figure> <div id=\"simple-translate\"> <div> <div class=\"simple-translate-panel \"> <div class=\"simple-translate-result-wrapper\"> <div class=\"simple-translate-result-contents\">&nbsp;</div> </div> </div> </div> </div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Lengte</th><td>52 &frac12; voet (16 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>16 &frac12; voet (5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot.<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-xjg-kgq6\">Opgravingsdocumentatie scheepswrak ON10-11.</a></li><li>Batavialand te Lelystad, Maritiem Archeologisch Depot.<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-z6n-rppe\">Opgravingsdocumentatie scheepswrak ON10-11.</a></li></ul></div>\n",
+ "code": "on10-11",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-09-14 16:35:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2065",
+ "lastdate": null,
+ "lastyear": "1600",
+ "lastyearend": "1700",
+ "lat": "52.5540400",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dronten, Nederland",
+ "lon": "5.7729000",
+ "modified_on": "2025-06-11 17:10:11",
+ "name": "ON10-11",
+ "type": "wreck"
+}

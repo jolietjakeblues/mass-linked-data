@@ -1,0 +1,26 @@
+{
+ "author": "Peter Lunshof",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>UC-65</em> served the Imperial German Navy for only slightly longer than a year, but in her short career had eleven patrols, and sunk 105 ships, with over ten more damaged. Her wartime success ended on 3 November, 1917, when she was torpedoed and sunk by the submarine <em>HMS C15</em>. <em>UC-65</em> was homeward-bound via a rapid surface run when she was sighted by <em>C15</em>. <em>C15</em> dove, firing two torpedoes, the first of which <em>UC-65</em> avoided, but the second struck her amidships. Twenty two crew members went down with the sub, and there were five survivors, including the commander of the sub.</p><p>A wreck site of a WWI era U-boat was found twenty nautical miles south-southwest of Hastings, and the initial investigation of the site concluded that the wreck was of <em>UC-65</em>.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><ul> <li>Type: UC II class submarine</li> <li>Launched: 8 July, 1916</li> <li>Navy: Kaiserliche Marine</li> <li>Length: 57 m</li> <li>Beam: 6.4 m</li> <li>Draft: 4 m</li> </ul> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000085.jpg\" alt=\"A UC II type mine-laying submarine\" width=\"499\" height=\"289\" /><figcaption class=\"img-description\">A UC II type mine-laying submarine</figcaption></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck is broken in two at a depth of approximately 41 m in the middle of the central vessel separation zone of the eastern English Channel. Approximately 20 nm SSW of Hastings (East Sussex).&nbsp;</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000086.jpg\" alt=\"UC-65\" /></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://youtu.be/C-dFIm6p5wQ\">boot3.mov - YouTube</a><br />YouTube</li></ul></div>\n",
+ "code": "uc-65",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2010-02-01 00:00:00",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1914",
+ "firstyearend": null,
+ "id": "37",
+ "lastdate": null,
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "50.5710000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "English Channel, United Kingdom",
+ "lon": "0.6580000",
+ "modified_on": "2020-02-03 13:47:32",
+ "name": "UC-65",
+ "type": "wreck"
+}

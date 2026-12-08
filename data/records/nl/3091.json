@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Tijdens het voorjaar van 2022 werden de resten van twee koggen ontdekt in Varberg in Zweden. Ze werden in de zomer opgegraven. Uit analyses blijkt dat de schepen halverwege de 14e eeuw buiten Scandinavi&euml; zijn gebouwd.<br>De koggen werden ontdekt door een team van Arkeologerna, dat deel uitmaakt van de Nationale Historische Musea van Zweden, tijdens de bouw van een spoortunnel in de stad Varberg.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003494.jpg\" alt=\"foto van vier zeilschepen die in een rij varen op het water\"> <div class=\"img-source\">Stichting Kamper Kogge</div> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p><strong>Dimensie</strong><br>De Varberg Cog 1 bestaat uit bijna de complete bakboordzijde die ongeveer 20,5 meter lang en 5 meter breed is.</p> <p>Elisabet Schager, archeoloog en projectleider van de opgraving, met The Archaeologists, onderdeel van de National Historical Museums of Sweden, zegt:</p> <p>&ldquo;Deze wrakken zijn een heel bijzondere ontdekking, zowel in Zweden als in het buitenland, dus het was fantastisch om ze te vinden. Voordat deze twee wrakken werden ontdekt, waren er slechts 7 andere koggen bekend in Zweden, en slechts ongeveer 30 in heel Europa.</p> <p><strong>Constructie details</strong><br>Tijdens het onderzoek werden verschillende hybride constructiedetails opgemerkt, die kenmerkend zijn voor de Kogge.<br>Zo is het vlak (bodem) gebouwd in de karveel methode, terwijl de <br>boorden in overnaadse manier zijn gebouwd</p> <p>De gangen zijn gebreeuwd met mos en vastgezet met sintels. De dekken werden ondersteund door dikke dwarsbalken die uit de zijkanten van de romp staken.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003493.png\" alt=\"De afbeelding toont een scheepstype dat bekend staat als een kogge. De afbeelding bevat verschillende schematische weergaven van de constructie van een kogge, inclusief een bovenaanzicht, een dwarsdoorsnede en details van de karveeltechniek. Er is ook een gedetailleerde illustratie van een kogge te zien. \"> <div class=\"img-source\">RCE WB</div> </figure> <p><strong>Datering</strong><br>De eerste dendrochronologische (boomringdatering) monsters laten zien dat Varberg Cog 1 werd gebouwd met hout dat na 1346 werd kapt. En de herkomst van het hout in de lage landen moet worden gezocht (Nederland, Belgi&euml; en Noordoost-Frankrijk).</p> <p>Dit suggereert dat het schip daar gebouwd is. De thuis haven zou dan ook een Hanze stad in de lage landen kunnen zijn. Nader onderzoek zou dit kunnen verhelderen.</p> <p><strong>Kog type</strong><br>Koggen waren middeleeuwse transportschepen met &eacute;&eacute;n mast. Ze worden vaak worden geassocieerd met de Hanze steden in Noordwest Europa.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003458.jpg\" alt=\"een wandtapijt met een schip erop, de achtergrond is blauw\"> <div class=\"img-source\">Museum Het Valkhof</div> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p><strong>Over het project</strong></p> <p>Sinds 2019 wordt er gewerkt aan de bouw van een spoortunnel onder Varberg. Archeologen van Arkeologerna, SHM (The Archaeologists, National Historical Museums of Sweden) doen daarbij het archeologisch onderzoek in samenwerking met archeologen van Halland Museum of Cultural History als partner.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Arkeologerna, Elisabet Schager.<br /><a href=\"https://arkeologerna.com/two-unique-medieval-shipwrecks-discovered-in-sweden/\">Two unique medieval shipwrecks discovered in Sweden.</a></li></ul></div>\n",
+ "code": "varberg-cog-1",
+ "country": "Zweden",
+ "countrycode": "SE",
+ "created_on": "2023-04-22 09:12:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1345",
+ "firstyearend": null,
+ "id": "3091",
+ "lastdate": null,
+ "lastyear": "1360",
+ "lastyearend": null,
+ "lat": "57.1103885",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Varberg, Zweden",
+ "lon": "12.2437625",
+ "modified_on": "2025-07-18 20:55:07",
+ "name": "Varberg Cog 1",
+ "type": "wreck"
+}

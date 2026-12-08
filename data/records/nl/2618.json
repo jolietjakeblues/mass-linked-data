@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Een oorlogsjonk in dienst van de VOC op Taiwan in 1628.</p> <p>In storm met man en muis vergaan voor de kust van China bij eiland Aymon bij Shanghai.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><em>De dagregisters van het kasteel Zeelandia, Taiwan 1629-1662 p. 137.</em></li></ul></div>\n",
+ "code": "vlissingen-1628",
+ "country": "China",
+ "countrycode": "CN",
+ "created_on": "2021-07-06 12:17:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1627",
+ "firstyearend": null,
+ "id": "2618",
+ "lastdate": null,
+ "lastyear": "1628",
+ "lastyearend": null,
+ "lat": "31.6342080",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Chongmingm dao, China",
+ "lon": "121.9702148",
+ "modified_on": "2025-06-14 17:08:26",
+ "name": "Vlissingen",
+ "type": "wreck"
+}

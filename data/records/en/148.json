@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Manders",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Pontian Boat is widely regarded as one of the earliest known archaeological examples of a lashed-lug boat in Southeast Asia. It was found by Arthur Evans in 1926 in ther river Pontian. With radiocarbon dates placing it between the 3rd and 5th centuries AD.</p> <p><strong>lashed-lug technique<br></strong>Archaeological analysis indicates that the Pontian Boat was constructed using the lashed-lug technique characteristic of early Austronesian maritime technology. The preserved planks show raised internal lugs with perforations through which frames and other structural elements would have been lashed using vegetal fibre.</p> <p>The hull appears to have been built from local hardwood, identified by researchers as a type of merawan, a timber widely distributed in the Malay Peninsula and surrounding islands. No metal fastenings were recorded in the surviving sections, suggesting that the hull relied primarily on wooden components and lashings for structural integrity.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Oldest example in Malaysia is the Pontian boat, discovered in Pahang by Arthur Evans in 1926 and dated to the 3rd-5th century.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The surviving timbers of the Pontian Boat are curated by museum authorities in Malaysia and are associated with displays on regional and state history. Exhibitions and popular writings frequently refer to the vessel as one of the oldest known boat remains in Southeast Asia and as an important symbol of Malaysia's maritime heritage</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Gibson-Hill, C.A. (1952)<br /><a href=\"https://os.pennds.org/archaeobib_filestore/pdf_articles/JMBRAS/1952_25_1_Gibson-Hill.pdf\">Further Notes on the Old Boat found at Pontian, in Southern Pahang</a><br />Journal of the Malayan Branch of the Royal Asiatic Society, Vol. 25, No. 1 (158) (August, 1952)<br />pp 111-133</li><li>Zainuddin Baco, Baszley Bee B. Basrah Bee and Stephen Chia<br /><a href=\"http://web.usm.my/km/40(2)2022/KM40022022_8.pdf\">ARKEOLOGI MARITIM: KAPAL KARAM DI SEMENANJUNG MALAYSIA</a></li></ul></div>\n",
+ "code": "pontian-perahu",
+ "country": "Malaysia",
+ "countrycode": "MY",
+ "created_on": "2010-04-07 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "60",
+ "firstyearend": null,
+ "id": "148",
+ "lastdate": null,
+ "lastyear": "200",
+ "lastyearend": null,
+ "lat": "2.6705680",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kuala Pontian, Pahang, Malaysia",
+ "lon": "103.6434383",
+ "modified_on": "2026-05-15 10:06:45",
+ "name": "Pontian perahu",
+ "type": "wreck"
+}

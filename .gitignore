@@ -1,0 +1,7 @@
+out/
+__pycache__/
+node_modules/
+
+# Werkmateriaal van de koppeling met de beeldbank: mail, Memorix-export en koppeltabel.
+# Bevat persoonsgegevens en hoort niet in de repository.
+beeldbank/

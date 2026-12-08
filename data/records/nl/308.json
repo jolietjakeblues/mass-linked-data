@@ -1,0 +1,27 @@
+{
+ "author": "Charlotte de Hoogd",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Risdam</em> was een fluitschip in dienst van de VOC. Ze maakte twee uitreizen naar Azi&euml;. Een volledige retourreis voor de VOC kamer Hoorn: vertrek Texel 27-9-1714, terug 30-7-1717.</p> <p>De tweede uitreis begon 16-1-1718. Het schip was nu gecharterd door de VOC Kamer van Amsterdam. Aankomst in Batavia 31-8-1719.<a href=\"https://www.vocsite.nl/schepen/10884/\">&sup1;</a> Ze bleef vervolgens dienst doen in Azi&euml;.</p> <p><strong>Laatste reis<br></strong>De Risdam vertrok 8 december 1726 van de rede van Siam (Thailand) naar Batavia met o.a. een lading sapan hout en tin. Het schip was toen al meer dan 10 jaar oud en lekte stevig. Men moest het met continu pompen lens houden. Dat werd na vertrek alleen maar erger.<br><br>De&nbsp;<em>Risdam</em> verging 3 januari 1727 toen schipper Hendrik Schoon gedwongen was om het zwaar lekkende schip te laten stranden:&nbsp;<br>\"<em>den 3e Januarij 't schip risdam omtrent batoe gadja op de Eliphants klip regt tegen over poulo babij gesoncken\" </em>(Pulau Batu Gajah).</p> <p>Vlakbij de kust van Mersing Johor in Maleisi&euml;. <br>Schuit en boot werden uitgezet toen het schip op haar zijde raakte. 68 opvarenden wisten zich te redden en kwamen aan land op het eiland Setindan. Er was slechts &eacute;&eacute;n slachtoffer. Volgens het uitgebreide schriftelijke relaas van schipper Schoon.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2041/file/NL-HaNA_1.04.02_2041_0723?eadID=1.04.02&amp;unitID=2041&amp;query=2041\">&sup2;</a></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000624.jpg\" alt=\"Model of Risdam. Source: gemeentehuis Hoorn\"> <figcaption class=\"img-description\">Model van de Risdam (bron: gemeentehuis Hoorn).</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>De <em>Risdam </em>werd na 26-7-1712 in Hoorn gebouwd.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/160/file/NL-HaNA_1.04.02_160_0823?eadID=1.04.02&amp;unitID=160&amp;query=160\">&sup3;</a></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Schoon, Hendrik</td></tr><tr><th scope=\"row\">Lengte</th><td>130 Amsterdamse&nbsp;voet (36,8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>520 ton (260 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Het wrak van De <em>Risdam</em> werd in 1984 ontdekt door Mike Hatcher en was goed bewaard gebleven doordat het was ingebed in het modderige sediment van het strand waar het verging. Archeologisch onderzoek werd verricht door Jeremy Green, een Australische archeoloog (Western Australian Maritime Museum) die later zijn bevindingen publiceerde.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>relaas schipper Schoon.<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2041/file/NL-HaNA_1.04.02_2041_0723?eadID=1.04.02&amp;unitID=2041&amp;query=2041\">NA_1.04.02_2041, scan 723 e.v.</a></li><li><a href=\"https://www.vocsite.nl/schepen/detail.html?id=10884\">Gegevens VOC-schip Risdam.</a></li><li>Green, J. (1986).<br /><a href=\"https://www.researchgate.net/publication/230485222_The_Survey_of_the_VOC_fluit_Risdam_1727_Malays\">The Survey of the Flute Risdam (1927), Malaysia.</a><br />International Journal of Nautical Archaeology. Vol 15 (2).<br />pp 93-104.</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0160?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">NA-1.11.01.01-551, Lijst van alle zoodanige Schepen.</a></li><li><em>Velde, Paul van der, 1989. The Deshima dagregisters : their original tables of contents : Vol. IV 1710-1720 . - Leiden: Center for the History of European Expansion, 1989. - 217 p., [en].</em></li></ul></div>\n",
+ "code": "risdam",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2012-06-13 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1713",
+ "firstyearend": null,
+ "id": "308",
+ "lastdate": "1727-01-03",
+ "lastyear": "1727",
+ "lastyearend": null,
+ "lat": "2.4934151",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Batu Gajah, Mersing, Johor, Maleisië",
+ "lon": "103.8534866",
+ "modified_on": "2025-06-19 20:39:55",
+ "name": "Risdam",
+ "type": "wreck"
+}

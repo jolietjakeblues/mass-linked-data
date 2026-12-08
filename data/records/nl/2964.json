@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Zonder enige waarschuwing is het Nederlandse zeilschip <em><strong>Hendrika Johanna </strong></em>met ruw ijzer van Gothenburg naar Rotterdam.</p> <p>20 mijl afstand dwars van Scheveningen, door een groot model Duitse onderzeeboot, welke geen vlag voerde, in de grond geboord.</p> <p>Hoewel direct na het plotseling beschieten van het vaartuig de zeilen waren gestreken, ging de duikboot toch door met schieten. Nadat de uit 3 koppen bestaande bemanning (de kok was 2 dagen eerder overleden) was weggeroeid, heeft ze twaalf uur in open zee vertoefd, Ze is daarna door de Scheveningse logger &ldquo;SCH 250&rdquo; opgepikt en te Scheveningen geland. (NRC 18.05.1917)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: Zeilschip, kof-tjalk, tjalk en kotter genoemd in de contemporaine krantenberichten.</p> <p>Eigenaar: Van der Eb &amp; Dresselhuys' Scheepvaart Maatschappij N.V., Rotterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Bonnega</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>4</td></tr><tr><th scope=\"row\">Lengte</th><td>99 voet (30,2 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>20 voet (6,1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>134 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://uboat.net/wwi/ships_hit/2803.html\">Uboat.net UC 71.</a></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=2781\">marhisdata id 2781.</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=%28Hendrika+Johanna%29&amp;cql%5B%5D=%28date+_gte_+%2212-05-1917%22%29&amp;cql%5B%5D=%28date+_lte_+%2201-06-1917%22%29&amp;redirect=true&amp;sortfield=date&amp;page=4&amp;facets%5Btype%5D%5B%5D=artikel&amp;identifier=ddd:010\">NRC 18-5-1917.</a></li></ul></div>\n",
+ "code": "hendrika-johanna-1909",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2022-08-12 12:35:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1909",
+ "firstyearend": null,
+ "id": "2964",
+ "lastdate": "1917-05-16",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "52.5632764",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee t.h.v. Ijmuiden, Nederland",
+ "lon": "4.2547713",
+ "modified_on": "2025-06-15 14:24:50",
+ "name": "Hendrika Johanna",
+ "type": "wreck"
+}

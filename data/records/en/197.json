@@ -1,0 +1,27 @@
+{
+ "author": "Pairat Pikulthong",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Chinese junk</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "thwk1001",
+ "country": "China",
+ "countrycode": "CN",
+ "created_on": "2010-09-24 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1400",
+ "firstyearend": null,
+ "id": "197",
+ "lastdate": null,
+ "lastyear": "1800",
+ "lastyearend": null,
+ "lat": "12.4830000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gulf of Thailand, Chanthaburi",
+ "lon": "101.7250000",
+ "modified_on": "2025-05-26 19:50:40",
+ "name": "thwk1001",
+ "type": "wreck"
+}

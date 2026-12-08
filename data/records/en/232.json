@@ -1,0 +1,27 @@
+{
+ "author": "Charlotte de Hoogd",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>In 2010, the F54.3 (W-27) wreck was identified as the remains of the 18th century Frisian merchant ship, <em><strong>De Jonge Seerp</strong></em> which sank on 11 June 1791 at the Gulf of Gdańsk after colliding with English ship, <em>The Recovery</em>. De Jonge Seerp&rsquo;s shipmaster was Johannes Leenderts.</h2> <h2>&nbsp;</h2> <h2>Finds from the Jonge Seerp</h2> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000364.jpg\" alt=\"De Jonge Seerp\"></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000365.jpg\" alt=\"De Jonge Seerp\"></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000367.jpg\" alt=\"De Jonge Seerp\"></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000368.jpg\" alt=\"De Jonge Seerp\"></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000369.jpg\" alt=\"De Jonge Seerp\"></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000370.jpg\" alt=\"De Jonge Seerp\"></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "de-jonge-seerp",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2010-11-22 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1790",
+ "firstyearend": null,
+ "id": "232",
+ "lastdate": "1791-06-11",
+ "lastyear": "1791",
+ "lastyearend": null,
+ "lat": "54.4317128",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gdansk, Poland",
+ "lon": "18.7252807",
+ "modified_on": "2025-12-13 10:01:09",
+ "name": "De Jonge Seerp",
+ "type": "wreck"
+}

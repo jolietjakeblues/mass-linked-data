@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Probably a Dutch armed merchantman in the service of the Dutch&nbsp;West India Company (WIC), but could also be a private trader. Wood samples have been taken from the barrels. Wood identification on three barrels and 27 pieces of supportive wood revealed that all of the wood was cut in the northeast of South America.</p> <p>Together with the findings of cacao between the barrels and the absence of WIC marks, it is assumed that the ship was probably a Dutch private charter that had just arrived from Suriname and adjacent regions. While the ship was waiting on the Texel roadstead it sunk.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000335.jpg\" alt=\"painting of a wild sea, with a setting ship\"></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Daniel Groenenberg</td></tr><tr><th scope=\"row\">People on board</th><td>26</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Liam Tran<br /><a href=\"https://www.amsterdam.nl/stadsarchief/alleamsterdamseakten/verhalen/scheepswrak-geidentificeerd-dankzij-0/\">Scheepswrak geïdentificeerd dankzij archief</a></li><li>Delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Hart&amp;coll=ddd&amp;sortfield=date&amp;page=8&amp;facets%5Bperiode%5D%5B%5D=2%7C18e_eeuw%7C1750-1759%7C1751%7C&amp;identifier=ddd:010909375:mpeg21:a0005&amp;resultsidentifier=ddd:010909375:mpeg21:a0005&amp;rowid=9\">Leydse courant 29-11-1751</a></li><li>Vos, A.D. (2012)<br /><em>Onderwaterarcheologie op de rede van Texel (NAR 41)</em><br />pp 166-185</li></ul></div>\n",
+ "code": "burgzand-noord-4-bzn-4",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2010-06-22 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1740",
+ "firstyearend": null,
+ "id": "180",
+ "lastdate": "1751-11-26",
+ "lastyear": "1751",
+ "lastyearend": null,
+ "lat": "53.0350000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wadden sea, Netherlands",
+ "lon": "4.9500000",
+ "modified_on": "2025-06-19 12:50:27",
+ "name": "Burgzand Noord 4 (BZN 4)",
+ "type": "wreck"
+}

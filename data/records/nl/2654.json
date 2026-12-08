@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Op reis met een lading tabak van Soerabaja naar Rotterdam is de Albertine Beatrice op 15 juni 1917 door de Duitse onderzeeboot <a href=\"https://uboat.net/wwi/boats/?boat=82\">U 82</a> met geschutvuur tot zinken gebracht en verloren gegaan. Alle opvarenden kwamen veilig aan land.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: P Alexander Stephen &amp; Sons, Dundee, Great Britain</p> <p>Naam: Thetis</p> <p>Eigenaar 1: A. Stephen &amp; Sons, Dundee, Great Britain (1885-1896)<br>Eigenaar 2: James Newton &amp; Co., Dundee, Great Britain (1896-1911)</p> <p>Naam: HippalosEigenaar 3: 1911-1913 : A/S. Hippalos, Lillesand, Norway (1911-1913)</p> <p>Naam: Albertine Beatrice <br>Eigenaar 4: P. Landberg &amp; Zoon, Batavia, Nederlands Indi&euml; (1913-1916)</p> <p>Eigenaar 5: J.J.A. van Meel, Sourabaya, Nederlands Indi&euml; (1916-1917)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Stichting Maritiem Historische Databank.<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=9501\">Albertina Beatrice.</a></li><li>Uboat.net.<br /><a href=\"https://uboat.net/wwi/boats/?boat=82\">U 82.</a></li></ul></div>\n",
+ "code": "albertine-beatrice",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2021-10-05 11:29:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1885",
+ "firstyearend": null,
+ "id": "2654",
+ "lastdate": "1917-06-15",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "48.6000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantic Ocean",
+ "lon": "-10.4000000",
+ "modified_on": "2025-06-14 18:24:04",
+ "name": "Albertine Beatrice",
+ "type": "wreck"
+}

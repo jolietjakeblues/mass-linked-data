@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het schip, in aanbouw als <em><strong>Haringvliet</strong></em> voor de N.V. Hollandsche Algemeene Atlantische Scheepvaart Maatschappij te Amsterdam, werd, staande op de helling, in het voorjaar van 1921 door de Koninklijke Paketvaart Maatschappij gekocht en als <em><strong>Sawahloento</strong></em> te water gelaten.</p> <p>Het stoomschip Sawahloento op weg van Beira naar Durban. Ze werd op 170 zeemijl van Beira door de Duitse onderzeeboot <em><strong>U 177</strong></em> getorpedeerd en tot zinken gebracht. Van alle kanten kwam hulpgeroep van mensen die in het water lagen. Getracht werd de drenkelingen op te zoeken en aan boord te nemen. Door de hoge zee en de invallende duisternis werd dit werk zeer bemoeilijkt. Tenslotte moest het reddingswerk opgegeven worden. Geen hulpgeroep werd eer gehoord. De vlotten raakten door de duisternis uit het zicht. Het weer werd slechter. (Scheepsramepn p. 121)</p> <p>De volgende dag was men nog 09geveer een mijl van land en werden de overlevenden opgepikt door de trawler <em><strong>Guide Me</strong></em> en te Durban aan wal gezet.</p> <p>Van de 72 opvarenden hebben 53 het niet overleefd. (<a href=\"https://uboat.net/allies/merchants/crews/ship2512.html\">Namenlijst</a>)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Gebr. Pot, Bolnes, Zuid-Holland</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Swieringa, J.B.</td></tr><tr><th scope=\"row\">Vermogen</th><td>1500 pk</td></tr><tr><th scope=\"row\">Tonnage</th><td>3085 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Stichting Maritiem Historische Databank.<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=5741\">Sawahloento ID 5741.</a></li><li>Uboat.net.<br /><a href=\"https://uboat.net/allies/merchants/ship/2512.html\">Sawahloento.</a></li><li>Haersolte, J.W.J. van (ed).<br /><em>Scheepsrampen in  oorlogstijd, nr. 239.</em></li></ul></div>\n",
+ "code": "sawahloento",
+ "country": "Duitsland",
+ "countrycode": "DE",
+ "created_on": "2021-12-08 10:08:05",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1921",
+ "firstyearend": null,
+ "id": "2751",
+ "lastdate": "1942-12-14",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-30.2666567",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Durban  ter hoogte van, Zuid-Afrika",
+ "lon": "33.8378906",
+ "modified_on": "2025-06-14 21:19:28",
+ "name": "Sawahloento",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Witte Haas was een schip van de West-Indische Compagnie (WIC). Op 27 september 1674 is het schip vergaan een halve mijl ten noorden van Schiermonnikoog. Op het rif <em>Peerdemarckt door quaede (zicht) ende onachtsaemheijt van den loots. </em>Het schip was 4 mei vertrokken samen met de Eendracht uit Elmina (Goudkust Afrika nu Ghana). De Witte Haas maakte een moeizame reis. 5 september was het schip tussen de Azoren en Ierland. Ter hoogte van de Shetland eilanden stierf schipper Jan Muyssen Huygh Vanwege de Engelse oorlog was men genoodzaakt de weliswaar langere, maar minder gevaarlijke route achterom te kiezen.*</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004360.png\" alt=\"kaart van het rif Tussen Ameland en Schiermonnikoog \"> <div class=\"img-source\">NA_4.VEL_14</div> </figure> <p class=\"figcaption\"><br>Tussen Ameland en Schiermonnikoog staat het rif Paardemarkt afgebeeld</p> <p><br>Aan boord was de scheidend directeur-generaal van de Goudkust Dirck Wilree (1636-1674). Met een deel van de bemanning verdronk Wilree op die fatale dag en werd het schip door de golven aan stukken geslagen. (<a href=\"https://bulletin.rijksmuseum.nl/article/view/20898/22536\">Binder 20</a>)</p> <p>De West-Indische Compagnie kreeg de door Schiermonnikoogse vissers geborgen goederen tegen betaling van bergloon terug.</p> <p>36 jaar na het ongeluk met De witte Haas, op 3 juni 1710, werd op het strand van Schiermonnikoog een houten kistje met goud gevonden. De bergers van dit kistje brachten dit naar Henrica Helmhout, regentes van Schiermonnikoog. Het nieuws betreffende de kostbare strandvondst bleef niet onopgemerkt. Er waren uiteindelijk drie partijen die aanspraak maakten op de eigendom van het kistje met goud. De eerste partij die een verzoekschrift tot restitutie bij het Hof van Friesland indiende was Maria Wilree, dochter van Dirck Wilree. Uiteindelijk werd het eigendom van het kistje toegewezen aan de WIC.(<a href=\"https://www.aup-online.com/content/journals/10.5117/PM2021.1.002.JONG?crawler=true\">de Jong</a>)</p> <p class=\"note\"><em>*) De Route Achterom vermijde het Engelse Kanaal en ging via de westkust van Ierland en ten Noorden van Schotland naar de Noord zee te varen . In tijden van oorlog werd dit veiliger geacht.</em></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Jan Muyssen Huygh</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Hylkje de Jong (2021).<br /><a href=\"https://www.aup-online.com/content/journals/10.5117/PM2021.1.002.JONG?crawler=true\">Het quaestieuse verdronkene goud.</a><br />Amsterdam University Press.</li><li><a href=\"https://dekok.xyz/htrsearch/transcriptie?scan=482&amp;query=HAas&amp;varianten=2&amp;archief=WIC\">NL-HaNA_1.05.01.02_2_0011.</a></li><li>Binder, F., Norbert Schneeloc.<br /><a href=\"https://bulletin.rijksmuseum.nl/article/view/20898/22536\">Dirck Dircksz.Wilre en Willem Godschalk van Focquenbroch.</a><br />Bulletin rijksmuseum 29,1.<br />pp 13-29.</li></ul></div>\n",
+ "code": "witte-haas",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2025-01-24 16:45:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4236",
+ "lastdate": "1674-09-27",
+ "lastyear": "1674",
+ "lastyearend": null,
+ "lat": "53.5068499",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Schiermonnikoog, Nederland",
+ "lon": "6.1206314",
+ "modified_on": "2025-08-12 17:56:14",
+ "name": "Witte Haas",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Johan Opdebeeck",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Since 2005, an international team of archaeologists, staff members of the Institute of Nautical Archaeology, and graduate students from the Nautical Archaeology Program at Texas A&amp;M University have been pursuing the excavation of a Roman stone carrier wrecked off the Aegean coast of Turkey southwest of Izmir at K&yacute;z&yacute;lburun (\"Crimson Cape\"). This ship was transporting all the elements of a monumental marble column, in the form of eight individual drums and a single Doric capital.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000363.jpg\" alt=\"Divers underwater lifting a roman stone from the seabed with a large lift balloon.\" width=\"338\" height=\"461\"></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "kizilburun",
+ "country": "Turkey",
+ "countrycode": "TR",
+ "created_on": "2010-09-24 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "50",
+ "firstyearend": null,
+ "id": "228",
+ "lastdate": null,
+ "lastyear": "100",
+ "lastyearend": null,
+ "lat": "38.0920000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Turkey",
+ "lon": "26.5830000",
+ "modified_on": "2026-02-05 13:13:12",
+ "name": "Kizilburun",
+ "type": "wreck"
+}

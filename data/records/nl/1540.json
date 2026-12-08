@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In brand geschoten en gezonken in een gevecht met de Portugezen.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Pieter Adriaensz</td></tr></tbody></table></div>\n",
+ "code": "amazone",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-08-17 15:54:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1616",
+ "firstyearend": null,
+ "id": "1540",
+ "lastdate": null,
+ "lastyear": "1623",
+ "lastyearend": null,
+ "lat": "-0.8239462",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tapajos, Brazilië",
+ "lon": "-48.3178711",
+ "modified_on": "2020-09-16 19:31:34",
+ "name": "Amazone",
+ "type": "wreck"
+}

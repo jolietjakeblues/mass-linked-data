@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het <em>S.S. Heemskerk</em> vertrok 2 november 1940 van Rangoon naar Durban waar het 22 november arriveerde. Het schip vertrok van hier op 24 november via Kaapstad en Freetown werd de reis naar het Verenigd Koninkrijk ondernomen.</p> <p>In de ochtend van 20 januari 1941 werd de <em>Heemskerk</em> aangevallen door een Duits vliegtuig 220 mijl west van Foynes (Ierland) . Door de afgeworpen bommen werd schade veroorzaakt aan dek en aan de machine. Het weer was ruw en door de overkomende zee&euml;n liepen de machinekamer en ruim V vol met water.<br>Aangezien de schade zo groot was dat het schip niet meer te redden was, werd besloten in de reddingboten te gaan. Na enige uren werd de bemanning opgepikt door het Engelse oorlogsschip Delphiniuma.</p> <p>Bij bombardement en ontscheping verloren acht der opvarenden het leven.</p> <p>Bij het app&egrave;l bleek dat de volgende opvarenden werden vermist:</p> <table>  <tr> <td>C. E. v. Heesch</td> <td>1e machinist</td> </tr> <tr> <td>J.C. L. Winter</td> <td>timmerman</td> </tr> <tr> <td>W. de Heer</td> <td>kanonnier</td> </tr> <tr> <td>J. v. Wijk</td> <td>Stoker</td> </tr> <tr> <td>H. Hut</td> <td>olieman</td> </tr> <tr> <td>E. Zwart</td> <td>tremmer</td> </tr> <tr> <td>J. J.Bontes</td> <td>stoker</td> </tr> <tr> <td>R. H.M. v. Mechelen</td> <td>bediende</td> </tr>  </table></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: vracht stoomschip<br>Gebouwd: Neptunus, Schiffswerft &amp; Maschinenfabrik, Rostock, Germany, 1920<br>Eigenaar: Vereenigde Nederlandsche Scheepvaart Maatschappij , Den Haag<br>Dimensies: 438 x 57.20 x 30.20 ft (British)<br>Tonnage: 6516 ton<br>Voortstuwing: Steam, Quadruple Expansion, Power: 3500<br>Snelheid: 11</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Oorlogsgraf</p></div>\n",
+ "code": "heemskerk",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-01-14 11:16:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1920",
+ "firstyearend": null,
+ "id": "1050",
+ "lastdate": "1941-01-21",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "53.2393589",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "220 miles west of Foynes, Ierland",
+ "lon": "-21.0278315",
+ "modified_on": "2025-06-09 13:36:39",
+ "name": "SS Heemskerk",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>SS Josefina</em> een olietanker werd in 1940 gevorderd door de Koninklijke marine in Indi&euml; en ingezet als hulpmarine tanker&nbsp;<em>TAN 6</em>.&nbsp;<br><br>In de begindagen van de Japanse invasie lag het schip in Soerabaja en werd op bevel van de Nederlandse autoriteiten door de bemanning tot zinken gebracht (3-2-1942). In juni van dat jaar werd de Josefina gelicht en hersteld.</p> <p>Om vervolgens in Japanse dienst onder de naam Yosei Maru te varen. Ze werd uiteindelijk door de Amerikaanse onderzee&euml;r USS BAYA getorpedeerd en tot zinken gebracht in de Java Zee (06.31 ZB, 111.19 OL.).<a href=\"https://en.wikipedia.org/wiki/USS_Baya\">&sup1;</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: stoomschip<br>Gebouwd: N.V. Nederlandsche Scheepsbouw-Maatschappij, Amsterdam</p> <p>Eigenaar 1: Cura&ccedil;aose Scheepvaart Maatschappij, (1928-1932)<br>Eigenaar 2: Nederlandsch-Indische Tankstoomboot Maatschappij (1932-1940)<br>Eigenaar 3: Koninklijke Marine (1940-1942)<br>Eigenaar 4: Japanse Marine (1942-1945)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Lengte</th><td>305 voet (93 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>50 &frac14; voet (15,3 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=3303\">marhisdata id 3303.</a></li><li>Cressman, T.J. (1999).<br /><a href=\"https://dn790009.ca.archive.org/0/items/TheOfficialChronologyOfTheUSNavyInWorldWarII/TheOfficialChronologyOfTheUSNavyInWorldWarII.pdf\">The Official Chronology of the U.S. Navy in World War II.</a><br />pp 678.<br />Naval Historical Center.</li></ul></div>\n",
+ "code": "josefina",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2025-02-04 12:00:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1928",
+ "firstyearend": null,
+ "id": "4243",
+ "lastdate": "1945-05-13",
+ "lastyear": "1945",
+ "lastyearend": null,
+ "lat": "-6.2162356",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Java Zee, Indonesië",
+ "lon": "111.3715140",
+ "modified_on": "2025-02-04 18:36:33",
+ "name": "Josefina",
+ "type": "wreck"
+}

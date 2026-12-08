@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Manders",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><h2>Beschrijving</h2> <p>Deze vindplaats, met een onbekend wrak, werd in 2000 door amateurduikers ontdekt. De vindplaats ligt op slechts 3 to 4 meter diepte en bestaat uit de onderkant van een wrak, met daar bovenop een berg van wat mogelijkerwijs ballaststenen zijn. Een soort leistenen die normaal gebruikt worden als wetstenen (om werktuigen te slijpen) zijn er gevonden. Het wrak is geheel overnaads gebouwd. Beneden in het schip, niet ver van de kiel, zijn de spanten ongeveer 20 cm breed en 15 cm dik. Ze lijken op regelmatige afstand van elkaar te zitten (ook ongeveer 20 cm.) De wegeringsplanken verschillen in breedte en dikte. Dat laatste is waarschijnlijk omdat het gaat om planken bij het zaathout. Een van de dikke planen is 40 cm breed en 23 cm dik. Dit is de binnenkiel oftewel het zaathout. De grotere dikte zou kunnen zijn om meer stevigheid in de lengterichting te verzorgen. De buitenste planken verschillen ook in de breedte maar niet zo veel (net boven de 30 cm). Ze hebben een gelijkmatige dikte van 4 cm.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000341.jpg\" alt=\"Site plan of the Stavoren 17\"><div class=\"img-source\">RCE</div><figcaption class=\"img-description\">Overzicht van de vindplaats van het Stavoren 17 wrak.</figcaption></figure> <h2>Beschrijving</h2> <p>De stenen en het hout zijn volledig begroeid met driehoeksmosselen. Een eerste ruwe schets van de vindplaats en de bouwwijze zijn gemaakt tijdens een onderzoek van een uur.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000337.jpg\" alt=\"Stavoren 17,frame with clinker built strakes\"><div class=\"img-source\">RCE</div><figcaption class=\"img-description\">Stavoren 17, spant met overnaadse gangen.</figcaption></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000342.jpg\" alt=\"Multi beam recording of the stavoren 17\"><div class=\"img-source\">RCE</div><figcaption class=\"img-description\">Multibeam opname van de Stavoren 17 vindplaats.</figcaption></figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Houten koopvaardijschip, type lijkt op een hulk. Overnaadse bouw.</p> <p>Lengte: ca. 20 m (1:3). De vindplaats is 17 x 7 m; de overblijfselen zijn 11 m lang.</p> <p>Schepen uit de vroege 16e eeuw zijn vrij zeldzaam. De overblijfselen zijn van de achterkant van het schip.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000338.jpg\" alt=\"Stavoren 17\"><div class=\"img-source\">RCE</div><figcaption class=\"img-description\">Overblijfselen van het Stavoren 17 wrak in situ.</figcaption></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004139.jpg\" alt=\"Hulk met een stevenroer en boeier naar Pieter Bruegel de Oude (16e eeuw). Bron: metropolitan museum of art\"><div class=\"img-source\">Wikimedia Commons</div><figcaption class=\"img-description\">Een hulk met een hekroer, naar Pieter Breugel de Oudere, ca. 1600/ Bron: Metropolitan Museum of Art, New York.</figcaption></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000343.jpg\" alt=\"Clinker built planking in situ\"><div class=\"img-source\">RCE</div><figcaption class=\"img-description\">Overnaadse beplanking in situ.</figcaption></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Het wrak zal in situ blijven. Een kort onderzoek werd in 2009 verricht op de vindplaats samen met duikers van het Friese afdeling van de Landelijke Werkgroep Archeologie Onder Water (LWAOW)/Archeos Frysl&acirc;n. In April 2012 deed de RCE een korte archeologische survey om het wrak te monitoren en onderzoeken en om studenten maritieme archeologie een veldtraining te geven.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>J. Opdebeeck, M. Manders, T. Coenen (2014)<br /><a href=\"https://www.cultureelerfgoed.nl/publicaties/publicaties/2014/01/01/scheepswrak-stavoren-17\">Scheepswrak Stavoren 17</a><br />RAM 221<br />Rijksdienst voor het Cultureel Erfgoed</li><li>RCE<br /><a href=\"https://www.cultureelerfgoed.nl/publicaties/publicaties/2014/01/01/scheepswrak-stavoren-17\">RAM 221: Scheepswrak Stavoren 17</a></li></ul></div>\n",
+ "code": "stavoren-17",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2010-06-29 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1443",
+ "firstyearend": null,
+ "id": "183",
+ "lastdate": null,
+ "lastyear": "1510",
+ "lastyearend": null,
+ "lat": "52.8540000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Harbour, Stavoren, Nederland",
+ "lon": "5.3460000",
+ "modified_on": "2024-03-17 10:20:49",
+ "name": "Stavoren 17",
+ "type": "wreck"
+}

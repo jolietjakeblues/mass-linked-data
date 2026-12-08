@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Maarleveld T. (2008).<br /><em>Boten zonder geschiedenis, of wie is er bang voor een boomstamboot?.</em><br />Glavimans 10.</li></ul></div>\n",
+ "code": "dalen",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-08-18 10:38:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-700",
+ "firstyearend": null,
+ "id": "1547",
+ "lastdate": null,
+ "lastyear": "300",
+ "lastyearend": null,
+ "lat": "52.6975437",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dalen, Nederland",
+ "lon": "6.7403462",
+ "modified_on": "2020-08-24 17:22:35",
+ "name": "Dalen",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Sergio José López Martín",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Excavated by M. Izaguirre in 1992. The wreck corresponds to a 16th century wooden boat to sixteenth-century wooden boats destined in their time to transport iron ore for the ironworks in the area.</p> <p>This vessel conserves its structure of upper works from the keel to something less than the waterline. Its characteristics are similar to those of Orio I and Orio IV:</p> <ul> <li>&nbsp;Frames consisting of floors and part of the futtocks. Their squares vary between 10 x 10 cm and 20 x 20 cm. Their lengths between 1 and 3 m.</li> <li>&nbsp;The keel is the longest piece of the boat and varies between 7 and 9 m in length and 20 x 20 cm squad. The keelson is a straight piece between 2 and 3 m in length and 25 x 25 cm in section.</li> <li>&nbsp;The ceiling planking composed of 3-4 cm boards thick, width between 20 and 30 cm and length between 1 and 7 m in length.</li> <li>Planking composed of planks with an average-thickness betwen 3 and 4 cm, width 30-30 cm and length from 3 to 8 m.</li> </ul><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "orio-2",
+ "country": "Spanje",
+ "countrycode": "ES",
+ "created_on": "2021-06-29 16:18:59",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1500",
+ "firstyearend": null,
+ "id": "2614",
+ "lastdate": null,
+ "lastyear": "1600",
+ "lastyearend": null,
+ "lat": "43.2893970",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ria del Oria (Guipúzcoa), Spanje",
+ "lon": "-2.1313780",
+ "modified_on": "2025-06-14 17:06:49",
+ "name": "Orio 2",
+ "type": "wreck"
+}

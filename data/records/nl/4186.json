@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het laat-Romeinse scheepswrak gevonden in <em><strong>Ses Fontanelles </strong></em>(Palma, Mallorca) ligt slechts 65 meter uit de kust en slechts twee meter diep in een zeer druk deel van de kust, met een oppervlakte van ongeveer 12 meter lang en 5 meter breed.</p> <p>De goed bewaarde romp en de lading, inclusief amforen met geschilderde inscripties (tituli picti), en de ligging vlak voor de kust van een van de belangrijkste toeristische stranden van het eiland Mallorca, maken dit tot een unieke vondst in de Middellandse Zee.</p> <p><strong>Scheepsbouw</strong><br>De analyse van het hout laat een selectie van houtsoorten zien. De scheepsbouwers gebruikten grenen voor de longitudinale delen van de romp. terwijl ze voor onderdelen die verband hielden met het assemblagesysteem (pen gat verbindingen) en onderworpen waren aan grote spanning, hardere houtsoorten kozen. Voornamelijk Cupressaceae, Olea europaea en Laurus nobilis.</p> <p>Het voorlopige onderzoek van de scheepsbouw bevestigde dat het schip is gebouwd volgens het <em>shell-first</em> principe. Geassembleerd met pen / gat, verbindingen. Een typisch voorbeeld van de West-Romeinse mediterrane scheepsarchitectuur.<br><br>De romp is goed bewaard gebleven tot een hoogte van ongeveer 1,5 m. De romp was door verticale schotten in horizontale vakken verdeeld, die werden gebruikt om de lading in het ruim te ordenen. De uitstekende staat van de site helpt bij het reconstrueren van de samenstelling en de aard van de lading.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004167.webp\" alt=\"Veldtekening van het scheepswrak met de verschillende typen amforen, die zijn aangegeven met gekleurde bolletjes en een legenda onderin.\"> <div class=\"img-source\">Arqueomallornauta</div> <figcaption class=\"img-description\">Veldtekening van het scheepswrak met de verschillende typen amforen in situ.</figcaption> </figure> <p class=\"figcaption\"><br><br>Veldtekening van het scheepswrak met de verschillende typen amforen in situ.</p> <p><strong>Datering</strong><br>Het schip en de amforen dateren uit de laat-Romeinse periode. Er is een munt van keizer Constantijn gevonden in uitsparing van de mast (mastvoet) die dateert uit 320 n. Chr (post quem). Het is waarschijnlijk dat het schip halverwege de vierde eeuw na Christus zonk.<br><br></p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004168.png\" alt=\"Onderwaterfoto van een deel van verschillende potten en ander gerei in het zand.\"> <div class=\"img-source\">Arqueomallornauta</div> <figcaption class=\"img-description\">Photo: Arqueomallornauta &ndash; Consell de Mallorca / Universitat de Barcelona / Universidad de C&aacute;diz / Universitat de les Illes Balears</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>De Consell de Mallorca, bevoegd gezag op het gebied van historisch erfgoed op Mallorca, heeft besloten om het wrak geheel op te graven. En de scheepsresten te bergen om instandhouding ervan te garanderen.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Miguel Ángel Cau Ontiveros.<br /><a href=\"https://ia.ub.edu/ses-fontanelles-shipwreck/\">Ses Fontanelles shipwreck.</a></li><li>Cau-Ontiveros, M.Á., Bernal-Casasola, D., Pecci, A. et al (2024).<br /><a href=\"https://link.springer.com/article/10.1007/s12520-024-01952-3\">Multianalytical approach to the exceptional Late Roman shipwreck of Ses Fontanelles (Mallorca, Balearic Islands, Spain.</a><br />Archaeol Anthropol Sci 16.<br />pp 58.</li></ul></div>\n",
+ "code": "ses-fontanelles",
+ "country": "Spanje",
+ "countrycode": "ES",
+ "created_on": "2024-04-29 17:50:42",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4186",
+ "lastdate": null,
+ "lastyear": "320",
+ "lastyearend": "350",
+ "lat": "39.5302823",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ses Fontanelles, Palma, Spanje",
+ "lon": "2.7264926",
+ "modified_on": "2025-07-25 14:56:41",
+ "name": "Ses Fontanelles",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Burgzand Noord 16 (BZN 16) is een 17<sup>e</sup>/18<sup>e </sup>eeuws scheepswrak.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Houten wrakdelen werden in 2002 door overheidsarcheologen gemeld. De eerste multibeam opname van het Burgzand Noord 16 (BZN 16) wrak is in 2011 gemaakt. In de registratie van 2011 is echter geen bewijs gevonden van een scheepswrak in een straal van 50 m van de gemelde locatie. Dit kan komen doordat de locatie niet nauwkeurig is geregistreerd of doordat de wrakstukken zijn ge&euml;rodeerd en weggespoeld. Dit laatste is een plausibele verklaring, aangezien het gebied sinds de eerste melding van het wrak met 2 m was uitgediept.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001314.png\" alt=\"De eerste multibeam opname van het Burgzand Noord 16\"></figure></div>\n",
+ "code": "burgzand-noord-16-bzn-16",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2018-01-03 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "583",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "53.0610000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wadden sea, Nederland",
+ "lon": "4.9410000",
+ "modified_on": "2025-06-06 22:02:56",
+ "name": "Burgzand Noord 16 (BZN 16)",
+ "type": "wreck"
+}

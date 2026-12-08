@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em>De Juno </em>is <em>o</em>p de terugreis uit Oost-Indi&euml; bij het eiland Wight vergaan.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "juno",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-10-06 11:44:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1782",
+ "firstyearend": null,
+ "id": "2195",
+ "lastdate": "1786-12-11",
+ "lastyear": "1786",
+ "lastyearend": null,
+ "lat": "50.6611924",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wight, Verenigd Koninkrijk",
+ "lon": "-1.5999527",
+ "modified_on": "2024-12-04 11:54:57",
+ "name": "Juno",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het motorschip <em>Antilope werd in 1938 door&nbsp;</em> eigenaar, kapitein R. Westers verkocht aan de N.V. Nederlandsche Nieuw Guinea Petroleum Mij.</p> <p>Het schip, herdoopt in <em><strong>Kasuaris</strong></em> werd in Nederlands Indi&euml; ingezet.</p> <p>Ze werd bij aanvang van de Tweede Wereldoorlog door de Koninklijke Marine gevorderd ten behoeve van bewakingsdiensten in de archipel.</p> <p>Teneinde het schip niet in vijandelijke Japanse handen te laten vallen werd het, liggende aan de kolenpier van Surabaya, op 2 maart 1942 door de eigen bemanning (inmiddels bestaande uit marinemannen) door middel van mijnen tot zinken gebracht.</p> <p>Om de losplaats weer vrij te krijgen werd het wrak door de Japanners verwijderd en elders weer afgezonken. Het werd in 1947 opgeblazen en de brokstukken verwijderd.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd : N.V. Scheepswerf 'Vooruitgang' (L.J. Mulder &amp; J. Suurmeijer) (1924 - 1940), Foxhol, Groningen</p> <p>Eigenaar 1: Rente Wester, Groningen 1938</p> <p>Eigenaar 2: N.V. Nederlandsche Nieuw-Guinee Petroleum Maatschappij, Den Haag</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Lengte</th><td>142 &frac34; voet (43,5 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>24 voet (7,3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>340 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>marhisdata.nl.<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=531\">Antilope id 531.</a></li></ul></div>\n",
+ "code": "kasuaris",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2024-06-24 13:00:05",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1937",
+ "firstyearend": null,
+ "id": "4198",
+ "lastdate": "1942-03-02",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-7.2094826",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Surabaja, Indonesië",
+ "lon": "112.6665643",
+ "modified_on": "2024-06-24 13:02:54",
+ "name": "Kasuaris",
+ "type": "wreck"
+}

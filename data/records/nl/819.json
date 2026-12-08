@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In februari 1942 moest de <em>Van Nes </em>het troepentransportschip de<em> Sloet van de Beele</em>&nbsp;begeleiden van&nbsp;Billiton&nbsp;naar&nbsp;Java. De <em>Van Nes </em>werd tien dagen voor de&nbsp;Slag in de Javazee,&nbsp;op 17 februari 1942, door vliegtuigen van de Japanse carrier <em>Ryujo</em>, midscheeps getroffen, waardoor het in twee delen brak en zonk. 68 man kwamen om waaronder, commandant&nbsp;Charles Albertus Lagaaij, de jongste commandant in de&nbsp;Koninklijke Marine. Het troepentransportschip&nbsp;de<em> Sloet van de Beele</em>&nbsp;werd ook tot zinken gebracht.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>De <em>Van Nes</em> was een Admiralen klasse destroyer. Het is gebouwd bij Burgerhout's Machinefabriek en Scheepswerf NV in Rotterdam in 1930.</p> <ul> <li>Afmetingen: 98 x 9,53 x 2,97 m</li> <li>Voortstuwing: motor, 2 x Parsons geared steam turbines, 3 x Yarrow type boilers, dual shaft, 2&nbsp;propellors&nbsp;</li> </ul> <p>Bewapening</p> <ul> <li>4 &times; 120 mm (4.7 in)&nbsp;geweren (4x1)</li> <li>2 &times; 75 mm (3.0 in) AA&nbsp;geweren (1 geweer in de 2de groep)</li> <li>4 &times; 40 mm (1.6 in) AA geweren (alleen de 2<sup>e</sup> groep)</li> <li>4 &times; 0.5 in (13 mm) machinegeweren</li> <li>6 &times; 533 mm (21.0 in) torpedobuizen (2x3)</li> </ul><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Charles Albertus Lagaaij (1907-1942)</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>623</td></tr><tr><th scope=\"row\">Vermogen</th><td>3100 pk</td></tr><tr><th scope=\"row\">Snelheid</th><td>36 knopen ~ 67 km/u (41 mijl per uur)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1316 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Münching, L.L. (1978).<br /><em>Koninklijke Marine in de 2e wereldoorlog, p.25.</em><br />Alkmaar.</li></ul></div>\n",
+ "code": "van-nes",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-09-13 13:44:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1930",
+ "firstyearend": null,
+ "id": "819",
+ "lastdate": "1942-02-17",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-3.0264235",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gaspar strait, Javazee, Indonesië",
+ "lon": "107.2265625",
+ "modified_on": "2025-06-07 17:09:33",
+ "name": "Hr. Ms. Van Nes",
+ "type": "wreck"
+}

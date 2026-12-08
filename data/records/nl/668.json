@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In 1983 werden overblijfselen van schepen gevonden in de Ijsselstraat in Deventer.</p> <p>Drie middeleeuwse kadedelen die paralel aan de IJssel geplaatst waren, werden gevonden. Hierin waren houten scheepsdelen hergebruikt als beschoeiing. Artefacten die erbij gevonden werden dateerden de kades tussen te tiende en twaalfde eeuw. Deze manier van kades bouwen met delen van oude schepen was gebruikelijk in de omgeving in de Middeleeuwen. De archeologische scheepsoverblijfselen werden Deventer <a title=\"Deventer 1\" href=\"https://mass.cultureelerfgoed.nl/deventer-1\">I</a>, 2 en <a title=\"Deventer 3\" href=\"https://mass.cultureelerfgoed.nl/deventer-3\">III</a> genoemd.</p> <p>Een tweede fragment van een praam werd dicht bij het <em>Deventer I</em> fragment gevonden, met een afmeting van 4.5 bij 2.4 meter.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001461.jpg?modifiedon=1705654371\" alt=\"Een overzichtsfoto van de gevonden beschoeiing\"><div class=\"img-source\">K. Vlierman 1996</div><figcaption class=\"img-description\">Een overzicht van de gevonden kadedelen.</figcaption></figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Het fragment bestaat uit een brede kimplank (70 tot 75 centimeter) met een afgeschuinde verdikking. Daarop is een restant van een boordgang bevestigd. Van de bevestiging zijn nog zeven inhouten en twee vurenhouten spanten over. E&eacute;n van de leggers is extra robuust uitgevoerd met een uitsparing voor een mastvoet. Het vlak was waarschijnlijk karveel gebouwd. In de kimplank is met ijzeren spijkers een reparatiestuk aangebracht.</p> <p>De doorsnede van de kimplank laat zien dat de helft van een 1.5 meter dikke boom is gebruikt. De eikenhouten inhouten bestaan uit een breed (stam)vlak met een rechtopstaande zijtak als spant. De naden zijn gebreeuwd met mos en vastgezet met ijzeren sintelnagels.</p> <p>Het <em>Deventer II</em> fragment vertoont sporen van langdurig gebruik. De algehele afwerking en de matige kwaliteit van het gebruikte hout (veel spinthout) geven aan dat schip snel werd gemaakt. Het schip is waarschijnlijk uitgebrand. De resten werden bruikbaar gemaakt als beschoeiing.</p> <p>Dendrochronologische analyse heeft een kapdatum voor het hout opgeleverd rond 1035. Het hout was afkomstig uit de Ardennen.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001473.jpg\" alt=\"Het schoongemaaktde deel van Deventer 2\"><div class=\"img-source\">K. Vierman 1996</div><figcaption class=\"img-description\">Het Deventer II fragment na schoonmaken.</figcaption></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00001472.jpg?modifiedon=1705654371\" alt=\"Het deel van Deventer 2 in situ\"><div class=\"img-source\">K. Vierman 1996</div><figcaption class=\"img-description\">Werk uitgevoerd bij het Deventer II fragment.</figcaption></figure></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><em>Vlierman, K. (1996), Kleine bootjes en middeleeuws scheepshout met constructiedetails, Lelystad (Flevoberichten 404/Scheepsarcheologie II).</em></li><li>E. Mittendorff (2017).<br /><em>Publicaties Archeologische Depot Overijssel 6 - Tussen Wal en schip.</em></li><li>W. Brouwers/E. Jansma/M. Manders (2015).<br /><a href=\"https://www.academia.edu/27529112/Middeleeuwse_scheeps-_resten_in_Nederland\">Middeleeuwse scheepsresten in Nederland.</a><br />Archeo, 2015 (3).<br />pp 6-24.</li></ul></div>\n",
+ "code": "deventer-2",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-05-10 12:14:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1035",
+ "firstyearend": null,
+ "id": "668",
+ "lastdate": null,
+ "lastyear": "1050",
+ "lastyearend": null,
+ "lat": "52.2526570",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "IJsselstraat, Deventer, Nederland",
+ "lon": "6.1525680",
+ "modified_on": "2025-01-07 11:00:47",
+ "name": "Deventer II",
+ "type": "wreck"
+}

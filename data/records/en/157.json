@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Discovery</h2> <p>In 1943 a shipwreck was found in the inner fjord of Kolding in Denmark which was identified as a cog and dated to 1200-1400 AD. Parts of the wreck were studied by specialists from two museums: the Nationalmuseet and the Handels- og S&oslash;fartsmuseet. In connection with the Nationalmuseets Marinark&aelig;ologiske Forskningscenter (Maritime Archaeological Research Centre of the National Museum) that researches the oldest Danish ships, parts of the wreck were raised from the bottom of the fjord in 2001, after which they were investigated and measured. Most of the wreck remained at the bottom of the fjord however, and the raised parts were placed in holding tanks, awaiting funds for restoration.</p> <h2>Origin of the cog</h2> <p>The cog is a Northern European ship type thought to have originated in the Frisian or Danish tidal flats. In historical sources of the 9th century, cogs are already mentioned. They appear on many seals and coats of arms of Hanseatic cities.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003869.jpg\" alt=\"Depiction of a cog as found in the seal of the Hanseatic city of Stralsund.\"><div class=\"img-source\">Wikimedia Commons</div><figcaption class=\"img-description\">Depiction of a cog as found on the seal of the Hanseatic city of Stralsund.</figcaption></figure> <p>The cogs were the medieval bulk carriers. The cog replaced the Viking ship as Northern Europe's war and trading ship of choice, and the merchants of the Hanseatic towns in particular knew how to exploit the large new ship type. The cog had a considerable loading capacity for the transport of bulk goods such as herring in barrels, grain, and timber, precisely the goods which the Hanseatics transported from the Baltic region to England and the rest of Western Europe. Using cogs, the Hanseatic merchants and skippers sailed, from around 1200, '<em>ummelandt</em>', which is to say, north of Skagen. They thus created the medieval era's extensive maritime trade between the Baltic States and Scandinavia at one end and England and the Western and Southern European countries at the other. The cog was the backbone of this maritime trade and thus the foundation of the economic and cultural upswing which Northern Europe experienced in the Middle Ages.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>This wreck is the earliest find of a cog with a stern rudder.</p> <p>Dendrochronological research dated the oak of the hull to 1190 AD.</p> <p>The oaks grew in the south of Jutland between Ribe and Kolding.</p> <p>The cog was a wide, flat-bottomed ship with a straight stem and prow and high sides. The keel was a solid timber on which the prow and stern were built. The flat bottom was carvel built (the planks lay edge to edge), while the sides were clinker built (the planks overlapped). Originally cogs had one mast with a square sail. The oldest cogs had rudders like Viking ships, but the later ones had stern rudders.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000303.jpg?modifiedon=1609093830\" alt=\"Kolding Cog impression\"><div class=\"img-source\">Kolding Kogge-laug</div><figcaption class=\"img-description\">Impression of the Kolding cog.</figcaption></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>68 &frac12; feet (20.9 m)</td></tr><tr><th scope=\"row\">Width</th><td>16 feet (4.9 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The Kolding cog is the best preserved of the Danish cogs. Approximately 70% of the ship is intact and can be reconstructed with confidence.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003870.jpg\" alt=\"Lifting of a part of the Kolding Cog in 2001.\"><div class=\"img-source\">Nationalmuseet, Copenhagen</div><figcaption class=\"img-description\">Lifting of a part of the Kolding kog in 2001.</figcaption></figure> <p>In 2016 the initiative <em>Kolding Kogge Laug</em> was founded, aimed at raising funds to build a replica of the cog.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nationalmuseet<br /><a href=\"https://natmus.dk/fileadmin/user_upload/Editor/natmus/nnu/Dendro/2000/NNU_33__2000.pdf\">Dendro report on the Kolding Cog</a></li></ul></div>\n",
+ "code": "kolding-cog",
+ "country": "Denmark",
+ "countrycode": "DK",
+ "created_on": "2010-04-16 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1180",
+ "firstyearend": null,
+ "id": "157",
+ "lastdate": null,
+ "lastyear": "1220",
+ "lastyearend": null,
+ "lat": "55.3540000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kolding, Denmark",
+ "lon": "9.6790000",
+ "modified_on": "2024-02-23 11:23:39",
+ "name": "Kolding cog",
+ "type": "wreck"
+}

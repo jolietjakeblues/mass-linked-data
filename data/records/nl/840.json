@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De '<em>Samaritaan</em>' vertrok op 30 januari 1727 voor de zevende uitreis van Texel naar Batavia waar het op 1 september van dat jaar arriveerde. De Samaritaan bleef vervolgens in Azi&euml; actief. Op 21 mei 1729 lag de Samaritaan op de rede van het VOC fort Wilhelmus (Chettuva, Kerala) toen het door storm van de ankers sloeg en ongeveer een mijl ten zuiden van Chettuva strandde.</p> <p>Twee opvarenden kwamen om. Een gedeelte van de lading zoals zeven kisten ongemunt goud en 33.211 gouden dukaten met papieren zijn gered. Ook een gedeelte van de kanonnen en takelage zijn geborgen.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001578.jpg?modifiedon=1570181633\" alt=\"plattegrond fort Wilhelmus \"> <figcaption class=\"img-description\">Plattegrond van het fort en factorij Wilhelmus (bron: Atlas of Mutual Heritage).</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: fluit<br>Gebouwd: werf te Middelburg, 1718<br>Eigenaar: VOC kamer Zeeland</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Lengte</th><td>130 Amsterdamse&nbsp;voet (36,8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p><strong>Piraten?</strong></p> <p>De Samaritaan was in de modder weggezonken (DAS). Een andere bron geeft een iets andere lezing: het schip zonk weliswaar maar pas nadat het eerst zeerover was geworden.</p> <p>De kust waar de Samaritaan zonk was onderdeel van de Maratha Confederatie. Dat was een lappendeken van inheemse staatjes, georganiseerd in een confederatie met een sterke vloot. De Maratha had zich onafhankelijk gemaakt van de Moghul keizers. Ook Europese schepen werden veelvuldig aangevallen. De Confederatie werd door de VOC beschouwd als piraten.<br>Zie ook bijvoorbeeld het schip <em><strong><a href=\"/vrede-1746\">De Vrede</a></strong></em></p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93774\">Details of voyage 2692.4 from Rammekens to Batavia.</a></li><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=0&amp;accessor=search_in_text&amp;view=imagePane&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D0%26source%3D1%2\">Generale Missiven, IX, GS 205, p.8.</a></li><li><a href=\"http://www.atlasofmutualheritage.nl/nl/Plattegrond-Citua-ofwel-Chowgat.6281\">Fort Wilhelmus, Atlas of Mutual Heritage.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4935/file/NL-HaNA_1.04.02_4935_0119?eadID=1.04.02&amp;unitID=4935&amp;query=\">NA 4935 uitgezeilde schepen, scan 119.</a></li></ul></div>\n",
+ "code": "samaritaan",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-10-04 10:19:10",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1718",
+ "firstyearend": null,
+ "id": "840",
+ "lastdate": null,
+ "lastyear": "1729",
+ "lastyearend": null,
+ "lat": "10.1765283",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Chettuva, Kerala, India",
+ "lon": "76.1695175",
+ "modified_on": "2025-07-01 19:11:26",
+ "name": "Samaritaan",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em><strong>De Waterland</strong></em> was het admiraalschip van de VOC retourvloot die uit Batavia was vertrokken op 30-1-1692. Admiraal was Willem Kemp.</p> <p>Na een verblijf van bijna een maand aan de Kaap (25-5 tot 26-6-1692) zeilde de vloot verder naar Europa.</p> <p>Op 12 september bevond de vloot zich op 45 graden. In de nacht waren Franse oorlogsschepen die op weg waren naar West Indi&euml; tussen de VOC vloot terecht gekomen. Nederland was op dat moment in oorlog met Frankrijk. Bij het ochtendgloren vielen de Fransen aan. De Waterland werd onder de waterlijn getroffen. Enige uren later zonk ze. Slechts 12 man van de 183 opvarenden overleefden de ramp.</p> <p><strong>Locatie</strong><br>In de bronnen wordt de breedtegraad van 45 graden vermeld als locatie van het zinken. De retourvloot was op weg om de '<a href=\"/routes/route-achterom\">route achterom</a>' te nemen om de Franse vijand in het Engelse kanaal te ontlopen. De route achterom liep ten westen van Ierland vervolgens tussen Schotland en de Shetland eilanden naar de Noordzee.</p> <p>Missive naar Batavia 10-12-1692</p> <p><em>Waterland het welcke met sijne bijhebbende schepen gekomen sijnde op off omtrent de 45 graden Noorderbreete den 12 September door eenige franse schepen, de wil nae de [scan 63] Westindien hebbende, die haer des naghts bij geval onder de voorsz. retourvloot bevonden, des morgens is aengetast en soodanigh onder water beschooten dat het selve lostelijcke schip eenige uijren nae dat de vijant daer van ws affgeweecken en met alle seijlen bij voortgeseijlt, met volck en all seer erbarmelijck is gesoncken, niet boven de twaelf man in de schuijt daer van affgekomen sijnde</em>.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/323/file/NL-HaNA_1.04.02_323_0063?eadID=1.04.02&amp;unitID=323&amp;query=323\">*</a></p> <p><strong>Het Amboinsche kruidboek<br></strong>Aan boord van de Waterland was het levenswerk van botanicus Rumphius <em>Het Amboinsche kruidboek</em>. Dat was net uitgegeven in Batavia. Het werk was onder heel wat tegenslag tot stand gekomen</p> <p>In 1687 was Rumphius bijna klaar met de voorbereiding van de publicatie toen bij een brand alle tekeningen verloren gingen. In 1688 nam de compagnie een kunstenaar en Rumphius' zoon in dienst om de botanicus te helpen. In 1690 werden zes van de uiteindelijk twaalf delen naar Batavia verscheept en daar uitgegeven. Vervolgens werd het werk van 1661 folio bladen naar de Republiek verscheept in de Waterland. Het beroemde werk zou pas in z'n geheel uitgegeven worden in 1741. Bijna 40 jaar na de dood van Rumphius zelf (1702)<a href=\"https://nl.wikipedia.org/wiki/Georg_Everhard_Rumphius#\">**</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Oostenburg, Amsterdam, 1683<br>Tonnage: 560 last (DAS 5899.3)<br>Bemanning: 183<br>Commandeur: Willem Kemp</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96808\">DAS 5899.3.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/323/file/NL-HaNA_1.04.02_323_0062?eadID=1.04.02&amp;unitID=323&amp;query=323\">NA 1.04.02 (VOC) 323, scan 62.</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=Waterlant&amp;coll=ddd&amp;sortfield=datedesc&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C17e_eeuw%7C1690-1699%7C1692%7C&amp;identifier=ddd:011226806:mpeg21:p002&amp;resultsidentifier=ddd:011226806:mpeg21:a0002&amp;rowid=2\">Oprechte Haerlemsche courant  16-10-1692.</a></li><li>De Jonge,  J.C.  (1869).<br /><em>Geschiedenis van Het Nederlandsche Zeewezen, III, 341.</em></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/5327/file/NL-HaNA_1.04.02_5327_0006?eadID=1.04.02&amp;unitID=5327&amp;query=Waterland\">Grootboek en Journaal Waterland 1685/86.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0209?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 206.</a></li></ul></div>\n",
+ "code": "waterland",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-06-11 11:32:41",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1683",
+ "firstyearend": null,
+ "id": "1346",
+ "lastdate": "1692-09-12",
+ "lastyear": "1692",
+ "lastyearend": null,
+ "lat": "45.4927286",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische oceaan",
+ "lon": "-15.1265630",
+ "modified_on": "2024-12-23 15:07:13",
+ "name": "Waterland",
+ "type": "wreck"
+}

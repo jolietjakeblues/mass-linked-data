@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De<em><strong> SS Alwaki</strong></em> was onderweg in ballast van Tilbury (4 juli vertrokken) naar Calcutta, varende in konvooi O.A. 180, op de Atlantische Oceaan op circa 12 mijl ten westen van Dunnet Head (Schotland) getorpedeerd door de Duitse onderzeeboot <a href=\"https://uboat.net/boats/u61.htm\"><em>U 61</em></a> en gezonken na een explosie in de machinekamer op positie 58.46&deg; N / 04.46&deg; W. De bemanning, inclusief tien Irakese passagiers, konden worden gered en aan boord worden genomen van het Britse <em>ss. Harmonic</em>, dat hen op 13 juli in Cardiff aan land zette.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Built: N.V. Van der Kuy &amp; Van der Ree's Machinefabriek &amp; Scheepswerf, Schiedam, 1922<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>J.M. Schlogl,</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>51</td></tr><tr><th scope=\"row\">Lengte</th><td>388 &frac34; voet (118,5 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>52 &frac14; voet (15,9 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>26 voet (7,9 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>4533 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://uboat.net/boats/successes/u61.html\">uboat.net.</a></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=308\">marhisdata id 308.</a></li></ul></div>\n",
+ "code": "alwaki",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-12-26 15:44:56",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1922",
+ "firstyearend": null,
+ "id": "961",
+ "lastdate": "1940-07-10",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "58.7662538",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Whiten Head, Verenigd Koninkrijk",
+ "lon": "-4.5609741",
+ "modified_on": "2023-12-31 11:33:23",
+ "name": "Alwaki",
+ "type": "wreck"
+}

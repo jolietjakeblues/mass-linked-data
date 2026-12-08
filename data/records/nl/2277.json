@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In 1653 verging een Nederlands schip genaamd <em><strong>Zwarte Raven</strong></em> bij de kust van de stad Mandal in zuid Noorwegen.</p> <p><strong>De achterom route</strong><br>De gebruikelijke route van VOC en WIC schepen die naar Nederlands-Indi&euml; of het Caribisch gebied voeren ging via Het Engelse Kanaal. Behalve in tijden van oorlog. Om de vijand te ontwijken nam men de Atlantische route ten westen van Ierland en langs de Shetland eilanden.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002249.jpg\" alt=\"Bovenkant van een verroest kanon\"> <div class=\"img-source\">Norge MM</div> <figcaption class=\"img-description\">Inscriptie op de tromp \"V\" O\" (foto: NMM) Waarschijnlijk zijn dit initialen van de kanon gieter, V.O. fecit</figcaption> </figure> <p><em>Inscriptie op de tromp \"V\" O\" (foto: NMM) Waarschijnlijk zijn dit initialen van de kanon gieter, V.O. fecit <br></em></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Het kanon is ongeveer 120 cm lang <br>Gewicht: 90 kg. <br>De diameter (kaliber) is tussen 75 en 76 mm.<br>Op de achterzijde voor de tromp staan de letters V.O.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002251.jpg\" alt=\"Een duiker bij een gezonken kanon\"> <figcaption class=\"img-description\">A diver of Mandal diving club inspecting the cannon in situ.</figcaption> </figure></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Frode Kvalø, Norsk Maritimt Museum.<br /><a href=\"https://marmuseum.no/en/rare-cannon-find-off-mandal\">Rare cannon find off Mandal.</a></li></ul></div>\n",
+ "code": "zwarte-raven",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-11-05 16:02:19",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1640",
+ "firstyearend": null,
+ "id": "2277",
+ "lastdate": null,
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "57.9872469",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Skjernøya Mandal, Noorwegen",
+ "lon": "7.4830627",
+ "modified_on": "2025-07-06 19:10:59",
+ "name": "Zwarte Raven cannon",
+ "type": "other"
+}

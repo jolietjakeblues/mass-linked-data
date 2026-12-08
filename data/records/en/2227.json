@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The book 'Bomber Command Losses 1943' has little information on BK716, only 'lost without trace'. BK716 came in view in 2019 as prospect for cross 75 (a war time crash position southeast of Marken) when the book 'Nachtjagd Combat Archive 1943 part 1' by Dr. Theo Boiten came out. This book mentions on page 52 that the German nightfighter Leutnant Werner Rapp of 7./NJG 1, guided by radar station 'Hase' (Harderwijk, nearby), shot down on 4300m and 2-4 km ESE of Marken Island a never identified Stirling coming from the Berlin raid, the last downed bomber that night at 04:49 hours (30 March 1943). A necessary renewed X-ray examination on the aluminium plate showed the last digit to be more a six than a zero...</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Short Stirling bomber III BK716, Code: HA-J A/C<br>Length: 26,51 m<br>Hight: 6,91 m<br>Width: 30,11 m<br>Engines: 4 Bristol Hercules XVI, 1650 pk<br>Speed: 430 km/u<br>Armament: 8 x 7,7 mm Browning machinegun</p> <p>Complement:<br>1 Pilot F/O John F. Harris <br>2 Navigator F/O Harry G. Farrington (RCAF) <br>3 F/Eng. / AG Sgt. Ronald Kennedy <br>4 Bombardier Sgt. Charles A. Bell <br>5 W/Opp / AG F/O John M. Campbell <br>6 F/Eng. / AG Sgt. Leonard R.J. Shrubsall <br>7 Rear gunner F/Sgt. Francis. J. McCaw (RCAF)</p></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>October 9 2020. Friday was the closing day of the six week recovery of Stirling BK716. On this last Friday at 15:00h, the Dutch Ministery of Defence published a video (01:34 minute) filmed on board the recovery ships. It gives detailed insight in the work method used.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002237.jpg\" alt=\"two ships at sea\"> <figcaption class=\"img-description\">Excavation on the site of the BK1716 (31-8 - 9-10-2020 source: Ministery of Defence).</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://www.zzairwar.nl/dossiers/355.html\">ZZ Airwar</a></li><li>Flevoland Erfgoed<br /><a href=\"https://www.flevolanderfgoed.nl/home/erfgoed/zuidelijk-flevoland-2/vliegtuigwrakken/short-stirling-iii-bk716.html\">Short Stirling III BK716</a></li></ul></div>\n",
+ "code": "bk716",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2020-10-10 13:15:36",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1943",
+ "firstyearend": null,
+ "id": "2227",
+ "lastdate": "1943-03-30",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "52.4379159",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Marker meer, Netherlands",
+ "lon": "5.1746750",
+ "modified_on": "2025-09-25 10:00:48",
+ "name": "BK716",
+ "type": "plane"
+}

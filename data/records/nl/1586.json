@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Zeelandia was onderdeel van verscheidene kapervloten die vanuit Nederland werden gestuurd om de Spaanse zilvervloot te onderscheppen. Na de succesvolle actie van Piet Hein in 1628 werden de jaren daarop bijna elk jaar wel een vloot ter kaapvaart naar West Indie gestuurd.</p> <p>23-11-1644 Claes Albertsz, van Ambon, ca. 34 jaar, als bottailleur met het jacht Sloterdijck uitgevaren en als stuurman met de Zeelandia gearriveerd.</p> <p><strong>Ondergang&nbsp;</strong><br>De Zeelandia vertrok 12 december 1645 vanuit Recife Brazilie naar Nedeland.<br>Door storm kwam het schip ten oosten van het eiland Wight in de problemen.<br>De opvarenden konden gered worden. De lading bestaande uit 500 kisten suiker, een partij olifants tanden en Braziliaans hout.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: werf Zeeland, voor 1629<br>Eigenaar: WIC kamer Zeeland<br>Bewapening: 12 bronzen -, 22 ijzeren - , 9 steen stukken<br>Bemanning: 137</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Pieter Jansz Domburgh</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>137</td></tr><tr><th scope=\"row\">Tonnage</th><td>660 ton (330 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>in 1976 the water around the Needles became the fifth site in Britain classified under the Protection of Wreck Act, one of only 46 historic protected wreck sites in English waters.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=Zelandia&amp;coll=ddd&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=0%7C17e_eeuw%7C&amp;resultsidentifier=ddd:010633793:mpeg21:a0012&amp;identifier=ddd:010633793:mpeg21:a0012\">Tĳdinghe uyt verscheyde quartieren.</a></li><li>Mark Ponte, Stadsarchief Amsterdam.<br /><a href=\"https://www.amsterdam.nl/stadsarchief/brazilie/schipbreuk/?reload=true\">Schipbreuk.</a></li></ul></div>\n",
+ "code": "zeelandia",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-09-02 10:21:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1625",
+ "firstyearend": null,
+ "id": "1586",
+ "lastdate": null,
+ "lastyear": "1646",
+ "lastyearend": null,
+ "lat": "50.5971862",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Isle of Wight, Verenigd Koninkrijk",
+ "lon": "-1.1178589",
+ "modified_on": "2025-06-10 19:34:28",
+ "name": "Zeelandia",
+ "type": "wreck"
+}

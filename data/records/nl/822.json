@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Hr.Ms. Eveline was een gevorderd vissersvaartuig (IJM-115) die wist uit te wijken naar Engeland in mei 1940. Ze werd gevorderd door de Nederlandse marine en als<a href=\"https://www.tracesofwar.nl/articles/2038/Nederlandse-hulpmijnenvegers.htm\"> hulpmijnenveger</a> toegevoegd aan het 66e mijnenvegergroep te Milford Haven. Dit waren Nederlandse allemaal Hollandse schepen, andere schepen bij deze groep waren: Alma, Bergen en Ewald.</p> <p>De Mr. Ms. Eveline zonk na een aanvaring met de Britse walvisvaarder Shera op 27 januari 1942 in de baai van Mildford Haven. Bij het ongeluk kwam &eacute;&eacute;n bemanningslid van de Eveline om het leven.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001820.jpg\" alt=\"De afbeelding toont waarschijnlijk de zeeslag bij Texel op 9 september 1939, waarbij het Nederlandse stoomschip 'Mark' op een mijn liep en zonk. \"> <div class=\"img-source\">Traces of war</div> </figure> <p>Het wrak is later gelicht en verkocht aan de Boston Deepsea Fishing Comp. in Fleetwood onder de naam Honora Evelyn FD 12 (Ijm. Courant)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: trawler&nbsp;<br>Gebouwd: G. Seebeck te Geestem&uuml;nde, Duitsland, 1912<br>Tonnage: 206 grt<br>Motor: 1 x 3-cyl. triple expansion engine, single shaft, 1 screw<br>Commandant: LTZ 2 A.P. Klercq, LTZ 2 J.H.C. Vermeer en LTZ 3 D. Auer<br><br>1 bemanningslid raakte overboord tijdens het ongeluk.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>15</td></tr><tr><th scope=\"row\">Vermogen</th><td>320 pk</td></tr><tr><th scope=\"row\">Snelheid</th><td>11 knopen ~ 20 km/u (13 mijl per uur)</td></tr><tr><th scope=\"row\">Lengte</th><td>38 voet (11,6 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>686 voet (209,1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>78 ton</td></tr><tr><th scope=\"row\">Deplacement</th><td>209 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://nl.wikipedia.org/wiki/Hr.Ms._Eveline_(1940)\">Hr.Ms. Eveline (1940).</a></li><li>Munching, L.L. von, (1978).<br /><em>Schepen van de koninklijke marine in de tweede wereldoorlog.</em><br />De Alk b.v. Alkmaar.</li><li><a href=\"https://nha.courant.nu/issue/IJC/1950-01-28/edition/0/page/10\">Ijmuider Courant, 28-1-1950.</a></li><li><a href=\"http://www.fleetwood-trawlers.info/?s=Honora\">The Bosun's watch.</a></li><li><a href=\"http://www.naval-history.net/xDKWW2-4201-40RNShips3WApproaches.htm\">Naval history net.</a></li></ul></div>\n",
+ "code": "eveline-hrms",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-09-16 10:41:46",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1912",
+ "firstyearend": null,
+ "id": "822",
+ "lastdate": "1942-01-27",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "51.7009063",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Milford haven, Verenigd Koninkrijk",
+ "lon": "-5.1113205",
+ "modified_on": "2025-06-23 12:28:48",
+ "name": "Hr.Ms. Eveline",
+ "type": "wreck"
+}

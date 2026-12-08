@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><a title=\"Middeleeuwse scheepsresten in Nederland\" href=\"https://cultureelerfgoed.info/mass/?file=00000086.pdf\" target=\"_blank\" rel=\"noopener\">ll</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Brouwers, Jansma, Manders  (2015).<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000086.pdf\">Middeleeuwse scheepsresten in Nederland, de vroege middeleeuwen 500-1050.</a><br />Archeo, 2015 (3).</li></ul></div>\n",
+ "code": "oegstgeest-logboat",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2015-09-09 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "612",
+ "firstyearend": null,
+ "id": "539",
+ "lastdate": null,
+ "lastyear": "620",
+ "lastyearend": null,
+ "lat": "52.1690577",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nieuw-Rhijngeest Zuid. Oegstgeest, Nederland",
+ "lon": "4.4497037",
+ "modified_on": "2025-10-16 10:23:32",
+ "name": "Oegstgeest logboat",
+ "type": "wreck"
+}

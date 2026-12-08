@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Kapelle</em> was een jacht gebouwd voor de VOC kamer Rotterdam. Ze vertrok 4 januari 1687 uit Goeree naar Batavia Azi&euml; (aankomst 14-7-1687).</p> <p>De VOC retourvloot uit Azi&euml; die op 1-6-1690 van de Kaap naar Nederland vertrok bestond uit 11 schepen en 2 galjoots.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/40/file/NL-HaNA_1.11.06.18_40_0100?eadID=1.11.06.18&amp;unitID=40&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">&sup1;</a></p> <p>Deze vloot bleef bijeen tot de nacht van 13 op 14 september toen die door en zware storm werd overvallen. De vloot was toen gevorderd tot 62 graden NB ten noorden van de Shetland eilanden.<br><br>Door de oorlog met Frankrijk was gekozen voor de veiligere route achterom die liep ten westen van Ierland en dan benoorden Schotland naar de Noordzee. In plaats van de gebruikelijke kortere route door het Engels Kanaal.</p> <p class=\"\">De <a href=\"https://mass.cultureelerfgoed.nl/kapelle\">Kapelle</a>, het <a href=\"https://mass.cultureelerfgoed.nl/land-van-schouwen\">Land van Schouwen</a>, het <a href=\"https://mass.cultureelerfgoed.nl/wapen-van-alkmaar\">Wapen van Alkmaar</a> en de <a href=\"https://mass.cultureelerfgoed.nl/pijlswaart-1684\">Pijlswaar</a>t gingen verloren in de storm boven Shetland:</p> <p><em>... de doenmaals ingevalle retour vloot aghtergebleven vier schepen, als 't Lant van Schouwen, 't Wapen van Alcmaer, Capelle en Pijlswaart, dewelcke men naderhant heeft vernomen in den swaren storm tusschen den 13 en 14 September op de breette van 62 gr. 8 min. en de lengte van 4 gr. en 33 min. voorgevallen, te wesen verongeluckt, daarvan men doenmaals nogh geen seeckere tydinge of kennisse hadde (<a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=0&amp;accessor=searchText&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText\">Pieter van Dam 1.1. 30</a>)</em></p> <p class=\"note\"><em>De <a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/40/file/NL-HaNA_1.11.06.18_40_0100?eadID=1.11.06.18&amp;unitID=40&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">retourvloot die op 1-6-16-90</a> vertrok van de Kaap bestond uit: Nederland, 't Land Schouwen, Sion, Capelle, Schieland, Pijlswaard, De Lek, Purmer, Alkmaar, De Handboog, Pampus en beide Galjoots Snoeper en Elisabeth onder commando van Jan Parve.</em></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: VOC werf Rotterdam, 1686<br>Dimensies: 137 x 33 x 16 (hol)<br>Tonnage: 300 last (<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1457B/file/NL-HaNA_1.04.02_1457B_0109?eadID=1.04.02&amp;unitID=1457B&amp;query=1456\">navale macht 1689</a>)<br><br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Doe van der Gaag</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96774\">Details of voyage 5865.1 from Batavia.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0156?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">NA_1.04.02 4932 0156.</a></li><li>Dam, Pieter van.<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=39&amp;accessor=searchText&amp;view=&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=2\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.2,30.</a></li></ul></div>\n",
+ "code": "kapelle",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-01-16 13:03:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1686",
+ "firstyearend": null,
+ "id": "1063",
+ "lastdate": "1690-09-14",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "62.8000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan, Verenigd Koninkrijk",
+ "lon": "-0.4699643",
+ "modified_on": "2024-11-22 11:24:12",
+ "name": "Kapelle",
+ "type": "wreck"
+}

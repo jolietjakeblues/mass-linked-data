@@ -1,0 +1,27 @@
+{
+ "author": "Albert Zandstra",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The (Galleon) <em>San Diego</em> was sunk in December 4, 1600 during the Battle of Manila Bay between the Dutch led by Oliver Van Noord and the Spanish. When the Dutch fleet was in close proximity to Manila, word reached the Spanish authorities about the impending attack. Due to lack of battleships to engage the enemy, the Galleon <em>San Diego</em> was refitted with weapons and cannons. 14 cannons were loaded in the ship, and due to time constraints, most of the cargo of the galleon remained on board, overloading the ship. <em>San Diego</em>&rsquo;s skipper was Don Juan Antonio de Morga, a Spanish judge and inquisitor by profession.</p> <p>The wreck is a 3-m high mound approximately 600 m<sup>2</sup> with a few cannons spread on the surface. It lies 50 m underwater off Fortune Island, in Nasugbu, Batangas, Philippines. It was found in 1991 by the World Wide First (WWF) survey vessel <em>Kaimiloa</em> using a magnetometer and a bottom profiler. A 2 m by 2 m grid system was established and two electric submersible pumps were used for dredging out sediments. Porcelain, stoneware, and earthenware contemporary with the period were recovered along with metals and organic materials.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Morga, Don Juan Antonio de,</td></tr><tr><th scope=\"row\">People on board</th><td>500</td></tr></tbody></table></div>\n",
+ "code": "san-diego-galleon",
+ "country": "Spain",
+ "countrycode": "ES",
+ "created_on": "2010-09-24 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "202",
+ "lastdate": "1600-12-14",
+ "lastyear": "1600",
+ "lastyearend": null,
+ "lat": "14.0695812",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Fortune island, Philippines",
+ "lon": "120.5076599",
+ "modified_on": "2026-08-07 11:25:16",
+ "name": "San Diego",
+ "type": "wreck"
+}

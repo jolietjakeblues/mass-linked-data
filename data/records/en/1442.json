@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Pesse logout canoe is believed to be the world's oldest known boat.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001843.jpg\" alt=\"photo of the logboat Pesse\"> <div class=\"img-source\">Drenths museum</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Length: 298 cm (117.3 in)<br>Width: 44 cm (17.3 in)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://bootvanpesse.nl/\">Boot van Pesse</a></li><li>Drents Museum<br /><a href=\"https://drentsmuseum.nl/nl/topstukken-uitgelicht/kano-van-pesse\">Kano van pesse</a></li><li>Heide, G.D. van der (1974)<br /><em>Scheepsarcheologie p.106-111</em><br />Strengholt</li></ul></div>\n",
+ "code": "pesse",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-24 14:51:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-8040",
+ "firstyearend": null,
+ "id": "1442",
+ "lastdate": null,
+ "lastyear": "-7510",
+ "lastyearend": null,
+ "lat": "52.7647606",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Blikkenveen, Pesse, Netherlands",
+ "lon": "6.4505568",
+ "modified_on": "2025-06-10 16:35:39",
+ "name": "Pesse, kano van",
+ "type": "wreck"
+}

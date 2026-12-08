@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p><em>Polstjernan</em> was a four-masted gaff-schooner from Mariehamn (&Aring;land Islands, Finland), built 1919 in Dragsfj&auml;rd. The vessel was fitted with an auxillary machine and when she was launched, <em>Polstjernan</em> was considered the largest wooden vessel built in Finland.</p> <p>In late 1926 the vessel carried a cargo of timber from Finland to England. While transitting Kiel Canal, the machine exploded on 20th October, setting the vessel ablaze. The wreck was still floating and obstructed navigation in the canal, so a salvage company was commissioned with towing the wreck away to its new location in Blankenese, where it served as breakwater ever since.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002497.jpg\" alt=\"photo of the remains of a shipwreck\"> <div class=\"img-source\">Wolfgang Reich (maritime-photografie.de)</div> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>In order to serve its new purpose as breakwater, the wreck was ballasted with boulders. In 1947, debris from a scrapped submarine was also dumped into the wreck as additional ballast.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Vermogen</th><td>240 pk</td></tr><tr><th scope=\"row\">Snelheid</th><td>6 knopen ~ 11 km/u (7 mijl per uur)</td></tr><tr><th scope=\"row\">Lengte</th><td>219 &frac34; voet (67 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>18 voet (5,5 m)</td></tr><tr><th scope=\"row\">Grootste wijdte</th><td>42 &frac14; voet (12,9 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"en\"><p>Today, the wrecks of <em>Polstjernan</em> and <em>Uwe</em> are popular spots for sightseeing and scenic photographs. They are fully visible at low tide. They have become landmarks appreciated by locals and visitors alike. Rumours that the wrecks shall be removed were refuted by the Hamburg Port Authority (HPA) in 2018.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002495.jpg\" alt=\"The image shows the Ever Given, a container ship on the water\"> <div class=\"img-source\">Lars Langbehn (fotocommunity.de)</div> </figure> <p><iframe src=\"https://www.youtube-nocookie.com/embed/LaFhL8b_iAU\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li>Kåhre, G. Kåhre, K. (1988).<br /><em>Den åländska segelsjöfartens historia.</em></li><li>Karting, H. (2006).<br /><em>POLSTJERNAN - Ein glückloser Viermastschoner aus Finnland.</em><br />Das Logbuch, 4.<br />pp 177–181.</li><li>DigitaltMuseum.<br /><a href=\"https://digitaltmuseum.org/021177955917/polstjernan\">Polstjernan: 4 mastade skonertskeppet Polstjernan ägdes av Gustaf Erikson 1924-1925.</a></li></ul></div>\n",
+ "code": "polstjernan-1926",
+ "country": "Finland",
+ "countrycode": "FI",
+ "created_on": "2021-03-18 14:36:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1919-11-29",
+ "firstyear": "1919",
+ "firstyearend": null,
+ "id": "2520",
+ "lastdate": "1926-10-20",
+ "lastyear": "1926",
+ "lastyearend": null,
+ "lat": "53.5597220",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Hamburg-Blankenese, Duitsland",
+ "lon": "9.7863890",
+ "modified_on": "2025-07-10 14:57:51",
+ "name": "Polstjernan",
+ "type": "wreck"
+}

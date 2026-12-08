@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In 1945 gezonken in de Kleine Kapoeas rivier</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: Motorvaartuig van de Gewestelijke marine<br>Gebouwd: Palembang, 1927</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "bertha",
+ "country": "Indonesië",
+ "countrycode": "ID",
+ "created_on": "2020-12-28 12:15:59",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1927",
+ "firstyearend": null,
+ "id": "2389",
+ "lastdate": null,
+ "lastyear": "1945",
+ "lastyearend": null,
+ "lat": "-3.3850226",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kapuas river, Kalimantan, Indonesië",
+ "lon": "114.2358429",
+ "modified_on": "2025-06-12 12:41:34",
+ "name": "Bertha",
+ "type": "wreck"
+}

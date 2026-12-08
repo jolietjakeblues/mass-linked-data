@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De La Flandre vertrok 2 februari uit New York naar Rotterdam. Ze liep op 21 februari in de Noordzee ten oosten van Engeland op een mijn en zonk meteen. De mijn was op 20 februari 1916 door de &lsquo;UC 5&rsquo; gelegd. Slechts twee opvarenden overleefden de ramp. Ze werden opgepikt door de Engelse SS Ousel. 29 opvarenden worden vermist.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003091.jpg\" alt=\"Een stukje tekst uit een krant met de titel &quot;De Crisis&quot;\"> <div class=\"img-source\">Delpher</div> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Armstrong W. G. &amp; Whitworth Co. Ltd., Newcastle-Upon-Tyne <br>Eigenaar: American Petroleum Co. - Antwerp Line - Rotterdam &amp; Amsterdam Line, Rotterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Laan, van der  F. A.</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>31</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Delpher.<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22La+Flandre%22&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1916%7C&amp;page=5&amp;sortfield=date&amp;coll=ddd&amp;identifier=MMKB23:001503142:mpeg21:a00031&amp;resultsidentifier=MMKB23:001503142:mpeg21:a00031&amp;rowid\">Crisis.</a></li><li>Stichting Maritiem Historische Databank.<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=3562\">Flandre.</a></li></ul></div>\n",
+ "code": "flandre-la",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2022-03-10 11:36:09",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1888",
+ "firstyearend": null,
+ "id": "2810",
+ "lastdate": "1916-02-21",
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "51.5251505",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Galloper, North Sea",
+ "lon": "1.6204834",
+ "modified_on": "2025-07-14 12:49:31",
+ "name": "Flandre, La",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Heijink",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Op 5 maart 1940 was het koopvaardijschip SS Grutto onderweg van Londen naar Rotterdam met een lading stukgoed. Rond de middag passeerde het schip Gravesend, waar het de loods afzette. Daarna is niets meer van de Grutto en haar achttien opvarenden vernomen. De volgende ochtend vonden verschillende schepen wrakstukken van de Grutto, onder andere een deel van het dak van de stuurhut. Dit was door een krachtige explosie afgerukt en naar buiten geblazen. Op 29 maart spoelde het lichaam van matroos Van der Spek aan op Callantsoog en dat van eerste stuurman Teensma op Texel.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003656.jpg\" alt=\"Foto van 7 mannen met een kapiteinspet op een boot\"> <div class=\"img-source\">Delpher.nl</div> <figcaption class=\"img-description\">.</figcaption> </figure> <p>Na de oorlog werd duidelijk dat de Grutto door de Duitse onderzeeboot U-17 was getorpedeerd. De onderzeeboot was op 29 februari uit Wilhelmshaven vertrokken en patrouilleerde ten westen van Walcheren. Walter Behrens, de commandant van de U-17, schatte het tonnage van de Grutto op 4000 (in feite 920 ton). Drie dagen eerder had U-17 al op ongeveer dezelfde plaats de MS Rijnstroom getorpedeerd.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Eigenaar: Smith en van Ommeren, Rotterdam</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003654.jpg\" alt=\"Lijst met namen van de omgekomen opvardenden\"> <div class=\"img-source\">Nieuwe Apeldoornsche courant 8-3-1940</div> <figcaption class=\"img-description\">De namen van de 18 omgekomen opvarenden.</figcaption> </figure> <p>De namen van de 18 omgekomen opvarenden.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Kuyper, B.</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>18</td></tr><tr><th scope=\"row\">Deplacement</th><td>920 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Het wrak van de Grutto is door de torpedering in twee stukken gebroken, deze liggen op een maximale diepte van 32 meter in rechte lijn, met ongeveer 55 meter tussenruimte. Het voorschip helt ongeveer 45 graden naar stuurboord over. Het achterschip staat min of meer rechtop, maar is nogal afgetakeld en ingezakt.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Agentschap Onroerend Erfgoed.<br /><a href=\"http://www.maritieme-archeologie.be/WK_Ship_GenView.aspx?ObjCId=2168&amp;type=1&amp;utype=guest\">Grutto SS.</a></li><li>Dirk Termote en Tomas Termote (2009).<br /><em>Schatten en scheepswrakken: boeiende onderwaterarcheologie in de Noordzee.</em><br />z.p., Schuyt.</li><li>L.L. von Münching (1978).<br /><em>De Nederlandse Koopvaardijvloot in de Tweede Wereldoorlog.</em><br />Bussum en Middelburg, De Boer Maritiem.</li><li><a href=\"https://oorlogsgravenstichting.nl/zoeken?section%5B%5D=persons&amp;q=Grutto\">oorlogsgravenstichting.</a></li></ul></div>\n",
+ "code": "ss-grutto",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-07-31 15:15:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1925",
+ "firstyearend": null,
+ "id": "1514",
+ "lastdate": "1940-03-05",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "51.5792170",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "België",
+ "lon": "2.9100670",
+ "modified_on": "2025-07-03 10:02:25",
+ "name": "SS Grutto",
+ "type": "wreck"
+}

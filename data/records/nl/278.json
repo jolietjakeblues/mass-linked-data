@@ -1,0 +1,26 @@
+{
+ "author": "Johan Opdebeeck",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><div>River Barge type: Hevelaak/Hagenaar. Transporter for bulk goods on rivers. <br />Built in 1898 at the shipyard of P &amp; A Ruijtenberg.<br /> <ul> <li>Length : 21 m.</li> <li>Width : 4 m.</li> <li>Displacement 75 tons.</li> </ul> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000523.jpg\" alt=\"Henrica Maria.\" height=\"568\" /><figcaption class=\"img-description\">Henrica Maria.</figcaption></figure> </div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "henrica-maria",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2011-06-08 00:00:00",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1898",
+ "firstyearend": null,
+ "id": "278",
+ "lastdate": null,
+ "lastyear": "1978",
+ "lastyearend": null,
+ "lat": "51.6880000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Maasdriel, Nederland",
+ "lon": "4.8080000",
+ "modified_on": "2020-04-09 11:06:09",
+ "name": "Henrica Maria",
+ "type": "wreck"
+}

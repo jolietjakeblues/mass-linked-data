@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Zeeduin vertrekt 8-2-1773 voor haar eerste retourreis naar Batavia (Oost-Indi&euml;). Ze is terug in Zeeland 9-6-1779. Dan wordt het schip 4 jaar opgelegd door de vierde Engels-Nederlandse oorlog.<br>Ze vertrekt voor haar tweede uitreis naar Batavia 28-9-1783.</p> <p>De terugreis naar Nederland begint 29-11-1784.&nbsp;Op deze reis raakt het schip vermist 1785 tussen de Kaap en Batavia.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Lengte: 150 vt</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>1150 ton (575 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/bgb/voyage/1100\">Boekhouder-Generaal Batavia 1100.</a></li></ul></div>\n",
+ "code": "zeeduin",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-10-13 13:59:05",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1771",
+ "firstyearend": null,
+ "id": "2236",
+ "lastdate": null,
+ "lastyear": "1785",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan",
+ "lon": null,
+ "modified_on": "2024-11-19 10:01:28",
+ "name": "Zeeduin",
+ "type": "wreck"
+}

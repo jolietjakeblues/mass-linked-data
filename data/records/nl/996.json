@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Op 24 september 1940 vertrok de Haulerwijk in convooi O.B.219 van Milford Haven naar Tampa. Door slechte weersomstandigheden raakte het schip twee dagen later het verband met het convooi kwijt en werd de reis alleen varend vervolgd. Op 30 september 1940 werd zij op de Atlantische Oceaan om 19.20 uur met geschutvuur aangevallen door de Duitse onderzeeboot &lsquo;U32&rdquo; en binnen korte tijd zo zwaar beschadigd, dat de Haulerwijk in positie 53˚34&rsquo;NB en 27˚48&rsquo;WL in zinkende toestand moest worden verlaten. Bij de beschieting hadden vier der opvarenden het leven verloren, de overigen kwamen veilig in de sloepen en werden na twee dagen gered door het Britse &lsquo;MS. Rothley&rsquo;.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: vrachtvaarder, stoomschip<br>Gebouwd: The Clyde Shipbuilding &amp; Engineering Co. Ltd., Port Glasgow, 1924<br>Eigenaar: NV Stoomvaart mij. Wijklijn , Rotterdam<br>Dimensie: 325.00 x 48.20 x 23.70 Feet <br>Tonnage: 3278<br>Complement: 31, 4 slachtoffers<br>Kapitein: Jacob Jan Antonie Oepkes</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Vier slachtoffers:<br>Berg, Marinus van den, 42 Donkeyman<br>Mullens, Jan, 41 Tremmer<br>Oosterveer, Antoon, 18 matroos<br>Pligt, Leendert van der, 38, matroos</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947).<br /><em>Scheepsrampen in oorlogstijd, no. 39.</em><br />J.F. Duwaer &amp; Zonen, Amsterdam.</li><li><a href=\"https://uboat.net/allies/merchants/ship/572.html\">Uboat net.</a></li></ul></div>\n",
+ "code": "haulerwijk",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-01-02 13:24:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1924",
+ "firstyearend": null,
+ "id": "996",
+ "lastdate": "1940-10-01",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "53.3400000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "53° 34'N, 27° 28'W , Atlantic Ocean",
+ "lon": "-27.2800000",
+ "modified_on": "2025-06-09 12:34:59",
+ "name": "Haulerwijk",
+ "type": "wreck"
+}

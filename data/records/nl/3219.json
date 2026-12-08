@@ -1,0 +1,26 @@
+{
+ "author": "Gendra Lacle",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In de literatuur en de mondelinge overlevering geldt het dorp <em>Savaneta </em>als de oudste Europese nederzetting op Aruba. Tussen ca. 1501 en 1636 stationeerden de Spanjaarden er hun bestuurders en na de overname door de West-Indische Compagnie vestigden ook de Nederlandse machthebbers hun bestuurscentrum aan de baai die vanzelf de naam <strong><em>Commandeursbaai</em></strong>&nbsp;verkreeg.</p> <p>In de achttiende eeuw waren de Commandeurs en andere medewerkers van de West-Indische Compagnie de enige Europeanen die op het eiland mochten verblijven. Pas in juni 1754 werden andere kolonisten toegestaan.</p></div>\n",
+ "code": "commandeursbaai-harbor",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2023-12-30 16:23:54",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1500",
+ "firstyearend": null,
+ "id": "3219",
+ "lastdate": null,
+ "lastyear": "1950",
+ "lastyearend": null,
+ "lat": "12.4447360",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Savaneta, Aruba",
+ "lon": "-69.9418769",
+ "modified_on": "2025-06-16 20:29:47",
+ "name": "Commandeursbaai harbor",
+ "type": "site"
+}

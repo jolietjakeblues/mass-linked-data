@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>The Alkmaar was a merchantmen hired by the WIC to participate in the expedition of admiral Jol to conquer the Spanish silver fleet in 1640.&nbsp;<br>The Alkmaar stranded on the coast west of Habanna during a violent storm on 11th September 1640.</p> <p>Only 22 of the 130 reported survived and managed to make it to the beach. They were imprisoned and taken to Habanna.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Big merchant men hired by the WIC.</p> <p>Tonnage: 200 last,</p> <p>Armament: 32 pieces / 12 bronze</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>130</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"en\"><p>Reportedly destroyed in the surf after it stranded.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li><em>Reference: ARCHIVO GENERAL DE INDIAS. AUDIENCIA DE SANTO DOMINGO. Legajo: 101. No.: 143B. Fecha: 11 de septiembre de 1640. I. Wright II, p.63.</em></li></ul></div>\n",
+ "code": "nlwcw05",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-03-28 13:54:04",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "612",
+ "lastdate": "1640-09-11",
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "23.0372901",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Banes, Cuba",
+ "lon": "-82.6436019",
+ "modified_on": "2025-06-06 22:37:29",
+ "name": "Alkmaar",
+ "type": "wreck"
+}

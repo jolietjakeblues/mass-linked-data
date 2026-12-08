@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em><strong>De Dolfijn</strong></em> was een fregat / konvooier.</p> <p><strong>Slag bij Ter Heijde</strong></p> <p>Van 8 augustus tot en met 10 augustus 1653 vond tijdens de Eerste Engels-Nederlandse Oorlog voor de kust van Zuid-Holland een zeeslag plaats tussen de Engelse vloot en de vloot van de Republiek der Zeven Verenigde Nederlanden. Tijdens de eerste dag kwam luitenant-admiraal Tromp om het leven.<br><br>De Nederlandse vloot verloor ca. tien schepen: twee Hollandia's, de West-Capelle, Eendragt, Wapen van Zeeland, Dolfijn, Omlandia, Rosenkrans, Zevenwolden en de Mercurius. De Engelsen verloren slechts &eacute;&eacute;n schip.</p> <p>De Engelse vloot bleek de sterkste qua vuurkracht en wonnen de slag.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001726.jpg\" alt=\"Zedeslag Ter Heide (Beerstraten)\"> <div class=\"img-source\">Rijksmuseum Amsterdam SK</div> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: Fregat<br>Gebouwd: 's Lands werf te Amsterdam, 1633<br>Eigenaar: Admiraliteit Amsterdam<br>Dimensies: 120 x 28 x 10,5<br>Bemanning: 90 bemanning, 20 soldaten<br>Kapitein: Gerbrant Schatter<br>Bewapening: 30</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Bender, J., (2014).<br /><em>Dutch warships in the age of sail. p. 151.</em></li><li><a href=\"https://en.wikipedia.org/wiki/Battle_of_Scheveningen\">Battle of Scheveningen - Wikipedia.</a></li></ul></div>\n",
+ "code": "dolfijn-1633",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-02-07 15:46:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1633",
+ "firstyearend": null,
+ "id": "1123",
+ "lastdate": "1653-08-10",
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "52.1051205",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ter Heide, Nederland",
+ "lon": "4.2244492",
+ "modified_on": "2025-06-30 18:00:48",
+ "name": "Dolfijn",
+ "type": "wreck"
+}

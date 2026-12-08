@@ -1,0 +1,25 @@
+{
+ "author": "Will Brouwers",
+ "code": "samed-ngam",
+ "country": "Thailand",
+ "countrycode": "TH",
+ "created_on": "2011-09-06 00:00:00",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1760",
+ "firstyearend": null,
+ "id": "283",
+ "lastdate": null,
+ "lastyear": "1860",
+ "lastyearend": null,
+ "lat": "12.3170000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Samed Ngam, Thailand",
+ "lon": "102.2080000",
+ "modified_on": "2025-05-27 16:36:21",
+ "name": "Samed Ngam",
+ "type": "structure"
+}

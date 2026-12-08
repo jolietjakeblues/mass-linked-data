@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Manders",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.abc.se/~pa/uwa/wreck-dk.htm\">Wrecks &amp; Shipfinds in Denmark</a></li><li><em>Christian P.P. Lemee, 2006: The Renaissance Shipwrecks from ChristianshavnAn Archaeological and Architectural Study of Large Carvel Vessels in Danish Water, 1580-1640, Viking Ship Museum, Roskilde.</em></li></ul></div>\n",
+ "code": "bw2",
+ "country": "Denemarken",
+ "countrycode": "DK",
+ "created_on": "2010-06-19 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "179",
+ "lastdate": null,
+ "lastyear": "1620",
+ "lastyearend": null,
+ "lat": "55.6460000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Copenhagen, Denemarken",
+ "lon": "12.5960000",
+ "modified_on": "2025-04-17 13:11:27",
+ "name": "B&W2",
+ "type": "wreck"
+}

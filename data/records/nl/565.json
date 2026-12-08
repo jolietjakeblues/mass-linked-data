@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De<em> K XIX</em> was een onderzeeboot die in 1936 in Schiedam werd gebouwd. Tijdens de bouw werd hij omgedoopt tot <em>O 19</em> en in 1939 werd hij voor het eerst in dienst gesteld van de Koninklijke Marine.</p> <p>De <em>O 19</em> was samen met de <em>O 20</em> de eerste twee onderzeeboten ter wereld die waren uitgerust met het 'getrimd dieselsysteem' of 'snuifsysteem'. Met dit systeem kan de onderzee&euml;r onder water zijn diesels laten draaien om de accu's op te laden, de boot te ventileren en enkele nuttige mijlen onder water af te leggen.</p> <p>De <em>O 19</em> werd tijdens de Tweede Wereldoorlog vooral gebruikt voor mijnopruimingsoperaties in Nederlands-Indi&euml;. Tijdens haar dienstverband liet de onderzee&euml;r acht schepen zinken en beschadigde er &eacute;&eacute;n.</p> <p>Op 8 juli 1945 strandde de <em>O 19</em> op weg naar de Filippijnen op het Ladd Reef (ten zuidoosten van Vietnam). Diezelfde dag kreeg de USS <em>Cod</em> het bericht dat de <em>O 19</em> was gestrand en zette koers naar de Nederlandse onderzee&euml;r. De volgende ochtend probeerde de USS Cod de <em>O 19</em> te bevrijden, maar zonder succes. Na meerdere pogingen werd de bemanning van de <em>O 19</em> aan boord van de USS Cod gebracht en werd de <em>O 19</em> kapot geschoten om te voorkomen dat de vijand enig nut van de gestrande onderzee&euml;r zou hebben.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: De <em>O 19</em> was een onderzeeboot van de <em>O 19</em>-klasse, gebouwd op de Wilton Feijenoord-scheepswerf in Schiedam (15 juni 1936).</p> <ul> <li>Lengte: 80,7 m</li> <li>Breedte: 7,4 m</li> <li>Diepgang: 3.9 m</li> <li>Voortstuwing: 2 x dieselmotor met 2, 650 pk</li> <li>Elektromotoren 2 x 500 pk</li> <li>Snelheid: 19,5 knopen (boven water); 9 knopen (onder water)</li> </ul> <p>Bewapening:</p> <ul> <li>8 x 53 cm torpedobuizen boeg en achtersteven</li> <li>20 mijnuizen</li> <li>8,8 mm kanon</li> </ul><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>40</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://www.dutchsubmarines.com/\">Dutch submarines O 19.</a></li></ul></div>\n",
+ "code": "hrms-o-19",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2016-05-26 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1935",
+ "firstyearend": null,
+ "id": "565",
+ "lastdate": "1945-07-10",
+ "lastyear": "1945",
+ "lastyearend": null,
+ "lat": "8.9170000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ladd Reef, South China Sea",
+ "lon": "111.9670000",
+ "modified_on": "2025-06-06 16:02:05",
+ "name": "Hr.Ms. O 19",
+ "type": "wreck"
+}

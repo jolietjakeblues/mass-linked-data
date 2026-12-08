@@ -1,0 +1,27 @@
+{
+ "author": "Ruud Stelten",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>During the year 1876 in the Macmillan &amp; Son Shipyard located in Scotland, a 62.5 meter ship was built and named The North Carolina. This iron-hulled English barque was owned and operated by Patton, Vickers, and Co. of Liverpool as a cargo ship. The North Carolina was on route from Baltimore to Liverpool in the winter of 1879 carrying a cargo of cotton, bark, and fuel when the rudder was damaged. The ship took a detour to Bermuda for maintenance on November 21, where it was repaired. On December 30, the North Carolina left St. George&rsquo;s Harbour back to Liverpool. However, on its departure from Bermuda on January 1, 1880, the North Carolina ran aground on a western reef. All crew were rescued, and Captain Alexander Buchan tried to refloat the ship on January 27. Unfortunately, this failed when an anchor broke free causing a large tear through the hull, sinking the ship in minutes.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002913.jpg\" alt=\"Steel rigging and railing near the paddlewheel on the North Carolina.\"> <figcaption class=\"img-description\">Steel rigging and railing near the paddlewheel on the North Carolina. Source: www.bermuda100.ucsd.edu.</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Lengte</th><td>62 &frac14; voet (19 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>533 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"en\"><p>The North Carolina now rests at the depth of 7 to 14 meters of water. The ship sits upright, with the bow and stern fairly intact while the central area has mostly collapsed. Due to its location, during choppy seas, silt is easily stirred up, making visibility poor. Hogfins and snapper are often noted to be at this site while diving.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li><a href=\"http://bermuda100.ucsd.edu/north-carolina/index.php\">Bermuda 100.</a></li></ul></div>\n",
+ "code": "the-north-carolina",
+ "country": "Verenigd Koninkrijk",
+ "countrycode": "GB",
+ "created_on": "2022-10-05 12:06:25",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1876",
+ "firstyearend": null,
+ "id": "2699",
+ "lastdate": "1880-01-27",
+ "lastyear": "1880",
+ "lastyearend": null,
+ "lat": "32.2616310",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bermuda",
+ "lon": "-64.9591000",
+ "modified_on": "2025-07-12 13:02:00",
+ "name": "The North Carolina",
+ "type": "wreck"
+}

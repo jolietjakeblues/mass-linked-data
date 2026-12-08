@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De stalen motorlogger <em><strong>Eendrach VII</strong></em> was op weg van de visgronden in de Noordzee naar de thuishaven Ijmuiden. Op 20 mijl van de haven kwam een Duitse U boot langzij. Iedereen moest van boord en het schip werd met bommen tot zinken gebracht.<br>De bemanning dreef 20 uur rond in de boten alvorens opgepikt te worden door een Engelse torpedobootjager.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>type: motorlogger voor de haring visserij</p> <p>Gebouwd: van Rees, Jutfaas,</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Langbroek</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>14</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22Eendracht+VII%22&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;page=7&amp;sortfield=date&amp;coll=ddd&amp;identifier=MMKB19:003540216:mpeg21:a00020&amp;resultsidentifier=MM\">De Courant 18-9-1917.</a></li><li><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40026011\">Centraal_Visserijregister.</a></li></ul></div>\n",
+ "code": "eendracht-vii",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2022-07-31 14:16:41",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1916",
+ "firstyearend": null,
+ "id": "2931",
+ "lastdate": "1917-09-22",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "52.5021628",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, 20 nm w vanIjmuiden",
+ "lon": "4.2225470",
+ "modified_on": "2025-06-15 14:05:37",
+ "name": "Eendracht VII (VL 214)",
+ "type": "wreck"
+}

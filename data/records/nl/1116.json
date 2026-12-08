@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em><strong>De Oegstgeest</strong></em> was een hekboot. De eerste retourreis begon op 8 oktober 1699 toen ze vanuit Texel vertrok. Het schip, ook vaak aangeduid als fluitschip, maakte vier retourreizen voordat ze vanaf 1710 in Azi&euml; bleef, voornamelijk varend op routes in de Indonesische archipel.</p> <p>In 1719 was een opstand uitgebroken in Mataram. Amangkurat IV was zijn overleden vader opgevolgd. Een aantal broers en regenten kwam tegen hem in opstand. Amangkurat IV riep de hulp van de VOC in. De VOC stuurde een eskader met wapens en soldaten om de opstand te onderdrukken. De oude fluit Oegstgeest lag in 1719 voor anker op de rede van Grisek (bij Surabaja) toen het schip als onbruikbaar werd aan geduid. (<a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=467&amp;accessor=search_in_text&amp;source=7&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26&amp;view=imagePane\">Gen. Missiven 545</a>)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: Pieter van Dam noemt het een hekboot, elders meestal een fluit genoemd.<a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=522&amp;accessor=searchText&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=1\">*</a><br>Gebouwd: VOC werf te Amsterdam, 1698/99</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Lengte</th><td>130 Amsterdamse&nbsp;voet (36,8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97067\">Details of voyage 6181.3 from Ceylon to Texel.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0179?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">NL-HaNA_1.04.02_4932_0179.</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=467&amp;accessor=search_in_text&amp;source=7&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26\">Generale missiven Deel 7, 454.</a></li></ul></div>\n",
+ "code": "oegstgeest-1719",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-02-04 13:03:13",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1699",
+ "firstyearend": null,
+ "id": "1116",
+ "lastdate": null,
+ "lastyear": "1719",
+ "lastyearend": null,
+ "lat": "-7.1528591",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gresik, Indonesië",
+ "lon": "112.6660137",
+ "modified_on": "2025-04-09 17:46:31",
+ "name": "Oegstgeest",
+ "type": "wreck"
+}

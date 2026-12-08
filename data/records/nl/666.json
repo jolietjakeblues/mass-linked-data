@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Deze Angelsaxische boot werd in 1970 ontdekt nabij het dorp Graveney in Kent. De boot lag in een verzandde waterweg in wat nu een oud moeras is.</p> <p>De boot werd gedateerd met de C 14 methode (wat een datum van 944 n.C. met een marge van 30 jaar naar beide kanten opleverde) en met dendrochronologie. Die laatste methode, in 1978 uitgevoerd, levcerde een datum op van 927 n.C. met een marge van twee jaar naar beide kanten, en dit werd in 1983 herzien naar 895 n.C. met een marge van twee jaar.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003834.jpg?modifiedon=1703176480\" alt=\"Een replica op halve grootte van de Graveney Boat, gebouwd door de Faversham Creek Trust: Ottor.. https://favershamcreektrust.com/ottor-and-the-graveney-boat/\"> <div class=\"img-source\">Faversham Creek Trust</div> <figcaption class=\"img-description\">Een replica van de Graveney Boot op halve grootte: de Ottor.</figcaption> </figure> <p>Het uiterlijk van de boot is gereconstrueerd op ongeveer 13.60 m lang, 4 m breed en 1 m hoog midscheeps. Een hydrostatische studie heeft aangetoond dat de boot zeewaardig was en kon zeilen met een lading van 6-7 ton. Het lage vrijboord maakte de boot minder geschikt voor ruwe zeegang.</p> <p>De boot was waarschijnlijk in gebruik voor handel over het Engelse Kanaal. Fragmenten van maalstenen van Mayener lava en sporen van hop die in het wrak gevonden werden, zouden overblijfselen van lading kunnen zijn.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>De boot was gebouwd van eikenhout en had een overnaadse bouw. De overblijfselen zijn 8.9 m lang, 3.4 m breed en tot 1.5 m hoog.</p> <p>De platte kiel had acht gangen bevestigd aan tien spanten. Ijzeren klinkers, waarvan sommigen bevestigd waren met houten pennen, bevestigden de overlappende gangen aan elkaar, met breeuwsel van met houtteer behandelde wol ertussen. De spanten waren aan de gangen bevestigd met wilgenhouten pennen.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001459.jpg\" alt=\"Selina Ali, A Digital Re-Examination of the Graveney Ship Find. Master's thesis, University of Southern Denmark, 2016).\"> <div class=\"img-source\">Selina Ali</div> <figcaption class=\"img-description\">3D impressie van de Graveney Boat (bron:Selina Ali, A Digital Re-Examination of the Graveney Ship Find. Master's thesis, University of Southern Denmark, 2016).</figcaption> </figure> <p>Waarschijnlijk had de boot twee puntige uiteindes, hoewel alleen een deel van het achterschip bewaard is gebleven.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>De boot is zorgvuldig verwijderd door het National Maritime Museum om geconserveerd en gestabiliseerd te worden door de Mary Rose Trust.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Fenwick,  F. (1978).<br /><em>The Graveney Boat.</em><br />British Archaeological Reports, British Series 53.</li><li>Selin Ali (for master’s thesis completed at the University of Southern Denmark.).<br /><a href=\"https://sketchfab.com/3d-models/graveney-boat-model-eef24bfa058e4b098dc9190d4af56b36\">Graveney Boat Model.</a></li><li>Oddy, W. A. and van Geersdale, P.C.  (1972).<br /><a href=\"https://www.jstor.org/stable/1505559\">The recovery of the Graveney Boat.</a><br />Studies in Conservation, vol. 17 no. 1.<br />pp 30-38.</li><li><a href=\"https://favershamcreektrust.com/ottor-and-the-graveney-boat/\">Ottor and the Graveney Boat.</a></li></ul></div>\n",
+ "code": "graveney-boat",
+ "country": "Verenigd Koninkrijk",
+ "countrycode": "GB",
+ "created_on": "2019-05-09 17:38:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "890",
+ "firstyearend": null,
+ "id": "666",
+ "lastdate": null,
+ "lastyear": "950",
+ "lastyearend": null,
+ "lat": "51.3286380",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Graveney, Kent, Verenigd Koninkrijk",
+ "lon": "0.9445839",
+ "modified_on": "2025-06-07 12:35:04",
+ "name": "Graveney boat",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het fregatschip <em><strong>Jonker</strong> </em>werd aangekocht door de VOC kamer Zeeland in 1662.</p> <p>Het schip vertrok 21-1-1663 naar Batavia.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003574.png\" alt=\"illustratie van twee zeilschepen op zee\"> <div class=\"img-source\">British Museum (1946,0713.177)</div> <figcaption class=\"img-description\">Op de afbeelding De Popkensburg (ca. 1657 een vergelijkbaar schip)</figcaption> </figure> <p>De laatste reis van de Jonker begon 8 december 1667 van de rede van Quelang (Taiwan) met bestemming Hoksieu (Fuzhou) in China. In de nacht van 17 december op 18 december brak een storm los. Het schip kwam tussen allerlei kleine eilandjes terecht en liep op de klippen. De Jonker kwam vast te zitten. En is door de branding aan stukken geslagen. 31 opvarenden waaronder de schipper konden zich redden met boot en schuit. 33 opvarenden kwamen om.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004245.jpg\" alt=\"De afbeelding toont een oude kaart of schets van een eilandengroep, met de naam \"> <div class=\"img-source\">NA_4.VEL_279</div> </figure> <p>Dit gebeurde omtrent de 'Haytantse' eilanden (<a href=\"https://babel.hathitrust.org/cgi/pt?id=mdp.39015020146091&amp;ui=embed&amp;seq=278&amp;q1=Coocker\">Dagregister Batavia</a> , 270)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gekocht 1662<br>Schipper: Pieter Coocker&nbsp;<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92104\">Details of voyage 0987.1 from Wielingen to Batavia.</a></li><li>Dagh-Register Batavia 1669.<br /><a href=\"https://babel.hathitrust.org/cgi/pt?id=mdp.39015020146091&amp;ui=embed&amp;seq=294&amp;q1=Coocker\">verslag schipper Coocker.</a></li></ul></div>\n",
+ "code": "jonker-1662",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-02-27 15:17:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1662",
+ "firstyearend": null,
+ "id": "1173",
+ "lastdate": "1667-12-17",
+ "lastyear": "1667",
+ "lastyearend": null,
+ "lat": "25.5265720",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Haitan Haxian, China",
+ "lon": "119.6526677",
+ "modified_on": "2025-08-18 13:47:05",
+ "name": "Jonker",
+ "type": "wreck"
+}

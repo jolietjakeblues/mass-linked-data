@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Het zou gaan om een overnaads vissersschip, vergaan in het 1ste kwart van de 17de eeuw en gevonden op kavel Z73 in Oostelijk Flevoland, bij het huidige Biddinghuizen. In 1972 werd een klein rapport opgesteld naar aanleiding van een verkenning, uitgevoerd na de telefonische melding van \"een wrak geladen met ballaststenen\". Uit de verkenning bleek dat het waarschijnlijk de restanten van een overnaads gebouwd vissersschip betrof, te zien aan een wrang die aan het oppervlak was gekomen. Omdat de ballaststenen nogal direct onder het maaiveld zaten kwam werd een datering in de late 16de of vroege 17de eeuw vermoed. Het wrak is in de bodem gelaten.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "oz73",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1575",
+ "firstyearend": "1600",
+ "id": "4151",
+ "lastdate": null,
+ "lastyear": "1600",
+ "lastyearend": "1625",
+ "lat": "52.4223520",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Biddinghuizen, Nederland",
+ "lon": "5.7519320",
+ "modified_on": "2024-01-12 17:12:26",
+ "name": "OZ73",
+ "type": "wreck"
+}

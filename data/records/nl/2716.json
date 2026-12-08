@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em><strong>Hector</strong></em> was onderweg van New York naar Cura&ccedil;ao 2400 ton stuk goederen, cement, kalk, machines, voedsel en 17 ton dynamiet.</p> <p>Op 24 Mei 1942 om 16.40 uur werd de onbegeleide Hector getroffen door een torpedo van de Duitse U-103. De torpedo sloeg in aan stuurboordzijde, blies de luikdeksels hoog de lucht in en zorgde ervoor dat het schip in minder dan vier minuten zonk. Ze zonk zo snel dat de 29 bemanningsleden en twee kanonniers (het schip was bewapend met &eacute;&eacute;n 3\" kanon) slechts &eacute;&eacute;n van de vier reddingsboten en een vlot kon lanceren om het schip te verlaten na het verzenden van noodsignalen.</p> <p>De marconist en de kok konden niet meer van boord komen en hebben hun leven bij deze ramp verloren.<br><br>J. Kros, marconist <br>E. Winklaar, kok</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Bestemd voor de dienst New York &ndash; West Indi&euml; was de Hector voorzien van een accommodatie voor twaalf passagiers</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Lodewijk, J.</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>31</td></tr><tr><th scope=\"row\">Lengte</th><td>292 &frac34; voet (89,2 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1828 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Stichting Maritiem Historische Databank.<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=9182\">HECTOR - ID 9182.</a></li><li>Haersolte, J.W.J. van (ed) (1947).<br /><em>Scheepsrampen in oorlogstijd, nr. 183.</em></li><li>Uboat.net.<br /><a href=\"https://uboat.net/allies/merchants/ship/1700.html\">Hector.</a></li></ul></div>\n",
+ "code": "hector",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2021-11-29 15:40:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1939",
+ "firstyearend": null,
+ "id": "2716",
+ "lastdate": "1942-05-24",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "19.9051859",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "NW of Cayman Islands, Cuba",
+ "lon": "-82.1228027",
+ "modified_on": "2025-06-14 20:48:34",
+ "name": "Hector",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Johan Opdebeeck",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De HMS <em>E3</em> was een van de eerste onderzee&euml;rs van de E-klasse die werden gebouwd. Met een ongekende compartimentering en uithoudingsvermogen, was de E-klasse onderzee&euml;r de beste in de Royal Navy aan het begin van de Eerste Wereldoorlog.</p> <p>Op 18 oktober 1914, tijdens een patrouille bij Borkum in de Noordzee, zag <em>E3</em> enkele Duitse torpedojagers voor zich, maar kon niet in een goede aanvalspositie komen. Commandant Cholmney kon de schepen niet passeren en trok zich terug naar de baai van Borkum om te wachten tot ze uit elkaar gingen, niet wetende dat de baai ook bezet was door de Duitse onderzee&euml;r <em>U-27</em>.</p> <p><em>U-27</em> naderde <em>E3</em> en vuurde twee torpedo's af, die de Engelse onderzee&euml;r raakten. Uit vrees voor de aanwezigheid van andere Engelse onderzee&euml;rs in het gebied, dook U-27 snel en trok zich terug. Toen het 30 minuten later terugkeerde om bewijsmateriaal van het incident en mogelijke overlevenden te verzamelen, werd duidelijk dat <em>E3</em> en al zijn 28 bemanningsleden verloren waren. Het was de allereerste succesvolle aanval van een onderzee&euml;r op een andere.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000915.jpg\" alt=\"The interior of an E-class submarine, source: Wikipedia Commons\"></figure> <p class=\"figcaption\"><em>Het interieur van een E-klasse onderzee&euml;r (bron: </em><em>Wikipedia Commons).</em></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>De HMS <em>E3</em> was een E-klasse onderzee&euml;r gebouwd op de Vickers scheepswerf in Barrow-in-Furness. Het werd gebouwd in april 1911 en te water gelaten in oktober 1912. De waterverplaatsing van het schip was 676 ton aan de oppervlakte en 809 ton onder water. Het had vier 460-millimeter torpedobuizen.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000913.jpg\" alt=\"HMS E-3 at port, sometime between 1912 and 1914\"> <figcaption class=\"img-description\">HMS E3 in de haven, ergens tussen 1912 en 1914.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Cholmney</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>28</td></tr><tr><th scope=\"row\">Lengte</th><td>177 &frac14; voet (54 m)</td></tr><tr><th scope=\"row\">Grootste wijdte</th><td>15 voet (4,6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00000914.jpg\" alt=\"Drawing of the HMS E-3 wreck site by sports divers, source: noordzeewrakken.nl\"></figure> <p class=\"figcaption\"><em>Tekening van het HMS E3 wrak door sportduikers (bron: </em><em>noordzeewrakken.nl).</em></p></div>\n",
+ "code": "hms-e3",
+ "country": "Verenigd Koninkrijk",
+ "countrycode": "GB",
+ "created_on": "2013-03-21 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1911",
+ "firstyearend": "1912",
+ "id": "391",
+ "lastdate": "1914-10-18",
+ "lastyear": "1914",
+ "lastyearend": null,
+ "lat": "53.7830000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Sea",
+ "lon": "6.1040000",
+ "modified_on": "2025-06-22 11:16:28",
+ "name": "HMS E3",
+ "type": "wreck"
+}

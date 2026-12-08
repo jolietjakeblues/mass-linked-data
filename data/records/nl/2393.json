@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em>Hr. Ms. A</em> was een Nederlandse mijnenveger van de naar dit schip genoemde A-klasse. en was de eerste Nederlandse mijnenveger die daadwerkelijk als mijnenveger werd gebouwd. Alle mijnenvegers die voor de A in dienst waren bij de Nederlandse marine waren tot mijnenvegers omgebouwde sleepboten.</p> <p>De 4 schepen uit de A klasse vertrokken 6 augustus 1930 naar Nederlands-Indi&euml;. en deden dienst in de KL.</p> <p>Tijdens de Tweede Wereldoorlog diende de A in Nederlands-Indi&euml;. Daar werd het schip door een Japanse luchtaanval op 28 februari 1942 beschadigd. Op 1 maart 1942 werd de A in de haven van Soerabaja door de eigen bemanning onklaar gemaakt en tot zinken gebracht.</p> <p>Na de verovering van Soerabaja werd de Hr. Ms. A door de Japanse strijdkrachten gelicht. De Japanse marine repareerde het schip en nam het op 17 januari 1943 in dienst als hulponderzeebootjager CHA 113.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002337.jpg\" alt=\"Een grote onderzeeboot boven water\"> <figcaption class=\"img-description\">Onderzee&euml;r</figcaption> </figure> <p>De CHA 113 is op 23 juni 1945 in de Java Zee door de Amerikaanse onderzeeboot <strong><em>USS Hardhead</em></strong> (SS-365) getorpedeerd.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: A klasse mijnenveger</p> <p>Gebouwd: Rijkswerf Willemsoord in Den Helder, 1929</p> <p>Eigenaar: Eigenaar: Gouvernement Marine, Divisie Mijnenvegers I. (uit dienst 1-3-1942), Japanse Marine (v.a. 17 -1-1943)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>38</td></tr><tr><th scope=\"row\">Vermogen</th><td>700 pk</td></tr><tr><th scope=\"row\">Snelheid</th><td>14 knopen ~ 26 km/u (16 mijl per uur)</td></tr><tr><th scope=\"row\">Lengte</th><td>140 &frac12; voet (42,8 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>19 &frac34; voet (6 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>6 voet (1,8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>179 ton</td></tr></tbody></table></div>\n",
+ "code": "hrms-a-cha-113",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-12-28 14:42:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1929",
+ "firstyearend": null,
+ "id": "2393",
+ "lastdate": "1945-07-23",
+ "lastyear": "1945",
+ "lastyearend": null,
+ "lat": "-5.6892362",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Java sea, Near Pulua Masalembu, Indonesië",
+ "lon": "114.2344666",
+ "modified_on": "2025-07-06 20:21:30",
+ "name": "Hr. Ms. A (CHA 113)",
+ "type": "wreck"
+}

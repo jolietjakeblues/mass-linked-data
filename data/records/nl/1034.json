@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De&nbsp;<em><strong>Maan</strong></em> vertrok uit Texel op 31 december 1637 naar Indi&euml;. Het schip bleef in Azi&euml; en De (Gulden) Maan is gestrand en vergaan op 10 april 1642 bij het eiland Solor.</p> <p>Over de stranding van de Maan zijn stukken terug te vinden in Nationaal Archief 1.04.02.1140 scan 1281 t/m 1286. Een samenvatting daarvan is <a href=\"https://www.wiedenis.nl/gorinchem-en-de-voc/het-zeemansleven-van-dirck-janszn-de-knibber/\">hier te te lezen</a> over het zeemansleven van Dirck Janszn de knibber uit Gorinchem.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003074.jpg\" alt=\"een afbeelding die een oud handschrift toont dat mogelijk deel uitmaakt van een register, boekhouding of ander document\"> <div class=\"img-source\">Nationaal Archief 4932</div> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: De Maan is aangekocht in 1637: <em>De fluijten (twee) sal men coopen van 150 Lasten en </em><em>in de Equipagie brengen op 100 lasten.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7346/file/NL-HaNA_1.04.02_7346_0248?eadID=1.04.02&amp;unitID=7346&amp;query=7345\">*</a></em></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91534\">Details of voyage 0496.1 from Texel to Batavia.</a></li><li>Valentine Wikaart – Derkzen.<br /><a href=\"https://www.wiedenis.nl/gorinchem-en-de-voc/het-zeemansleven-van-dirck-janszn-de-knibber/\">Het zeemansleven van Dirck Jansz de Knibber.</a></li><li><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.02/invnr/1140/file/NL-HaNA_1.04.02_1140_1281\">NA 1.04.02.1140 scan 1281 t/m 1286.</a></li></ul></div>\n",
+ "code": "maan-1637",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-01-09 10:04:44",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1637",
+ "firstyearend": null,
+ "id": "1034",
+ "lastdate": "1642-04-10",
+ "lastyear": "1642",
+ "lastyearend": null,
+ "lat": "-8.6288169",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Solor, Indonesië",
+ "lon": "122.8889465",
+ "modified_on": "2025-06-23 12:52:49",
+ "name": "Maan",
+ "type": "wreck"
+}

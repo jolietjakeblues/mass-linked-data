@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het VOC schip<em><strong> 't Lam</strong></em> maakte tot 1780 3 retourreizen naar Azi&euml;. Bij terugkomst van haar laatste reis van Bengalen naar Rammekens (Zeeland) werd het schip opgelegd in verband met de Vierde Engelse oorlog (1780-1784).</p> <p>Na de oorlog voer ze weer uit op 4-9 -1784 en bleef vervolgens in Azi&euml; dienst doen.</p> <p>Ze is verongelukt volgens een aantekening in de navale macht van 31-12- 1789. (<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4935/file/NL-HaNA_1.04.02_4935_0232?eadID=1.04.02&amp;unitID=4935&amp;query=\">NA VOC 4935</a>)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Delfshaven, 1769<br>Eigenaar: VOC kamer Delft (1769-1771), kamer Zeeland (1780-1786)<br>Lengte: 140<br>Tonnage: 425 last<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Lengte</th><td>140 Amsterdamse&nbsp;voet (39,6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95507\">Dutch East India Company's shipping between the Netherlands and Asia 1595-1795.</a></li></ul></div>\n",
+ "code": "lam",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-03-10 10:10:09",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1769",
+ "firstyearend": null,
+ "id": "1194",
+ "lastdate": null,
+ "lastyear": "1789",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indian Ocean",
+ "lon": null,
+ "modified_on": "2025-04-25 16:50:55",
+ "name": "Lam",
+ "type": "wreck"
+}

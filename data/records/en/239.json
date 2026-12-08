@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On September 14th 1606, after a nine months voyage from Cochin, India, and a three month stop in the Azores, the Nossa Senhora dos M&aacute;rtires arrived in Portugal. A heavy storm forced the drop anchor off Cascais, a small village a few miles from Lisbon. Captain Manuel Barreto Rolim desided to seek shelter in the Tagus estuary. On manouvering to do so the ship sunk in front of the S&atilde;o Juli&atilde;o da Barra fortress in&nbsp;a matter of hours.</p> <h2>Cargo</h2> <p>Her main cargo was pepper. A large amount of pepper was saved and put to dry. The population also salvaged a notable quantity, as it was impossible for the soldiers to stop the locals who, despite the dreadful weather conditions, every night went to the sea in small craft to salvage what they could. During the subsequent summers, the officers of king Felipe III of Spain - who was also king Felipe II of Portugal - may have salvaged a great part of the cargo from the shallow waters, and they certainly rescued cables, anchors and guns.<br>(source: DANS, and Texas A&amp;M University)</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000398.jpg\" alt=\"painting with eight ships next to each other on the quay\"></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Portuguese East Indiamen. Wrecked at S&atilde;o Juli&atilde;o da Barra in the Tagus. Only a part of the hull remains. Probably the Nau Nossa Senhora dos M&aacute;rtires.</p> <p>Keel length: ca 27 m.<br>Flat amidships: ca 4 m.<br>Beam: ca 12 m.<br>Depth in hold: ca 9 m.<br>39 pre-designed and pre-assembled frames.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000396.jpg\" alt=\"High wooden boat without masts with small windows at the top, example of a Portuguese East Indiaman.\"> <figcaption class=\"img-description\">High wooden boat without masts with small windows at the top, example of a Portuguese East Indiaman.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000397.jpg\" alt=\"wooden shipwreck remains on the bottom of the sea\"> <figcaption class=\"img-description\">Part of the hull.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000399.jpg\" alt=\"illustration of the side of a sailing ship\"> <figcaption class=\"img-description\">Pepper wreck</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck was found in 1993, during an archaeological survey promoted by the <br>Museu Nacional de Arqueologia under the direction of Dr. Francisco Alves, and <br>excavated in 1996, 1997, 1999 and 2000. This was one of several wrecks found in <br>the area in S&atilde;o Juli&atilde;o da Barra at the mouth of the Tagus river, only a few miles off Lisbon.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://nautarch.tamu.edu/shiplab/index-PepperWreck.htm\">Pepper wreck Ships lab Texas University</a></li><li><a href=\"https://nautarch.tamu.edu/shiplab/index_indianau00.htm\">Reconstructing a Portuguese India Nau</a></li><li><a href=\"https://www.abc.se/~m10354/publ/gen_port.htm\">Geneaology and Archaeology of Portuguese Ships at the Dawning of the Modern World</a></li><li>Budsberg, N., Jobling, J., and Castro, F. (2016)<br /><em>Rio Grande do Norte Astrolabe</em><br />International Journal of Historical Archaeology 20.2<br />pp 405-421</li><li>Castro, F. (2003)<br /><em>The Pepper Wreck</em><br />International Journal of Nautical Archaeology, 32.1<br />pp 6-23</li><li>Castro, F. (2005)<br /><em>The Pepper Wreck</em><br />Texas A&amp;M University Press</li><li>Castro, F. (2005)<br /><em>Rigging the Pepper Wreck. Part I: Masts and Yards</em><br />International Journal of Nautical Archaeology, 34.1<br />pp 112-124</li><li>Castro, F. (2009)<br /><em>Rigging the Pepper Wreck. Part II: Sails</em><br />International Journal of Nautical Archaeology, 38.1<br />pp 105-115</li><li>Castro, F. (2013)<br /><em>Tonnages and displacements in the 16th century</em><br />Journal of Archaeological Science 40<br />pp 1136-1143</li><li>Castro, F. and Fonseca, N. (2006)<br /><em>Sailing the Pepper Wreck: A Proposed Methodology to Understand an Early 17th-Century Portuguese Indiamen</em><br />International Journal of Nautical Archaeology, 35.1<br />pp 97-103</li><li>Santos, T., Fonseca, N., Castro, F., and Vacas T. (2012)<br /><em>Loading and Stability of a Late 16th Century Portuguese Indiamen</em><br />Journal of Archaeological Science 39<br />pp 2835-2844</li></ul></div>\n",
+ "code": "pepper-wreck",
+ "country": "Portugal",
+ "countrycode": "PT",
+ "created_on": "2010-12-16 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "239",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "38.6670000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lisboa, Portugal",
+ "lon": "-9.2960000",
+ "modified_on": "2026-08-07 10:16:11",
+ "name": "Pepper wreck",
+ "type": "wreck"
+}

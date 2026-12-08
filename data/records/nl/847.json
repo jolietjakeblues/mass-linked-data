@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Ex Anna</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: J. &amp; A. van der Schuyt, Papendrecht, 1915</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Gebouwd: J. &amp; A. van der Schuyt, Papendrecht, 1915</p></div>\n",
+ "code": "m3-hrms",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-10-15 08:50:57",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1915",
+ "firstyearend": "1918",
+ "id": "847",
+ "lastdate": "1940-05-14",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "52.4628709",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "IJmuiden, Nederland",
+ "lon": "4.5539703",
+ "modified_on": "2022-08-23 19:40:51",
+ "name": "Hr.Ms. M3",
+ "type": "wreck"
+}

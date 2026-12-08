@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Op kavel A40 in Oostelijk Flevoland, even ten zuiden van de Bronsweg en ten oosten van de Beginweg, zijn in 1965 de restanten aangetroffen van een karveel gebouwd vrachtschip. Karveel wil zeggen dat de planken, die de huid van het schip vormen, tegen elkaar aanliggen. Deze bouwwijze wijst er op dat de scheepsresten in ieder geval dateren van na het midden van de zestiende eeuw. Een andere veel gebruikte manier om de huid van een schip te bouwen wordt overnaads genoemd. Bij deze wijze van bouwen overlappen de huidplanken elkaar dakpansgewijs. Vanwege de incompleetheid van de scheepsvondst is de wraklocatie vrijgegeven en niet verder onderzocht. Gegevens betreffende de afmetingen, datering en eventueel aanwezige inventaris of lading ontbreken.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Een karveel gebouwd vrachtschip, Lelystad</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00001944.jpg\" alt=\"Getekende dwarsdoorsneden die het verschil illustreren tussen een overnaadse scheepshuid en een gladboordige scheepshuid (ook wel karveel genoemd).\"> <div class=\"img-source\">Batavialand te Lelystad, Maritiem Archeologisch Depot</div> <figcaption class=\"img-description\">Getekende dwarsdoorsneden die het verschil illustreren tussen een overnaadse scheepshuid en een gladboordige scheepshuid (ook wel karveel genoemd).</figcaption> </figure></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot.<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-2xw-yqvw\">Opgravingsdocumentatie scheepswrak OA40.</a></li></ul></div>\n",
+ "code": "oa40",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2020-09-14 16:35:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2010",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "52.5276700",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lelystad, Nederland",
+ "lon": "5.4874100",
+ "modified_on": "2025-06-11 16:39:40",
+ "name": "OA40",
+ "type": "wreck"
+}

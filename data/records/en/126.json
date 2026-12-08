@@ -1,0 +1,27 @@
+{
+ "author": "Morrison van der Linden",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Dutch passenger carrier <em>Christiaan Huygens</em> was build in 1928. It spent most of its service on sailings between Amsterdam and Batavia (Jakarta). The ship was used during the Second World War by the allied forces as a troop transport vessel.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004033.jpg\" alt=\"Launch of the M.S. Christiaan Huygens. Photographer: Gustaaf Oosterhuis.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">Launch of the Christiaan Huygens, photograph by Gustaaf Oosterhuis.</figcaption> </figure> <p>In the summer of 1945 the ship was refitted in Antwerp. When she was on her way back to Rotterdam on the 25th of August, the ship ran on a mine in the Steendiep (near the island of Walcheren). To prevent the ship from sinking, it was stranded on the Steenbanken. On the 5th, the hull broke and attempts to save the vessel were stopped. At present, she lies at a depth of approximately 30 meters.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004040.jpg\" alt=\"de Christiaan Huygens op de Steenbanke. Bestandnummer: NL-MdbZA_7413_18257\"> <div class=\"img-source\">Zeeuws Archief</div> <figcaption class=\"img-description\">The Christiaan Huygens stranded on the Steenbanken.</figcaption> </figure> <p>The <em>Christiaan Huygens</em> was a luxurious liner. Its bronze statues and elaborate ceilings were made by - at the time - well known artists as Carel Adolph Lion Cachet (1854-1945) en Lambertus Zijl (1866-1947).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004034.jpg\" alt=\"Dinerzaal eerste klas van het M.S. \"> <div class=\"img-source\">Stadsarchief Amsterdam</div> <figcaption class=\"img-description\">First class dining room of the Christiaan Huygens.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Nederlandsche Scheepsbouw Mij, Amsterdam (building number 186).<br>Propulsion: 2x 10 cylinder diesel engines (manufactured by Sulzer in Winterthur), 2-stroke, single acting.<br>Propellers: 2</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000150.jpg?modifiedon=1705654272\" alt=\"Nederlandse Dok- en Scheepsbouw Maatschappij: Het te water laten van de \"> <div class=\"img-source\">Stadsarchief Amsterdam</div> <figcaption class=\"img-description\">The launch of the Christiaan Huygens at Oostenburg (Amsterdam).</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004032.jpg\" alt=\"Second class cabin for one person on the MS Christiaan Huygens.\"> <div class=\"img-source\">Stadsarchief Amsterdam</div> <figcaption class=\"img-description\">Second class cabin for one person on board the Christiaan Huygens.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004039.jpg\" alt=\"Christiaan Huygens, collectie Tropenmuseum, TMnr 60047097\"> <div class=\"img-source\">Museum voor Wereldculturen</div> <figcaption class=\"img-description\">The Christiaan Huygens.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000151.jpg\" alt=\"M.S. Christiaan Huygens\"> <figcaption class=\"img-description\">Arial view of the Christiaan Huygens (photo by L. M. Johannes/ KLM Aerocarto).</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>638</td></tr><tr><th scope=\"row\">Speed</th><td>16 knots ~ 18 mph (30 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>551 &frac12; feet (168.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>68 &frac12; feet (20.9 m)</td></tr><tr><th scope=\"row\">Draft</th><td>39 &frac34; feet (12.1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>15637 ton</td></tr><tr><th scope=\"row\">Displacement</th><td>21700 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck lies at the position where it was taken and is sometimes visited by amateur divers. Divers report that at least parts of the interior are still reasonably well preserved.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.derbysulzers.com/shipchuygens.html\">Christiaan Huygens Website about Sulzer engines (list of Sulzer powered ships)</a></li><li><a href=\"https://en.wikipedia.org/wiki/Netherland_Line\">Netherland Line on Wikipedia</a></li><li><a href=\"http://www.stoomvaartmaatschappijnederland.nl/\">stoomvaart maatschappij Nederland</a></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=1367\">Stichting Marhisdata</a></li></ul></div>\n",
+ "code": "ms-christiaan-huygens",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2010-03-16 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1927-09-26",
+ "firstyear": "1927",
+ "firstyearend": null,
+ "id": "126",
+ "lastdate": "1945-12-05",
+ "lastyear": "1945",
+ "lastyearend": null,
+ "lat": "51.6186110",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Steendiep, Netherlands",
+ "lon": "3.2808330",
+ "modified_on": "2025-08-20 10:02:10",
+ "name": "M.S. Christiaan Huygens",
+ "type": "wreck"
+}

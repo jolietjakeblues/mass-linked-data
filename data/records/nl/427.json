@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In januari 1916, tijdens een patrouille in de Noordzee, even ten noorden van het Nederlandse eiland Texel, stootte HMS <em>E17 </em>op een onbekende zandbank, met zware schade tot gevolg. De onderzee&euml;r kwam boven water, waar ze de kruiser <em>Noord-Brabant</em> van de Koninklijke Marine tegenkwam. In de veronderstelling dat de kruiser vijandelijk gezind was, dook de <em>E17</em> weer onder, maar de schade bleek te groot voor de onderzee&euml;r om een duik te kunnen maken.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001018.jpg\" alt=\"HNLMS Noord-Brabant\"> <figcaption class=\"img-description\">HNLMS Noord-Brabant.</figcaption> </figure> <p>De E17 keerde terug naar de oppervlakte, waar ze Noord-Brabant om hulp vroeg. De bemanning werd gered en naar land gebracht waar ze voor de rest van de oorlog werden ge&iuml;nterneerd. De E17 kon echter niet worden gered en zonk uiteindelijk op 6 januari 1916 om 11.40 uur.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001015.jpg\" alt=\"interior of an E class submarine (source wikicommons)\"></figure> <p class=\"figcaption\"><em>Het interieur van een E-klasse onderzee&euml;r</em><em>(bron: Wikipedia Commons). </em></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>De E17 was een Britse E-klasse onderzee&euml;r, Group 2 gebouwd op de Vickers scheepswerf in Barrow-in-Furness. Het werd voltooid in april 1915. De waterverplaatsing van het schip was 656 ton aan de oppervlakte en 807 ton onder water. De voortstuwing bestond uit 2 x 800 pk Vickers diesel en 2 x 840 pk elektrisch.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001016.jpg\" alt=\"E 17 conning tower, on display at the Royal Navy Submarine Museum, Gosport, UK\"> <figcaption class=\"img-description\">De E17 conning tower, tentoongesteld in het Royal Navy Submarine Museum, Gosport, UK.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001017.jpg\" alt=\"E class submarine (HMS E 18)\"></figure> <p class=\"figcaption\"><em>E-class </em><em>onderzee&euml;r </em><em>(HMS E18).</em></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>30</td></tr><tr><th scope=\"row\">Lengte</th><td>180 &frac12; voet (55 m)</td></tr><tr><th scope=\"row\">Grootste wijdte</th><td>15 voet (4,6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://en.wikipedia.org/wiki/HMS_E17\">HMS E17 on Wikipedia.</a></li><li><a href=\"https://www.nmrn.org.uk/submarine-museum\">Royal Navy Submarine museum.</a></li><li><em>Hutchinson, Robert, Submarines, War Beneath The Waves, From 1776 To The Present Day.</em></li></ul></div>\n",
+ "code": "hms-e17",
+ "country": "Verenigd Koninkrijk",
+ "countrycode": "GB",
+ "created_on": "2013-12-05 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1915",
+ "firstyearend": null,
+ "id": "427",
+ "lastdate": "1916-01-06",
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "53.2670000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Sea, Texel, Nederland",
+ "lon": "4.7040000",
+ "modified_on": "2025-06-22 11:34:08",
+ "name": "HMS E17",
+ "type": "wreck"
+}

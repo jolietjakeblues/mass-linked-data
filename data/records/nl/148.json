@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Manders",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De '<strong><em>Pontian' perahu</em></strong> (boot) werd in 1927 ontdekt in Kuala Pontian en dateert vermoedelijk uit de 3e tot 5e eeuw na Christus. Het is een van de oudste bewijzen voor het gebruik van de Maleise ikat- en spijkertechniek (Evans 1927).</p> <p>De boot is minder dan 20 meter lang en bestaat uit drie planken die met ijok of rotan aan elkaar zijn gebonden door gaten die in de zijkant zijn geboord. De planken zijn met tambuku aan het frame van de boot vastgemaakt.</p> <p>In deze zin verwijst lashed-lug naar een specifieke houten bouwtechniek voor boten uit de vroege Austronesische traditie, waarbij onderdelen niet met metalen nagels maar met touwen aan elkaar worden vastgemaakt.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004676.jpg\" alt=\"\"> <div class=\"img-source\">Ruzairy (2019).</div> </figure> <p>Pontian boot</p> <p>Deze techniek duidt op het begin van het gebruik van spijkers tussen de planken (Manguin 1989). Dit type boot is ook gevonden in Butuan, Mindanao, Filipijnen en Khuan Luk Phat in Zuid-Thailand. Een onderzoek naar deze boot, uitgevoerd door Gibson-Hill in 1952, wees uit dat het gebruikte hout Merawan-hout (Hopea sp.) was, naar schatting 10 meter lang, en sporen van tambuku en bindgaten vertoonde. Op basis van koolstofdatering is vastgesteld dat deze boot werd gebruikt van ongeveer 60 tot 293 na Christus (Gibson-Hill 1952).</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Gibson-Hill, C.A. (1952)<br /><a href=\"https://os.pennds.org/archaeobib_filestore/pdf_articles/JMBRAS/1952_25_1_Gibson-Hill.pdf\">Further Notes on the Old Boat found at Pontian, in Southern Pahang</a><br />Journal of the Malayan Branch of the Royal Asiatic Society, Vol. 25, No. 1 (158) (August, 1952)<br />pp 111-133</li><li>Zainuddin Baco, Baszley Bee B. Basrah Bee and Stephen Chia<br /><a href=\"http://web.usm.my/km/40(2)2022/KM40022022_8.pdf\">ARKEOLOGI MARITIM: KAPAL KARAM DI SEMENANJUNG MALAYSIA</a></li></ul></div>\n",
+ "code": "pontian-perahu",
+ "country": "Maleisië",
+ "countrycode": "MY",
+ "created_on": "2010-04-07 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "60",
+ "firstyearend": null,
+ "id": "148",
+ "lastdate": null,
+ "lastyear": "200",
+ "lastyearend": null,
+ "lat": "2.6705680",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kuala Pontian, Pahang, Maleisië",
+ "lon": "103.6434383",
+ "modified_on": "2026-05-15 10:06:45",
+ "name": "Pontian perahu",
+ "type": "wreck"
+}

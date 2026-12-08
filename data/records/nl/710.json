@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>Named in the list of ships from the WIC archive 1639 in Recife.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Built: ca. 1625<br>Owner: WIC chamber Noorderkwartier<br>Tonnage: 150 last<br>Complement: 43<br>Armament: 2 bronze, 14 cast iron cannons</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li><em>De Laet. II,112.</em></li></ul></div>\n",
+ "code": "groenewijf",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-05-21 17:49:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1625",
+ "firstyearend": null,
+ "id": "710",
+ "lastdate": null,
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "53.2066905",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nederland",
+ "lon": "4.7581787",
+ "modified_on": "2022-10-28 10:39:16",
+ "name": "Groene Wijf",
+ "type": "wreck"
+}

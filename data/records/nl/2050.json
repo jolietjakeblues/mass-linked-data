@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het schip op kavel O28 in de Noordoostpolder, ten noorden van de Vliegtuigweg, is in 1949 bij het ploegen geraakt en in 1955 nader onderzocht. Het gaat om de achterste helft van een geheel overnaads gebouwd vrachtschip, met nog een deel van de achtersteven en het roer. De overlappende huidplanken zijn met ijzeren klinknagels aan elkaar bevestigd. Deze bevestigingswijze duidt er op dat het schip vermoedelijk uit het Oostzeegebied afkomstig is. De datering van het scheepshout wijst erop dat het hout tussen 1530 en 1541 n. Chr. is gekapt. Het schip zal niet lang daarna zijn gebouwd. Het hout gebruikt voor de bouw, is afkomstig uit het Baltische gebied of Polen. Van de inventaris is maar weinig aangetroffen: slechts twee kookpotten van roodbakkend aardewerk, enkele bakstenen, een heideboender, een jufferblok en een bronzen tapkraan. Het vondstmateriaal geeft aan dat het schip in de zestiende eeuw is vergaan. Het ruim is voorzien van een laadvloer, die bestaat uit stammetjes. In pekresten aan de binnenkant van de huid, in het ruim, zijn de afdrukken van graanaren te zien. Het schip was blijkbaar actief in de graanhandel vanuit het Oostzeegebied.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Een zestiende-eeuws vrachtschip, geladen met graan, Nagele</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00001940.jpg\" alt=\"Opmeting in 1955 van het 16e eeuwse vrachtschip op kavel O28 in de Noordoostpolder.\"> <div class=\"img-source\">Batavialand te Lelystad, Maritiem Archeologisch Depot</div> <figcaption class=\"img-description\">Opmeting in 1955 van het 16e eeuwse vrachtschip op kavel O28 in de Noordoostpolder.</figcaption> </figure></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot.<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-x24-zuh4\">Opgravingsdocumentatie scheepswrak NO28.</a></li></ul></div>\n",
+ "code": "no28",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2020-09-14 16:35:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2050",
+ "lastdate": null,
+ "lastyear": "1500",
+ "lastyearend": null,
+ "lat": "52.6740800",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nagele, Nederland",
+ "lon": "5.7765200",
+ "modified_on": "2025-06-11 17:03:53",
+ "name": "NO28",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het schip <em><strong>De Polaris</strong></em> werd oorspronkelijk gebouwd voor toeristische cruises in het noordpoolgebied door een samenwerking tussen Lars Christensen, een Noorse reder en de Belg Adrien de Gerlache, leider van de Belgische Antarctische expeditie in 1897-99, en heette de Polaris. Toen het plan voor een Arctische reis waarvoor ze was gebouwd instortte, omdat Adrien de Gerlache zijn aandeel niet kon betalen bij de voltooiing van het schip in de zomer van 1913. Tegelijkertijd was Shackleton op zoek naar een expeditieschip voor de Imperial Trans-Antarctic Expedition . De Polaris werd gekocht voor &pound; 11.600 (225.000 Kroner) en omgedoopt in <strong><em>The Endurance</em></strong>.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003094.jpg\" alt=\"Mannen die de weg vrijmaken in een ijslandschap voor een groot schip\"> <div class=\"img-source\">cool antartica</div> </figure> <p>De Endurance voer op 8 augustus 1914 vanuit Plymouth naar Antarctica. Shackleton was niet aan boord omdat hij thuis nog zaken te regelen had. Hij vertrok rond 26 september vanuit Liverpool op een postboot de Urugayo om zich bij de Endurance in Buenos Aires aan te sluiten, vanwaar ze op 26 oktober met Shackleton vertrok.</p> <p>Het schip van Shackleton werd bekend omdat het aan de rand van het Antarctische continent in de Weddellzee vast kwam te zitten in het pakijs en uiteindelijk door het ijs werd verpletterd en door de zee verzwolgen.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type Barkentijn, 3 master</p> <p>Eigenaar : Imperial Trans-Antarctic Expedition</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Shackleton</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>28</td></tr><tr><th scope=\"row\">Lengte</th><td>144 voet (43,9 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>24 &frac12; voet (7,5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>300 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p><strong>Ontdekking van het wrak</strong><br>Aan de zuidwest kant van Elephant Island bij Stinker Point, is een plaats genaamd Wreck Bay, waar wat wrakstukken van een schip liggen. In 1998 werden deze overblijfselen herkend als waarschijnlijk afkomstig van de Endurance. In 2022 wordt het wrak van The Endurance ontdekt door een team van onderzoekers van de Falklands Maritime Heritage Trust / National Geographic.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003093.jpg\" alt=\"Een onderwaterfoto van de voorkant van een scheepswrak\"> <div class=\"img-source\">national Geografic</div> </figure> <p>De eerste beelden van het schip werden op 5 maart via autonome onderwatervoertuigen (AUV's) vanaf bijna twee mijl naar beneden verzonden. Terwijl de camera over het houten dek van het schip glijdt, legt video eeuwenoude touwen, gereedschappen, patrijspoorten, relingen vast - de masten en het roer - allemaal in bijna onberispelijke staat vanwege de koude temperaturen, de afwezigheid van licht en het lage zuurstofgehalte in de waterige rustplaats.</p> <p>Bekijk meer</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.nrc.nl/nieuws/2022/03/09/beroemd-scheepswrak-endurance-na-honderd-jaar-in-goede-staat-teruggevonden-a4099937#/handelsblad/2022/03/10/#102\">NRC.</a></li><li>Cool Antartica.<br /><a href=\"https://www.coolantarctica.com/Antarctica%20fact%20file/History/antarctic_ships/endurance.php\">The Endurance - Ships of the Polar Explorers.</a></li><li>National Geographic.<br /><a href=\"https://www.nationalgeographic.com/magazine/article/endurance-shackleton-ship-found-off-antarctic-coast\">hackleton’s legendary ship is finally found off the Antarctic Coast, a century later.</a></li></ul></div>\n",
+ "code": "endurance",
+ "country": "Verenigd Koninkrijk",
+ "countrycode": "GB",
+ "created_on": "2022-03-10 17:19:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1912",
+ "firstyearend": null,
+ "id": "2811",
+ "lastdate": null,
+ "lastyear": "1915",
+ "lastyearend": null,
+ "lat": "-68.3900000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wedell zee, Antarctica",
+ "lon": "-52.2600000",
+ "modified_on": "2025-07-14 12:57:25",
+ "name": "Endurance",
+ "type": "wreck"
+}

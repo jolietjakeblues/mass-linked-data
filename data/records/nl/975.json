@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De afmetingen van een groot oorlogsjacht zoals <em><strong>De Ter Goes </strong></em>waren volgens het in 1654 vastgestelde charter 134 x 33 x 13 &frac12; voet. Het jacht komt in de navale macht voor als 250 en 220 last.</p> <p>De Ter Goes was samen met het jacht Dolfijn 26 februari 1661 uit Taiwan vertrokken voor een reis naar Batavia. Het jacht liep door navigatiefouten met staande zeilen op de kust van Vietnam.</p> <p><strong>Stranding in Quinam</strong><br>Bij het eerste stoten was het schip maar een musketschot lengte van land en uiteindelijk kwam het zelfs op een pistoolschot van land terecht. Het merendeel van de 149 opvarenden kon levend aan land komen met de schuit, de boot op wrakhout en uiteindelijk zelfs lopend, maar een tiental opvarenden verdronk.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003658.png?modifiedon=1705654498\" alt=\"De afbeelding toont een oude kaart met een gemarkeerd gebied, waarschijnlijk een kustlijn of riviermonding\"> <div class=\"img-source\">NA_4.VEL_269</div> <figcaption class=\"img-description\">In het vierkant ligt Fao fo en de locatie van het wrak Ter Goes.</figcaption> </figure> <p>Omdat de VOC met Quinam, zoals dit gedeelte van het huidige Vietnam indertijd door de Compagnie werd genoemd, min of meer in oorlog was, gaf men voor, juist gekomen te zijn om de relaties te herstellen.</p> <p>De bevolking van Quinam nam de schipbreukelingen wel alles af, wat zij hadden weten te bergen. Men slaagde er volgens het verslag in om ook 62 stukken geschut aan land te brengen, wat meer lijkt dan het aantal dat volgens sommige bronnen aan boord was. <br><br>De plaatselijke bevolking brak het schip tot op de onderste overloop af om de goederen eruit te krijgen. Alle verkrijgbare ijzerwerk werd van boord gehaald. De overlevenden verbleven langdurig in tenten op de plaats van de stranding maar vertrokken uiteindelijk naar Faofo [het huidige Hoi An].</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: in 1654 een werf in Middelburg</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>450 ton (225 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Voor de plaatsbepaling van het wrak is het goed te weten dat men eerst diverse uren marcheerde waarbij enige dorpen werden gepasseerd tot men bij een rivier kwam waarlangs men gedurende een nacht met \"bercken\" naar Faifo voer.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91938\">Details of voyage 0821.1 from Wielingen to Batavia.</a></li><li><a href=\"http://www.atlasofmutualheritage.nl/nl/De-kust-Vietnam-Danang-tot-monding-Mekong.6372\">Atlas of Mutual Heritage.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1237/file/NL-HaNA_1.04.02_1237_0151?eadID=1.04.02&amp;unitID=1237&amp;query=1237\">1.04.02 1237, 67 e.v.</a></li></ul></div>\n",
+ "code": "goes-ter",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-12-28 15:48:56",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1654",
+ "firstyearend": null,
+ "id": "975",
+ "lastdate": "1661-03-06",
+ "lastyear": "1661",
+ "lastyearend": null,
+ "lat": "15.9370332",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Hoi An, ter hoogte van, Vietnam",
+ "lon": "108.3181572",
+ "modified_on": "2025-06-23 12:42:55",
+ "name": "Ter Goes",
+ "type": "wreck"
+}

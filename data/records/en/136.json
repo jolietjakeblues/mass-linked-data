@@ -1,0 +1,26 @@
+{
+ "author": "Morrison van der Linden",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Little is known about the island Bosch, al we know is that it was property of the &lsquo;van Aduard&rsquo; Monastery until the year 1530. During the Middle Ages, Bosch was located between Schiermonnikoog and Rottumeroog. During the All Saints day flood (<em>Allerheiligenvloed</em>) in 1570 it largely disappeared in the sea. Repairs of the sea wall were not an option and the entire population evacuated.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000190.jpg\" alt=\"drawing of a flooded city, with thunderstorm\"> <figcaption class=\"img-description\">Allerheiligen by Moser, 1570.</figcaption> </figure> <p>It remained as a sandbank until the Christmas flood of 1717. After this flood, the island Bosch was completely washed away by the sea.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000191.jpg\" alt=\"drawing of a flood, there are things floating everywhere, there is a rowing boat sailing\"> <figcaption class=\"img-description\">The Christmas flood of 1717.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>TV-TAS, that is what all the Dutch children learn as a study aid for the five Dutch Wadden islands (in English better known as Frysian Islands). It stands for Texel, Vlieland, Terschelling, Ameland and Schiermonnikoog. But once there was a sixth island. It disappeared in the early 18th century due to a flood. The island was called &lsquo;Bosch&rsquo;.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000189.jpg\" alt=\"The island Bosch, with Frise (Friesland) to its south (map is upside down).\" height=\"210\"> <figcaption class=\"img-description\">The island Bosch, with Frise (Friesland) to its south (map is upside down).</figcaption> </figure></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>It was always known that the island of Bosch once existed. Many maps showed its presence. The Sunken History Foundation was founded after a pilot project about the island Bosch in 2005/2006. In 2008 the geologists Karel de Vries and Albert Oost of the Sunken History Foundation found the first real evidence of its location. By using ground radar they found at a depth of 3 metres different ground deposits. Because of the island's movement, Schiermonnikoog now lies above the former island Bosch.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000192.jpg\" alt=\"Bosch\"> <figcaption class=\"img-description\">Ground radar image of the beach of Schiermonnikoog.</figcaption> </figure> <h2>The movement of the Wadden Islands</h2> <p>The Wadden Islands are constantly moving. The most important movement is called &lsquo;walking&rsquo;: the islands are moving from east to west. Due to this process, islands disappear slowly into the ocean in the West, while large sandbanks appear in the east. This so-called walking is also the main reason why all the island towns locate themselves on the West side of the island. But when these towns were founded, they usually lay in the middle of the island. Due to this, many towns and villages disappeared into the sea during the last centuries.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000193.jpg\" alt=\"Bosch\"> <figcaption class=\"img-description\">The movement of Bosch and Schiermonnikoog from 1500 till 1990.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://nl.wikipedia.org/wiki/Bosch_%28eiland%29\">Wikipedia on Bosch (Dutch)</a></li><li><a href=\"http://www.verdronkengeschiedenis.nl/\">Sunken History Foundation</a></li><li><a href=\"https://en.wikipedia.org/wiki/Wadden_Islands\">Wikipedia about the Wadden Islands (English).</a></li><li>Buursma, A.  &amp; H. Feenstra (red.) (2006)<br /><em>Bosch, eiland in de nevelen van de historie: Bosch boven water gehaald</em><br />Stad &amp; Lande 15, nr 2<br />pp 4-33</li></ul></div>\n",
+ "code": "bosch",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2010-03-29 00:00:00",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1700",
+ "firstyearend": null,
+ "id": "136",
+ "lastdate": null,
+ "lastyear": "1720",
+ "lastyearend": null,
+ "lat": "53.4580000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Waddensea, Netherlands",
+ "lon": "6.4290000",
+ "modified_on": "2025-06-18 22:43:52",
+ "name": "Bosch",
+ "type": "site"
+}

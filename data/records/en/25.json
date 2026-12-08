@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Nydam boat was found together with two other vessels in a bog in present-day Denmark. The ships are spoils of war, along with large quantities of weapons and other warfare equipment. The ship had been deliberately sunk in the fresh water lake after being hauled only a short distance over land. The ship has recently been dated via dendrochronology to 310&ndash;320 AD, and the deposition is likely to have taken place 340&ndash;350 AD.</p> <p>Because of the outbreak of war between Denmark and Prussia in 1864, the excavations had to be cancelled, and the timbers of the Pine Ship were lost in the turmoil. With the conclusion of peace Denmark had to part with the Nydam find altogether, and the Nydam Oak Ship was moved from the former Danish town of Flensborg to Kiel in 1877. In 1941 the ship was moved again, and spent the rest of World War II on a barge on a lake, and was finally moved to the Arch&auml;ologisches Landesmuseum in Schleswig where it is still on display.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000073.jpg\" alt=\"Nydam oak ship\"> <figcaption class=\"img-description\">(source: Navis project).</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The Nydam boat is the oldest known rowed vessel from Northern Europe, and can be considered a forerunner of the Viking type longship.</p> <p>It is a clinker-built rowing vessel of oak, built on a broad keel plank and consists of five strakes. The keel plank and the planks have carved out cleats for fastening the frames on the keel plank and the first four strakes; two for each frame and just one sturdy cleat on the fifth which at the same time accommodates the top of the frame and the thwart. The keel plank is made from one piece of oak 14.3 m long and 57 cm wide amidships tapering to about 20 cm at the ends.</p> <p>The number of oars has been established with some certainty at 15 pairs, of which maybe one had been added during the working life of the ship.</p> <ul> <li>Length 22.84 m</li> <li>Width 3.26 m</li> </ul> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000072.jpg\" alt=\"Nydam. Magnus Petersens impression of the reconstructed ship.\" width=\"482\" height=\"270\"> <figcaption class=\"img-description\">Nydam. Magnus Petersens impression of the reconstructed ship.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "nydam-oak-ship",
+ "country": "Denmark",
+ "countrycode": "DK",
+ "created_on": "2010-04-06 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "300",
+ "firstyearend": null,
+ "id": "25",
+ "lastdate": null,
+ "lastyear": "350",
+ "lastyearend": null,
+ "lat": "54.9598473",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nydam, Denmark",
+ "lon": "9.7277927",
+ "modified_on": "2025-06-18 22:12:09",
+ "name": "Nydam boat",
+ "type": "wreck"
+}

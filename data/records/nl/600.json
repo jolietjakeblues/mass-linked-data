@@ -1,0 +1,27 @@
+{
+ "author": "Leon Derksen",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Detmar </em>was een Duitse schoenerbrik. Op 26 februari 1894 strandde het schip door slecht weer op een zandbank bij Terschelling. Het schip was onderweg naar Hamburg uit Mozambique met een lading sesamzaad, ebbenhout en verfhout. De hele bemanning werd gered door vissers en het grootse deel van de lading werd geborgen door duikers. Meer delen van het schip werden geborgen na het verwijderen van de lading waardoor het wrak waarschijnlijk sterk beschadigd raakte. De <em>Detmar </em>had koperen beplating onder de waterlijn. Na het bergen werd het koper verkocht voor 75,50 gulden.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001373.jpg\" alt=\"Rudder of the Detmar on the salvage vessel\"> <div class=\"img-source\">Wrakkenmuseum.nl</div> </figure> <p>Het roer van de <em>Detmar</em> op bergingsschip <em>Ursus</em>.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Eigenaar: W. philippi &amp; Co.</p> <p>Het schip was een brigantijn, een scheepstype met twee masten dat ook schoenerbrik genoemd werd.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Schacht, H.</td></tr><tr><th scope=\"row\">Lengte</th><td>105 voet (32 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>23 voet (7 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>32 &frac34; voet (10 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>273 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Het schip werd herontdekt in 2004. Het was in stukken geslagen. Delen ervan werden in 2004 geborgen door het lokale duikteam 'Ecuador'. Er werd ook wat tuigage gevonden en stukken ebbenhout. Het roer en de ankerlier werd ook geborgen.</p> <p>Het roer was nog beplaat met koper en heeft een lange, dunne vorm, wat typerend is voor roeren op zeewaardige schepen. De roerhaken, klampen en nagels waren allemaal van koper of messing. De stempen van de fabriek 'Krusauer Kupfer und Messing Fabrik' werd op een paar platen gevonden. Deze fabriek lag tot 1864 in Denemarken, maar in dat jaar werd de regio waar hij zich in bevond deel van Duitsland.</p> <p>Door een geul die verplaatst is door getijdebewegingen is het wrak nu geheel bedekt met een dikke laag zand.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001374.jpg\" alt=\"Stoomankerlier van de Detmar\"> <div class=\"img-source\">Wrakkenmuseum.nl</div> </figure> <p>De ankerlier van de <em>Detmar</em>.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Akker van den, J., M. Manders, W. van der Wens, A. Zandstra (2007).<br /><em>Bundel Maritieme Vindplaatsen 1, p. 25/26.</em></li><li>Wrakkenmuseum Terschelling.<br /><a href=\"https://wrakkenmuseum.nl/wrakken/detmar\">Detmar.</a></li><li>Wikipedia.<br /><a href=\"https://en.wikipedia.org/wiki/Detmar\">Detmar.</a></li></ul></div>\n",
+ "code": "detmar",
+ "country": "Duitsland",
+ "countrycode": "DE",
+ "created_on": "2019-02-11 10:22:57",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1869",
+ "firstyearend": null,
+ "id": "600",
+ "lastdate": "1894-02-26",
+ "lastyear": "1894",
+ "lastyearend": null,
+ "lat": "53.3590471",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Terschelling, Nederland",
+ "lon": "5.1137924",
+ "modified_on": "2025-06-06 22:21:59",
+ "name": "Detmar",
+ "type": "wreck"
+}

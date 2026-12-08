@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Op 6 juli werd het schip in dienst genomen bij de&nbsp;Nederlandse marine. Al na zes dagen werd de Terschelling tijdens een Duitse luchtaanval beschadigd en tot zinken gebracht.</p> <p>Bij de aanval vielen geen doden maar raakten wel vijf opvarenden gewond. Nadat eind september 1942 het wrak was gelicht werd het in oktober van datzelfde jaar overgedragen aan de&nbsp;Britse marine (J 674). Het schip werd in 1951 verkocht aan Joegoslavi&euml;. Waarschijnlijk gesloopt.</p> <p>In 1943 werd er door de Nederlandse marine de Britse&nbsp;MMS 234, een mijnenveger van het type MMS 105 aangeschaft ter vervanging van dit verloren gegane schip.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: mijnenveger, klasse MMS 1</p> <p>Gebouwd: J.W. &amp; A. Upham Shipyard (Brixham, England, U.K.)</p> <p>In dienst gesteld: 6 juli 1942<br>Uit dienst gesteld: oktober 1942<br><br>Waterverplaatsing: 219 ton[1]<br>Afmetingen: 36,4 x 7,2 x 2,5 meter<br>Bemanning: 18<br><br>Machinevermogen: 480 pk<br>Snelheid: 10 knopen<br>Bewapening: 2 x 12,7 mm mitrailleur</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "terschelling-hrms-1942",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-09-25 12:25:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1942",
+ "firstyearend": null,
+ "id": "831",
+ "lastdate": "1942-07-12",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "50.4149937",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Brixham, Verenigd Koninkrijk",
+ "lon": "-3.4973603",
+ "modified_on": "2025-06-07 20:37:20",
+ "name": "Hr.Ms. Terschelling",
+ "type": "wreck"
+}

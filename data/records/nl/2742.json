@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het stoomschip <em><strong>Breedyk</strong></em> vertrok op 9 Augustus 1942 van Madras met bestemming Engeland. Op 14 september werd het schip zonder voorafgaande waarschuwing getorpedeerd door de U.</p> <p>&nbsp;Kapitein Ruygrok meende het schip nog te kunnen redden en aan de 3e stuurman werd order gegeven zijn boot nog niet te vieren, doch op hem te wachten, aangezien hij nog even naar zijn hut moest.</p> <p>Aangezien de toestand door de zware slagzij onhoudbaar werd, verliet ook de 3e stuurman met zijn boot het schip. Gedurende de nacht bleven de 4 sloepen bij elkaar; wel werd veel wrakhout gezien, doch drenkelingen werden niet meer waargenomen.</p> <p>Bij daglicht werd app&egrave;l gehouden waarbij twee man vermist werden:</p> <p>B. L. J. Ruygrok gezagvoerder&nbsp;<br>A. van Rooyen bediende</p> <p>De overige bemanningsleden weten zich met vier sloepen te redden. Britse marineschepen en een Portugees vrachtschip weten later de opvarenden van drie sloepen op te pikken, terwijl de vierde sloep na 10 dagen een dorpje bij Ivoorkust weet te bereiken.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>&nbsp;Gebouwd: N.V. Boele's Scheepswerven &amp; Machinefabriek, Bolnes, Zuid-Holland</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Ruygrok</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>52</td></tr><tr><th scope=\"row\">Snelheid</th><td>12 knopen ~ 22 km/u (14 mijl per uur)</td></tr><tr><th scope=\"row\">Lengte</th><td>426 &frac14; voet (129,9 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>52 &frac12; voet (16 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>39 voet (11,9 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>6860 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Stichting Maritiem Historische Databank.<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=1113\">Breedyk.</a></li></ul></div>\n",
+ "code": "breedyk",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2021-12-06 09:50:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1922",
+ "firstyearend": null,
+ "id": "2742",
+ "lastdate": "1942-09-14",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-8.5114852",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": "-12.4804688",
+ "modified_on": "2025-06-14 21:10:16",
+ "name": "Breedyk",
+ "type": "wreck"
+}

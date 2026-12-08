@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>The identity of the wreck has been unknown for a long time, but recently the wreck-diver Rocco Hannert found a match in the documented loss of the tjalk MARIE.</p> <p>On 26 February 1933, MARIE left Aalborg (Denmark) with a cargo of 130 ton cement destined for Hamburg. In the morning of 5th March she sailed through heavy fog in light south-westerly winds. As the sight slightly improved with the dissolving fog, the master Gustav Nagel gave the order to stop the fog signal. Too early, as it turned out, as the cargo vessel MERKUR suddenly appeared from a waft of mist and collided with MARIE. The vessel started to sink immediately and MARIE's mast came crushing down onto MERKUR's deck. Both, Gustav Nagel and his deck-hand Blohm were saved by two other vessels, which also escorted the damaged MERKUR to a save port.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>This is an uncommonly large tjalk. In the bow section the windlass and the tabernacle are visible. The fallen mast is still sitting in the latter, and lies on top of the large cargo hatches. Traces of cement were found in the vessel's hold. A loose leeboard has been spotted on the port-side of the wreck.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002596.jpg\" alt=\"This sketch of the wreck by Oleksiy Konovalov shows the fallen mast, which foot is still placed in the tabernacle.\"> <div class=\"img-source\">Oleksiy Konovalov</div> <figcaption class=\"img-description\">This sketch of the wreck by Oleksiy Konovalov shows the fallen mast, which foot is still placed in the tabernacle. Konovalov suggests a gaff ketch rig in the hypothetical reconstruction drawing.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002679.jpg\" alt=\"The fallen mast with the hatch opening below.\"> <div class=\"img-source\">Erhard Schulz</div> <figcaption class=\"img-description\">The fallen mast with the hatch opening below.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002678.jpg\" alt=\"The wreck's bow.\"> <div class=\"img-source\">Erhard Schulz</div> <figcaption class=\"img-description\">The wreck's bow.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Gustav Nagel</td></tr><tr><th scope=\"row\">Lengte</th><td>98 &frac12; voet (30 m)</td></tr><tr><th scope=\"row\">Grootste wijdte</th><td>23 voet (7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"en\"><p>The wrecksite is at a depth of 24 metres and is a popular destination for wreck-divers. It is well preserved, but heavily overgrown.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li>Oppelt, I. (2019).<br /><em>Wracktauchen: Die schönsten Tauchplätze der Ostsee.</em><br />Wetnotes.</li></ul></div>\n",
+ "code": "marie-1933",
+ "country": "Duitsland",
+ "countrycode": "DE",
+ "created_on": "2021-06-03 11:40:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2589",
+ "lastdate": "1933-03-05",
+ "lastyear": "1933",
+ "lastyearend": null,
+ "lat": "54.7333330",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kieler Bucht, Duitsland",
+ "lon": "10.1166670",
+ "modified_on": "2025-07-11 17:34:39",
+ "name": "Marie",
+ "type": "wreck"
+}

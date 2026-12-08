@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em><strong>De Astrea</strong></em> vertrok voor haar tweede uitreis op 30 september 1725 uit Texel naar Azi&euml;. Samen met de vijf andere schepen De Heesburg, De Linschoten, De&nbsp;<a href=\"https://mass.cultureelerfgoed.nl/susanna\">Susanna</a>, De <a href=\"https://mass.cultureelerfgoed.nl/velserbeek\">Velserbeek</a> en De Westerdijkshorn.</p> <p>Aan boord waren 31 kisten met zilver en goud. In het Engelse Kanaal verslechterde het weer. Er stak een zuidwester storm op. De schepen gingen op zoek naar beschutting en vonden die in de Plymouth Sound. De Astrea ankerde net buiten de&nbsp;<em>Cattewater.</em> Door de kracht van de golven braken de ankerkabels. De Astrea werd door de wind en golven op een klip gezet. De bemanning kon er niet af. Na uren brak het schip doormidden en verging (9 oktober 1725). Slechts de schipper en een paar man overleefden de ramp.</p> <p>Contemporaine kranten meldden dat 28 van de 31 geldkisten werden gered uit het wrak. De vijf overige schepen bleven behouden.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: 1720 in Delfshaven</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Thoorn, Jacob</td></tr><tr><th scope=\"row\">Lengte</th><td>140 voet (42,7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93712\">Details of voyage 2630.2 from Texel.</a></li><li>The ships project.<br /><a href=\"https://shipsproject.org/Wrecks/Wk_Astrea.html\">Astrea.</a></li><li><em>Astrea Grootboek NL-HaNA_1.04.02_13921_0005.</em></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4935/file/NL-HaNA_1.04.02_4935_0107?eadID=1.04.02&amp;unitID=4935&amp;query=\">NL-HaNA_1.04.02_4935_0107.</a></li></ul></div>\n",
+ "code": "astrea",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-07-03 10:32:48",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1720",
+ "firstyearend": null,
+ "id": "788",
+ "lastdate": "1725-10-09",
+ "lastyear": "1725",
+ "lastyearend": null,
+ "lat": "50.3600902",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cattewater, Plymouth sound, Verenigd Koninkrijk",
+ "lon": "-4.1381419",
+ "modified_on": "2024-06-10 10:02:11",
+ "name": "Astrea",
+ "type": "wreck"
+}

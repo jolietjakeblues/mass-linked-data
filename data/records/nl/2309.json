@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In 1667 vergaan,</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Het wrak zou in 1931 ontdekt zijn. Bericht dat het zou worden opgeblazen.</p> <p>(bron: schependocumentatie NIMH)</p></div>\n",
+ "code": "admiraal-tromp",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-11-11 12:43:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1665",
+ "firstyearend": null,
+ "id": "2309",
+ "lastdate": null,
+ "lastyear": "1667",
+ "lastyearend": null,
+ "lat": "51.4777052",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Thames monding, Verenigd Koninkrijk",
+ "lon": "0.7566833",
+ "modified_on": "2025-06-12 11:35:09",
+ "name": "Admiraal Tromp",
+ "type": "wreck"
+}

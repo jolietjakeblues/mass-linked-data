@@ -1,0 +1,27 @@
+{
+ "author": "Ruud Stelten",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><h2>Achtergrond</h2> <p>Een aantal scheepswrakken zijn ge&iuml;dentificeerd in de Oranjebaai van Sint Eustatius, die namen hebben gekregen die beginnen met SE.</p> <p>SE-505 bevindt zich ongeveer 60 meter ten oosten van SE 504 en is onderdeel van de '<em>Triple Wreck</em>' duiklocatie. De vindplaats is 109 meter lang en 25 meter breed en ligt in een noord-zuid richting langs de centrale as. Het wrak ligt op een zanderige bodem op een diepte van 20 meter en bestaat uit een ballasthoop waarvan de gehele westelijke kant bestaat uit verspreide ballast. Men denkt dat dit gebeurd is toen de zijkant van het schip openbrak tijdens het natuurlijke afbraakproces van het wrak. De hopen ballaststenen zijn geheel begroeid met een vari&euml;teit aan sponzen en koralen en worden bewoond door grote aantallen vissen en ongewervelden. Het grootste deel van het hout is vernietigd door paalworm (<em>Teredo navalis</em>), een zoutwatermossel die berucht is doordat deze door hout heen eet. De noordelijke en zuidelijke kanten van de vindplaats, en ook de gehele oostelijke kant, steken ongeveer 1 meter boven de zeebodem uit. Het zuidelijke deel bevat een dubbele set ankerkettingen en een metalen object dat bij een anker gehoord zou kunnen hebben.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002086.jpg?modifiedon=1705654407\" alt=\"Tekening van de SE-505 vindplaats\"> <div class=\"img-source\">Kathryn Bequette</div> <figcaption class=\"img-description\">Tekening van de SE-505 vindplaats. Bron: Bequette 1992.</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Er zijn geen opgravingen uitgevoerd op deze vindplaats en het beperkte onderzoek dat in 1987 en 1988 uitgevoerd is door de Universiteit van East Carolina leverde niet genoeg bewijs op om conclusies te trekken over dit vaartuig, zoals leeftijd, oorsprong en soort (Bequette 1992, p. 138).</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Kathryn Bequette (1992).<br /><em>An Archaeological Reconnaissance of the Anchorage, Seawalls, and Shipwrecks within Oranje Bay, St. Eustatius, Netherlands Antilles.</em><br />East Carolina University.</li><li>Ruud Stelten (2019).<br /><em>From Golden Rock to Historic Gem: A Historical Archaeological Analysis of the Maritime Cultural Landscape of St. Eustatius Dutch Caribbean.</em><br />Leiden: Sidestone Press.</li></ul></div>\n",
+ "code": "se-505",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2020-09-15 17:09:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2150",
+ "lastdate": null,
+ "lastyear": "1750",
+ "lastyearend": null,
+ "lat": "17.4790315",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Oranje Bay, Bonaire, Sint Eustatius en Saba",
+ "lon": "-62.9924276",
+ "modified_on": "2025-07-08 13:48:43",
+ "name": "SE-505",
+ "type": "wreck"
+}

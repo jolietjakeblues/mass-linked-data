@@ -1,0 +1,27 @@
+{
+ "author": "Charlotte de Hoogd",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Dageraad</em> was een klein jacht in dienst van de VOC. Zij vertrok op 18 januari 1693 uit de haven van Wielingen op haar eerste reis naar de Oost.</p> <p>De <em>Dageraad</em> was betrokken bij een bergingsactie in de St. Helena baai in Zuid Afrika waar een ander VOC-schip, de <em>Gouden Buys</em>, was gestrand. <br><br>Toen de <em>Dageraad</em> met een deel van de overgenomen lading de Tafelbaai naderde kon ze niet binnen lopen door storm en tegenwind. Ze ankerde bij de westkust van Robbeneiland. Een kwartier later raakte ze van de ankers en sloeg op de kust te pletter. 16 opvarenden van de <em>Dageraad</em> verloren het leven.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/44/file/NL-HaNA_1.11.06.18_44_0030?eadID=1.11.06.18&amp;unitID=44&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">&sup1;</a></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000733.jpg\" alt=\"The Mercurius Willem van de Velde (ca. 1650)\"> <figcaption class=\"img-description\">De Mercurius Willem van de Velde (ca. 1650).</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Middelburg 1692, <br>100 voet lang jacht , tonnage 40 last = 80 ton.<a title=\"1.11.01-551 fol. 37\" href=\"https://cultureelerfgoed.info/mass/?file=00000103.jpg\" target=\"_blank\" rel=\"noopener\">*</a></p> <p>De lading van de <em>Dageraad</em> bestond uit 17 kisten met kostbaarheden die toebehoorden aan de <em>Gouden Buys</em>, die in oktober van 1693 verloren ging. Het verlies van de <em>Dageraad</em> en zijn inhoud was dus een aanzienlijk verlies voor de VOC.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000732.jpg\" alt=\"Drawing of a yacht from Witsen 1671\"> <figcaption class=\"img-description\">Tekening van een jacht uit Witsen 1671.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Jan Tak</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>75</td></tr><tr><th scope=\"row\">Tonnage</th><td>100 ton (50 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00000731.jpg\" alt=\"satellite photo of the wreck location of the Gouden Buys and the Dageraad\"></figure> <p><strong>Status<br></strong>Geen berging bekend. Het wrak van de <em>Dageraad</em> is beschermd op grond van de National Heritage Resources Act, No. 25 van 1999. Deze wet heeft ook betrekking op historische scheepswrakken. De site mag niet worden verstoord zonder toestemming van de South African Resources Agency (SAHRA) en uit het wrak verwijderde artefacten mogen niet worden verhandeld zonder toestemming van de SAHRA.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000103.jpg\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 104.</a></li><li>Dutch-Asiatic Shipping.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92718\">Details of voyage 1658.1 from Wielingen.</a></li><li><em>Dagh-Register Batavia 1694, [s.a.]. Daghregister van ‘t Casteel Batavia van het jaar 1694 : verkorte inhoud in pdf-bestand. - [s.l.]: Arsip National Republik Indonesia, [s.a.]. [nl].</em></li><li><em>Dam, Pieter van, 1927. Beschrijvinge van de Oostindische Compagnie, Eerste boek, deel I. - 's-Gravenhage: Martinus Nijhoff, 1927. - 772 p., [nl].</em></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/44/file/NL-HaNA_1.11.06.18_44_0029?eadID=1.11.06.18&amp;unitID=44&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap (21-1-1694).</a></li><li><em>SAHRA Database.</em></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024).<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished].</em></li></ul></div>\n",
+ "code": "dageraad",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2012-07-13 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1692",
+ "firstyearend": null,
+ "id": "332",
+ "lastdate": "1694-01-20",
+ "lastyear": "1694",
+ "lastyearend": null,
+ "lat": "-33.7971000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Robben Island, Table Bay, Zuid-Afrika",
+ "lon": "18.3560000",
+ "modified_on": "2025-07-26 18:14:30",
+ "name": "Dageraad",
+ "type": "wreck"
+}

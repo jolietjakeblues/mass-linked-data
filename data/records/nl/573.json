@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Burgzand Noord 14 (BZN 14) is het wrak van een 17<sup>e</sup>-eeuwse bewapend koopvaardijschip.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Het wrak werd in 2012 voor het eerst opgenomen. Uit de opnamen van december 2013, oktober 2014 en december 2015 blijkt dat het noordelijk deel van het gebied rond het wrak aanzienlijk is uitgediept.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001312.png\" alt=\"de multibeam-opname van december 2015 en oktober 2012\"></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "burgzand-noord-14-bzn-14",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2018-01-02 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "573",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "53.0490000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wadden sea, Nederland",
+ "lon": "4.9010000",
+ "modified_on": "2025-06-06 16:09:45",
+ "name": "Burgzand Noord 14 (BZN 14)",
+ "type": "wreck"
+}

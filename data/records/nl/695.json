@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>Deployed as.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Armament: 12 iron cannon</p> <p>Complement: crew and soldiers 134</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li><em>De Laet, II, 112.</em></li></ul></div>\n",
+ "code": "adam-en-eva-1629",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-05-16 17:19:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1621",
+ "firstyearend": null,
+ "id": "695",
+ "lastdate": null,
+ "lastyear": "1629",
+ "lastyearend": null,
+ "lat": "-8.0724188",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Recife, Brazilië",
+ "lon": "-34.8612327",
+ "modified_on": "2025-05-23 10:51:09",
+ "name": "Adam en Eva",
+ "type": "wreck"
+}

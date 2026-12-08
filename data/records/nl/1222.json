@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em><strong>De Sloten </strong></em>is na haar vertrek van Ceylon voor haar tweede thuisreis vermist in de Indische Oceaan.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: VOC-werf in Amsterdam, 1704<br>Lengte: 130<br>Breedte:&nbsp;<br>Tonnage: 305<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/97133\">DAS 4246A.</a></li></ul></div>\n",
+ "code": "sloten-17",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-03-18 11:54:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1704",
+ "firstyearend": null,
+ "id": "1222",
+ "lastdate": null,
+ "lastyear": "1711",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indian Ocean",
+ "lon": null,
+ "modified_on": "2025-01-09 15:48:06",
+ "name": "Sloten",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Battleship, Yamato class, the largest battleship ever built. <br>Length: 263 metres <br>Beam : 36.9 metres<br>Draft : 11 metres <br>Propulsion : 12 kampon boilers, driving 4 steam turbines.<br>Displacing 72,800tonnes at full load.<br>Armed with nine 46cm (18.1inch) main guns. <br>Yamato's keel was laid down at the Kure naval Arsenal in Hiroshima in 1937.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "yamato",
+ "country": "Japan",
+ "countrycode": "JP",
+ "created_on": "2010-06-29 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1937",
+ "firstyearend": null,
+ "id": "182",
+ "lastdate": "1943-12-17",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "30.7330000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Okinawa, Japan",
+ "lon": "130.4000000",
+ "modified_on": "2025-05-27 16:06:21",
+ "name": "Yamato",
+ "type": "wreck"
+}

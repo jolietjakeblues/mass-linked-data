@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-status\">Status</h1>\n<div><p>Yftinus van Popta</p></div>\n",
+ "code": "marknesse",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-11-02 19:12:51",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "900",
+ "firstyearend": null,
+ "id": "2275",
+ "lastdate": null,
+ "lastyear": "1300",
+ "lastyearend": null,
+ "lat": "52.6971517",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordoostpolder, Nederland",
+ "lon": "5.8103943",
+ "modified_on": "2023-02-03 09:42:14",
+ "name": "Marknesse",
+ "type": "site"
+}

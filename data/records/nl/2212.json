@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Gehuurd voorraadschip, 1674 vergaan.<br>(Bron: Schependocumentatie NIMH)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "koning-david-1674",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-10-09 11:06:05",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1673",
+ "firstyearend": null,
+ "id": "2212",
+ "lastdate": null,
+ "lastyear": "1674",
+ "lastyearend": null,
+ "lat": "52.4448490",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Nederland",
+ "lon": "4.8478732",
+ "modified_on": "2025-06-11 19:06:37",
+ "name": "Koning David",
+ "type": "wreck"
+}

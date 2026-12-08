@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em>De <strong>Hogergeest</strong></em><strong> </strong>was een fregat gebouwd in 1688.&nbsp;Ze maakte een volledige retourreis. Vertrek van Texel 18-12-1682 naar Batavia terug in Goeree Nederland 8-10-1690.</p> <p>Haar tweede uitreis begon 17-5-1691 aankomst in Batavia 17-1-1692. De terugreis begon 3 maart 1692. <br>De Hogergeest kwam op 23 mei aan bij de Kaap.&nbsp;In de nacht van 4 op 5 juni stak een storm op waardoor De Goede Hoop, Hogergeest en een Engels fregat De Orange van de ankers werden geslagen en op het strand gesmeten.</p> <p><em>&nbsp;&rsquo;t schip Hoogegeest leijt inde grond en aan spaanderen. <a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/42/file/NL-HaNA_1.11.06.18_42_0202?eadID=1.11.06.18&amp;unitID=42&amp;query=\">1</a></em></p> <p>&nbsp;Een aantal opvarenden hadden zich zich met een vlot weten te redden. Van een aantal van hen kennen we naam en functie omdat zij later een beschrijving van de gebeurtenissen voorafgaand aan de stranding afleggen.</p> <p><strong>Locatie</strong><br>Het verslag noemt de plek van het stranden van de drie schepen '<em>omtrent de Sout rivier</em>'. Er is nog steeds een Salt-rivier nabij het centrum (kasteel van Kaapstad) Het aanzien ter plaatse is in de loop der eeuwen veranderd. Uit het verslag is op te maken dat de gouverneur heel snel en gemakkelijk van het kasteel naar de rampplek (het strand) kon gaan.</p> <p>Ook op oude kaarten is de Sout rivier vlakbij het kasteel. Bij de monding lag een redoute dat <em>Duynhoop </em>heette. Er is in Kaapstad nog steeds een avenue Duynhoop. Maar de locatie van het redoute is niet bekend, waarschijnlijk rond de huidige (gekanaliseerde?) monding van de Salt-rivier.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd : Werf te Amsterdam 1681<br>dimensie: 120 x 30 vt</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Jacob Ter Huisen</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>106</td></tr><tr><th scope=\"row\">Tonnage</th><td>222 ton (111 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96813\">Details of voyage 5904.2 from Batavia.</a></li><li>Dam van, Pieter.<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/vandam/#page=521&amp;accessor=searchText&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=1\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.1  483.</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024).<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished].</em></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/42/file/NL-HaNA_1.11.06.18_42_0202?eadID=1.11.06.18&amp;unitID=42&amp;query=\">Dagregister Kaap 5-6-1692.</a></li></ul></div>\n",
+ "code": "hogergeest",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-05-16 10:44:54",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1682",
+ "firstyearend": null,
+ "id": "683",
+ "lastdate": "1692-06-05",
+ "lastyear": "1692",
+ "lastyearend": null,
+ "lat": "-33.9073075",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Zout rivier, monding, Zuid-Afrika",
+ "lon": "18.4714828",
+ "modified_on": "2025-02-21 18:53:04",
+ "name": "Hogergeest",
+ "type": "wreck"
+}

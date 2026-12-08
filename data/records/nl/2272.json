@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Velocitas was een Groningse kustvaarder. Ze was onderweg met een lading kolen van Blyth naar Antwerpen. Ze liep op een Duitse mijn gelopen ten zuiden van Kentish Knock en verloren gegaan. Drie opvarenden overleefde de ramp niet.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004308.jpg\" alt=\"Krantenartikel met de titel: Kust op mijn, drie doden\"> <figcaption class=\"img-description\">Krant</figcaption> </figure> <p><em>In de eerste acht maanden van de Tweede Wereldoorlog liepen tientallen schepen uit het neutrale Nederland op zeemijnen, werden door Duitse onderzee&euml;rs getorpedeerd, door Duitse vliegtuigen met bommen en mitrailleurvuur bestookt, of kwamen onder vuur te liggen van Duits of Brits scheepsgeschut. Dat kostte tenminste 260 opvarenden het leven; 32 Nederlandse koopvaardij- en visserijschepen werden tot zinken gebracht. </em></p> <p><em>Deze zware verliezen aan mensenlevens en schepen vormden een voorproefje op de hel waarin de circa 12.000 opvarenden van ongeveer 8501 Nederlandse koopvaardijschepen in de periode 10 mei 1940- september 1945 verkeerden. </em></p> <p><em>De slachtoffers uit de periode 1 september 1939 &ndash; 9 mei 1940 zijn nooit erkend als oorlogsslachtoffers. </em>(<a href=\"/chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://www.droog-mag.nl/1939-1940/koopvaarderij-en-visserij.pdf\">Bart FM Droog, 2</a>)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: N.V. Scheepswerf Gebr. van der Werf, Deest, Gelderland, 1932&nbsp;<br>&nbsp;Eigenaar: Reint Jacob Kunst, Groningen , Arie Polder, Groningen (v.a. 1938)<br>Lengte 1: 36.80 m<br>Breedte: 6.46 m<br>Holte: 2.74 m<br>Motor: Motor, Oil, 2-stroke single-acting, N.V. Machinefabriek 'Bolnes' v/h J.H. van Cappellen, Bolnes, Zuid-Holland</p> <p>Bemanning:</p> <p>J.Pinker, kapitein<br>H. Schutte, stuurman <br>H. Kamp, machinist +<br>C. Harms , matroos +<br>P.A.D. van het Padt, kok +</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Pinker, J.</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>5</td></tr><tr><th scope=\"row\">Tonnage</th><td>197 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=6955\">Velocitas ID 6955.</a></li><li>Bart FM Droog.<br /><a href=\"https://www.droog-mag.nl/1939-1940/koopvaarderij-en-visserij.pdf\">Oorlogsslachtoffers Nederlandse koopvaardij en visserij.</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;identifier=ddd:010986377:mpeg21:a0263\">Courant, nieuws van de dag 15-4-1940.</a></li></ul></div>\n",
+ "code": "velocitas",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-11-02 12:09:10",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1932",
+ "firstyearend": null,
+ "id": "2272",
+ "lastdate": "1940-04-12",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "51.5183144",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kentish knock, Verenigd Koninkrijk",
+ "lon": "1.5113068",
+ "modified_on": "2025-07-06 19:08:40",
+ "name": "Velocitas",
+ "type": "wreck"
+}

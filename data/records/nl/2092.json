@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Tijdens landbouwwerkzaamheden op kavel G80 in Zuidelijk Flevoland werd in 1978 een scheepswrak aangetroffen. In hetzelfde jaar werd het wrak verkend en in 1980 werd herverkenning uitgevoerd. Het betreft een zwaargebouwd vissersschip dat behoort tot het type waterschip. Het wrak is vrijwel horizontaal afgezonken in het zware kleipakket en was tijdens de verkenning duidelijk in het maaiveld zichtbaar. De grootste lengte van het wrak is 19 meter bij een breedte van 5 meter. De diepst gelegen delen van het wrak werden op een diepte van 1,5 meter onder maaiveld aangetroffen. In het achterschip zijn zwerfstenen aangetroffen die als ballast hebben gediend. Naar aanleiding van de opbouw van het lagenpakket waarin het schip is aangetroffen is het wrak in het eerste kwart van de zeventiende eeuw is vergaan. Door de hoge ligging van het wrak en de scheuren in het kleipakket, waren de hoogst gelegen delen aangetast door uitdroging. Schimmels werden niet in het hout aangetroffen. De vondsten die tijdens de verkenningen zijn gedaan zijn een aardewerken pot, een kom, twee bordjes met slikversiering en de tegels van vermoedelijk een vuurkist. Interessant is dat deze voorwerpen, in vergelijking met het tot nu toe aangetroffen materiaal in waterschepen, behoorlijk luxe zijn. Het vermoeden is dat het een luxer uitgevoerd waterschip is geweest. Na de herverkenning in 1980 is het schip ter plaatse geconserveerd. Er is een vertikaal plastic kleed over het schip gespannen en daar boven op een laag grond om verdere beschadiging en uitdroging te voorkomen.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Een zwaargebouwd vissersschip uit het eerste kwart van de zeventiende eeuw, Almere</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00002032.jpg\" alt=\"De situatie van het wrak tijdens de verkenning.\"> <div class=\"img-source\">Batavialand te Lelystad, Maritiem Archeologisch Depot</div> <figcaption class=\"img-description\">De situatie van het wrak tijdens de verkenning.</figcaption> </figure></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot.<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-xdj-zguy\">Opgravingsdocumentatie scheepswrak ZG80.</a></li></ul></div>\n",
+ "code": "zg80",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-09-14 16:35:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1625",
+ "firstyearend": null,
+ "id": "2092",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "52.3477200",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Almere, Nederland",
+ "lon": "5.3268900",
+ "modified_on": "2025-06-11 17:21:33",
+ "name": "ZG80",
+ "type": "wreck"
+}

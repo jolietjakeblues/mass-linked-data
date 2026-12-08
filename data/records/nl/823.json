@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het schip is gebouwd als vissersschip <em><strong>IJM-26 Caroline</strong></em>. Na de capitulatie van Nederland in 1940 wist het schip uit te wijken naar het Verenigd Koninkrijk waar het nog datzelfde jaar door de Nederlandse marine werd gevorderd en in Falmouth werd omgebouwd tot hulpmijnenveger. <br>De Caroline voerde veegoperaties uit in de Britse wateren, waarbij het schip op 28 april 1941 op een magnetische mijn liep in de baai van Milford Haven.</p> <p>Bij de explosie kwamen alle 15 bemanningsleden om het leven.</p> <p><a href=\"https://oorlogsgravenstichting.nl/zoeken?section%5B%5D=persons&amp;q=Hr.+Ms.+Caroline+II\">Hier zijn de namen te vinden</a></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001792.jpg\" alt=\"Model IJM26 (haven museum Ijmuiden)\"> <figcaption class=\"img-description\">Model van de IJM26 in het Haven Museum Ijmuiden</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: omgebouwde visserskotter / hulpmijnenveger.<br>Gebouwd:&nbsp;scheepswerf Bonn &amp; Mees uit Rotterdam, 1930.<br>Afmetingen: 39,8 x 7,0 meter<br>Waterverplaatsing: 253 ton</p> <p>Machinevermogen: 500 pk<br>Snelheid: 12 knopen<br>Bemanning: 15&nbsp;<br>Schipper: Albert de Graaff<br>Commandant: LTZ 1 B.C. Mahieu</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001796.jpg\" alt=\"ijm26\"> <figcaption class=\"img-description\">De IJM 26 Caroline op archiefbeeld</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Alle 15 opvarenden kwamen bij de explosie om het leven. In 2019 voer nabestaande Arie Slagboom naar de plek en liet een roos aan twee stenen van het graf van zijn grootouders te water.</p> <p><iframe src=\"https://www.youtube-nocookie.com/embed/ZfaYgHamRrs\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Arie Krijgsman.<br /><a href=\"https://onzemarinevloot.weebly.com/hrms-caroline.html\">Onze marine vloot.</a></li><li>oorlogsslachtoffers zeeland.<br /><a href=\"https://www.oorlogsslachtofferszeeland.nl/index.php/nl/?option=com_bmzviewer&amp;view=bmzviewer&amp;id=100&amp;lang=&amp;RecordID=8368\">Joos van Belzen.</a></li></ul></div>\n",
+ "code": "caroline-ijm26-hrms",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-09-16 11:42:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1930",
+ "firstyearend": null,
+ "id": "823",
+ "lastdate": "1941-04-28",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "51.6974059",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Milford haven, Verenigd Koninkrijk",
+ "lon": "-5.1318741",
+ "modified_on": "2025-06-07 17:14:20",
+ "name": "Hr.Ms. Caroline (IJM26)",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Morrison van der Linden",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The hull of the ship is broken in two pieces. The bow of the ship lies at 31 meters from the quay wall. It lies at a depth between 20 and 15,5 Meters.</p> <p>The backside of the ship lies at 13,5 meters from the quay wall and lies at a depth of 11,5 Meters. The port-side of the ship is mostly covered in sand and garbage. The starboard-side's visibility is way better.</p> <h2>Archaeological Research</h2> <p>To determine the positions of all the finds, a rope was stretched over the complete length of the ship. Two sections of the ship were also marked with two lines parallel to the base line. This was probably to mark the position of the second mast. Both lines are not shown on the picture on the left.</p> <h2>Finds from the SS Mediator wreck</h2> <p>The axe that cut the rope during the launching of the SS Dahlia.&nbsp;The inscription says:&nbsp;\"S.S. Dahlia launched by Miss Harcrove May 8 1872\".</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: 1872 (built as the SS Dahlia), Robert &amp; John Evans &amp; Co. (Liverpool) <br>Displacement: 2011 BRT <br>Length: 300,3 Feet / 91,5 Meters <br>Width: 34,7 Feet / 10,6 Meters <br>Draught: 25,7 Feet / 7,7 Meters <br>Propulsion: 2 combined steam engines 200 HP. George Forrester &amp; Co. <br>Screws: 1 <br>Line: Hangrove, Ferguson &amp; Co.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Diving association from Curacao.<br /><a href=\"http://www.trunkdivers.com/\">Trunkdivers</a></li></ul></div>\n",
+ "code": "ss-mediator",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2010-04-06 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1872-05-08",
+ "firstyear": "1872",
+ "firstyearend": null,
+ "id": "146",
+ "lastdate": null,
+ "lastyear": "1884",
+ "lastyearend": null,
+ "lat": "12.1069373",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sint Annabaai, Curaçao",
+ "lon": "-68.9338888",
+ "modified_on": "2025-05-26 19:34:48",
+ "name": "SS Mediator",
+ "type": "wreck"
+}

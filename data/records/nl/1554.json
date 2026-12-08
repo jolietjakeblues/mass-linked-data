@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "odm-vii",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-08-21 11:00:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "0",
+ "firstyearend": null,
+ "id": "1554",
+ "lastdate": null,
+ "lastyear": "1500",
+ "lastyearend": null,
+ "lat": "51.8147703",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dreumel, Nederland",
+ "lon": "5.4574585",
+ "modified_on": "2025-06-10 19:04:47",
+ "name": "ODM VII",
+ "type": "wreck"
+}

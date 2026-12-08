@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het Stoomschip '<em>Tijleboet</em>' voer in konvooi ON-145 op weg van Kaapstad naar Belfast met een lading stukgoederen.</p> <p>Het konvooi werd door Duitse onderzee&euml;rs aangevallen op 21 november. Er werden 5 schepen tot zinken gebracht (3 Britse schepen en 2 Nederlandse schepen <a href=\"https://mass.cultureelerfgoed.nl/polydorus\">Polydorus</a> en Tjileboet).</p> <p>Om 08.14 uur op 28 november werd de Tjileboet opgemerkt en ze ontsnapte bijna toen ze de U-boot om 11.10 uur dwongen te duiken toen ze ernaartoe draaiden en met artillerievuur. Om 00.37 uur op 29 november 1942 vuurde de U-161 twee torpedo's af op de Tjileboet. Een torpedo trof doel. Het schip explodeerde met een zware klap .</p> <p>Alle opvarenden kwamen om.&nbsp;<a href=\"https://uboat.net/allies/merchants/crews/ship2478.html\">Lijst met namen</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Kroese, J.</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>61</td></tr><tr><th scope=\"row\">Tonnage</th><td>5760 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Stichting Maritiem Historische Databank.<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=6604\">Tjileboet.</a></li><li>Haersolte, J.W.J. van (ed).<br /><em>Scheepsrampen in  oorlogstijd no. 237.</em></li></ul></div>\n",
+ "code": "tjileboet",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2021-12-06 15:03:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1917",
+ "firstyearend": null,
+ "id": "2748",
+ "lastdate": "1942-12-01",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "9.2409324",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": "-27.0703125",
+ "modified_on": "2025-04-15 10:42:18",
+ "name": "Tjileboet",
+ "type": "wreck"
+}

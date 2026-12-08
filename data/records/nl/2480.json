@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00002448.jpg\" alt=\"Dit is waarschijnlijk een afbeelding van een archeologische opgraving van een scheepswrak of een ander houten bouwwerk dat in de grond is gevonden.\"> <div class=\"img-source\">K&uuml;hn, H.-J. (1999). Gestrandet bei Uelvesb&uuml;ll - Wrackarch&auml;ologie in Nordfriesland. Husum.</div> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002449.jpg\" alt=\"De afbeelding toont een bouwput of opgraving met twee personen die in de put staan\"> <div class=\"img-source\">K&uuml;hn, H.-J. (1999). Gestrandet bei Uelvesb&uuml;ll - Wrackarch&auml;ologie in Nordfriesland. Husum.</div> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>2</td></tr><tr><th scope=\"row\">Lengte</th><td>39 &frac14; voet (12 m)</td></tr><tr><th scope=\"row\">Grootste wijdte</th><td>12 &frac14; voet (3,7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>20 ton (10 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The Uelvesb&uuml;ll wreck has been conserved with sugar and is on display in the <em>Schiffahrtsmuseum Nordfriesland</em>, the small regional maritime museum of North Frisia in Husum.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002450.jpg\" alt=\"foto van een houten scheepswrak in een museum\"> <div class=\"img-source\">K&uuml;hn, H.-J. (1999). Gestrandet bei Uelvesb&uuml;ll - Wrackarch&auml;ologie in Nordfriesland. Husum.</div> </figure></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Kühn, H.-J. (1999).<br /><em>Gestrandet bei Uelvesbüll - Wrackarchäologie in Nordfriesland.</em><br />Husum.</li><li><a href=\"https://www.schiffahrtsmuseum-nf.de/index.php?id=uelvesbueller_wrack\">Schiffahrtsmuseum Nordfriesland (Maritime Museum of North Frisia).</a></li><li><a href=\" https://skfb.ly/oxqnA\">3D model Scheepswrak Uelvesbull.</a></li></ul></div>\n",
+ "code": "uelvesbull-1600",
+ "country": "Duitsland",
+ "countrycode": "DE",
+ "created_on": "2021-03-03 13:41:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "2480",
+ "lastdate": null,
+ "lastyear": "1630",
+ "lastyearend": null,
+ "lat": "54.4188900",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Uelvesbüller Koog, Duitsland",
+ "lon": "8.9140320",
+ "modified_on": "2025-07-08 14:39:52",
+ "name": "Uelvesbüll",
+ "type": "wreck"
+}

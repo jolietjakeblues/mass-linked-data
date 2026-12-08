@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Joma had begin november 1941 lichte schade, die bij een luchtaanval was opgelopen in Falmouth laten repareren. Op de 15e november voordat de nieuwe reis werd ondernomen, voer de kuster uit om haar kompas te laten stellen. Tijdens deze gebeurtenis, met noodlottige gevolgen liep het schip in de Bay of Falmouth op een magnetische mijn. Het schip zonk zeer snel.</p> <p>De reder, die ook aan boord was, trachtte er samen met een matroos in de sloep te vluchten. De laatste herinnerde zich bijtijds de belofte elkaar in noodgevallen nooit in de steek te laten en maakte deze op hardhandige wijze aan de reder duidelijk. De reder, H.van Nood, en de rest van de bemanning, onder wie de kok Jacobus van der Maas (geb.14-nov. 1914), overleefden de ramp, drie Engelse kanonniers t.w. Tindale, J .James en K. Devine, verloren hun leven.</p> <p>Het schip werd na 10 dagen gelicht en bij St. Mawes op het strand gezet.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>&nbsp;<br>Eigenaar: Hendrik van Nood, Wilsum</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Vermogen</th><td>225 pk</td></tr><tr><th scope=\"row\">Lengte</th><td>143 voet (43,6 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>25 voet (7,6 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>6 &frac12; voet (2 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>372 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Haersolte, J.W.J. van, (1947).<br /><em>Scheepsrampen in  oorlogstijd.</em></li><li>Stichting Maritiem Historische Data.<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=3291\">JOMA - ID 3291.</a></li></ul></div>\n",
+ "code": "joma",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-12-16 15:28:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1931",
+ "firstyearend": null,
+ "id": "2371",
+ "lastdate": "1941-11-15",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "50.1574136",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Falmouth, Verenigd Koninkrijk",
+ "lon": "-5.0478745",
+ "modified_on": "2025-06-12 12:20:10",
+ "name": "Joma",
+ "type": "wreck"
+}

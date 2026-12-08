@@ -1,0 +1,27 @@
+{
+ "author": "Cristian Murray",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "hms-swift",
+ "country": "Verenigd Koninkrijk",
+ "countrycode": "GB",
+ "created_on": "2010-06-11 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "177",
+ "lastdate": null,
+ "lastyear": "1770",
+ "lastyearend": null,
+ "lat": "-47.7670000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Puerto Deseado, Argentinië",
+ "lon": "-65.8830000",
+ "modified_on": "2025-05-26 19:42:05",
+ "name": "HMS Swift",
+ "type": "wreck"
+}

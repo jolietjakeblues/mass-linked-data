@@ -1,0 +1,10 @@
+{
+  "name": "mass-linked-data",
+  "description": "MaSS (Maritime Stepping Stones) als linked data: ophalen, omzetten, controleren en publiceren.",
+  "private": true,
+  "type": "module",
+  "license": "EUPL-1.2",
+  "dependencies": {
+    "@triply/triplydb": "^13.0.0"
+  }
+}

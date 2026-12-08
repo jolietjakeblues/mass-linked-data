@@ -1,0 +1,389 @@
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix mass: <https://mass.cultureelerfgoed.nl/id/> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://linkeddata.cultureelerfgoed.nl/rce/mass/graphs/typen> {
+    <https://mass.cultureelerfgoed.nl/id/subtype/fregat> a skos:Concept ;
+        skos:broader <https://mass.cultureelerfgoed.nl/id/type/wreck> ;
+        skos:exactMatch <https://data.cultureelerfgoed.nl/term/id/cht/822a0433-9a69-4b9e-b3d2-d1a33bd5cc09> ;
+        skos:inScheme mass:type ;
+        skos:prefLabel "Frigate"@en,
+            "Fregat"@nl .
+
+    <https://mass.cultureelerfgoed.nl/id/subtype/gezonken-stad> a skos:Concept ;
+        skos:broader <https://mass.cultureelerfgoed.nl/id/type/site> ;
+        skos:inScheme mass:type ;
+        skos:prefLabel "Sunken city"@en,
+            "Gezonken stad"@nl .
+
+    <https://mass.cultureelerfgoed.nl/id/subtype/short-stirling> a skos:Concept ;
+        skos:broader <https://mass.cultureelerfgoed.nl/id/type/plane> ;
+        skos:inScheme mass:type ;
+        skos:prefLabel "Short Stirling"@en,
+            "Short Stirling"@nl .
+
+    <https://mass.cultureelerfgoed.nl/id/type/plane> a skos:Concept ;
+        skos:inScheme mass:type ;
+        skos:prefLabel "Aircraft wreck"@en,
+            "Vliegtuigwrak"@nl ;
+        skos:topConceptOf mass:type .
+
+    <https://mass.cultureelerfgoed.nl/id/type/site> a skos:Concept ;
+        skos:exactMatch <https://data.cultureelerfgoed.nl/term/id/cht/4387b0e6-ee7c-42a2-bae2-2473aec82c4f> ;
+        skos:inScheme mass:type ;
+        skos:prefLabel "Site"@en,
+            "Vindplaats"@nl ;
+        skos:topConceptOf mass:type .
+
+    <https://mass.cultureelerfgoed.nl/id/type/wreck> a skos:Concept ;
+        skos:exactMatch <https://data.cultureelerfgoed.nl/term/id/cht/5454a711-b854-4a7c-befb-7498483d2cb1> ;
+        skos:inScheme mass:type ;
+        skos:prefLabel "Shipwreck"@en,
+            "Scheepswrak"@nl ;
+        skos:topConceptOf mass:type .
+
+    mass:type a skos:ConceptScheme ;
+        skos:prefLabel "MaSS types"@en,
+            "MaSS-typen"@nl .
+}
+
+<https://linkeddata.cultureelerfgoed.nl/rce/mass/graphs/sites> {
+    <https://mass.cultureelerfgoed.nl/bk716> a schema:WebPage ;
+        schema:author <https://mass.cultureelerfgoed.nl/id/person/will-brouwers> ;
+        schema:dateCreated "2020-10-10T13:15:36"^^xsd:dateTime ;
+        schema:dateModified "2025-09-25T10:00:48"^^xsd:dateTime ;
+        schema:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+        schema:mainEntity mass:2227 .
+
+    <https://mass.cultureelerfgoed.nl/id/2227/aircraft> a schema:Vehicle ;
+        schema:additionalType <https://mass.cultureelerfgoed.nl/id/subtype/short-stirling> ;
+        schema:countryOfOrigin <https://mass.cultureelerfgoed.nl/id/country/GB> ;
+        schema:name "BK716" ;
+        schema:productionDate "1943"^^xsd:gYear .
+
+    <https://mass.cultureelerfgoed.nl/id/2227/event/loss> a schema:Event ;
+        schema:about <https://mass.cultureelerfgoed.nl/id/2227/aircraft> ;
+        schema:location mass:2227 ;
+        schema:name "Loss of BK716"@en,
+            "Ondergang van BK716"@nl ;
+        schema:startDate "1943-03-30"^^xsd:date .
+
+    <https://mass.cultureelerfgoed.nl/id/2227/geo> a schema:GeoCoordinates ;
+        schema:latitude 52.4379159 ;
+        schema:longitude 5.1746750 .
+
+    <https://mass.cultureelerfgoed.nl/id/2227/geometry> a geo:Geometry ;
+        geo:asWKT "POINT(5.174675 52.4379159)"^^geo:wktLiteral .
+
+    <https://mass.cultureelerfgoed.nl/id/2227/location> a schema:Place ;
+        schema:name "Marker meer, Netherlands"@en,
+            "Marker meer, Nederland"@nl .
+
+    <https://mass.cultureelerfgoed.nl/id/233/event/discovery> a schema:Event ;
+        schema:location mass:233 ;
+        schema:name "Discovery of Utrecht"@en,
+            "Ontdekking van Utrecht"@nl ;
+        schema:startDate "1981"^^xsd:gYear .
+
+    <https://mass.cultureelerfgoed.nl/id/233/event/loss> a schema:Event ;
+        schema:about <https://mass.cultureelerfgoed.nl/id/233/ship> ;
+        schema:location mass:233 ;
+        schema:name "Loss of Utrecht"@en,
+            "Ondergang van Utrecht"@nl ;
+        schema:startDate "1648-09-28"^^xsd:date .
+
+    <https://mass.cultureelerfgoed.nl/id/233/geo> a schema:GeoCoordinates ;
+        schema:latitude -13.0414858 ;
+        schema:longitude -38.6299896 .
+
+    <https://mass.cultureelerfgoed.nl/id/233/geometry> a geo:Geometry ;
+        geo:asWKT "POINT(-38.6299896 -13.0414858)"^^geo:wktLiteral .
+
+    <https://mass.cultureelerfgoed.nl/id/233/location> a schema:Place ;
+        schema:name "Bahia, Brazil"@en,
+            "Bahia, Brazilië"@nl .
+
+    <https://mass.cultureelerfgoed.nl/id/233/property/1> a schema:PropertyValue ;
+        schema:name "Master"@en,
+            "Kapitein"@nl ;
+        schema:value "Jacob Paulusz. Cort" .
+
+    <https://mass.cultureelerfgoed.nl/id/233/property/2> a schema:PropertyValue ;
+        schema:name "People on board"@en,
+            "Aantal opvarenden"@nl ;
+        schema:value "145" .
+
+    <https://mass.cultureelerfgoed.nl/id/233/property/3> a schema:PropertyValue ;
+        schema:name "Length"@en,
+            "Lengte"@nl ;
+        schema:value "120 Amsterdam feet (34 m)"@en,
+            "120 Amsterdamse voet (34 m)"@nl .
+
+    <https://mass.cultureelerfgoed.nl/id/233/property/4> a schema:PropertyValue ;
+        schema:name "Width"@en,
+            "Breedte"@nl ;
+        schema:value "28 ¾ Amsterdam feet (8.1 m)"@en,
+            "28 ¾ Amsterdamse voet (8,1 m)"@nl .
+
+    <https://mass.cultureelerfgoed.nl/id/233/ship> a schema:Vehicle ;
+        schema:additionalProperty <https://mass.cultureelerfgoed.nl/id/233/property/1>,
+            <https://mass.cultureelerfgoed.nl/id/233/property/2>,
+            <https://mass.cultureelerfgoed.nl/id/233/property/3>,
+            <https://mass.cultureelerfgoed.nl/id/233/property/4> ;
+        schema:additionalType <https://mass.cultureelerfgoed.nl/id/subtype/fregat> ;
+        schema:countryOfOrigin <https://mass.cultureelerfgoed.nl/id/country/NL> ;
+        schema:name "Utrecht" ;
+        schema:productionDate "1633"^^xsd:gYear .
+
+    <https://mass.cultureelerfgoed.nl/id/4039/event/discovery> a schema:Event ;
+        schema:location mass:4039 ;
+        schema:name "Discovery of NF86"@en,
+            "Ontdekking van NF86"@nl ;
+        schema:startDate "1947"^^xsd:gYear .
+
+    <https://mass.cultureelerfgoed.nl/id/4039/event/loss> a schema:Event ;
+        schema:about <https://mass.cultureelerfgoed.nl/id/4039/ship> ;
+        schema:endDate "1600"^^xsd:gYear ;
+        schema:location mass:4039 ;
+        schema:name "Loss of NF86"@en,
+            "Ondergang van NF86"@nl ;
+        schema:startDate "1500"^^xsd:gYear .
+
+    <https://mass.cultureelerfgoed.nl/id/4039/geo> a schema:GeoCoordinates ;
+        schema:latitude 52.7659700 ;
+        schema:longitude 5.7395880 .
+
+    <https://mass.cultureelerfgoed.nl/id/4039/geometry> a geo:Geometry ;
+        geo:asWKT "POINT(5.739588 52.76597)"^^geo:wktLiteral .
+
+    <https://mass.cultureelerfgoed.nl/id/4039/location> a schema:Place ;
+        schema:name "Bant, Netherlands"@en,
+            "Bant, Nederland"@nl .
+
+    <https://mass.cultureelerfgoed.nl/id/4039/ship> a schema:Vehicle ;
+        schema:name "NF86" .
+
+    mass:83 a schema:Place ;
+        geo:hasGeometry <https://mass.cultureelerfgoed.nl/id/83/geometry> ;
+        schema:additionalProperty <https://mass.cultureelerfgoed.nl/id/83/property/firstyear>,
+            <https://mass.cultureelerfgoed.nl/id/83/property/lastyear> ;
+        schema:additionalType <https://mass.cultureelerfgoed.nl/id/subtype/gezonken-stad>,
+            <https://mass.cultureelerfgoed.nl/id/type/site> ;
+        schema:containedInPlace <https://mass.cultureelerfgoed.nl/id/83/location> ;
+        schema:description """History
+Pavlopetri is the world's oldest submerged town. Ceramics were found here dating back to the Late Neolithic. Discovery of these ceramics suggests that Pavlopetri, off the southern Laconia coast of Greece, was occupied some 5,000 years ago. And that's at least 1,200 years earlier than archaeologists originally thought when the city was discovered and surveyed in 1967 by Nick Flemming of the University of Cambridge.
+The site was occupied throughout the Bronze Age - from at least 2800 BC to 1100 BC. This fresh information puts the world's oldest submerged town well over a millennium older than was previously thought.
+The Pavlopetri Underwater Archaeology Project is an international team, that was given special permission to dive by the Greek government. The team carried out a detailed digital underwater survey and study of the structural remains, which were thought to belong to the Mycenaean period around 1600 to 1000 BC. The survey surpassed all their expectations.
+Their investigations revealed another 150 square metres of new buildings as well as ceramics that suggest the site was occupied throughout the Bronze Age - from at least 2800 BC to 1100 BC.
+
+Description
+Submerged town in the south of Greece."""@en ;
+        schema:geo <https://mass.cultureelerfgoed.nl/id/83/geo> ;
+        schema:identifier "83" ;
+        schema:image <https://mass.cultureelerfgoed.nl/photos/l/00000090.jpg>,
+            <https://mass.cultureelerfgoed.nl/photos/l/00000091.jpg> ;
+        schema:mainEntityOfPage <https://mass.cultureelerfgoed.nl/pavlopetri> ;
+        schema:name "Pavlopetri" .
+
+    <https://mass.cultureelerfgoed.nl/id/83/geo> a schema:GeoCoordinates ;
+        schema:latitude 36.4620000 ;
+        schema:longitude 22.9330000 .
+
+    <https://mass.cultureelerfgoed.nl/id/83/geometry> a geo:Geometry ;
+        geo:asWKT "POINT(22.933 36.462)"^^geo:wktLiteral .
+
+    <https://mass.cultureelerfgoed.nl/id/83/location> a schema:Place ;
+        schema:name "Peloponnessos, Greece"@en,
+            "Peloponnessos, Griekenland"@nl .
+
+    <https://mass.cultureelerfgoed.nl/id/83/property/firstyear> a schema:PropertyValue ;
+        schema:name "First year"@en,
+            "Beginjaar"@nl ;
+        schema:propertyID "firstyear" ;
+        schema:value "2000"^^xsd:gYear .
+
+    <https://mass.cultureelerfgoed.nl/id/83/property/lastyear> a schema:PropertyValue ;
+        schema:name "Last year"@en,
+            "Eindjaar"@nl ;
+        schema:propertyID "lastyear" ;
+        schema:value "1200"^^xsd:gYear .
+
+    <https://mass.cultureelerfgoed.nl/id/country/GB> a schema:Country ;
+        schema:identifier "GB" ;
+        schema:name "United Kingdom"@en,
+            "Verenigd Koninkrijk"@nl .
+
+    <https://mass.cultureelerfgoed.nl/id/country/NL> a schema:Country ;
+        schema:identifier "NL" ;
+        schema:name "Netherlands"@en,
+            "Nederland"@nl .
+
+    <https://mass.cultureelerfgoed.nl/id/person/joran-smale> a schema:Person ;
+        schema:name "Joran Smale" .
+
+    <https://mass.cultureelerfgoed.nl/nf86> a schema:WebPage ;
+        schema:author <https://mass.cultureelerfgoed.nl/id/person/joran-smale> ;
+        schema:dateCreated "2024-01-12T10:47:13"^^xsd:dateTime ;
+        schema:dateModified "2024-01-12T11:51:23"^^xsd:dateTime ;
+        schema:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+        schema:mainEntity mass:4039 .
+
+    <https://mass.cultureelerfgoed.nl/pavlopetri> a schema:WebPage ;
+        schema:author <https://mass.cultureelerfgoed.nl/id/person/will-brouwers> ;
+        schema:dateCreated "2010-02-01T00:00:00"^^xsd:dateTime ;
+        schema:dateModified "2019-12-09T16:27:46"^^xsd:dateTime ;
+        schema:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+        schema:mainEntity mass:83 .
+
+    <https://mass.cultureelerfgoed.nl/utrecht-5> a schema:WebPage ;
+        schema:author <https://mass.cultureelerfgoed.nl/id/person/will-brouwers> ;
+        schema:dateCreated "2010-12-06T00:00:00"^^xsd:dateTime ;
+        schema:dateModified "2025-06-19T15:47:31"^^xsd:dateTime ;
+        schema:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+        schema:mainEntity mass:233 .
+
+    mass:2227 a schema:Place ;
+        geo:hasGeometry <https://mass.cultureelerfgoed.nl/id/2227/geometry> ;
+        schema:additionalType <https://mass.cultureelerfgoed.nl/id/type/plane> ;
+        schema:containedInPlace <https://mass.cultureelerfgoed.nl/id/2227/location> ;
+        schema:description """History
+The book 'Bomber Command Losses 1943' has little information on BK716, only 'lost without trace'. BK716 came in view in 2019 as prospect for cross 75 (a war time crash position southeast of Marken) when the book 'Nachtjagd Combat Archive 1943 part 1' by Dr. Theo Boiten came out. This book mentions on page 52 that the German nightfighter Leutnant Werner Rapp of 7./NJG 1, guided by radar station 'Hase' (Harderwijk, nearby), shot down on 4300m and 2-4 km ESE of Marken Island a never identified Stirling coming from the Berlin raid, the last downed bomber that night at 04:49 hours (30 March 1943). A necessary renewed X-ray examination on the aluminium plate showed the last digit to be more a six than a zero...
+
+Description
+Type: Short Stirling bomber III BK716, Code: HA-J A/C
+Length: 26,51 m
+Hight: 6,91 m
+Width: 30,11 m
+Engines: 4 Bristol Hercules XVI, 1650 pk
+Speed: 430 km/u
+Armament: 8 x 7,7 mm Browning machinegun
+Complement:
+1 Pilot F/O John F. Harris
+2 Navigator F/O Harry G. Farrington (RCAF)
+3 F/Eng. / AG Sgt. Ronald Kennedy
+4 Bombardier Sgt. Charles A. Bell
+5 W/Opp / AG F/O John M. Campbell
+6 F/Eng. / AG Sgt. Leonard R.J. Shrubsall
+7 Rear gunner F/Sgt. Francis. J. McCaw (RCAF)
+
+Status
+October 9 2020. Friday was the closing day of the six week recovery of Stirling BK716. On this last Friday at 15:00h, the Dutch Ministery of Defence published a video (01:34 minute) filmed on board the recovery ships. It gives detailed insight in the work method used."""@en,
+            """Historie
+De BK716 was op missie naar Berlijn. Ze werd op de terugweg boven het Markermeer neergeschoten door een Duitse nacht jager Leutnant Werner Rapp. Het wrak van de Britse bommenwerper werd eind 2008 ontdekt. Daarbij kwam een deel van een propeller omhoog. Duikers van hebben vervolgens diverse onderdelen geborgen.
+De bommenwerper nam in de Tweede Wereldoorlog deel aan de bombardementen op Duitse steden. Bemanningsleden van het Bomber Command waren vrijwilligers. Zij hadden zich verplicht om ten minste een tour van 30 oorlogsvluchten te maken. Velen haalden dit niet. Meer dan 58.000 bemanningsleden van het Bomber Command kwamen om.
+(Bron: Flevoland Erfgoed)
+
+Beschrijving
+Type: Stirling III BK716, Code: HA-J A/C
+Owner: RAF Sqn. 218 (Gold Coast) Sqn
+Complement:
+1 Piloot John F. Harris
+2 Navigator Harry G. Farrington (RCAF)
+3 Boordwerkbouwkundige Sgt. Ronald Kennedy
+4 Bombardier Sgt. Charles A. Bell
+5 Radiotelegrafist John M. Campbell
+6 Rugkoepelschutter Sgt. Leonard R.J. Shrubsall
+7 Staartschutter Sgt. Francis. J. McCaw (RCAF)
+Lengte 26,51 m
+Hoogte 6,91 m
+Spanwijdte 30,11 m
+Motoren: 4 Bristol Hercules XVI, 1650 pk
+Snelheid: 430 km/u
+Bewapening: 8 x 7,7 mm Browning mitrailleurs
+
+Status
+Sinds 2010 worden overblijfselen uit de oorlog bestempeld als erfgoed. Deze resten vallen onder de Erfgoedwet.
+Men ging er in eerste instantie vanuit dat het de Short Stirling BK710 van de Royal Air Force betrof. Die werd op 25 mei 1943 door een Duitse nachtjager neergeschoten.
+Berging en identificatie
+Na een langere voorbereidingstijd startte de berging op 31 augustus 2020. Tijdens de eerste week van de berging zijn honderden brokstukken naar boven gehaald. Op 4 september 2020 werd bekend gemaakt dat één van de motorblokken bij de bergingswerkzaamheden gevonden was met daarin gegraveerd 'HERC VI'. Voor de start op 29 maart 1943 werd door het grondpersoneel in de onderhoudsboeken vastgelegd dat er een Herc 6 (Bristol Hercules Mk. VI) met dit serienummer op de BK716 was gemonteerd. Dankzij het serienummer is nu zeker dat het om de Short Stirling BK716 gaat.
+Op 21 september werd bekendgemaakt dat bij de berging stoffelijke resten geborgen zijn. Onderzoek door de Bergings- en Identificatiedienst Koninklijke Landmacht (BIDKL) moet uitwijzen of het hier om stoffelijke resten van de bemanning van de BK716 gaat.
+Monument
+Eind 2019 besloot de gemeente Almere om ter nagedachtenis van de omgekomen bemanningsleden van de BK716 een monument op het Herdenkingsveld in het Bos der Onverzettelijken te plaatsen. Op 6 juli 2020 werd bekend dat de kunstenares Laura O'Niell een kunstwerk gaat maken dat bestaat uit een wrakdeel waarop een manshoge jonge piloot zit. De piloot is aan zijn kleding herkenbaar als vlieger uit de Tweede Wereldoorlog. Hij kijkt naar de vlaggenmast die op het herdenkingsveld staat, en nodigt daarmee huidige generaties uit om te herdenken.
+Op 30 maart 2021, 78 jaar na de crash, zal er in het Bos der Onverzettelijken een herdenkingsceremonie zijn, als de coronamaatregelen dat toelaten in het bijzijn van nabestaanden. Tijdens deze ceremonie wordt het kunstwerk 'Rise' onthuld.
+Naast de stafofficier vliegtuigbergingen van de luchtmacht is ook de bergings- en identificatiedienst van de landmacht (BIDKL) betrokken. De stichting Aircraft Recovery Group 1940-1945 denkt dat het om de BK716 gaat. In dit vliegtuig zaten 7 bemanningsleden. Of het werkelijk om dit toestel gaat en wie er aan boord waren, moet blijken uit de wrakstukken en stoffelijke resten."""@nl ;
+        schema:geo <https://mass.cultureelerfgoed.nl/id/2227/geo> ;
+        schema:identifier "2227" ;
+        schema:image <https://mass.cultureelerfgoed.nl/photos/l/00002237.jpg> ;
+        schema:mainEntityOfPage <https://mass.cultureelerfgoed.nl/bk716> ;
+        schema:name "BK716" ;
+        schema:subjectOf <https://mass.cultureelerfgoed.nl/id/2227/event/loss> .
+
+    mass:233 a schema:Place ;
+        geo:hasGeometry <https://mass.cultureelerfgoed.nl/id/233/geometry> ;
+        schema:additionalType <https://mass.cultureelerfgoed.nl/id/type/wreck> ;
+        schema:containedInPlace <https://mass.cultureelerfgoed.nl/id/233/location> ;
+        schema:description """History
+The Action of September 28, 1648
+On September the 28, 1648, a flotilla of seven Dutch ships under command of Admiral Witte Corneliszoon de With was raiding along the Brazilian coast, when two Portuguese ships were sighted. Admiral De With quickly moved to attack, steering the flagship Brederode towards the enemy, aided by four other ships. While engaging Nossa Senhorade Rosário, Brederode's rigging got entangled and the Portuguese ship was able to escape.
+Rosário's luck, however, was short-lived. The captains of the fast yacht Utrecht and the Huis van Nassau managed to flank the Portuguese vessel, and prepared to board. In a desperate attempt to avoid capture, the Portuguese set fire to their own ship, hoping to damage the Dutch ships as well. The explosion that followed not only took down the Rosário, along with most of its crew and a group of Portuguese nobles on board for sightseeing, but the Utrecht as well. 400 Portuguese and 150 Dutch sailors lost their lives in the incident.
+Salvage
+The Utrecht wreck site, lying near Bahía, at a depth of about 20 m, and some 200 m from the Nostra Senhorade Rosário, was first officially explored in the years 1981-1982. A contract with the Brazilian Navy granted salvage rights to a Brazilian company named SALVANAV and a Canadian company owned by well-known American treasure hunter and author Robert F. Marx.
+20 percent of the artefacts was to be picked by the Navy to display in the recently created Navy Museums in Rio de Janeiro and Bahia. The companies operated freely until 1983, when news arrived of an auction of artefacts from shipwrecks held at Christie's in Amsterdam. A set of exceedingly rare Dutch coins, minted in Brazil in 1645 and 1646 sold at the auction were suspected to have been illegally exported against the rules of the contract established with the Brazilian Navy. In consequence, Brazil suspended all contracts and started working on specific legislation to regulate and protect the country's underwater cultural heritage.
+Research
+During a short assessment of the Utrecht's condition in 2007, it was determined that despite all the wreck's recent history, large parts of the ship's hull had been well preserved. This prompted researchers from Texas A&M to catalogue and describe all objects that had been lifted from the wreck over the years during commercial salvage operations.
+The research was expanded upon in December 2012, when an archaeological programme was initiated by the Maritime Programme of the Dutch Cultural Heritage Agency in cooperation with Texas A&M, the University Bahia and The Brazilian Institute for Museums (then IPHAN). The site was mapped and possibilities for conservation were explored, involving local archaeology students. Analysis of the ship construction revealed that Utrecht’s hull consisted of three layers. While two of such layers were common practice for protection against damage from shipworm, further research will have to reveal the secret behind the third one.
+De Utrecht, De Uytrecht
+Spelling in 17th-century Dutch is diverse and sometimes confusing. Also, the fact that there were at the same time in the Dutch Republican navy two ships called the Utrecht.
+The one described in this record that sank in 1648, and one other active ship named the Utrecht (also a frigate). This second Utrecht was built in 1638 for the Admiralty of Rotterdam. It measured 100 Rotterdam ft (28.23 m: the Rotterdam foot measures 0.2823 m), and had 22 cannons.
+
+Description
+The Utrecht was a frigate and built in 1633 in Amsterdam for the Admiralty Amsterdam.
+
+Status
+Partly salvaged in 1981/82 by SALVANAV under contract of the Brazilian Navy. Some extremely rare golden coins were auctioned at Christie's in Amsterdam. As a consequence, salvage operations were stopped and the Brazilian government conducted a new law (1986) in order to protect UCH.
+During survey in 2007 it turned out that large parts of the construction were still in situ and future research promising.
+From December 10-19, 2012 an archaeological research program was initiated by the Maritime program of the Cultural Heritage Agency of the Netherlands together with Texas A&M, University Bahia and IPHAN. The site is mapped, and data was collected on shipbuilding technique. Archeology students have been trained working on the Utrecht Site.
+3D-visualisation of the Utrecht wreck site by Kotaro Yamafune (Texas A&M)."""@en,
+            """Historie
+De actie van 28 september 1648
+Op 28 september 1648 werd een flottielje van zeven Nederlandse schepen onder leiding van admiraal Witte Corneliszoon de With overvallen langs de Braziliaanse kust, toen twee Portugese schepen werden waargenomen. Admiraal De With ging snel over tot de aanval en stuurde het vlaggenschip Brederode in de richting van de vijand, geholpen door vier andere schepen. Terwijl hij Nossa Senhorade Rosário aanviel, raakte Brederode's tuigage verstrikt en kon het Portugese schip ontsnappen.
+Rosário's geluk was echter van korte duur. De kapiteins van het snelle jacht Utrecht en het Huis van Nassau wisten het Portugese schip te flankeren en maakten zich klaar om aan boord te gaan. In een wanhoopspoging om niet gevangen genomen te worden, staken de Portugezen hun eigen schip in brand, in de hoop ook de Nederlandse schepen te beschadigen. De ontploffing die daarop volgde, nam niet alleen de Rosário, samen met het grootste deel van de bemanning en een groep Portugese edelen aan boord voor sightseeing, maar ook de Utrechtse. 400 Portugese en 150 Nederlandse zeelieden kwamen bij het incident om het leven.
+Berging
+Het wrak van de Utrecht, gelegen nabij Bahía, op een diepte van ongeveer 20 m, en zo'n 200 m van de Nostra Senhorade Rosário, werd voor het eerst officieel verkend in de jaren 1981-1982. In een contract met de Braziliaanse marine werden bergingsrechten toegekend aan een Braziliaans bedrijf genaamd SALVANAV en een Canadees bedrijf dat eigendom is van de bekende Amerikaanse schatzoeker en schrijver Robert F. Marx.
+20 procent van de artefacten zou door de marine worden uitgekozen om de onlangs opgerichte marinemusea in Rio de Janeiro en Bahia te illustreren. De bedrijven werkten vrij tot 1983, toen er nieuws kwam over een veiling van artefacten uit scheepswrakken bij Christie's in Amsterdam. Een set uiterst zeldzame Nederlandse munten, geslagen in Brazilië in 1645 en 1646, die op de veiling werden verkocht, werd ervan verdacht illegaal te zijn geëxporteerd tegen de regels van het contract dat met de Braziliaanse marine was gesloten. Als gevolg daarvan schortte Brazilië alle contracten op en begon het te werken aan specifieke wetgeving om het onderwatercultureel erfgoed van het land te reguleren en te beschermen.
+Onderzoek
+Bij een korte evaluatie van de toestand van de Utrecht in 2007 werd vastgesteld dat ondanks de recente geschiedenis van het wrak, grote delen van de scheepsromp goed bewaard zijn gebleven. Dit was voor onderzoekers van Texas A&M aanleiding om alle objecten die in de loop der jaren tijdens commerciële bergingsoperaties uit het wrak zijn gehaald te catalogiseren en te beschrijven.
+Het onderzoek is in december 2012 uitgebreid met een archeologisch programma van het Maritiem Programma van de Rijksdienst voor het Cultureel Erfgoed in samenwerking met Texas A&M, de Universiteit Bahia en het Braziliaanse Instituut voor Musea (toen nog IPHAN). De site werd in kaart gebracht en de mogelijkheden voor conservering werden verkend, met medewerking van lokale archeologiestudenten. Uit analyse van de scheepsbouw bleek dat de Utrechtse romp uit drie lagen bestond. Terwijl twee van dergelijke lagen gebruikelijk waren voor bescherming tegen schade door scheepsworm, zal verder onderzoek het geheim achter de derde moeten onthullen.
+De Utrecht, De Uytrecht
+De spelling in het 17e-eeuws Nederlands is divers en soms verwarrend. Ook het feit dat er in de Nederlandse Republikeinse marine tegelijkertijd twee schepen waren die de Utrecht heetten.
+Het in dit verslag beschreven schip dat in 1648 zonk, en een ander actief schip genaamd de Utrecht (ook een fregat). Deze tweede Utrecht werd in 1638 gebouwd voor de Admiraliteit van Rotterdam. Het mat 100 Rotterdamse vt (28,23 m: de Rotterdamse voet meet 0,2823 m), en had 22 kanonnen.
+
+Beschrijving
+De Utrecht was een fregat en is in 1633 in Amsterdam gebouwd voor de Admiraliteit Amsterdam.
+Bewapening: 32
+
+Status
+Gedeeltelijk geborgen in 1981/82 door SALVANAV onder contract van de Braziliaanse marine. Enkele uiterst zeldzame gouden munten werden bij Christie's in Amsterdam geveild. Als gevolg daarvan werden de bergingsoperaties stopgezet en voerde de Braziliaanse overheid een nieuwe wet (1986) uit om de UCH te beschermen.
+Tijdens onderzoek in 2007 bleek dat grote delen van de constructie nog steeds in situ waren en toekomstig onderzoek veelbelovend was.
+Van 10-19 december 2012 werd een archeologisch onderzoeksprogramma gestart door het Maritiem programma van de Rijksdienst voor het Cultureel Erfgoed van Nederland samen met Texas A&M, University Bahia en IPHAN. De site is in kaart gebracht en er zijn gegevens verzameld over de scheepsbouwtechniek. Studenten archeologie zijn getraind in het werken op de site in Utrecht.
+3D-visualisatie van de Utrecht wraklocatie door Kotaro Yamafune (Texas A&M)."""@nl ;
+        schema:geo <https://mass.cultureelerfgoed.nl/id/233/geo> ;
+        schema:identifier "233" ;
+        schema:image <https://mass.cultureelerfgoed.nl/photos/l/00000373.jpg>,
+            <https://mass.cultureelerfgoed.nl/photos/l/00000374.jpg>,
+            <https://mass.cultureelerfgoed.nl/photos/l/00000379.jpg>,
+            <https://mass.cultureelerfgoed.nl/photos/l/00000380.png> ;
+        schema:mainEntityOfPage <https://mass.cultureelerfgoed.nl/utrecht-5> ;
+        schema:name "Utrecht" ;
+        schema:subjectOf <https://mass.cultureelerfgoed.nl/id/233/event/discovery>,
+            <https://mass.cultureelerfgoed.nl/id/233/event/loss> .
+
+    mass:4039 a schema:Place ;
+        geo:hasGeometry <https://mass.cultureelerfgoed.nl/id/4039/geometry> ;
+        schema:additionalType <https://mass.cultureelerfgoed.nl/id/type/wreck> ;
+        schema:containedInPlace <https://mass.cultureelerfgoed.nl/id/4039/location> ;
+        schema:description """Beschrijving
+Als gevolg van draineringswerkzaamheden op kavel F86 in de Noordoostpolder werd in 1947 de vondst van een scheepswrak gemeld. Nog datzelfde jaar werd het verkend en opgegraven. Hieruit werd duidelijk dat het een klein en sterk gehavend overnaads gebouwd vaartuig betrof, met een vlak van 7,7 meter lang en een grootste breedte van 1,4 meter. Achtersteven, achterstevenboordplanken, mast en roer waren niet meer aanwezig. Het lichte eikenhouten vaartuigje had een platte bodem en deed qua model sterk aan een punter denken. Behalve het scheepshout werden er geen voorwerpen aangetroffen. De datering werd daardoor destijds enkel vastgesteld op basis van de ligging van de scheepsrest in de bodemlagen, hetgeen de ondergang tenminste tussen 1300 en 1600 na Chr. plaatste. Na afloop is het wrak verwijderd. Van het scheepje zijn in het Nationaal Scheepsarcheologisch Depot te Lelystad enkel enige monsters van zowel de bodemlagen waar het in lag als breeuwsel en moslatjes bewaard gebleven."""@nl ;
+        schema:geo <https://mass.cultureelerfgoed.nl/id/4039/geo> ;
+        schema:identifier "4039" ;
+        schema:mainEntityOfPage <https://mass.cultureelerfgoed.nl/nf86> ;
+        schema:name "NF86" ;
+        schema:subjectOf <https://mass.cultureelerfgoed.nl/id/4039/event/discovery>,
+            <https://mass.cultureelerfgoed.nl/id/4039/event/loss> .
+
+    <https://mass.cultureelerfgoed.nl/id/person/will-brouwers> a schema:Person ;
+        schema:name "Will Brouwers" .
+}
+

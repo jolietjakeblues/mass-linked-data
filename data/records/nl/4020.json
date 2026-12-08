@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>In december 1972 werd een verkenning uitgevoerd van een scheepswrak op kavel D25 aan de Meerkoetenweg. Bij onderzoek bleek het een 9 meter lang, op haar zij weggezakt vissersscheepje te zijn, zo rond 1700 gedateerd. Het scheepswrak is na de verkenning weer met grond toegedekt.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot.<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-xqg-6xzw\">Opgravingsdocumentatie scheepswrak OD25.</a></li></ul></div>\n",
+ "code": "od25",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4020",
+ "lastdate": null,
+ "lastyear": "1690",
+ "lastyearend": "1710",
+ "lat": "52.4474120",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lelystad, Nederland",
+ "lon": "5.4809030",
+ "modified_on": "2024-01-12 11:33:43",
+ "name": "OD25",
+ "type": "wreck"
+}

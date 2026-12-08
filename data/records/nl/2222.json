@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>Stadt Cortrycht wrecked off a reef near Bermuda in 1783</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "stad-kortrijk",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-10-10 10:56:05",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1783",
+ "firstyearend": null,
+ "id": "2222",
+ "lastdate": null,
+ "lastyear": "1783",
+ "lastyearend": null,
+ "lat": "32.4137043",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bermuda, Bermuda",
+ "lon": "-64.6817780",
+ "modified_on": "2020-10-13 13:45:48",
+ "name": "Stad Kortrijk",
+ "type": "wreck"
+}

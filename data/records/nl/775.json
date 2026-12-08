@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De eerste uitreis begon op 10 december 1655. De Achilles maakte tussen 1655 en 1666 drie retour reizen. Daarna bleef het schip dienst doen in Azi&euml;. O.a. op de route naar Japan. In 1667 voer ze tweemaal van Batavia naar de Kaapkolonie om die te bevoorraden.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003100.jpg\" alt=\"Getekende landkaart van Siam, Vietnam en Cambodja.\"> <div class=\"img-source\">NA_4.VELH_130</div> <figcaption class=\"img-description\">Op deze kaart staan zowel Siam als Cochin China (Vietnam). Champello ligt in de rechterbovenhoek.</figcaption> </figure> <p><strong>Lading</strong><br>De Achilles was op 29 mei 1669 in Siam (huidige Thailand) om lading in te nemen, bestemd voor Japan. De lading bestond uit:</p> <p>720 picol sappanhout, 2025 stucx koe en buffelshuijden, 29535 stucx gesorteerde hertevellen, 1000 catty wasch, 4 potten achar, 5 potten gesouten limoenen, 4 potten lijmoensap, 4 canassers met scharren. De waarde van de lading bedroeg f 44461.</p> <p>Hertenvellen en sappanhout waren belangrijk exportgoed van Siam.</p> <p><strong>Laatste reis</strong><br>De Achilles vertrok op 5 juli uit Siam maar kwam nooit aan in Japan. Ze heeft na 27 juli water ingenomen op het eiland Champello (Cu Lao Cham, Vietnam) Het schip vertrok van het eiland rond 12 augustus. Ze kwam in de week erna in een storm terecht en verging. De Eendracht, die vanuit Japan op dezelfde hoogte in die storm terecht was gekomen, had op 20 augustus een boeg van een schip in zee zien drijven.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: de Achilles was gebouwd op een werf in Zaandam. Ze werd samen met de Hercules aangekocht in september 1655.</p> <p>Opvarenden:</p> <ul> <li>121 zeelieden, 71 soldaten. Bij vertrek uit Texel, 1655.</li> <li>133 zeelieden en 38 soldaten. Bij vertrek uit Wielingen ,1665.<a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92145\">&sup1;</a></li> </ul> <p>Tonnage: ca. 200-300 last. In de navale macht worden uiteenlopende lastwaarden (240, 250, 280, 300) vermeld.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Nationaal archief.<br /><em>Aankoop: NA 1.04.02 (VOC) 235 (Res K Amst.) [scan 138].</em></li><li><a href=\"https://babel.hathitrust.org/cgi/pt?id=mdp.39015020146091&amp;view=1up&amp;seq=462&amp;q1=Achilles\">Dagregister Bartavia, 22-11-1669.</a></li><li><em>Lading: 1.04.02 VOC 1269, fol. 340, 341.</em></li></ul></div>\n",
+ "code": "achilles",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-06-18 17:50:28",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1655",
+ "firstyearend": null,
+ "id": "775",
+ "lastdate": null,
+ "lastyear": "1669",
+ "lastyearend": null,
+ "lat": "17.3233719",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "ten noorden Cu Lao Cham (Champello), Vietnam",
+ "lon": "110.5059814",
+ "modified_on": "2025-07-21 12:21:25",
+ "name": "Achilles",
+ "type": "wreck"
+}

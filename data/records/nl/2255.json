@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em><strong>De Zoetendaal</strong></em> was een fluit oorspronkelijk gebouwd voor de VOC kamer Zeeland. Vervolgens voer het schip voor de kamer Amsterdam en de laatste reis voor de kamer Enkhuizen.<em><strong>&nbsp;</strong></em></p> <p>De Zoetendaal maakte 1 retourreis van Wielingen (8-12-1669) naar Tuticorin (aankomst 22-6-1670). De fluit maakte vervolgens een reis naar Ceylon en Bengalen en kwam van daar met een lading zijde [128 balen] en salpeter 359720 lb] bestemd voor de kamer Amsterdam terug in Texel (14-6-1671).<br><br>De tweede uitreis (voor de kamer Enkhuizen) begon in Texel 21-10-1672. Op 27-6-1673 kwam de Zoetendaal aan in Batavia. Vervolgens vertrok de Zoetendaal 3-8-1673 met o.a. een lading rijst bestemd voor de Kaapkolonie.</p> <p><strong>Zoentendaal verongelukt <br></strong>Op 4 oktober meldt zich een matroos aan de kaap met de mededeling dat de Zoetendaal was verongelukt ca. 30 Hollandse mijlen van de Kaap (ter hoogte van Aguilhas, Struisbaai). De autoriteiten zonden een grote zeilsloep (De Schulp) om uit te zoeken wat er van de lading en bemanning geworden was. <br><br><strong>Overlevenden</strong><br>Op 7 oktober kwamen - op eigen houtje - een deel der overlevenden (42) o.l.v. schipper Jan Block aan bij de Kaap. 15 man waren achter gebleven. Minstens 4 waren verdronken. Wat er bedoeld wordt met de 6 die zich dronken hadden gedronken is niet duidelijk. Opmerkelijk is dat ook 2 paarden de schipbreuk overleefden.&nbsp;Een Franse gevangene werd dolende aan het strand gevonden.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: VOC werf Zeeland in Middelburg in 1669.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/152/file/NL-HaNA_1.04.02_152_0406?eadID=1.04.02&amp;unitID=152&amp;query=152\"><strong>*</strong></a></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Jan Block</td></tr><tr><th scope=\"row\">Lengte</th><td>128 Amsterdamse&nbsp;voet (36,2 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>30 Amsterdamse&nbsp;voet (8,5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>448 ton (224 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dagregister Kaap 4 okt 1673.<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/23/file/NL-HaNA_1.11.06.18_23_0289?eadID=1.11.06.18&amp;unitID=23&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">NL-HaNA_1.11.06.18_23_0289.</a></li><li> La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024).<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/152/file/NL-HaNA_1.04.02_152_0406?eadID=1.04.02&amp;unitID=152&amp;query=152\">Egalisatie.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4010/file/NL-HaNA_1.04.02_4010_0262?eadID=1.04.02&amp;unitID=4010&amp;query=4010\">NL-HaNA 1.04.02 4010_0262 e.v.</a></li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/92318\">DAS 1235.2.</a></li></ul></div>\n",
+ "code": "zoetendaal",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-10-20 21:04:34",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1669",
+ "firstyearend": null,
+ "id": "2255",
+ "lastdate": "1673-09-24",
+ "lastyear": "1673",
+ "lastyearend": null,
+ "lat": "-34.7660756",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Near Soetendalsvlei, Struisbaai, Zuid-Afrika",
+ "lon": "20.0568764",
+ "modified_on": "2025-06-26 09:41:34",
+ "name": "Zoetendaal",
+ "type": "wreck"
+}

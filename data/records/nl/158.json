@@ -1,0 +1,27 @@
+{
+ "author": "Frank Stoop",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Steam trawler</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"en\"><p>Wreck area with engine, screw and parts of hull.</p></div>\n",
+ "code": "germaine",
+ "country": "België",
+ "countrycode": "BE",
+ "created_on": "2010-04-16 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "158",
+ "lastdate": null,
+ "lastyear": "1903",
+ "lastyearend": null,
+ "lat": "51.9253487",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Oostvoornse Meer, Nederland",
+ "lon": "4.0618534",
+ "modified_on": "2025-04-17 12:59:29",
+ "name": "Germaine",
+ "type": "wreck"
+}

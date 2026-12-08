@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em><strong>De Theeboom</strong></em><strong> </strong>strandde&nbsp;bij Gunung Api, Banda Neira, in 1711. Dit bericht bereikte Batavia op 18 mei 1711 [Marginalia dd 18/05/1711]. Schipper Tobias Uilenburg werd in 1711 vrijgesproken van schuld aan het vergaan van de Theeboom.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Amsterdam, 1699<br>Dimensies: 130 x 30 &frac12; x 13,<br>Tonnage: 263 last<br>Schipper: Tobias Uilenburg</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Tobias Uilenburg</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93154\">DAS 2094.5.</a></li></ul></div>\n",
+ "code": "theeboom",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-03-15 11:39:59",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1699",
+ "firstyearend": null,
+ "id": "1215",
+ "lastdate": null,
+ "lastyear": "1711",
+ "lastyearend": null,
+ "lat": "-4.5154516",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Naira, Indonesië",
+ "lon": "129.8677883",
+ "modified_on": "2024-11-24 11:00:23",
+ "name": "Theeboom",
+ "type": "wreck"
+}

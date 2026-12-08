@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In konvooi onderweg met een lading steenkool van Methil naar Newcastle-on-Tyne gezonken bij Dunnet Head ten gevolge van een aanvaring in stormweer met het Amerikaanse s.s. &ldquo;Crescent City\".</p> <p>De bemanning werd gered.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: General Cargo</p> <p>Gewbouwd: Gutehoffnungsh&uuml;tte-Oberhausen A.G., Rheinwerft 'Walsum', Walsum, Germany<br>Eigenaar: N.V. Schellen Scheepvaart en Bevrachting, Rotterdam</p> <p>Tonnage: 380<br>Length: 41.46 Meters Length overall (Loa)<br>Beam: 7.34 Meters Breadth, moulded<br>Depth: 2.77 Meters Depth, moulded<br>Draught: 2.25 Meters Draught, maximum</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "albula",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-12-31 15:30:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1936",
+ "firstyearend": null,
+ "id": "989",
+ "lastdate": "1940-08-10",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "58.6729804",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dunnet Head, Verenigd Koninkrijk",
+ "lon": "-3.3775492",
+ "modified_on": "2025-06-09 12:25:59",
+ "name": "MV Albula",
+ "type": "wreck"
+}

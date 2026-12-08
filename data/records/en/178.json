@@ -1,0 +1,27 @@
+{
+ "author": "Jeroen Vermeersch",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Largest cog</h2> <p>During the construction of a harbour near Doel in Antwerp the wreck of a cog was found in 2000, that was named the <em>Doel Cog</em>. It is 22 meters long and seven meters wide, making it one of the largest cogs ever found. The parts were salvaged, but only in 2014, funds were made available for research. The Flanders Heritage Agency performed the investigation of the wooden parts and started conservation.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001324.jpg?modifiedon=1705654363\" alt=\"The hull of the cog during the excavation.\"> <div class=\"img-source\">RCE</div> <figcaption class=\"img-description\">The hull of the cog during the excavation.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Length: ca. 22m</p> <p>Width: ca. 7m</p> <p>Height: ca. 3m</p> <p>A cog is a type of ship that was first used in the 10th century in Northern Europe and was used on a large scale from the 12th century. It was one of the most important ship types in medieval Europe and was used a lot by the Hanseatic League. Cogs were caravel built ships with one mast and one square sail. They were spacious and relatively cheap, but strong enough for ocean voyages. The <em>Doel Cog </em>is unique since it is one of the largest cogs ever found.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003869.jpg\" alt=\"Depiction of a cog as found in the seal of the Hanseatic city of Stralsund.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">A depiction of a cog in the seal of the Hanseatic city of Stralsund.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>After having been in an impasse for a long time, the cog has been conserved in a workshop in Antwerp near the Kattendijkdok. There was much criticism from society on the mistreatment of this heritage in the years after the initial find. The first phase of the conservation (iron removal) was completed there. After this, the <em>Doel Cog</em> was moved to a new workshop in Lille (Belgium) in 2022.</p> <p>There, the second phase of the conservation started: impregnating the wood with PEG (polyethylene glycol). The intention is that the wooden parts can subsequently be put back together and be shown in a museum context in Doel.</p> <p>Before the conservation of the wreck started, the help of the School for Ship Model Building in Baasrode was enlisted to create a model of the cog. It was made by two model builders of the school, Maurice Kaak and Koen de Vriese, and Peter Hautekiet of the association Tolerant. About 750 pieces of wood were recovered, which have been numbered. These were reproduced true- to scale with a 3-D printer and put together based on the photos and drawings of the excavation. In the end, the model was just over two meters long and it gives a good idea of the construction of the cog.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004346.jpg\" alt=\"Het model van de Doelse kogge gemaakt door de school voor scheepsmodelbouw\"> <div class=\"img-source\">School voor Scheepsmodelbouw</div> <figcaption class=\"img-description\">The model of the Doel Cog.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Onroerend Erfgoed<br /><a href=\"https://www.onroerenderfgoed.be/nieuws/doelse-kogge-verhuist-naar-wechelderzande-en-keert-na-conservatie-terug-naar-huis\">Doelse Kogge verhuist naar Wechelderzande en keert na conservatie terug naar huis</a></li><li>Bootmag<br /><a href=\"https://www.bootmag.be/2022/11/10/doelse-kogge/\">Doelse kogge</a></li><li>School voor Scheepsmodelbouw<br /><a href=\"https://www.schoolvoorscheepsmodelbouw.be/specials/kogge-de-middeleeuwen-in-3d/\">Kogge - de middeleeuwen in 3D</a></li></ul></div>\n",
+ "code": "doel-cog",
+ "country": "Belgium",
+ "countrycode": "BE",
+ "created_on": "2010-06-16 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1320",
+ "firstyearend": null,
+ "id": "178",
+ "lastdate": null,
+ "lastyear": "1350",
+ "lastyearend": null,
+ "lat": "51.3120000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Doel, Belgium",
+ "lon": "4.2080000",
+ "modified_on": "2025-06-19 12:48:51",
+ "name": "Doel cog",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Background</h2> <p>The Ritthem Shipwreck is located near the entrance of the Sloehaven port in Zeeland, the Netherlands. It lies at a depth of approximately 19-22 meters below NAP (Nieuw Amsterdams Peil, a Dutch reference of water height) and another part lies in the nearby shipping channel at approximately 40 meters below NAP.</p> <p>The ship is probably from Zeeland. The site contains at least nine pieces of artillery of different caliber. One of them bears the coat of arms of Burgundy.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000202.jpg?modifiedon=1705654274\" alt=\"Zicht op de rede van Fort Rammekens bij Vlissingen, Willem van Diest, 1657. To the left the Fort Rammekens, the Herring-buys lies approxomatly on the spot were the Ritthem wreck lies. Source: MMR, N500\"> <div class=\"img-source\">Maritiem Museum Rotterdam/Wikimedia Commons</div> <figcaption class=\"img-description\">Shipping on the Westerschelde near Fort Rammekens, Willem van Diest, 1657. To the left is Fort Rammekens, the Haringbuis (the rounded fishing vessel in the front right) is approximately on the spot were the Ritthem wreck lies.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>It is quite likely that the Ritthem Shipwreck is an armed merchantman. This is a merchant ship which has been fitted for warfare/defence. In order to accomplish this, some adjustments had to be made. The ship's hull and masts were strengthened and gun ports and guns were added.</p> <p>In Dutch legislation passed in 1550/1551, merchants were required to arm their ships for defence. So from then onward this became a common practice.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000201.jpg\" alt=\"Burgundic heraldic weapon on a canon from the Ritthem\"> <div class=\"img-source\">RCE</div> <figcaption class=\"img-description\">The coat of arms of Burgundy on a cannon from the Ritthem Shipwreck.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><h2>Archaeological Survey</h2> <p>In 2005 a local group of recreational divers, called '<em>t Zeebeest</em>, found a large lump of stones, in which they could see the remains of a ship structure. They saw that these remains were on the edge of a very deep shipping channel and feared that some of the wreckage had already plunged into the trench.&nbsp;<br><br>In September 2006 the archaeological diving team of the former ROB/NISA (the ROB is the predecessor of the Cultural Heritage Agency of the Netherlands, NISA was its diving team) spent three weeks conducting an archaeological survey, after an appeal for help received from a local amateur diver's association (<em>Wrakduikstichting de Roompot</em>). Although this was a archaeological survey, three cannon and some pottery were salvaged because of the risk of treasure hunters. Other cannon from this wreck were already taken and sold by divers; including a bronze, richly decorated canon (canon Rit-024). The cannon bears the Inscription '<em>Mester Merten</em>' ('Master Merten/Maarten'). A document in the city archives of Middelburg dating from 1532 mentions two cannon (of the so-called&nbsp;<em>veldslang</em> type) bought from a Maarten Pasternakel, a cannon caster in Mechelen in present-day Belgium. It is possible that this gun came from his workshop.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000199.jpg\" alt=\"a cannon with a blue background\"> <div class=\"img-source\">RCE/Ton Penders</div> <figcaption class=\"img-description\">Cannon Rit-024.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000200.jpg\" alt=\"Detail of cannon Rith-024\"> <div class=\"img-source\">RCE/Ton Penders</div> <figcaption class=\"img-description\">Detail of cannon Rith-024</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000194.jpg\" alt=\"Drawing of the Ritthem Shipwreck site.\"> <div class=\"img-source\">RCE/Peter Leensen</div> <figcaption class=\"img-description\">Drawing of the Ritthem Shipwreck site.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Vos, A. (2009)<br /><a href=\"https://www.cultureelerfgoed.nl/publicaties/publicaties/2009/01/01/wrak-ritthem-een-onverwacht-oud-scheepswrak-in-de-westerschelde-resultaten-van-het-waardestellend-onderzoek\">Wrak Ritthem, een onverwacht oud scheepswrak in de westerschelde</a><br />Rapportage Archeologische Monumentenzorg 174</li><li>Louis Sicking en Ronald de Graaf<br /><a href=\"https://beta.nmgn.huygens.knaw.nl/geweld-oorlogvoering-ter-zee-1018-1568\">Nieuwe Maritieme Geschiedenis van Nederland, deel 1</a></li></ul></div>\n",
+ "code": "ritthem-shipwreck",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2010-03-30 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1500",
+ "firstyearend": null,
+ "id": "137",
+ "lastdate": null,
+ "lastyear": "1550",
+ "lastyearend": null,
+ "lat": "51.4357881",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ritthem, Westerschelde, Netherlands",
+ "lon": "3.6163387",
+ "modified_on": "2025-06-19 12:14:31",
+ "name": "Ritthem Shipwreck",
+ "type": "wreck"
+}

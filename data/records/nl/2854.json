@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het vrachtschip ss. <em><strong>Leda</strong></em> op weg van Methil in Schotland naar Amsterdam en geladen met steenkool werd op de Noordzee door een Duitse onderzeeboot met een voltreffer getorpedeerd en tot zinken gebracht.</p> <p>De Leda is waarschijnlijk door de UB 75 getorpedeerd. Deze was tussen 5 en 9 december 1917actief in het gebied. Ze zou diverse schepen tot zinken hebben gebracht, maar keerde zelf van deze reis nooit terug.</p> <p>Zeven bemanningsleden kwamen hierbij om het leven. De Leda werd eerder op 12 november 1916 in de Golf van Biscaje door de U 49 aangehouden, waarbij met enkele waarschuwingsschoten de brugverschansing met kogels werd doorboord.</p> <p>Het schip zonk in ca 3 minuten. Er was zelfs geen gelegenheid om de vlotten te water te brengen. De escorte vaartuigen <em><strong>Lochiel</strong></em> en <em><strong>Dirk</strong></em> van het convooi wisten nog een aantal bemanningsleden te redden.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type stoomschip, Collier kolentransport<br>Gebouwd: Rijkee &amp; Co. , Rotterdam /Katendrecht, NL</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Grillis, H.</td></tr><tr><th scope=\"row\">Snelheid</th><td>9 knopen ~ 17 km/u (10 mijl per uur)</td></tr><tr><th scope=\"row\">Lengte</th><td>228 voet (69,5 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>32 &frac14; voet (9,8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1140 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Stichting Maritiem Historische Databank.<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=3640\">Leda ID 3640.</a></li></ul></div>\n",
+ "code": "leda",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2022-05-23 13:15:24",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1898",
+ "firstyearend": null,
+ "id": "2854",
+ "lastdate": "1917-12-06",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "54.2294639",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Verenigd Koninkrijk",
+ "lon": "-0.1031800",
+ "modified_on": "2025-06-15 11:52:12",
+ "name": "Leda",
+ "type": "wreck"
+}

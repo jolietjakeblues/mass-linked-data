@@ -1,0 +1,27 @@
+{
+ "author": "Peter Lunshof",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><h2>Ontdekking door amateurduikers</h2> <p>In 2002 werd een wrak ontdekt in de Golf van Gdansk in Poolse wateren door een groep duikers uit Gdynia. Het wrak werd aan de autoriteiten gerapporteerd door Leszek Więckowski en Marek Semir Sydia.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000057.jpg\" alt=\"A sonar image of the wreck.\"><div class=\"img-source\">National Maritime Museum Gd&aacute;nsk</div><figcaption class=\"img-description\">Een sonarbeeld van de vindplaats.</figcaption></figure> <p>In oktober en november 2003 werd er archeologisch onderzoek uitgevoerd op de vindplaats. De vindplaats werd ingemeten en er werden tekeningen van het wrak gemaakt; en er het wrak werd door foto's en video-opnames vastgelegd. Vervolgens werd er in 2006 en 2015 een inventaris gemaakt van wat er zich onder water bevond. In het algemeen is alleen het vlak van het schip bewaard. Het is het wrak van een zgn lichter of ballastschip. Dit type schip werd meestal gebruikt om goederen en informatie naar en van grotere schepen die op een rede lagen te transporteren (vandaar de naam, de goederen werden 'gelicht' uit een schip), en ook voor kustvaart.</p> <p>Een aantal houten delen werden gedateerd door dendrochronologie en dit toonde aan dat het schip in of na 1854 gebouwd is. Het hout dat voor de bouw gebruikt is, kwam van het midden- of bovenstroomgebied van de rivier de Vistula.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004392.png?modifiedon=1741119847\" alt=\"A digital image of the remains of the wreck, seen from above\"><div class=\"img-source\">National Maritime Museum Gd&aacute;nsk</div><figcaption class=\"img-description\">Een digitaal gecre&euml;erd beeld van het wrak.</figcaption></figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>De eikenhouten romp met een platte bodem van deze aak is 25.5 meter lang en 6.2 meter breed.</p> <p>Het vlak van het schip bestaat uit dikke, karveel geplaatste planken van 25 cm breed en 9 tot 11 cm dik. Het vlak was versterkt met 30 platte, brede vloerbalken die aan de planken bevestigd waren met nagels van dennenhout van 3 cm doorsnede. De vloerbalken - allemaal van eikenhout gemaakt - waren relatief regelmatig verdeeld met afstanden tot 50 cm en waren 30-40 cm breed. De inkepingen op de bovenste bewaarde knie laten zien dat de zijkant oorspronkelijk bestond uit twee of drie karveel geplaatste gangen, bevestigd met nagels en gebreeuwd met houten latten die in de naden genageld waren.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000055.jpg\" alt=\"A drawing of the remains of the wreck.\"><div class=\"img-source\">National Maritime Museum Gd&aacute;nsk</div><figcaption class=\"img-description\">Een overzichtstekening van het wrak.</figcaption></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Het Nationale Maritieme Museum in Gdansk heeft een website gemaakt met informatie en virtuele beelden van een aantal wrakken in de Golf van Gdansk, het <em>Gulf of Gdańsk Shipwreck Virtual Open-Air Museum</em>, die ook een pagina over de F53.9 heeft.</p> <p><iframe src=\"https://sketchfab.com/models/5893c2eb2bab4dbea575cb53bbf7e183/embed\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p> <p class=\"figcaption\">Een virtuele tour van het wrak.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Gulf of Gdańsk Shipwreck Virtual Open-Air Museum<br /><a href=\"https://wsw.nmm.pl/en/wrak.php?id=19\">Shipwreck: F53.9</a></li></ul></div>\n",
+ "code": "f539",
+ "country": "Polen",
+ "countrycode": "PL",
+ "created_on": "2010-02-01 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1850",
+ "firstyearend": null,
+ "id": "19",
+ "lastdate": null,
+ "lastyear": "1860",
+ "lastyearend": null,
+ "lat": "54.3920000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gdansk bay, Polen",
+ "lon": "19.0000000",
+ "modified_on": "2025-03-08 15:16:54",
+ "name": "F53.9",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Remko van de Peppel",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><h2>Dienst</h2> <p><em>SMS Dresden</em> werd afgebouwd in 1907 en was het zusterschip van de <a title=\"SMS Emden\" href=\"https://mass.cultureelerfgoed.nl/sms-emden\"><em>SMS Emden</em></a>. Het was de eerste Duitse kruiser met moderne turbinemotoren als voortstuwing. In 1914 werd het schip op bevel van admiraal L&uuml;decke voorbereid om terug te keren naar Duitsland uit het Caribisch gebied, waar het geholpen had met de reis in ballingschap van de Mexicaanse president Victoriano Huerto naar Jamaica. Toen de <em>Dresden</em> op het punt stond om naar huis te varen, brak de Eerste Wereldoorlog uit en kreeg het schip het bevel om zich voor te bereiden voor het aanvallen van scheepvaart.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000960.jpg\" alt=\"The SMS Dresden in 1908, source: German Federal Archives/Bundesarchiv. Reference number DVM 10 Bild-23-61-30.\"><div class=\"img-source\">Bundesarchiv</div><figcaption class=\"img-description\">De SMS Dresden in 1908.</figcaption></figure> <p>Na zich bij het Duitse Oost-Aziatische eskader onder bevel van admiraal Maximilan von Spree gevoegd te hebben nam de Dresden deel aan diverse zeeslagen, waarvan de meest bekende de (voor de Duitsers) rampzalige slag om de Falkland eilanden in December 1914 was. Gedurende deze slag werd het hele eskader vernietigd op de <em>Dresden</em> na die kon ontsnappen dankzij haar snellere turbinemotoren.</p> <h2>Ondergang</h2> <p>Een&nbsp;paar maanden na deze gelukkige ontsnapping bevond de&nbsp;<em>Dresden</em> zich in de nabijheid van het eiland Robinson Crusoe (Chili) met nog slechts 80 ton kolen over, een gebrek aan munitie voor de grootste kanonnen en zonder proviand en voorraden. Een gecodeerde boodschap werd uitgestuurd naar een Duits kolenschip dat in de omgeving was. Dankzij de geallieerde vangst van een Duits codeboek door de Russische kruiser <a title=\"Pallada\" href=\"https://mass.cultureelerfgoed.nl/pallada\"><em>Pallada</em></a> konden de Britten deze boodschap echter ontcijferen en voeren snel naar de <em>Dresden</em> toe. Toen de Britten arriveerden, gaven de Duitsers zich snel over, maar pas na dat ze hun schip tot zinken hadden gebracht door de overgebleven munitie tot ontploffing te brengen.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000961.jpg\" alt=\"The SMS Dresden at Robinson Crusoe Island, moments before being scuttled, source: Imperial War Museums (reference number Q46012)\"><div class=\"img-source\">Imperial War Museums</div><figcaption class=\"img-description\">De SMS Dresden bij het eiland Robinson Crusoe, kort voordat ze door de eigen bemanning tot zinken gebracht werd.</figcaption></figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Klasse: Dresden-klasse lichte kruiser.</p> <p>Werf: Blohm &amp; Voss, Hamburg.</p> <p>Verdeling bemanning: 18 officieren, 343 bemanningsleden.</p> <p>Voorstuwing: 2 stoomturbines, 12 waterpijp ketels.</p> <p>Bewapening: 10 x 10.5 cm SK L/40 kanonnen, 2 x 50 cm torpedobuizen.</p> <p>Pantser: 50 mm - 100 mm.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004122.jpg?modifiedon=1709722777\" alt=\"Line drawing of a Dresden class cruiser. Source. Jane, Fred T., ed. (1914). Jane's Fighting Ships. Brown &amp; Co.. ISSN 0075-3025.\"><div class=\"img-source\">Wikimedia Commons</div><figcaption class=\"img-description\">Lijntekening van de Dresden klasse kruiser. Bron: Jane 1914.</figcaption></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>452</td></tr><tr><th scope=\"row\">Snelheid</th><td>24 knopen ~ 44 km/u (28 mijl per uur)</td></tr><tr><th scope=\"row\">Lengte</th><td>387 &frac14; voet (118 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>17 &frac12; voet (5,3 m)</td></tr><tr><th scope=\"row\">Grootste wijdte</th><td>44 voet (13,4 m)</td></tr><tr><th scope=\"row\">Deplacement</th><td>3364 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Het wrak van de SMS Dresden ligt op een diepte van rond de 60 meter in Cumberland Bay van het eiland Robinson Crusoe. Het is in goede staat en is in 1985 tot historisch monument verklaard.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Jane, Fred T., ed. (1914).<br /><em>Jane's Fighting Ships.</em><br />Brown &amp; Co.</li></ul></div>\n",
+ "code": "sms-dresden",
+ "country": "Duitsland",
+ "countrycode": "DE",
+ "created_on": "2013-06-13 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1906",
+ "firstyearend": "1907",
+ "id": "409",
+ "lastdate": "1915-03-14",
+ "lastyear": "1915",
+ "lastyearend": null,
+ "lat": "-33.6070000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Robinson Crusoe Island, Chili",
+ "lon": "-78.8220000",
+ "modified_on": "2024-03-06 12:44:22",
+ "name": "SMS Dresden",
+ "type": "wreck"
+}

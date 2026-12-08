@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>34 guns.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gehuurd door de admiraliteit van Amsterdam, april 1653</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Dootjes, Simon</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>124</td></tr><tr><th scope=\"row\">Lengte</th><td>131 Amsterdamse&nbsp;voet (37,1 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>30 Amsterdamse&nbsp;voet (8,5 m)</td></tr></tbody></table></div>\n",
+ "code": "keurvorst-van-keulen",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-07-19 10:10:25",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "1396",
+ "lastdate": "1653-11-10",
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "53.1148301",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Texel Noordzee, Nederland",
+ "lon": "4.7510192",
+ "modified_on": "2025-05-20 13:42:04",
+ "name": "Keurvorst van Keulen",
+ "type": "wreck"
+}

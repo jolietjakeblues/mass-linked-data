@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em><strong>De Bennebroek</strong></em> verliet Texel op 7 mei 1709 naar Azi&euml;. Twee jaar later begon ze aan haar retour reis en verliet zij Ceylon op 22 december 1712 naar Nederland.</p> <p>Bij de Zuid Afrikaanse (terra de Natal) kust liep ze aan de grond en begon onmiddellijk door de branding uit elkaar te breken (16 februari 1713).</p> <p>Het schip had een bemanning van 150 en een onbekend aantal passagiers. 57 Europeanen en 20 Indiase slaven slaagden erin aan land te komen. Er zouden maar liefst 146 opvarenden zijn verdronken. De overlevenden probeerden te voet naar de Kaap te komen.</p> <p>De meesten keerden om nadat ze een onbegaanbare rivier hadden bereikt. Slechts 1 slaaf, (sommige bronnen vermelden 5 slaven), bereikte de Kaap op 26 februari 1714.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/64/file/NL-HaNA_1.11.06.18_64_0064?eadID=1.11.06.18&amp;unitID=64&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">&sup1;</a></p> <p>Degenen die terugkeerden, leefden tot juni 1713 in de buurt van het wrak en ruilden ijzer en koper voor voedsel met de lokale bevolking. Toen deze voorraad uitgeput was, deden ze nog een poging om de Kaap te bereiken. Na enkele weken vonden de overlevenden (7 Europeanen) onderdak bij een vriendelijke groep lokale bewoners.</p> <p>Op 4 september 1714 bereikte een Engelse schip Kaapstad vanuit de Delagoa Bay met vier overlevenden van de Bennebroek aan boord. Ze waren gevonden in een plaatselijk dorp vlakbij de monding van een rivier.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/64/file/NL-HaNA_1.11.06.18_64_0231?eadID=1.11.06.18&amp;unitID=64&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">&sup2;</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: op een werf in Amsterdam 1708, in de <a title=\"1.11.01 551 fol.17 (B-05)\" href=\"https://cultureelerfgoed.info/mass/?file=00000105.jpg\" target=\"_blank\" rel=\"noopener\">lijst van alle schepen</a></p> <p><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/5596/file/NL-HaNA_1.04.02_5596_0005?eadID=1.04.02&amp;unitID=5596&amp;query=\">Grootboek 1710 Journaal NA VOC</a></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Lengte</th><td>145 voet (44,2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97129\">DAS 6243.1.</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J. (2024).<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives.</a><br />SAHRA.</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0020?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol 17.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/64/file/NL-HaNA_1.11.06.18_64_0231?eadID=1.11.06.18&amp;unitID=64&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">relaas overlevenden Bennebroek, dagregister kaap september 1714.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/index/nt00444?activeTab=nt&amp;qf_nt-rdf_groupLabel=Opvarenden&amp;qf_nt-rdf_groupLabelLabel=Opvarenden%20(360)&amp;searchTerm=Bennebroek&amp;sortering=prs_voornamen&amp;volgorde=asc\">opvarenden, (people on board of) Bennebroek.</a></li></ul></div>\n",
+ "code": "bennebroek",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 17:50:21",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1708",
+ "firstyearend": null,
+ "id": "764",
+ "lastdate": "1713-02-16",
+ "lastyear": "1713",
+ "lastyearend": null,
+ "lat": "-33.3191955",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Mtana river, Hamburg, Zuid-Afrika",
+ "lon": "27.4335759",
+ "modified_on": "2025-06-27 22:21:58",
+ "name": "Bennebroek",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Oseberg ship was found in a large burial mound at the Slagen farm in Vestfold, Norway and excavated in 1904. The ship was built around 815-820 A.D. Afterwards, it was turned into a burial mound for two women of high social standing. Underneath the ship was a thick layer of blue clay, while the mound itself consisted of turf. This explains the excellent state of preservation of the ship and the other objects of wood, leather and textiles that were found in it. With very few exceptions, these are objects that never survive in graves of the Viking period.</p> <p>The mound was plundered in ancient times, perhaps explaining why no jewellery or other precious metal objects were found in the grave.The bow and stern of the ship are elaborately decorated with complex wood carvings in the characteristic 'gripping beast' style, also known as the Oseberg style.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000391.jpg?modifiedon=1705654283\" alt=\"Woodcarving on the bow. Viking Ship Museum, Oslo, Norway.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">Woodcarving on the bow.</figcaption> </figure> <h2>Oseberg textiles</h2> <p>Amongst many other discoveries, the Oseberg grave chamber also contained the largest and most varied collection of textiles and textile tools that has ever been found in a single Viking grave. It is without equal in Nordic prehistory. The collection consists of a number of fragmented tapestries and pattern woven blankets of wool and linen, tablet woven braids and a large collection of cloth fragments, which come from clothing, sails or tents, rugs and so on, and in addition remains of silk fabrics and silk embroideries. The fragments were all in a bad state and several reconstructions, such as the one below, were made over the years. The textiles mainly depict religious and mythological scenery, making this find even more unique.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004088.jpg\" alt=\"Watercolor Reconstruction of the left side of the wagon procession part of the Oseberg Tapestr. by Mary Storm, 1940, Kulturhistorisk Museum, Oslo\"> <div class=\"img-source\">Kulturhistorisk Museum, Oslo</div> <figcaption class=\"img-description\">Watercolor reconstruction of the left side of the so-called wagon procession part of the Oseberg Tapestry by Mary Storm, 1940.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div>Other names for the ship type: drakkar, Viking longship.<br>Clinker built ship of oak. <br>Designed for rowing and sailing. <br>The top strake had 15 oar holes on each side.&nbsp;<br>Although seaworthy, the ship has a relatively light build, and it is thought to have only been used for coastal voyages.&nbsp;<br> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004086.jpg\" alt=\"Oseberg ship, Viking Ship Museum, Oslo, Norway.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">The ship on display at the Museum of the Viking Age (part of the the Kulturhistorisk Museum), Oslo.</figcaption> </figure> </div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Speed</th><td>10 knots ~ 12 mph (19 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>39 &frac14; feet (12 m)</td></tr><tr><th scope=\"row\">Width</th><td>16 &frac12; feet (5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://www.khm.uio.no/vikingskipshuset/oseberg/index_eng.html\">Viking ship, Kultur historik museum</a></li><li><a href=\"https://en.wikipedia.org/wiki/Oseberg_ship\">Oseberg ship on Wikipedia</a></li><li><a href=\"http://www.forest.gen.nz/Medieval/articles/Oseberg/textiles/TEXTILE.HTM\">Oseberg textiles</a></li><li><a href=\"https://mass.cultureelerfgoed.nl/gokstad-ship\">See also Gokstad ship</a></li></ul></div>\n",
+ "code": "oseberg-ship",
+ "country": "Norway",
+ "countrycode": "NO",
+ "created_on": "2010-12-16 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "800",
+ "firstyearend": null,
+ "id": "237",
+ "lastdate": null,
+ "lastyear": "850",
+ "lastyearend": null,
+ "lat": "59.5500000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vestfold, Norway",
+ "lon": "10.4000000",
+ "modified_on": "2025-06-06 17:20:18",
+ "name": "Oseberg ship",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Gendra Lacle",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Op 16 februari 1942 begon de Duitse marine <em>Operatie Neuland</em>* in het Caribisch gebied met een aanval op Aruba.<br>Rond 08.00 uur viel de Duitse U 156 twee tankers aan die voor anker lagen op de rede van San Nicholas, waarbij <em><strong>Pedernales </strong></em>en <em>Oranjestad</em> werden getroffen.</p> <p class=\"note\">* Operatie Neuland (Nieuw Land) was de codenaam voor de uitbreiding van de z.g. onbeperkte duikbootoorlog in de Caribische Zee tijdens de Tweede Wereldoorlog.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Cantiere Riuniti dell&rsquo; Adriatico (CRDA), Monfalco<br>Eigenaar: Lago Shipping Co Ltd (Esso), London</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Herbert McCall</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>26</td></tr><tr><th scope=\"row\">Vermogen</th><td>318 pk</td></tr><tr><th scope=\"row\">Lengte</th><td>355 voet (108,2 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>60 &frac14; voet (18,4 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>4317 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.uboat.net/allies/merchants/ship/1340.html\">uboat.net U 46.</a></li></ul></div>\n",
+ "code": "pedernales-1942",
+ "country": "Verenigd Koninkrijk",
+ "countrycode": "GB",
+ "created_on": "2023-12-23 20:51:55",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1938",
+ "firstyearend": null,
+ "id": "3207",
+ "lastdate": null,
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "12.5720608",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Palm Beach , Aruba",
+ "lon": "-70.0589797",
+ "modified_on": "2025-06-16 20:23:09",
+ "name": "Pedernales (+1942)",
+ "type": "wreck"
+}

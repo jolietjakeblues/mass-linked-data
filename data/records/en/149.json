@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Manders",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Ashigara </em>was a Japanese cruiser. She was the last of the Japanese Myōkō class of heavy cruisers to be built. In World War II she took part in the invasion of the Philippines in December 1941. In the Battle of the Java Sea on March 1, 1942 she took part in the sinking of the cruiser <em>HMS Exeter</em> and the destroyer <em>HMS Encounter</em>.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004284.jpg\" alt=\"Ashigara visiting Germany in 1937, photographer unkonwn.\"><div class=\"img-source\">Wikimedia Commons</div><figcaption class=\"img-description\">The Ashigara visiting Germany, probably in 1936.</figcaption></figure> <p>On June 8, 1945, the <em>Ashigara</em> left Batavia for Singapore with 1600 troops on board, escorted by the destroyer <em>Kamikaze</em>. In the Bangka Strait the two ships came under attack from three Allied submarines, the <em>Blueback</em>, <em>Trenchant</em> and <em>Stygian</em>. The <em>Kamikaze</em> attacked the <em>Trenchant</em> with gunfire, forcing her to submerge, and then with depth charges, but Commander Arthur Hezlet spotted the <em>Ashigara</em> and fired eight torpedoes at her at about 12:15. The <em>Ashigara</em> was hit five times and capsized at 12:37. The <em>Kamikaze</em> rescued 400 troops and 853 crew, including the captain, Miura. Thus, over 1200 troops and 100 crew members died.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Class and type: Myōkō-class cruiser</p> <p>Armament: 10 &times; 203 mm (8.0 in) guns</p> <p>6 &times; 120 mm (4.7 in) (to 1934) or 8 &times; 127 mm (5.0 in) (from 1935) guns</p> <p>2 &times; 13 mm (0.51 in) machine guns</p> <p>12 &times; 610 mm (24 in) torpedo tubes (1)</p> <p>The ship carried an aircraft.</p> <p>Crew: 920-960. She carried around 1600 troops at the time of her sinking.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001308.jpg?modifiedon=1705654362\" alt=\"Japanese Heavy Cruiser \"><div class=\"img-source\">Wikimedia Commons</div><figcaption class=\"img-description\">The Ashigara at a dry dock in Singapore, December 1942.</figcaption></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Tomosaburo Miura</td></tr><tr><th scope=\"row\">People on board</th><td>1,700</td></tr><tr><th scope=\"row\">Speed</th><td>35 knots ~ 40 mph (65 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>668 &frac12; feet (203.8 m)</td></tr><tr><th scope=\"row\">Draft</th><td>16 &frac12; feet (5 m)</td></tr><tr><th scope=\"row\">Beam</th><td>62 &frac14; feet (19 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>14908 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://en.wikipedia.org/wiki/Japanese_cruiser_Ashigara\">Japanese cruiser Ashigara on wikipedia</a></li><li><em>Lacroix, Eric; Linton Wells (1997). Japanese Cruisers of the Pacific War. Naval Institute Press, pp. 808-809.</em></li></ul></div>\n",
+ "code": "ashigara",
+ "country": "Japan",
+ "countrycode": "JP",
+ "created_on": "2010-04-07 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1928-04-22",
+ "firstyear": "1928",
+ "firstyearend": null,
+ "id": "149",
+ "lastdate": "1945-06-08",
+ "lastyear": "1945",
+ "lastyearend": null,
+ "lat": "-2.1330000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bangka Strait, Indonesia",
+ "lon": "105.3000000",
+ "modified_on": "2024-10-04 08:25:48",
+ "name": "Ashigara",
+ "type": "wreck"
+}

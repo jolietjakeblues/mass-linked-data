@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Vleermuis vertrekt 4 mei 1652 uit Texel.</p> <p>Ze arriveert in Batavia 24-11-1652. 30 opvarenden 1 dode.(<a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=599&amp;accessor=search_in_text&amp;source=2&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26id%3Dsearch_in_text&amp;size=1081&amp;view=imagePane\">1</a>)</p> <p>De Vleermuis vaart op 23 september 1655 van Taiwan naar Pehu met een lading suiker en brandhout voor het Schip Enkhuizen. Het is slecht weer als de Vleermuis aankomt bij <em>Dominese eiland </em>in het zicht van de schepen op de rede van Pehu. Ze ankert daar maar breekt de ankertouwen en drijft op een rif alwaar ze kapot geslagen wordt. De lading gaat verloren.</p> <p><a href=\"https://resources.huygens.knaw.nl/retroboeken/taiwan/#page=612&amp;accessor=search_in_text&amp;source=3&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Ftaiwan%2Fsearch_in_text%2Findex_html%3Fpage%3D7%26source%3D2%26id%3Dsearch_in_text&amp;size=1010\">Dagregister Taiwan, 592</a></p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00002772.jpg?modifiedon=1705654445\" alt=\"Getekende landkaart waar de Vuyle eilanden Pescadores te zien zijn.\"> <div class=\"img-source\">NA Den Haag</div> <figcaption class=\"img-description\">Vuyle eilanden Pescadores</figcaption> </figure> <p>Vuyle eilanden Pescadores. <a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/112/file/NL-HaNA_1.11.01.01_112_0038?eadID=1.11.01.01&amp;unitID=112&amp;query=112\">Bekijk de kaart</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91871\">Details of voyage 0754.1 from Texel to Batavia.</a></li><li>NA 1.04.01.01. 551, folio 192.<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000184.jpg\">Lijst van alle zoodanige Schepen in soorten als bij de Generale Oostindische Compagnie zijn gemaekt oft gekocht als gehuurt alsmede waer oft de zelfde zijn agter gebleven ofte verongelukt als genoomen en verbrand, vermist.</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/taiwan/#page=589&amp;accessor=search_in_text&amp;source=3&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Ftaiwan%2Fsearch_in_text%2Findex_html%3Fpage%3D7%26source%3D2%26id%3Dsearch_in_text&amp;s\">Dagregister Zeelandia Deel III, 568.</a></li><li>NL-HaNA_1.04.02_4932_0090.<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0090?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">uitreisboek.</a></li></ul></div>\n",
+ "code": "vleermuis",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-05-29 19:24:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1651",
+ "firstyearend": null,
+ "id": "734",
+ "lastdate": "1655-09-26",
+ "lastyear": "1655",
+ "lastyearend": null,
+ "lat": "23.6473700",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pescadores, Taiwan",
+ "lon": "119.6184736",
+ "modified_on": "2025-06-27 22:18:15",
+ "name": "Vleermuis",
+ "type": "wreck"
+}

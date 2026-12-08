@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: west-India man<br>Built: yard, Amsterdam, ca. 623<br>Owner: WIC chamber Amsterdam<br>Dimensions: <br>Tonnage: 140 last<br>Complement: 19 crew<br>Master: <br>Armament: 11 iron</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "koning-van-zweden",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-10-09 12:26:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1623",
+ "firstyearend": null,
+ "id": "2216",
+ "lastdate": null,
+ "lastyear": "1635",
+ "lastyearend": null,
+ "lat": "53.3800518",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nederland",
+ "lon": "5.1168823",
+ "modified_on": "2025-06-11 19:09:50",
+ "name": "Koning van Zweden",
+ "type": "wreck"
+}

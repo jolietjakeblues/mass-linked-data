@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het schip <em><strong>Polanen</strong></em> maakte drie succesvolle reizen naar Oost-Indi&euml; en terug naar de Republiek. Op 21 november 1748 verliet het schip Texel voor de vierde reis. Meester Adriaan Waag overleefde de reis niet; hij werd opgevolgd door Hilde Hendriksz Hoek. Polanen deed niet de Kaap aan maar False Bay en kwam op 25 september 1749 in Batavia aan. Op 11 juni 1753 verging het schip nabij een plaats, genaamd \"Carpettie\". Dit zou &lsquo;Calpettij&rsquo; kunnen zijn, het huidige schiereiland Kalpitiya.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "polanen",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2015-05-26 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1737",
+ "firstyearend": null,
+ "id": "529",
+ "lastdate": null,
+ "lastyear": "1753",
+ "lastyearend": null,
+ "lat": "8.4920000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kalpitiya, Sri Lanka",
+ "lon": "79.7750000",
+ "modified_on": "2025-01-07 13:05:01",
+ "name": "Polanen",
+ "type": "wreck"
+}

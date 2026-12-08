@@ -1,0 +1,27 @@
+{
+ "author": "Kimon Papadimitriou",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>The Italian steamship SARA, en route from Catania for Patras, was wrecked at Punta Rocha, Fano Island (sic. Othonoi) (perhaps Akra Boka, Othonoi, Corfu) whilst carrying a cargo of cement.</p> <p>Read more at wrecksite: <a href=\"https://www.wrecksite.eu/wreck.aspx?178871\">https://www.wrecksite.eu/wreck.aspx?178871</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Vermogen</th><td>187 pk</td></tr><tr><th scope=\"row\">Snelheid</th><td>9 knopen ~ 16 km/u (10 mijl per uur)</td></tr><tr><th scope=\"row\">Lengte</th><td>260 &frac14; voet (79,3 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>37 &frac12; voet (11,4 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>16 &frac12; voet (5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1731 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"en\"><p>The shipwreck was designated as a monument in 2024, according to the Law 4858/2021 (<a href=\"https://diavgeia.gov.gr/doc/65%CE%A4%CE%9946%CE%9D%CE%9A%CE%9F%CE%A4-5%CE%A8%CE%A0?inline=true\">https://diavgeia.gov.gr/doc/65%CE%A4%CE%9946%CE%9D%CE%9A%CE%9F%CE%A4-5%CE%A8%CE%A0?inline=true</a>).</p></div>\n",
+ "code": "ss-sara",
+ "country": "Italië",
+ "countrycode": "IT",
+ "created_on": "2024-09-05 21:36:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1889",
+ "firstyearend": null,
+ "id": "4217",
+ "lastdate": "1925-02-02",
+ "lastyear": "1925",
+ "lastyearend": null,
+ "lat": "39.8723300",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Οθωνοί, Griekenland",
+ "lon": "19.3826100",
+ "modified_on": "2024-10-14 10:05:01",
+ "name": "SS Sara",
+ "type": "wreck"
+}

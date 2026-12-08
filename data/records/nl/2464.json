@@ -1,0 +1,27 @@
+{
+ "author": "David Rafael Ruiz Blanco",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Clinker hull wreck. Massive presence of timber</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "corcubion",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-02-25 11:06:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1500",
+ "firstyearend": null,
+ "id": "2464",
+ "lastdate": null,
+ "lastyear": "1600",
+ "lastyearend": null,
+ "lat": "42.9317100",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Corcubión, Galicia, Spanje",
+ "lon": "-9.1793170",
+ "modified_on": "2025-06-14 15:24:16",
+ "name": "Corcubion",
+ "type": "wreck"
+}

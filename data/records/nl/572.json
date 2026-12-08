@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Burgzand Noord 12 (BZN 12) is het wrak van een 17<sup>e</sup>-eeuwse koopvaardijschip met een zware lading bakstenen. Het wrak staat ook bekend als het 'Gele stenenwrak'.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Het wrak werd in oktober 2012 voor het eerst vastgelegd met multibeam. Na drie jaar monitoring (december 2013, 2014 en 2015) was er weinig verschil in de morfologie van de zeebodem te zien.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001310.png\" alt=\"de multibeam-opname van december 2015 en oktober 2012\"></figure></div>\n",
+ "code": "burgzand-noord-12-bzn-12",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2018-01-02 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "572",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "53.0400000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wadden Sea, Nederland",
+ "lon": "4.9290000",
+ "modified_on": "2025-06-06 16:09:08",
+ "name": "Burgzand Noord 12 (BZN 12)",
+ "type": "wreck"
+}

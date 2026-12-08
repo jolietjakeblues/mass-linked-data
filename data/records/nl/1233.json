@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em><strong>De Van Alsem </strong></em>maakte drie uitreizen tussen 1733 en haar vermissing in 1739.</p> <p>Het vaartuig is vanuit Gale naar de Malabaar gevaren met de opdracht met alle daar aanwezige peper naar Gale terug te keren zodat die peper over de 5 retourschepen verdeeld kon worden.</p> <p>De thuisreis begon in Gale, Sri Lanka op 7-1-1739. Daarna werd niets meer vernomen van de Van Alsem.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Amsterdam, 1732<br>Complement: 80, 15 soldaten (1739)<br>Bewapening: 26 (1739)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Veurt, Gerrit van der</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>175</td></tr><tr><th scope=\"row\">Lengte</th><td>130 Amsterdamse&nbsp;voet (36,8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>650 ton (325 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94131\">DAS 3093.3.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8975/file/NL-HaNA_1.04.02_8975_0053?eadID=1.04.02&amp;unitID=8975&amp;query=8975\">1.04.02/invnr/8975 vertrek Ceylon.</a></li><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=606&amp;accessor=search_in_text&amp;source=9&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26id\">Generale Missiven.</a></li><li><em>Lijst van alle zoodanige Schepen.</em><br />NA 1.11.01.01 inv. Nr. 551.</li></ul></div>\n",
+ "code": "van-alsem",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-03-21 11:53:13",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1732",
+ "firstyearend": null,
+ "id": "1233",
+ "lastdate": null,
+ "lastyear": "1739",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indian Ocean",
+ "lon": null,
+ "modified_on": "2025-02-19 12:02:39",
+ "name": "Van Alsem",
+ "type": "wreck"
+}

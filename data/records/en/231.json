@@ -1,0 +1,27 @@
+{
+ "author": "Seger van den Brenk",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "hoornsche-hop-1",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2010-11-02 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1400",
+ "firstyearend": null,
+ "id": "231",
+ "lastdate": null,
+ "lastyear": "1450",
+ "lastyearend": null,
+ "lat": "52.6250000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Hoornse Hop, Netherlands",
+ "lon": "5.1040000",
+ "modified_on": "2022-04-26 12:55:13",
+ "name": "Hoornsche Hop 1",
+ "type": "wreck"
+}

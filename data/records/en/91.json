@@ -1,0 +1,27 @@
+{
+ "author": "Albert Zandstra",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><strong><em>T61 Flottentorpedoboot</em></strong> Type 1940 (German destroyer)</p> <p>After the invasion of the Netherlands the Germans got control over three Dutch unfinished destroyers of the <em>Callenburgh-class</em>. One of them was finished by the German forces as <em>Zerst&ouml;rer ZH1</em>, the other two were broken up. Taking advantage of the wharf space and the surplus machinery a new type of destroyer, a <em>Flottentorpedoboot Type 1940</em> was design around the machine parts. This new type of ship was larger than previous Kriegsmarine Zerst&ouml;rer designs. 24 of these ships were planned. The Kriegsmarine ordered the first batch on 19 November 1940, hull numbers T61-T68. T69-T72 were ordered May 3rd, and T73-T84 on August 27th.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004067.png\" alt=\"illustration of the side of a destroyer\"></figure> <p>T61 and T62 were laid down at Wilton-Fijenoord shipyards in Schiedam. T63 and T64 were laid down at the Rotterdamsche Droogdok Maatschappij in Rotterdam (RDM), T65 and T66 were laid down at Koninklijke Maatschappij De Schelde in Vlissingen (Flushing). T68, T69, T71 and T72 were probably never started before the end of the war. T70 was laid down at the RDM, never finished and demolished on the slipway after the war. Contracts for the last batch were cancelled.</p> <p>Due to uncooperativeness of the Dutch shipyard workers and material shortages most of the ships were not finished. T65 was the first of three to be towed to the German shipyard of Schichau in Elbing, East Prussia, for completion, but was never finished due to power failures and the advancing Russian troops.</p> <p>She was eventually scuttled, loaded with chemical weapons. T61 was to be transferred next. During the transfer the ship and her tug were attacked on 12 September 1944 in the Marsdiep off Den Helder by Australian RAAF Beaufighters of 455 squadron of RAF Coastal Command. They were supported by New Zealand RNZAF Beaufighters of 489 squadron for anti-Flak support. Heavy Flak was experienced and several aircraft damaged, but none were lost. Flying Officer S.J. Sykes and his navigator Pilot Offices L.T. Turner returned with the top three feet of the mast of the tug embedded in their aircraft. The unfinished destroyer and tug were left on fire.</p> <p>T63 was also towed to Elbing, but, as T65 transferred again and, like her sister T65 scuttled with chemical weapons. The other Type 1940 ships were never finished or destroyed on the slipway.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: T-61 Flottentorpedoboot 1940, Built at Wilton-Fijenoord, Schiedam june 1944.</p> <p>Motoren&nbsp;(Engines)<br>2 Parsons steam turbines, 3 Yarrow boilers</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004072.jpg\" alt=\"A close-up of the half-completed enemy destroyer and the armed enemy trawler that towed it in the water\"> <div class=\"img-source\">Australian War Memorial</div> </figure> <p>Attack on T61 with her tug in the Marsdiep by Beaufighters of RAAF 455 sqdr. taken with board camera of one of the attacking planes. (Photo: Australian War Memorial)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>231</td></tr><tr><th scope=\"row\">Power</th><td>4950 hp</td></tr><tr><th scope=\"row\">Speed</th><td>35 knots ~ 40 mph (65 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>375 &frac34; feet (114.5 m)</td></tr><tr><th scope=\"row\">Width</th><td>37 feet (11.3 m)</td></tr><tr><th scope=\"row\">Draft</th><td>12 &frac12; feet (3.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>552 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://www.werkgroep-kriegsmarine.nl/km_nl_werven.htm\">Nederlandse werven bouwen voor de KriegsmarineNederlandse werven bouwen voor de Kriegsmarine</a></li><li><a href=\"https://www.awm.gov.au/\">Australian War Memorial</a></li><li>Gröner, E.  (1990)<br /><em>German Warships 1815-1945. Vol. 1: Major Surface Warships</em><br />Annapolis (MD).</li><li>Pitchfork, G.  (2021)<br /><em>Beaufighter Boys: True Tales from those who flew Bristol's Mighty Twin.</em></li></ul></div>\n",
+ "code": "t61-destroyer",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2010-02-01 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1944",
+ "firstyearend": null,
+ "id": "91",
+ "lastdate": null,
+ "lastyear": "1944",
+ "lastyearend": null,
+ "lat": "52.9699975",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Den Helder Haven, Netherlands",
+ "lon": "4.7796067",
+ "modified_on": "2025-06-18 22:24:35",
+ "name": "T61 Destroyer",
+ "type": "wreck"
+}

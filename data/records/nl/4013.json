@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>In 1955 werd de vondst gemeld van een 18de- dan wel 19de-eeuws scheepsfragment op kavel C24 in de Noordoostpolder. Dit werd echter beschouwd als niet van belang voor verder onderzoek, waarna het is verwijderd. De geborgen vondsten bestaan voornamelijk uit keramiek, zoals kopjes en schotels.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot.<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-x8w-vne9\">Opgravingsdocumentatie scheepswrak NC24.</a></li></ul></div>\n",
+ "code": "nc24",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4013",
+ "lastdate": null,
+ "lastyear": "1700",
+ "lastyearend": "1900",
+ "lat": "52.7570480",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Creil, Nederland",
+ "lon": "5.6437660",
+ "modified_on": "2024-01-12 11:28:55",
+ "name": "NC24",
+ "type": "wreck"
+}

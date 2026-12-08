@@ -1,0 +1,27 @@
+{
+ "author": "Peter Lunshof",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Three logboats were excavated in Stralsund in Germany in 2002. Two of them were around 7.000 years old and are the oldest boats found in the Baltic area. The third was about 6.000 years old.</p> <p>The two oldest logboats from Stralsund are from the Mesolithic period and were between 8 and 9 meters long. They show signs of having a fireplace in the aft area. The fire was isolated from the vessel with a layer of sand and clay. The possible use was to attract fish with the light at night and/or to cook and stay warm during longer journeys. The boats were propelled with wooden paddles.</p> <p>During the Neolithic period, between 4.000 and 3.500 BC, this area was used for agriculture and pastoralism. The youngest boat was from this period and was approximately 12 meters long.</p> <h2>Erteb&oslash;lle Culture</h2> <p>The stone age dwellers along the banks of the Strelasund Channel must have been in close contact with other inhabitants in northern Germany, Denmark and southern Sweden. With their similar living conditions, tools and technological developments, this site is considered to belong to the with the Erteb&oslash;lle Culture that was prevalent there in this period.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000220.jpg?modifiedon=1705654275\" alt=\"paddle from the site?\"><div class=\"img-source\">LAKD</div><figcaption class=\"img-description\">A paddle found during the excavations.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Alternative type name: is a dugout canoe.</p> <p>The logboat from the Neolithicwas hewn from a large linden tree trunk, which being a soft wood is easily worked with stone axes. At present, this is the longest known logboat from the southwest Baltic area (12 m).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000219.jpg\" alt=\"The logboat from Stralsund is broken in many piecesand pressed by the weight of the overlying sediments.(image, G. Schindler and P. Kaute, LKD M_V).\"><div class=\"img-source\">G. Schindler and P. Kaute</div><figcaption class=\"img-description\">The logboats from Stralsund were broken in many pieces and pressed flat by the weight of the overlying sediments.</figcaption></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The finds were removed for conservation.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004145.png\" alt=\"Plan of one of the logboats\"><div class=\"img-source\">B. Martin</div><figcaption class=\"img-description\">Plan of one of the sites.</figcaption></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Klooss, S. and Lübke, H. (2009)<br /><a href=\"https://www.researchgate.net/figure/Stralsund-Mischwasserspeicher-Detail-of-logboat-2The-position-of-a-fire-place-is-marked_fig4_263238670\">The Terminal Mesolithic and Early Neolithic log boats of Stralsund-Mischwasserspeicher (Hansestadt Stralsund, Fpl. 225). Evidence of early waterborne transport on the German Southern Baltic coast</a><br />In book: Between the Seas – Transfer and Exchange in Nautical Technology<br />pp 97-105</li></ul></div>\n",
+ "code": "stralsund-logboats",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2010-04-04 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-3800",
+ "firstyearend": null,
+ "id": "140",
+ "lastdate": null,
+ "lastyear": "-3500",
+ "lastyearend": null,
+ "lat": "54.3330000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Stralsund, Rügen island, Germany",
+ "lon": "13.1210000",
+ "modified_on": "2024-03-18 14:20:37",
+ "name": "Stralsund logboats",
+ "type": "wreck"
+}

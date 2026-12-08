@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Genoemd in de Courante Uyt Italien ende Duytslandt &amp;c. 4-1-1631. Als behouden aangekomen in Zeeland.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: West-Indi&euml; vaarder</p> <p>Eigenaar: WIC kamer van Zeeland</p> <p>Tonnage: 120</p> <p>Bemanning: 36</p> <p>Bewapening: 2 / 16</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "de-leeuw",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-11-29 12:59:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1620",
+ "firstyearend": null,
+ "id": "891",
+ "lastdate": null,
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "2.1293917",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantic Ocean",
+ "lon": "-40.4824197",
+ "modified_on": "2025-05-23 10:52:59",
+ "name": "De Leeuw",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Peter Lunshof",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>'t Vliegent Hert</em>&nbsp;was a Dutch East Indiaman lost on her second outgoing voyage to the Dutch East Indies (February 3, 1735). The&nbsp;<em>hert</em>&nbsp;or&nbsp;<em>hart</em>&nbsp;in her name means deer, as VOC ships were often named for animals. She belonged to the VOC chamber of Zeeland. Her captain was Cornelis van de Horst.</p> <p>She carried 256 people, including sailors, soldiers, and passengers, all of whom drowned the day&nbsp;<em>'t Vliegent Hert</em>&nbsp;sunk.</p> <p><em>'t Vliegent Hert</em>&nbsp;departed from Rammekens (Zeeland) to Batavia, accompanied by the smaller vessel&nbsp;<em>Anna Catharina</em>. Shortly after departure she got off course during a storm and ran aground on the sandbanks around the Duerloo Channel.</p> <p>After hours of struggling, the crew managed to get her free from the sandbank and bring her into deeper waters and anchor the ship. Unfortunately, the damage to the hull was too great and&nbsp;<em>'t Vliegent Hert</em>&nbsp;sunk. All 256 crew and passengers drowned.</p> <p>The wreck was first spotted in 1981. A lot of artefacts have been retrieved since. Amongst the finds were 2000 golden ducates and 5000 silver reales, wine bottles and weapons. Tin containers with food and tobacco were 'sealed' to last years.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p><em>&lsquo;t Vliegent Hert</em>&nbsp;was a Dutch East Indiaman built in 1729 in Middelburg for the VOC, Chamber of Zeeland. It was lost in 1735.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000223.jpg\" alt=\"Illustration of a large ship at sea with tall masts and taut sails.\" width=\"262\" height=\"328\"></figure> <p class=\"figcaption\"><em>Illustration of an East Indiaman like </em><em>&lsquo;t Vliegent Hert</em><em> (</em><em>source: </em><em>Gemeente-archief Vlissingen).</em></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Cornelis van der Horst</td></tr><tr><th scope=\"row\">People on board</th><td>256</td></tr><tr><th scope=\"row\">Length</th><td>145 feet (44.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>36 feet (11 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00000224.jpg\" alt=\"Vliegent Hart\"> <figcaption class=\"img-description\">Buiten Ratel area in Belgium waters.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>J.H.G. Gawronski &amp; J.B. Kist (1983)<br /><em>Tvliegendhart. Rapport van de campagne 1982</em><br />Amsterdam</li><li><em>De Romeinse brug tussen Cuijk en Middelaar: van ontdekking tot reconstructie.</em></li><li><a href=\"http://www.maritieme-archeologie.be/WK_Ship_GenView.aspx?ObjCId=2108&amp;type=1&amp;utype=guest\">Maritieme Archeologie databank VIOE (België)</a></li><li>A.J. van der Horst  (1991)<br /><em>'Met geen drooge oogen om tesien'. De ondergang van het VOC-retourschip 'T Vliegend Hart in 1735</em><br />Amsterdam, Bataafsche Leeuw. (Dutch)</li><li>A. Pol; H. Jacobi, G. van Enckevort en P. Brouwers (1993)<br /><em>De schat van het &quot;Vliegend Hert&quot;: compagniesgeld en smokkelgeld uit een VOC-schip</em><br />Leiden</li><li>Demerre I. &amp; T. Missiaen (2010)<br /><a href=\"http://www.vliz.be/imisdocs/publications/ocrd/216662.pdf\">Speurtocht naar het wrak van ‘t Vliegent Hart</a><br />De Grote Rede 28<br />pp 2-8</li><li>Missiaen, T., Demerre I., Verrijcken V. (2012)<br /><a href=\"https://oar.onroerenderfgoed.be/publicaties/RELT/9/RELT009-004.pdf\">Integrated assessment of the buried wreck site of the Dutch East Indiaman 't Vliegent Hart</a><br />Relicta 9<br />pp 191-208</li></ul></div>\n",
+ "code": "vliegent-hart",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2010-04-04 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1729-05-10",
+ "firstyear": "1729",
+ "firstyearend": null,
+ "id": "142",
+ "lastdate": "1735-02-03",
+ "lastyear": "1735",
+ "lastyearend": null,
+ "lat": "51.4420000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vlakte van de Raan, Belgium",
+ "lon": "3.4040000",
+ "modified_on": "2026-09-17 12:00:42",
+ "name": "Vliegent Hart",
+ "type": "wreck"
+}

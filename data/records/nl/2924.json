@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em><strong>Walvis</strong> </em>vertrok uit Ijmuiden 18-12-1916. Sinsdien is niets meer van haar vernomen.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Smith T. &amp; W., North Shields, VK</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>163 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=Walvis&amp;cql%5B%5D=%28date+_gte_+%2225-11-1916%22%29&amp;cql%5B%5D=%28date+_lte_+%2231-01-1917%22%29&amp;facets%5Btype%5D%5B%5D=advertentie&amp;facets%5Btype%5D%5B%5D=familiebericht&amp;facets%5Btype%5D%5B%5D=artik\">De avondpost      02-01-1917.</a></li><li><a href=\"https://www.wrecksite.eu/wreck.aspx?206833\">Wrecksite.eu.</a></li></ul></div>\n",
+ "code": "walvis-1905",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2022-07-17 08:39:28",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1905",
+ "firstyearend": null,
+ "id": "2924",
+ "lastdate": "1916-12-18",
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "54.1407888",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee",
+ "lon": "3.2446589",
+ "modified_on": "2022-07-31 10:29:23",
+ "name": "Walvis",
+ "type": "wreck"
+}

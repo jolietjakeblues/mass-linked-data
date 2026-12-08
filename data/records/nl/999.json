@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003335.jpg\" alt=\"De afbeelding toont een gedetailleerde antieke kaart van een kustgebied, waarschijnlijk Zeeland, Nederland. \"> <div class=\"img-source\">NA VEL258</div> </figure> <p>Vertrokken op 31-8-1768 voor haar tweede reis naar Batavia. Ze bleef vervolgens dienst doen in Azie.</p> <p>De Jonkvrouwe Kornelia Jacoba is 23-7-1772 In het zg. Jannegat gezonken. <br>Het Jannegat was een kanaal van de delta van de rivier Hougli in Bengalen.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: werf in Enkhuizen, in 1763<br>Lengte: 140 voet<br>Laadvermogen: 440 last (880 ton)<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4935/file/NL-HaNA_1.04.02_4935_0207?eadID=1.04.02&amp;unitID=4935&amp;query=\">NL-HaNA_1.04.02_4935_0207.</a></li></ul></div>\n",
+ "code": "jonkvrouwe-kornelia",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-01-02 16:14:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1763",
+ "firstyearend": null,
+ "id": "999",
+ "lastdate": "1772-10-27",
+ "lastyear": "1772",
+ "lastyearend": null,
+ "lat": "21.8812739",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bhāgirathi-Hooghly, Bangladesh",
+ "lon": "88.1006012",
+ "modified_on": "2025-06-30 17:57:33",
+ "name": "Jonkvrouwe Kornelia Jacoba",
+ "type": "wreck"
+}

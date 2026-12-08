@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Manders",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The wreck was discovered in 1984 by fishers in the North Sea just west of the island of Texel. Commercial salvage of the wreck was considered. However, archaeologists convinced authorities to perform a scientific excavation instead. In 1985 it was decided to excavate the wreck. Aanloop Molengat was the first underwater excavation in the Netherlands and ran from 1985 to 1999.</p> <p>Discussion of whether the wreck should be considered an economic asset or cultural heritage made it possible to change the Monument Act in the Netherlands, leading to the incorporation of maritime heritage into the Monument Act in 1988.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The wreck was a big merchant vessel with part of the inorganic cargo preserved and an armament of eleven cannons. The wood for the ship came from Westphalia (Germany). The ship was probably built in Holland after 1626, based on the felling date of a wood sample. Lead seals were dated 1635, indicating that the ship sank after 1635.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000315.jpg\" alt=\"photo of the side of a sailing ship at sea\"> <figcaption class=\"img-description\">Replica of a 17th-century merchant ship.</figcaption> </figure> <h2>Cargo</h2> <p>The cargo consisted of many things, probably derived from Amsterdam, and seems to have been intended for war production. The cargo included:</p> <ul> <li>Half products and raw materials like cow hides, metal, and lead cannonballs shipped in wooden crates were among the finds.</li> <li>Part of the cargo was wool/textiles of which only the lead seals were preserved.</li> <li>Seals inscribed with the year 1635.</li> </ul> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000316.jpg\" alt=\"metal items from the wreck\"> <figcaption class=\"img-description\">Metal items from the wreck.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>105 feet (32 m)</td></tr><tr><th scope=\"row\">Width</th><td>26 &frac14; feet (8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck at Aanloop Molengat was excavated between 1985 and 1999. Part of the keel and bottom are preserved.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Maarleveld, Thijs J.<br /><a href=\"https://www.academia.edu/4085319/Early_Modern_Merchant_Ships_Nicolaes_Witsen_and_a_Dutch_Flush_Index\">Early Modern Merchant Ships, Nicolaes Witsen and a Dutch-Flush Index</a></li></ul></div>\n",
+ "code": "aanloop-molengat",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2010-04-25 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "163",
+ "lastdate": null,
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "53.0190000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "South West of Texel, Netherlands",
+ "lon": "4.6790000",
+ "modified_on": "2025-06-19 12:42:07",
+ "name": "Aanloop Molengat",
+ "type": "wreck"
+}

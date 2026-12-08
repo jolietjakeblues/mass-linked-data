@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het VOC schip '<em>Wapen van Amsterdam</em>' maakte tussen 1654 en 1665 vijf reizen naar Oost-Indi&euml;. Haar zesde uitreis begon op 21-5-1664. Het schip arriveerde op 24-1-1665 in Batavia.</p> <p>Het schip maakte deel uit van de retourvloot die Batavia op 26-1-1667 verliet. In verband met de oorlog met Engeland nam men de zogenaamde route&nbsp;In september bevond het konvooi zich tussen IJsland, op weg naar het westen van de Britse Eilanden om via de Noordzee naar Nederland te varen, toen het door een hevige storm werd getroffen. Nadat het zich van de rest van het konvooi had losgemaakt en twee dagen tegen de storm had gevochten, liep de Wapen van Amsterdam aan de grond op een strand in het zuiden van IJsland.</p> <p>Van de 136 opvarenden bereikten 52 of 53 levend de wal. Daar stierven nog diverse opvarenden aan de opgelopen verwondingen of door de ontberingen. Met 43 man werd met de sloep de reis naar de bewoonde wereld aangevangen.</p> <p><strong>Bergingspoging</strong></p> <p>In de jaren 60 ondernam een groep IJslanders een zoektocht naar de wraklocatie, wat resulteerde in een magnetische anomalie en monsters van hout en ijzer.<br>Uiteindelijk werd in 1983 bij opgravingen een scheepswrak op de locatie ontdekt. Het bleek echter om een Duits vissersschip te gaan dat daar in 1903 was gezonken.</p> <p>Het wrak van het Wapen van Amsterdam is nog steeds niet ontdekt en ligt nog steeds ergens tussen de delta's van de rivieren Skeibara en Skaftafellsa.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Reinier Brinkmans</td></tr><tr><th scope=\"row\">Tonnage</th><td>920 ton (460 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Paauwe, J.<br /><em>Het Wapen van Amsterdam (1654-1667) a Dutch East Indies' ship, shipwrecked on 19 September 1667, on the south coast of Iceland.</em><br />White Oak, Naval Ordnance Laboratory.</li><li><a href=\"https://www.vocsite.nl/schepen/10041/\">Gegevens VOC-schip Wapen van Amsterdam (1653).</a></li><li>Jacob Bart Hak (2020).<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000032.pdf\">Wapen van Amsterdam. A history.</a></li><li><a href=\"https://anno1667.com/mission-story/\">mission-story.</a></li><li><a href=\"https://isgeschiedenis.nl/nieuws/vergeefse-zoektocht-naar-gezonken-schip#:~:text=In%20de%20nacht%20van%2019,ton%20ruwe%20diamanten%20aan%20boord.\">Vergeefse zoektocht naar gezonken schip.</a><br />IsGeschiendenis.</li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/96457\">DAS 5547.5.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0114?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">1.04.02 4932 uitreisboek.</a></li></ul></div>\n",
+ "code": "wapen-van-amsterdam",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2014-03-21 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1653",
+ "firstyearend": null,
+ "id": "457",
+ "lastdate": "1667-09-19",
+ "lastyear": "1667",
+ "lastyearend": null,
+ "lat": "63.7460000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Southern Iceland, IJsland",
+ "lon": "-17.4710000",
+ "modified_on": "2025-07-03 11:32:27",
+ "name": "Wapen van Amsterdam",
+ "type": "wreck"
+}

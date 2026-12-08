@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Balingkar was van oorsprong een Duitse schip; <strong><em>Werdenfels</em></strong> . Het werd op 10 mei in in beslag door de Ned. I:ndische regering.</p> <p>Het stoomschip <em><strong>Balingkar</strong></em> voer in convooi &lsquo;5.L.118 en was op reis van Louren&ccedil;o Marques via Freetown naar Liverpool met een lading rubber, zaden, thee, koper en katoen. Ze was op 4 augustus 1942 vertrokken uit de haven Freetown. De Balingkar werd op 18 augustus door de onderzee&euml;r U 214 aangevallen en tot zinken gebracht.</p> <p>Bij de ramp kwamen twee Brits-Indische zeelieden om het leven.<br>Rustam Ali Khan <br>Suba Elma</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Eigenaar 1: Deutsche Dampfschifffahrts-Gesellschaft 'Hansa' A.G., Bremen, <br>Eigenaar 2: N.V. Ned. Indische Mij. voor Zeevaart</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>93</td></tr><tr><th scope=\"row\">Lengte</th><td>137 &frac14; voet (41,8 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>56 &frac12; voet (17,2 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>34 voet (10,4 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>6318 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Haersolte, J.W.J. van (ed).<br /><em>Scheepsrampen in  oorlogstijd no. 213.</em></li><li>Stichting Maritiem Historische Databank.<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=768\">Balingkar.</a></li><li>Uboat.net.<br /><a href=\"https://uboat.net/allies/merchants/ship/2064.html\">Balingkar.</a></li></ul></div>\n",
+ "code": "balingkar",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-12-03 20:03:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1921",
+ "firstyearend": null,
+ "id": "2736",
+ "lastdate": "1942-08-18",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "44.2640875",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": "-21.2695313",
+ "modified_on": "2025-06-14 21:06:45",
+ "name": "Balingkar",
+ "type": "wreck"
+}

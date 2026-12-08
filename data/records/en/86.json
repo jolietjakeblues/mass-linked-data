@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Voetboog left Batavia (Jakarta, Indonesia) on the 21th January 1700 and was supposed to check in at Cape Town in South Africa but never did. She probably was blown out of course and wrecked near Recife, Brasil, on 29th May 1700.</p> <h2>Discovery</h2> <p>A team of the Hungarian Octopus Association for Marine Archeology claimed to have found the wreck site of the Voetboog just off the coast of Recife.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000098.jpg\" alt=\"photo of an anchor on the bottom of the sea\"> <figcaption class=\"img-description\">Anchor in situ.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000099.jpg\" alt=\"photo of a cannon on the bottom of the sea\"> <figcaption class=\"img-description\">Cannon in situ.</figcaption> </figure> <h2>Sheikh Yusuf, an important passenger</h2> <p>Yusuf was ruler of Gowa on the island of Celebes. He sailed to Bantam in Western Java to spread the islamic faith. He was welcomed by the ruler, Sultan Abdul Fatah (ageng), who gave Sheikh Yusuf his daughter's hand in marriage and made him his chief religious judge and personal advisor.</p> <p>Sultan Ageng rallied his forces and in 1683 besieged Pangeran Hajji in his fortress at Soerdesoeang. Pangeran Hajji asked for and received Dutch military aid. Sultan Ageng was defeated but managed to escape capture, along with an entourage of about 5 000, among them the 57-year-old Sheikh Yusuf.</p> <p>Yusuf was finally persuaded to surrender on the promise of a pardon. The Dutch did not fulfill their promise and Sheikh Yusuf was exiled, along with his family and followers, to the Castle in Batavia from where he was transferred to the Castle in Colombo, Ceylon (Sri Lanka). Fearing Sheikh Yusuf's influence in Ceylon the Dutch exiled him to South Africa.</p> <p>Sheikh Yusuf arrived on board of The Voetboog on 31th march 1694 accompanied by 49 followers, wives and children. He was welcomed by Governor Simon van der Stel at Cape town.</p> <p>They were housed on a farm in Zandvliet, near the mouth of the Eerste River in the Cape, far from Cape Town. Zandvliet became a rallying point for `fugitive' slaves and other exiles.</p> <p>Although there were already some Muslims at the Cape before the arrival of Yusuf, he is regarded as the founder of Islamic faith at the Cape. The name Zandvliet disappeared many years ago, when the area was renamed Macassar, in honour of Sheikh Yusuf's place of birth.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000100.jpg\" alt=\"painting of the sea near Cape Town, with Table Mountain in the background and sailing ships on the water\"> <figcaption class=\"img-description\">Dutch Cape town in 1679.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The Voetboog was a fluytship from the Dutch East India Company (VOC). Built in 1687 for the VOC chamber Amsterdam. She was lost on her home voyage from Batavia (now Jakarta, Indonesia) to the Netherlands.</p> <p><br><br></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001415.jpg\" alt=\"photo of a ship at sea, with with a gray sky\"> <figcaption class=\"img-description\">Fluit ca. 1680.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The team of Octopus Association for Marine Archaeology found the wreckage in October 2008, but announced the discovery only after the first phase of examinations came to an end. \"Over the past 309 years, the ship has virtually disintegrated,\" Szaloky said.</p> <p>The objects found suggest that it is indeed the wreckage of Voetboog, which is lying on the seabed under several meters thick of sediment.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003013.jpg\" alt=\"painting of the sea, with several sailing ships on it\"></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96920\">DAS 6034.3</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0196?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/30/file/NL-HaNA_1.04.02_30_0084?eadID=1.04.02&amp;unitID=30&amp;query=75\">timmering 1687</a></li></ul></div>\n",
+ "code": "voetboog",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2010-02-01 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1687",
+ "firstyearend": null,
+ "id": "86",
+ "lastdate": null,
+ "lastyear": "1700",
+ "lastyearend": null,
+ "lat": "-8.1330000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Recife, Brazil",
+ "lon": "-34.4000000",
+ "modified_on": "2025-07-03 09:39:12",
+ "name": "Voetboog",
+ "type": "wreck"
+}

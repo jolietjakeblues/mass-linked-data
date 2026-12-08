@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Op reis met een lading van 6.000 ton tarwe, bestemd voor de Nederlandse regering, en 400 ton stukgoederen, van New York naar Rotterdam, werd de <em><strong>Blommersdijk</strong></em> op 8 oktober 1916 om ongeveer 17.00 uur ten oosten van het lichtschip &lsquo;Nantucke4t&rsquo;, aangehouden door de Duitse onderzeeboot &lsquo;<em><strong>U 53</strong></em>&rsquo;.</p> <p>Ondanks protesten moet de Blommersdijk door de opvarenden worden verlaten, omdat de onderzeebootcommandant in het feit dat men voor onderzoek Kirkwall moest aanlopen, ten onrechte reden zag het schip tot zinken te brengen. De Blommersdijk werd, eerst met explosieven, later met geschutvuur en een torpedo, tussen 19.35 uur en 20.30 uur tot ontploffing gekomen, tot zinken gebracht en om 20.40 uur op 8 october 1916 zonk de Blommersdijk.</p> <p>De bemanning van de Duitse onderzeeboot had haast gekregen, omdat Amerikaanse torpedojagers in de vallende duisternis in de buurt waren gekomen. De 40 opvarenden van de Blommersdijk kwamen allen veilig aan boord van de torpedojager <em><strong>U.S.S. Benham</strong></em>. De Blommersdijk en de lading werden later door de Duitse regering vergoed. </p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: William Doxford &amp; Sons Ltd, Pallion, Sunderland, UK</p> <p>Eigenaar 1: Wm H. M&uuml;ller &amp; Co's Algemeene Scheepvaart Maatschappij N.V., Rotterdam, NL, (1907-1916)</p> <p>Eigenaar 2: Nederlandsch-Amerikaansche Stoomvaart Maatschappij 'Holland-Amerika Lijn', Rotterdam, NL</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>40</td></tr><tr><th scope=\"row\">Lengte</th><td>412 voet (125,6 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>51 &frac14; voet (15,6 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>34 &frac12; voet (10,5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>4835 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=1012#event11345\">Stichting Maritieme Historische Data.</a></li></ul></div>\n",
+ "code": "blommersdijk",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2022-05-24 13:21:56",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1907",
+ "firstyearend": null,
+ "id": "2855",
+ "lastdate": "1916-10-08",
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "30.2514772",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "nantuket",
+ "lon": "-79.4531250",
+ "modified_on": "2025-06-15 11:53:21",
+ "name": "Blommersdijk",
+ "type": "wreck"
+}

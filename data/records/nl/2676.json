@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><strong><em>De Montfoort</em></strong> werd in 1682 of 1683 in Amsterdam gekocht. Het schip vertrok in juli 1684 naar Azi&euml; en deed daar dienst o.a. op routes tussen China, Ceylon en Batavia.</p> <p>De Montfoort vertrok uit Batavia 27 juni 1690 voor een reis via Ceylon naar Bengalen. De Montfoort lag 29 juli in de baai van Niewelle ten oosten van het VOC fort Mature. Zes Franse schepen kwamen de baai binnen gelopen en overrompelde de fluit. Men probeerde nog de kisten met geld te redden door ze met de schuit naar de wal te sturen. De fluit Montfoort, lading en geld werd in beslag genomen. 31 man inclusief de schipper bleven aan boord. 18 man verlieten het schip.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004341.png?modifiedon=1734346290\" alt=\"Bij de x op de zuidkust van Ceylon ligt de baai Nywielle waar de Montfoort is geconfisqueerd\"> <div class=\"img-source\">NL-HaNA_4.VEL_23</div> <figcaption class=\"img-description\">Bij de x op de zuidkust van Ceylon ligt de baai Nywielle waar de Montfoort is geconfisqueerd</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Schipper: Jeroen Rijckquaard van Vlissingen</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92543\">DAS 1483.1.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1470/file/NL-HaNA_1.04.02_1470_0014?eadID=1.04.02&amp;unitID=1470&amp;query=1470\">NA 1.04.02 (VOC) 1469  scan 1456  [30-7-1690 in Mature].</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8816/file/NL-HaNA_1.04.02_8816_0455?eadID=1.04.02&amp;unitID=8816&amp;query=8816\">verhaal Vincent Willemsz.</a></li></ul></div>\n",
+ "code": "montfoort",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2021-10-22 10:31:57",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1683",
+ "firstyearend": null,
+ "id": "2676",
+ "lastdate": "1690-07-29",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "5.9696478",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nilwella, baai van, Sri Lanka",
+ "lon": "80.7218029",
+ "modified_on": "2025-07-11 17:59:31",
+ "name": "Montfoort",
+ "type": "other"
+}

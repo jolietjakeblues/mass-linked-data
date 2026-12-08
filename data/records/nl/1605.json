@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><br>Vertrekt 1639 uit Recife naar Nederland.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Eigenaar: WIC kamer Stad en Land<br>Bewapening: 6 brons -, 16 ijzer - , 6 steenstukken</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Fredericks</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>43</td></tr><tr><th scope=\"row\">Tonnage</th><td>400 ton (200 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>bron:&nbsp;Nationaal Archief, Den Haag, Oude West-Indische Compagnie (OWIC), nummer toegang 1.05.01.01, inventarisnummer 57; 185., Lijst van schepen en jachten te Brazili&euml;. [1639]</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>De Laet, J. (1644).<br /><em>Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie, zedert haer begin, tot het eynde van 't jaer sesthien-hondert ses-en-dertich.</em></li></ul></div>\n",
+ "code": "gulden-meulen",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-09-08 09:50:58",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1623",
+ "firstyearend": null,
+ "id": "1605",
+ "lastdate": null,
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "44.2137099",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": "-22.6757813",
+ "modified_on": "2025-06-11 16:36:37",
+ "name": "Gulden Meulen",
+ "type": "wreck"
+}

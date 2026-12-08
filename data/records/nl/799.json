@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><h2>Gevorderd voor de oorlogsdienst</h2> <p>Bewakingsvaartuig <em>Hr.Ms. BV 34 </em>werd gebouwd als sleepboot in 1927 en droeg de naam <em>Noordzee</em>. In haar werkzame leven als sleepboot werd het schip waarschijnlijk voornamelijk ingezet in en om de haven van Rotterdam.</p> <p>Op 24 augustus 1939 werd het schip door de oorlogsdreiging gevorderd door de Koninklijke Marine als kustbewakingsschip en hernoemd naar <em>BV 34</em>.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004409.jpg\" alt=\"The BV 34 in her war colours, photographer unknown.\"><div class=\"img-source\">Marhisdata</div><figcaption class=\"img-description\">De BV 34 in haar oorlogskleuren. Fotograaf onbekend.</figcaption></figure> <h2>Ondergang</h2> <p>Op 14 mei 1940 had het schip tijdens een patrouille een reddingsvlot van een Noors schip opgepikt in de vaargeul ter hoogte van Deurlo. Dit vlot zou worden afgegeven bij de grensboei Deurlo-Oostgat in de Oosterschelde nabij Zoutelande. Daar aangekomen liep het schip op een magnetische mijn en zonk. Twee slachtoffers werden opgevist door een Britse torpedobootjager en van twee anderen spoelden de stoffelijke resten later aan op de kust van Walcheren. De overige 16 opvarenden zijn omgekomen en niet teruggevonden.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: sleepboot en bewakingsvaartuig</p> <p>Werf: L. Smit &amp; Zn. Kinderdijk</p> <p>Werfnummer: 829</p> <p>Eigenaar: L. Smit &amp; Co. Sleepdienst, Rotterdam</p> <p>Voortstuwing: triple-expansie stoommachine<br>Bewapening: 1 x 50 mm kanon</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004410.jpg\" alt=\"The BV 34 in her former years as a tugboat, photographer unknown.\"><div class=\"img-source\">Marhisdata</div></figure><p>De <em>BV 34 </em>in haar tijd als sleepboot de <em>Noordzee</em>. Fotograaf onbekend.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Vermogen</th><td>550 pk</td></tr><tr><th scope=\"row\">Snelheid</th><td>10 knopen ~ 19 km/u (12 mijl per uur)</td></tr><tr><th scope=\"row\">Lengte</th><td>118 voet (36 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>22 &frac12; voet (6,9 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>13 voet (4 m)</td></tr><tr><th scope=\"row\">Deplacement</th><td>260 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Het wrak is aangemerkt als oorlogsgraf.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Stichting Maritiem Historische Databank.<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=4738\">Noordzee.</a></li><li><a href=\"https://www.oorlogsslachtofferszeeland.nl/index.php/nl/?option=com_bmzviewer&amp;view=bmzviewer&amp;id=50&amp;lang=&amp;RecordID=38\">Databank Oorlogsslachtoffers Zeeland.</a></li></ul></div>\n",
+ "code": "bv34",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-07-08 14:40:56",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1927",
+ "firstyearend": null,
+ "id": "799",
+ "lastdate": "1940-05-14",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "51.4825802",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Westerschelde, Nederland",
+ "lon": "3.4673538",
+ "modified_on": "2025-03-25 18:20:56",
+ "name": "Hr.Ms. BV 34",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Jorge Russo",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>The ship was largely used for the war effort, between 1939 and 1942, mainly transporting goods from and to England, especially in convoys OG and HO on the Gibraltar-Liverpool-Gibraltar Atlantic route.</p> <h2>Last voyage</h2> <p>SS Dago left Liverpool on 23th February and sailed in convoy to Gibraltar. She left Gibraltar on 9th March for Portugal Lisboa. 15th march she left Lisboa for Leix&otilde;es. This time SS Dago was alone. At 17:00 a plane was spotted. The gunners fired at the plane. They missed and that turned out to be very lucky. The plane turned out to be an allied Short Sunderland Flying Boat.</p> <p>At 18:30 a plane came from the east. However this time it was a German Focke-Wulf 200 Condor. The German plane attacked immediately. shot and dropped 3 bombs. The SS Dago was hit and sunk. The crew got away in the lifeboats. Only four men were injured.</p> <h2>Research and identification</h2> <p>Near Penich are identified two wrecks both steamers. The most likely candidate for the SS Dago is wreck 1.</p> <p>Wreck 1 - investigated by amateur divers - had a triple expansion engine (three cylinders), wreck 2 had only&nbsp;two cylinders.<br>(Source : <a href=\"http://www.academia.edu/2085829/SS_Dago_-_From_Wreck_to_Ship\">From wreck to ship</a> )</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><div>British steam cargo ship.<br>Built 1902 by Caledon Shipbuilding &amp; Co., Dundee Scotland. <br>Owned by Ellerman Wilson Line.&nbsp;</div> <div>Length: 296 ft.<br>Beam: 37.2<br>Draft: 17:<br>Tonnage: 1757</div> <div>Propulsion: a steam vertical reciprocating compound triple expansion engine<br>Speed: 11.5 knts<br>Complement: 32 (6 naval gunners)<br>Armament: anti aircraft defense</div> <div>Sunk by a Focke-wulf 200 condor <figure class=\"img-wrapper\"><img src=\"/photos/l/00000974.jpg\" alt=\"Picture: Armando Ribeira.\" width=\"268\" height=\"399\"> <figcaption class=\"img-description\">Picture: Armando Ribeira.</figcaption> </figure> </div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"en\"><p>Wreck 1 is lying on a depth of ca. 50 m. 500 m from a second wreck. The wreck is broken in two large segments, separated in the second hold, where the second bomb exploded. The stern section lies straight in the bottom with the keel buried in the sand.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000975.jpg\" alt=\"SS Dago\"> <figcaption class=\"img-description\">Picture Manuel Leotte.</figcaption> </figure></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li><a href=\"https://www.academia.edu/2085829/SS_Dago_-_From_Wreck_to_Ship\">Russo, J., SS Dago - From Wreck to Ship.</a></li></ul></div>\n",
+ "code": "ss-dago",
+ "country": "Verenigd Koninkrijk",
+ "countrycode": "GB",
+ "created_on": "2013-07-16 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1902",
+ "firstyearend": null,
+ "id": "413",
+ "lastdate": null,
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "39.3240000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Peniche, Portugal",
+ "lon": "-9.4110000",
+ "modified_on": "2025-09-09 09:43:27",
+ "name": "SS Dago",
+ "type": "wreck"
+}

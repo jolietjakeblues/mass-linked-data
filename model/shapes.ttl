@@ -1,0 +1,94 @@
+@prefix sh:     <http://www.w3.org/ns/shacl#> .
+@prefix schema: <https://schema.org/> .
+@prefix geo:    <http://www.opengis.net/ont/geosparql#> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix ms:     <https://mass.cultureelerfgoed.nl/shapes#> .
+
+# Regels bij het doelmodel (zie MODEL.md). Valideer op beide graphs samen.
+
+ms:Vindplaats a sh:NodeShape ;
+    sh:targetSubjectsOf schema:mainEntityOfPage ;
+    sh:class schema:Place ;
+    sh:property
+        [ sh:path schema:name ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ,
+        # precies één MaSS-nummer; daarnaast mogen identificaties uit andere systemen
+        # voorkomen (zoals Memorix, uit de koppelgraph met de beeldbank)
+        [ sh:path schema:identifier ;
+          sh:or ( [ sh:datatype xsd:string ; sh:pattern "^[0-9]+$" ] [ sh:class schema:PropertyValue ] ) ;
+          sh:qualifiedValueShape [ sh:datatype xsd:string ] ;
+          sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ] ,
+        [ sh:path schema:alternateName ; sh:datatype xsd:string ] ,
+        [ sh:path schema:additionalType ; sh:minCount 1 ; sh:class skos:Concept ] ,
+        [ sh:path schema:mainEntityOfPage ; sh:minCount 1 ; sh:maxCount 1 ; sh:class schema:WebPage ] ,
+        [ sh:path schema:description ; sh:languageIn ( "nl" "en" ) ; sh:uniqueLang true ] ,
+        [ sh:path schema:containedInPlace ; sh:maxCount 1 ; sh:class schema:Place ] ,
+        [ sh:path schema:geo ; sh:maxCount 1 ; sh:class schema:GeoCoordinates ] ,
+        [ sh:path geo:hasGeometry ; sh:maxCount 1 ; sh:class geo:Geometry ] ,
+        [ sh:path schema:image ; sh:nodeKind sh:IRI ] ,
+        [ sh:path schema:subjectOf ; sh:class schema:Event ] ,
+        [ sh:path schema:additionalProperty ; sh:class schema:PropertyValue ] .
+
+ms:Voertuig a sh:NodeShape ;
+    sh:targetClass schema:Vehicle ;
+    sh:property
+        [ sh:path schema:name ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ,
+        [ sh:path schema:additionalType ; sh:maxCount 1 ; sh:class skos:Concept ] ,
+        [ sh:path schema:countryOfOrigin ; sh:maxCount 1 ; sh:class schema:Country ] ,
+        [ sh:path schema:productionDate ; sh:maxCount 1 ;
+          sh:or ( [ sh:datatype xsd:date ] [ sh:datatype xsd:gYear ]
+                  [ sh:datatype xsd:string ; sh:pattern "^-?[0-9]{4,}/-?[0-9]{4,}$" ] ) ] ,
+        [ sh:path schema:additionalProperty ; sh:class schema:PropertyValue ] ,
+        # elk voertuig hangt via precies één ondergang aan een vindplaats
+        [ sh:path [ sh:inversePath schema:about ] ; sh:minCount 1 ; sh:maxCount 1 ; sh:class schema:Event ] .
+
+ms:Gebeurtenis a sh:NodeShape ;
+    sh:targetClass schema:Event ;
+    sh:property
+        [ sh:path schema:name ; sh:minCount 1 ; sh:languageIn ( "nl" "en" ) ; sh:uniqueLang true ] ,
+        [ sh:path schema:location ; sh:minCount 1 ; sh:maxCount 1 ; sh:class schema:Place ] ,
+        [ sh:path schema:startDate ; sh:minCount 1 ; sh:maxCount 1 ;
+          sh:or ( [ sh:datatype xsd:date ] [ sh:datatype xsd:gYear ] ) ] ,
+        [ sh:path schema:endDate ; sh:maxCount 1 ; sh:datatype xsd:gYear ] ,
+        [ sh:path schema:about ; sh:maxCount 1 ; sh:class schema:Vehicle ] .
+
+ms:Pagina a sh:NodeShape ;
+    sh:targetClass schema:WebPage ;
+    sh:property
+        [ sh:path schema:mainEntity ; sh:minCount 1 ; sh:maxCount 1 ; sh:class schema:Place ] ,
+        [ sh:path schema:dateCreated ; sh:maxCount 1 ; sh:datatype xsd:dateTime ] ,
+        [ sh:path schema:dateModified ; sh:maxCount 1 ; sh:datatype xsd:dateTime ] ,
+        [ sh:path schema:license ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ,
+        [ sh:path schema:author ; sh:maxCount 1 ; sh:class schema:Person ] .
+
+ms:Coordinaten a sh:NodeShape ;
+    sh:targetClass schema:GeoCoordinates ;
+    sh:property
+        [ sh:path schema:latitude ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ;
+          sh:minInclusive -90 ; sh:maxInclusive 90 ] ,
+        [ sh:path schema:longitude ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ;
+          sh:minInclusive -180 ; sh:maxInclusive 180 ] .
+
+ms:Geometrie a sh:NodeShape ;
+    sh:targetClass geo:Geometry ;
+    sh:property [ sh:path geo:asWKT ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype geo:wktLiteral ] .
+
+ms:Eigenschap a sh:NodeShape ;
+    sh:targetClass schema:PropertyValue ;
+    sh:property
+        [ sh:path schema:name ; sh:minCount 1 ; sh:languageIn ( "nl" "en" ) ; sh:uniqueLang true ] ,
+        [ sh:path schema:value ; sh:minCount 1 ] .
+
+# Identificatie uit een ander systeem: altijd met een soortaanduiding en één waarde
+ms:Identificatie a sh:NodeShape ;
+    sh:targetObjectsOf schema:identifier ;
+    sh:or ( [ sh:nodeKind sh:Literal ]
+            [ sh:class schema:PropertyValue ;
+              sh:property [ sh:path schema:propertyID ; sh:minCount 1 ; sh:maxCount 1 ] ,
+                          [ sh:path schema:value ; sh:minCount 1 ; sh:maxCount 1 ] ] ) .
+
+ms:Type a sh:NodeShape ;
+    sh:targetClass skos:Concept ;
+    sh:property
+        [ sh:path skos:prefLabel ; sh:minCount 1 ; sh:languageIn ( "nl" "en" ) ; sh:uniqueLang true ] ,
+        [ sh:path skos:inScheme ; sh:minCount 1 ; sh:maxCount 1 ] .

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In 1695 verbrand bij de aanval op St. Malo, stak houten fort in brand.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><em>Herder NIMH.</em></li></ul></div>\n",
+ "code": "herder-1693",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-08-25 18:13:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1693",
+ "firstyearend": null,
+ "id": "1567",
+ "lastdate": null,
+ "lastyear": "1695",
+ "lastyearend": null,
+ "lat": "48.6569538",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Saint Malo, Frankrijk",
+ "lon": "-2.0444870",
+ "modified_on": "2020-08-25 18:15:45",
+ "name": "Herder",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Trekt 1908 de Stoomschip Flamingo vlot.<br>1913 gestationeerd te Bengkalis<br>1933 gestationeerd te Kaimana</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002836.jpg?modifiedon=1633512909\" alt=\"Leiden University Libraries. Digital Collections\"> <div class=\"img-source\">Leiden dig. images, KITLV A260</div> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: Schroefstoomjacht</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "albertine",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-10-06 11:30:44",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2661",
+ "lastdate": null,
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-3.7554563",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ambon bay, Indonesië",
+ "lon": "128.0648804",
+ "modified_on": "2025-06-14 18:38:35",
+ "name": "Albertine",
+ "type": "wreck"
+}
