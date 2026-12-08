@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Amsterdam, 1760<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94876\">DAS 3825.1</a></li><li>NA 1.11.01.01 inv. Nr. 551<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000197.jpg\">Lijst van alle zoodanige Schepen</a></li></ul></div>\n",
+ "code": "aschat",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-01 20:06:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1760",
+ "firstyearend": null,
+ "id": "740",
+ "lastdate": "1776-08-02",
+ "lastyear": "1776",
+ "lastyearend": null,
+ "lat": "-7.4844398",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sabalana eilanden, Indonesia",
+ "lon": "117.3485314",
+ "modified_on": "2025-06-27 22:20:37",
+ "name": "Aschat",
+ "type": "wreck"
+}

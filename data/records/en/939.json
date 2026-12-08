@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Schollevaar</em></strong> departed on 24-12-1667 from Rotterdam.<br>The ship was wrecked at the coast of Africa about 9 miles north of the Cape on 31-05-1668.</p> <p>The ship was run ashore by the drunken skipper in a north-westerly gale. Unfortunately, two people drowned in the process, with one of the casualties being the skipper himself.</p> <p>The <em>Schollevaar</em> might be the same wreck as the Yzerfontein cannon wreck, but further research needs to be done.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Romboutz Hackert</td></tr><tr><th scope=\"row\">Tonnage</th><td>90 ton (45 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92169\">Details of voyage 1086.1</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J. (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/18/file/NL-HaNA_1.11.06.18_18_0059?eadID=1.11.06.18&amp;unitID=18&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap 1-6-1668</a></li></ul></div>\n",
+ "code": "schollevaar",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-22 13:41:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1667",
+ "firstyearend": null,
+ "id": "939",
+ "lastdate": "1668-05-31",
+ "lastyear": "1668",
+ "lastyearend": null,
+ "lat": "-34.1416363",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cape Town, South Africa",
+ "lon": "18.3008194",
+ "modified_on": "2026-03-09 18:56:38",
+ "name": "Schollevaar",
+ "type": "wreck"
+}

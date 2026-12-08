@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship was lost on a voyage to Japan on 14-08-1719 near Taiwan.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: 1717<br>Yard: Amsterdam<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>145 Amsterdam&nbsp;feet (41.1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93397\">Details of voyage 2349.1 from Texel to Batavia</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=480&amp;accessor=search_in_text&amp;source=7&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%\">Generale missiven Deel 7, 467</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0032?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">NA-1.11.01.01-551, Lijst van alle zoodanige Schepen</a></li></ul></div>\n",
+ "code": "catharina",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-03 10:54:04",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1717",
+ "firstyearend": null,
+ "id": "790",
+ "lastdate": "1719-08-14",
+ "lastyear": "1719",
+ "lastyearend": null,
+ "lat": "25.3694640",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Taiwan Strait",
+ "lon": "120.6755135",
+ "modified_on": "2024-12-07 14:23:50",
+ "name": "Catharina",
+ "type": "wreck"
+}

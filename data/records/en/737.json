@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><strong>Attack on Macau</strong> <br>The Tiger was part of a fleet sent to China by the VOC to establish a foothold for trade there. On 24th June 1622 the fleet of 16 ships under commander Reyersen and 1,300 men arrived attacked Macao. The troops landed on the beach south east of the city. The first line of defence was quickly overrun. But then things went wrong for the Dutch. They met with stubborn resistance from the Portuguese. The attack failed and the Dutch were beaten back. This battle in Macao was the greatest ever victory for the Portuguese against the Dutch in the Far East.</p> <p>[1] Colenbrander 1919; p 724. Bontekoe 1646; 35<br>The fleet: Sint. Kruisz, The Haen, The Tijger and The Victoria (yachts) Zierickzee, Groningen, Delft, Enchuysen, De Galliasse, , St. Nicolaes and the Palleacatte. Cleen Tholen, Sincapura, Sampson, De Hoop and two English ships The Bear and The Bul The English provided ships for a combined naval force in the East called the fleet of defence to attack Spanish and Portuguese ships.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Amsterdam, 1617<br>Tonnage: 60 last</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Krul, Dirk Gerritsz.</td></tr><tr><th scope=\"row\">People on board</th><td>35</td></tr><tr><th scope=\"row\">Tonnage</th><td>140 ton (70 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/100/file/NL-HaNA_1.04.02_100_0234?eadID=1.04.02&amp;unitID=100&amp;query=100\">NL-HaNA_1.04.02_100_0234</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02\">NA 1.04.02 (VOC) 7343 (scan 418): Punt 30 van de resoluties van de vergadering van de H XVII oktober 1616</a></li><li>Nationaal archief<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02\">NA 1.04.02 (VOC) 228, p. 54 (scan 68): Goedkeuring aankoop kamer Amsterdam 2-1-1617</a></li><li>Nationaal Archief<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1081/file/NL-HaNA_1.04.02_1081_0001\">NA 1.04.02 (VOC) 1081, fol. 53v (scan 114): Journaal Reijersen 24-9-1622</a></li><li>Groeneveldt M.J. van, (1898)<br /><em>De Nederlanders in China</em></li></ul></div>\n",
+ "code": "tijger-1622",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-30 14:57:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1616",
+ "firstyearend": null,
+ "id": "737",
+ "lastdate": "1622-09-20",
+ "lastyear": "1622",
+ "lastyearend": null,
+ "lat": "23.2275491",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Xiamen, China",
+ "lon": "116.9406736",
+ "modified_on": "2025-06-27 22:19:06",
+ "name": "Tijger",
+ "type": "wreck"
+}

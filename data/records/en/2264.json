@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In the evening of 6 March 1940, the Vecht left Rotterdam in ballast to Lobito. The ship was going to fetch grain for the government, ter<br>strengthening the strategic food supply.<br>The ship was lost shortly after departure. It was not until long after the war that it became known that on 7 March 1940, shortly after midnight on the North Sea near the Steenbank, she had been torpedoed by the German submarine U 14 (Oblt. Wohlfarht).</p> <p>The torpedo had hit about 30 meters behind the center of the VECHT target and the ship had disappeared into the waves in about 20 minutes.<br>No survivors.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Steam merchantman<br>Name: Graakallen 1917-18, Vecht v.a. 1918<br>Built: A. Vuyk &amp; Zonen, Capelle aan den IJssel, ZH, 1917<br>Owner: N.V. Houtvaart, Rotterdam</p> <p>Complement:<br>Pieter Smit. Kapitein<br>M.J. Regoord. 1e Stuurman<br>A.G. van Heulen. 2e Stuurman<br>M.J.A. Bontekoe. 1e Machinist<br>W. de Munnik. 2e Machinist<br>J.H. v.d. Berg. 3e Machinist<br>W.K. van Driel. Assistent-machinist.<br>L.W.J. Snelders. Kok.<br>Opschoor. Hofmeester.<br>P.A. Barbier. Messroom-bediende<br>H.A. Dreesmna. Mat.-lampenist<br>J. Boelhouwers. Matroos<br>H. v.d. Polder. Matroos<br>H. Tap. Matroos<br>P. v.d. Linden. Matroos.<br>K. van Seters. Matroos.<br>&nbsp;G. v.d. Linden. Donkeyman.<br>&nbsp;A.J. Siebel. Stoker.<br>L. Klijn. Stoker.<br>C. Hoogstad. Stoker.,<br>A. Varekamp. Tremmer.<br>J. Voets. Tremmer.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Smit, P.</td></tr><tr><th scope=\"row\">People on board</th><td>22</td></tr><tr><th scope=\"row\">Power</th><td>1100 hp</td></tr><tr><th scope=\"row\">Speed</th><td>9 knots ~ 10 mph (17 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>280 &frac34; feet (85.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>40 feet (12.2 m)</td></tr><tr><th scope=\"row\">Draft</th><td>19 feet (5.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1965 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=6927\">Vecht</a></li><li>Uboat.net<br /><a href=\"https://www.uboat.net/boats/successes/u14.html\">U 14</a></li><li>Bezemer, K.W.L. (1986)<br /><em>Geschiedenis van de Nederlandse Koopvaardij in de Tweede Wereldoorlo</em><br />Elsevier, Amsterdam/Brussel</li></ul></div>\n",
+ "code": "vecht",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-23 11:55:55",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1917",
+ "firstyearend": null,
+ "id": "2264",
+ "lastdate": "1940-03-07",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "51.7205545",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Windpark Borselle I, Netherlands",
+ "lon": "3.1209564",
+ "modified_on": "2025-06-11 19:49:05",
+ "name": "Vecht",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: river cannon boat from Thor class</p> <p>Build: Christie, Nolet &amp; Kuiper in Delfshaven, 1879<br>Commissioned: 22 October 1894<br>Decommisioned:&nbsp;12 May 1940</p> <p>Dimensions: 27,8 x 8,5 x 2,2 m<br>Tonnage: 270 ton</p> <p>Complement: 34</p> <p>Machine: 121 pk<br>Speed: 7,5 knts<br>Armament: 1 x 3,7 cm canon</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "hrms-bulgia",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-17 14:43:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1876",
+ "firstyearend": null,
+ "id": "850",
+ "lastdate": "1940-05-12",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "51.4452774",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vlissingen, Netherlands",
+ "lon": "3.4948883",
+ "modified_on": "2025-06-07 20:57:05",
+ "name": "Hr.Ms. Bulgia",
+ "type": "wreck"
+}

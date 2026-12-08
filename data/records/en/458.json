@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Name: <em>Slot ter Hoge</em> or <em>'t Slot ter Hooghe</em></p> <p>Built: 1726, at a VOC wharf in Middelburg</p> <p>Chamber: Zeeland</p> <p>Length: 145 ft</p> <p>Weight: 425 last, 850 ton</p> <p>Complement: 180</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "slot-ter-hoge-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-03-27 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1726",
+ "firstyearend": null,
+ "id": "458",
+ "lastdate": null,
+ "lastyear": "1732",
+ "lastyearend": null,
+ "lat": "15.1960000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ilha de Mayo, Cape Verde",
+ "lon": "-23.0830000",
+ "modified_on": "2025-06-06 15:21:08",
+ "name": "Slot ter Hoge",
+ "type": "wreck"
+}

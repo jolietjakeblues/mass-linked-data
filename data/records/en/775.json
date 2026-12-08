@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The first outward journey began on December 10, 1655. De Achilles made three return journeys between 1655 and 1666. After that, the ship continued to serve in Asia. i.a. on the way to Japan. In 1667 she sailed twice from Batavia to the Cape Colony to supply it.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003100.jpg\" alt=\"Drawed Map op Siam, Vietnam and Cambodia.\"> <div class=\"img-source\">NA_4.VELH_130</div> <figcaption class=\"img-description\">This map shows both Siam and Cochin China (Vietnam). The island Champello is on the top right corner of themap. North of the island the Achilles was wrecked</figcaption> </figure> <p><strong>cargo</strong><br>On 29th may 1669 The Achilles was in Siam (present day Thailand) to take cargo destined for Japan. The cargo consisted of:</p> <p>720 picol sappan wood, 2025 stucco cow and buffalo hides, 29535 stucco assorted deer skins, 1000 catty wasch, 4 jars achar, 5 jars salted limes, 4 jars lime juice, 4 canassers with dabs. The value of the cargo was f 44461.</p> <p>Deer skins and sappan wood were important exports of Siam.</p> <p>Last trip<br>The Achilles departed Siam on 5 July but never arrived in Japan. She took water on the island of Champello (Cu Lao Cham, Vietnam) after July 27. The ship departed from there about August 12. She ran into a storm then, or a few days later on August 20, and was wrecked. De Eendracht, who had come into the storm from Japan at the same height, had seen a ship's bow drifting into the sea.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nationaal archief<br /><em>Aankoop: NA 1.04.02 (VOC) 235 (Res K Amst.) [scan 138]</em></li><li><a href=\"https://babel.hathitrust.org/cgi/pt?id=mdp.39015020146091&amp;view=1up&amp;seq=462&amp;q1=Achilles\">Dagregister Bartavia, 22-11-1669</a></li><li><em>Lading: 1.04.02 VOC 1269, fol. 340, 341</em></li></ul></div>\n",
+ "code": "achilles",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-18 17:50:28",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1655",
+ "firstyearend": null,
+ "id": "775",
+ "lastdate": null,
+ "lastyear": "1669",
+ "lastyearend": null,
+ "lat": "17.3233719",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "ten noorden Cu Lao Cham (Champello), Vietnam",
+ "lon": "110.5059814",
+ "modified_on": "2025-07-21 12:21:25",
+ "name": "Achilles",
+ "type": "wreck"
+}

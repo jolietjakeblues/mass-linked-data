@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Found in 1925 by local fishermen. The first investigations took place in 1950. In ten&nbsp;days 1100 (wine) amphora&rsquo;s were retrieved from the wreck with a mechanical bucket. Only 110 stayed intact. There were&nbsp;no site plan or drawings made.</p> <p>However primitive, this was one of the first maritime archeology investigations. It urged the new discipline of maritime archeology to develop more scientific methods (see also Grand Conglou&eacute; wreck).</p> <p>Between 1961-1971 archaeologist Nino Lamboglia supervises the recovery of the <br>remaining cargo. The site was dated to ca. 100 BC by Campanian black glazed ware indicates port of call in the Naples region.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000585.gif\" alt=\"Albenga wreck\"> <figcaption class=\"img-description\">Wine amphorae museo Navale Romano, Albenga.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Roman cargo ship. <br>Corbita or Navis Oneraria.<br>Length: ca. 40 m<br>Capacity : 400-450 tons <br>Cargo : 11.000 amphora's wine from Campania.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000583.jpg\" alt=\"The image probably shows a Phoenician ship, depicted on a relief\"> <figcaption class=\"img-description\">Roman corbita.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000584.gif\" alt=\"wooden model of a sailing ship\"></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck was found in 1925 by local fishermen.</p> <p>First archaeological investigated in 1950.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://oxrep.classics.ox.ac.uk/databases/sites/italy/albenga/\">Databases | The Oxford Roman Economy Project</a></li><li><em>B.M. Encyclopaedia of Underwater and Maritime Archaeology.</em></li></ul></div>\n",
+ "code": "albenga-wreck",
+ "country": "Italy",
+ "countrycode": "IT",
+ "created_on": "2011-12-30 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-100",
+ "firstyearend": null,
+ "id": "296",
+ "lastdate": null,
+ "lastyear": "-90",
+ "lastyearend": null,
+ "lat": "44.0425500",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Albenga, Italy",
+ "lon": "8.2287600",
+ "modified_on": "2025-06-19 20:32:11",
+ "name": "Albenga wreck",
+ "type": "wreck"
+}

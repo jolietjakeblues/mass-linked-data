@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Goede Trouw</em> sunk while sailing from Batavia to Japan in 1791. One of the casualties was the newly apointed manager of Deshima Hendrik Andries Ulps.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95701\">Details of voyage 4663.2 from Rammekens to Batavia</a></li></ul></div>\n",
+ "code": "goede-trouw",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-30 13:59:01",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1786",
+ "firstyearend": null,
+ "id": "979",
+ "lastdate": null,
+ "lastyear": "1791",
+ "lastyearend": null,
+ "lat": "15.0000001",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "South China Sea",
+ "lon": "114.9999999",
+ "modified_on": "2024-06-21 14:09:59",
+ "name": "Goede Trouw",
+ "type": "wreck"
+}

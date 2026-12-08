@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Rijksdorp</em> was a <em>retourschip</em> made by the Dutch East India Trading Company in 1713. She was lost on a reef in the Gulf of Bone in 1734. On her last voyage she was accompanied by another ship called the <em>Stad Leiden</em>. They both carried clove with a total weight of 407.034 lb.(184.627 kg). A total of 179.008 lb. of clove was lost when the <em>Rijksdorp</em> sank. All of its crew members were saved.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Chamber: Amsterdam.</p> <p>Yard: Amsterdam.</p> <p>Length: 145 foot.</p> <p>Crew: 175-280.</p> <p>Tonnage: 792.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "rijksdorp",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2018-01-16 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1713",
+ "firstyearend": null,
+ "id": "591",
+ "lastdate": null,
+ "lastyear": "1734",
+ "lastyearend": null,
+ "lat": "-6.2580000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gulf of Boni, Indonesia",
+ "lon": "122.7500000",
+ "modified_on": "2025-06-06 22:15:08",
+ "name": "Rijksdorp",
+ "type": "wreck"
+}

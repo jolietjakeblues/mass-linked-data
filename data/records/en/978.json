@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>The Heemstede</em> was a flute ship probably purchased in 1640.(1)</p> <p>She made 1 homeward bound trip (Texel 3-5-1640, Batavia 17-12-1640, Texel 1641).<br>Her second departure started on 14-1-1642. She then continued to serve in Asia.&nbsp;The Heemstede sailed between Bengal and Batavia, among other places.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004306.jpg\" alt=\"painting of a smoking ship, lying on its side on the water, with a dark sky\"> <div class=\"img-source\">Collectie Het Scheepvaartmuseum, Amsterdam</div> </figure> <p><strong>Heemstede burned</strong><br>The Heemstede was in Pipeley (Baliapal) Bengal in 1650 - being a decommissioned old ship - she was pulled onto dry land in early October to burn the hull clean and remove fouling.</p> <p>Due to carelessness, the flames burst into the ship through the porthole of the constabel room (aft). The Heemstede burned down completely. Two men were killed.&nbsp;Later, skipper Barend Jansen died: \"apparently you died after a heartache on the Herwaerts Reyso in the Straet Sunda of the World.\"</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>400 ton (200 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91696\">Details of voyage 0579.2 from Texel to Batavia</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7346/file/NL-HaNA_1.04.02_7346_0431?eadID=1.04.02&amp;unitID=7346&amp;query=7346\">NL-HaNA_1.04.02_7346_0431 equipage lijst</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=459&amp;accessor=search_in_text&amp;source=2&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26\">Generale missiven Deel 2, 447</a></li></ul></div>\n",
+ "code": "heemstede",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-30 13:50:41",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1640",
+ "firstyearend": null,
+ "id": "978",
+ "lastdate": "1650-10-09",
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "21.6191726",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Baliapal, India",
+ "lon": "87.2641248",
+ "modified_on": "2025-06-30 17:54:49",
+ "name": "Heemstede",
+ "type": "wreck"
+}

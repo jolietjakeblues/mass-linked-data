@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>&nbsp;Type:&nbsp;river cannon boat from Thor class, rebuilt in 1910&nbsp;as minesweeper</p> <p>Built: Christie, Nolet &amp; Kuiper in Delfshaven. 1878<br>Commissioned: 1879<br>Dimensions: 27,8 x 8,5 x 2,2 m<br>Tonnage: 272 ton</p> <p>Complement: 34</p> <p>Machine: 121 pk<br>Speed: 7,5 knts<br>Armament: 2 x 5 cm canon, 1 x 12,7 mm mitrailleur</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "hrms-balder",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-17 14:49:40",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1879",
+ "firstyearend": null,
+ "id": "851",
+ "lastdate": null,
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "51.8916555",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bolnes, Netherlands",
+ "lon": "4.5819227",
+ "modified_on": "2025-06-07 20:57:28",
+ "name": "Hr.Ms. Balder",
+ "type": "wreck"
+}

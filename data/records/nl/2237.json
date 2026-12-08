@@ -1,17 +1,17 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Zeeland maakte tussen 1783-1793 slechts twee uitreizen. Ze vertrok voor haar laatste reis naar Azi&euml; 30 maart 1791 uit Zeeland Ze kwam in Batavia aan en vertrok vandaar naar China. In 1792 liep de <strong><em>Zeeland</em></strong> Canton binnen. Vandaar vertrok ze met thee en porcelijn naar Nederland.</p> <p>Op de thuisreis strandde het schip in een noordwester storm op 22 mei 1793 in de Tafelbaai bij Kaapstad. Alle bemanningsleden overleefden de schipbreuk. De lading werd overgenomen door de 'Dregterland' en in 1794 geveild onder naam van de 'Dregterland'.</p> <p>Het Casco werd verkocht.</p> <p>In het <a href=\"https://www.coinarchives.com/w/lotviewer.php?LotID=6287216&amp;AucID=7254&amp;Lot=1496&amp;Val=ebd7a6d7bb2918b9ccb3307d20304af7\">Coin Archive</a> wordt een Duit aangeboden recovered from: Zeeland, sunk in 1793 off South Africa.<br><br></p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003495.jpg\" alt=\"De afbeelding toont een Nederlandse koperen munt genaamd een \"> <div class=\"img-source\">Coin archive</div> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Tjerksz., Albert</td></tr><tr><th scope=\"row\">Lengte</th><td>150 voet (45,7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1150 ton (575 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/99136\">DAS 8353.2.</a></li><li><em>SAHRA Database.</em></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024).<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished].</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De<em><strong> Zeeland</strong></em> maakte tussen 1783-1793 slechts twee uitreizen. Ze vertrok voor haar laatste reis naar Azi&euml; 30 maart 1791 uit Zeeland Ze kwam in Batavia aan en vertrok vandaar naar China. In 1792 liep de <strong><em>Zeeland</em></strong> Canton binnen. Vandaar vertrok ze met thee en porselein naar Nederland.</p> <p>Op de thuisreis strandde het schip in een noordwester storm op 20 mei 1793 in de Tafelbaai bij Kaapstad. Alle bemanningsleden overleefden de schipbreuk. De lading werd overgenomen door de '<em>Dregterland</em>' en in 1794 geveild onder naam van de 'Dregterland'. Het Casco werd verkocht.</p> <p>In het <a href=\"https://www.coinarchives.com/w/lotviewer.php?LotID=6287216&amp;AucID=7254&amp;Lot=1496&amp;Val=ebd7a6d7bb2918b9ccb3307d20304af7\">Coin Archive</a> wordt een Duit aangeboden recovered from: Zeeland, sunk in 1793 off South Africa.<br><br></p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003495.jpg\" alt=\"De afbeelding toont een Nederlandse koperen munt genaamd een\"> <div class=\"img-source\">Coin archive</div> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Tjerksz., Albert</td></tr><tr><th scope=\"row\">Tonnage</th><td>1150 ton (575 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/99136\">DAS 8353.2</a></li><li><a href=\"https://htrhub.dekok.xyz/document/voc/csvswm3B?query=Sterrenschans&amp;page=7&amp;position=3&amp;spelling=2&amp;sensitivities=2&amp;semantic=1&amp;invFrom=1053&amp;invTo=11024&amp;periodFrom=1793&amp;periodTo=1800\">NA VOC Inv. nr. 4358 (scan 210)</a></li><li> La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</a></li></ul></div>\n",
  "code": "zeeland-1783",
  "country": "Nederland",
  "countrycode": "NL",
  "created_on": "2020-10-13 14:01:46",
  "deleted_on": null,
- "feet": "feet",
+ "feet": "adam_feet",
  "firstdate": null,
  "firstyear": "1783",
  "firstyearend": null,
  "id": "2237",
- "lastdate": "1793-05-25",
+ "lastdate": "1793-05-20",
  "lastyear": "1793",
  "lastyearend": null,
  "lat": "-33.9079898",
@@ -19,9 +19,9 @@
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "Table Bay, Western Cape, Zuid-Afrika",
+ "location": "Tafel Baai, Zuid-Afrika",
  "lon": "18.4679697",
- "modified_on": "2025-07-08 14:10:19",
+ "modified_on": "2026-05-08 12:57:15",
  "name": "Zeeland",
  "type": "wreck"
 }

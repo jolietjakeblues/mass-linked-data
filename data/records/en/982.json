@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1762 the <em>Getrouwigheid</em> ran aground in the Bay of Goa and was wrecked.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: VOC-werf in Hoorn, 1744<br>Length: 136 voet<br>Tonnage: 425 last (850 ton)<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94850\">DAS 3799.5</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0065?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol. 62</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=196&amp;accessor=search_in_text&amp;source=14_1&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D\">Generale missiven Deel 14, 183</a></li></ul></div>\n",
+ "code": "getrouwigheid",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-31 12:31:39",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1744",
+ "firstyearend": null,
+ "id": "982",
+ "lastdate": "1762-02-14",
+ "lastyear": "1762",
+ "lastyearend": null,
+ "lat": "15.4090124",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vasco da gama, Goa, India",
+ "lon": "73.7821065",
+ "modified_on": "2025-06-23 12:45:02",
+ "name": "Getrouwigheid",
+ "type": "wreck"
+}

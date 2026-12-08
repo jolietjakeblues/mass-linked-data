@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Lost sight of by the accompanying ships since 26-01-1739.</p> <p>Wrecked between Mauritius Bengal and the Cape.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Fluyt</p> <p>Built: yard Rotterdam, 1720</p> <p>Owner: DEIC chamber of Rotterdam</p> <p>Length: 130 ft</p> <p>Tonnage: 300</p> <p>Complement: 70</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97885\">Details of voyage 7054.5 from Bengal</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/89/file/NL-HaNA_1.11.06.18_89_0028?eadID=1.11.06.18&amp;unitID=89&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap, 4-3-1739</a></li></ul></div>\n",
+ "code": "krooswijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-11-05 17:32:01",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1720",
+ "firstyearend": null,
+ "id": "877",
+ "lastdate": "1739-01-26",
+ "lastyear": "1739",
+ "lastyearend": null,
+ "lat": "-28.4178289",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan",
+ "lon": "51.4387419",
+ "modified_on": "2025-07-06 18:18:49",
+ "name": "Krooswijk",
+ "type": "wreck"
+}

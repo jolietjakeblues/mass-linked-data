@@ -1,0 +1,27 @@
+{
+ "author": "Hans Hoogendijk",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>U-31 departed from Wilhelmshafen on the 13th of January 1915 never to be seen again. It was believed she struck a mine somewhere in the North Sea. But there was also a story that after her alleged sinking she stranded on the English East coast. The boat was intact with the entire crew all lying peacefully but dead in their bunks. Supposedly died in their sleep when the ship was resting on the seabed. After months on the seabed the ship washed ashore intact.</p> <p>The <a href=\"https://books.google.nl/books?id=Ym0wUR8LNCEC\">story fuelled tales</a> of phantom sub marines and&nbsp;for a long&nbsp;time it was believed to be true. In September 2015 the Dutch wreck-diving team Lamlash discovered the wreck of the U31 65 miles west of IJmuiden. So the story can not be true. The U 31 ran on a mine and sank on her first patrol.</p> <h2>Discovery</h2> <p>U-31 was identified on 9 September 2015 by the Dutch <a href=\"http://www.lamlash.nl/\">Lamlash</a> wreck-diving team on a place about 65 nautical miles west of IJmuiden (NL) a few miles from the Dutch border in British waters.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>German submarine type U 31. Eleven boats commisioned. Double-hull ocean going submarines. Considered very good high sea boats.</p> <p>Built: Kiel Germania werft 1912. Launched 7 jan 1914. Commisioned 18-9-1914.<br>Length: 64.70 m.<br>Beam : 6.32 m.<br>Draught: 3.56 m.<br>Displacement: 685 (surface).<br>Armament: 4 torpedo tubes 6 torpedo's. <br>Deck gun: 105 mm.<br>Complement: 4 officers &amp; 31 enlisted.<br>Commander: Siegfried Wachendorff oberleutnant zur See.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001252.jpg\" alt=\"U31.\" height=\"1178\"><figcaption class=\"img-description\">U31.</figcaption></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001253.jpg\" alt=\"SM U31\"></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://en.wikipedia.org/wiki/SM_U-31_%28Germany%29\">Wikipedia U31</a></li><li><a href=\"http://www.uboat.net/wwi/boats/index.html?boat=31\">U31 on U boat.net</a></li><li>Wikipedia<br /><a href=\"https://de.wikipedia.org/wiki/U_31_(U-Boot,_1914)\">U 31</a></li><li>Carl van Dijk<br /><a href=\"https://www.youtube.com/watch?v=5lT3CZs7u9o\">Lost German WW1 submarine discovered</a></li></ul></div>\n",
+ "code": "u-31",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2015-12-11 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1912",
+ "firstyearend": null,
+ "id": "555",
+ "lastdate": null,
+ "lastyear": "1915",
+ "lastyearend": null,
+ "lat": "52.5830000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "65 miles west of IJmuiden, Netherlands",
+ "lon": "2.8630000",
+ "modified_on": "2024-09-04 09:15:20",
+ "name": "U 31",
+ "type": "wreck"
+}

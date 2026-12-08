@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>The Falcon</strong></em> (Valk) was wrecked near <em>Fort Gelria</em> on the Coromandel Coast in India. This was the VOC's headquarters for the Coromandel Coast. Cotton clothing was manufactured there on a large scale. From 1620 onwards, a gunpowder factory supplied the VOC in Asia.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003465.jpg\" alt=\"landkaart van de Coromandel kust in India\"> <div class=\"img-source\">4VEL-255-det</div> </figure> <p><em>The Falcon</em> was a war yacht stationed on the Coromandel Coast in 1637, alongside the <em>Klein Hollandia</em>&nbsp;and the <em>Doornenburg</em>. On September 12, 1638, the ship was at Paliacatta and under orders to sail to Ceylon; however, on October 13, a storm tore it from its anchors, and it was wrecked on the rocks.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Willemsz.</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Huygens ING<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91516\">DAS 0478.1</a></li><li><a href=\"https://htrhub.dekok.xyz/document/voc/yK7aEAZI?query=Valck&amp;page=1&amp;position=0&amp;spelling=0&amp;sensitivities=0&amp;semantic=1&amp;invFrom=1053&amp;invTo=11024&amp;periodFrom=1640&amp;periodTo=1641\">Inv. nr. 1129 (scan 415)</a></li></ul></div>\n",
+ "code": "valk-1636",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-31 14:14:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1636",
+ "firstyearend": null,
+ "id": "1271",
+ "lastdate": "1638-10-13",
+ "lastyear": "1638",
+ "lastyearend": null,
+ "lat": "13.4198438",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulicat, India",
+ "lon": "80.3346828",
+ "modified_on": "2026-10-13 09:14:54",
+ "name": "Valk",
+ "type": "wreck"
+}

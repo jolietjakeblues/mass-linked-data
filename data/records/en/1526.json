@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Heijink",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On 22 July 1917, SS Breda was on her way from Rotterdam to London, loaded with potatoes. 8 miles to the Southwest of the light ship Noord-Hinder, the German submarine UB-35 tried to stop the freighter with a shot ahead. The Breda refused to stop and managed to escape from the U-boat, which fired several shots on the fleeing vessel. Later that day, the Breda was torpedoed without warning by UB-18. The crew was rescued by a British destroyer, which took them to the light ship Noord-Hinder. After about 24 hours, they were picked up there by a pilot vessel and taken to the port of Vlissingen.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: <br>Built: E.J. Smit &amp; Zoon, Hoogezand, Groningen, Netherlands, 1915<br>Owner:&nbsp;N.V. Maatschappij Stoomschip 'Breda', Rotterdam, Zuid-Holland, <br>Propulsion: steam. Triple Expansion<br>Dimensions: 36.27 x&nbsp;6.78 x&nbsp;3.04<br>Tonnage: 257 gross, 125 netto</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>W. K. de Wit</td></tr><tr><th scope=\"row\">Power</th><td>210 hp</td></tr><tr><th scope=\"row\">Speed</th><td>7 knots ~ 8 mph (13 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>119 feet (36.3 m)</td></tr><tr><th scope=\"row\">Draft</th><td>9 &frac34; feet (3 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>257 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck is completely unrecognizeable and spread over an area of 45 by 10 meters. The remains were probably cleared in 1982, together with those of several other wrecks.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=1107\">Maritiem Historische databank, BREDA - ID 1107</a></li><li>Agentschap Onroerend Erfgoed<br /><a href=\"http://www.maritieme-archeologie.be/WK_Ship_GenView.aspx?ObjCId=1790&amp;type=1&amp;utype=guest\">Breda SS</a></li><li>Dirk Termote en Tomas Termote (2009)<br /><em>Schatten en scheepswrakken: boeiende onderwaterarcheologie in de Noordzee</em><br />z.p., Schuyt</li></ul></div>\n",
+ "code": "ss-breda",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-31 17:02:21",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1915",
+ "firstyearend": null,
+ "id": "1526",
+ "lastdate": "1917-07-22",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "51.6271670",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Belgium",
+ "lon": "2.4748000",
+ "modified_on": "2025-06-10 16:54:04",
+ "name": "SS Breda",
+ "type": "wreck"
+}

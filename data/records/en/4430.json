@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Essequebo</strong></em> (Isekepe) was a ship in the service of the Dutch West India Company (WIC).</p> <p>The ship was on its way back from Essequibo to the Netherlands when it was attacked and captured near Shetland by 4 French privateers and taken to Dunkirk. The skipper was Frederick Convent, who had previously been skipper of the&nbsp;<a href=\"https://mass.cultureelerfgoed.nl/stad-tholen\">Stad Tholen</a>. He had also lost this ship two years earlier in the Essequebo River..</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004778.jpg\" alt=\"\"> <div class=\"img-source\">Zeeuws archief L105-187</div> </figure> <p>What became of the Essequebo in French service is unknown.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>nationaal archief, NWIC 1.05.01.02<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/648/file/NL-HaNA_1.05.01.02_648_0084\">ref. no. 648, pp 84</a></li><li>RAZ, WIC<br /><a href=\"https://www.zeeuwsarchief.nl/onderzoek-het-zelf/archief/?mivast=239&amp;mizig=210&amp;miadt=239&amp;miview=inv2&amp;milang=nl&amp;micode=105&amp;minr=993221\">ref. no. L 105, pp 187</a></li></ul></div>\n",
+ "code": "essequebo",
+ "country": "France",
+ "countrycode": "FR",
+ "created_on": "2026-09-03 13:26:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4430",
+ "lastdate": null,
+ "lastyear": "1678",
+ "lastyearend": null,
+ "lat": "59.7748464",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Shetland, United Kingdom",
+ "lon": "-1.6201758",
+ "modified_on": "2026-09-04 11:20:11",
+ "name": "Essequebo",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 10:00 on 4 March 1942 the Japanese sumarine I 7 she surfaced in the Indian Ocean 250 nautical miles (460 km) northwest of the Cocos Islands and opened fire with her deck guns on the Dutch 865-ton motor vessel Merkus, a merchant ship on a voyage from Tjilatjap, Java, to Colombo, Ceylon, with a cargo of rubber.[4] Merkus&prime;s crew abandoned ship without loss of life, after which I-7 sank the ship with gunfire at 08&deg;40&prime;S 094&deg;30&prime;E.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>188 &frac12; feet (57.4 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>865 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=4247\">Marhisdata ID 4247</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1930-1939%7C1937%7C&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bspatial%5D%5B%5D=Nederlands-Indi%C3%AB+%7C+Indonesi%C3%AB&amp;facets%5Bspatial%5D%5B%5D=Landelijk&amp;query=KNSM+MERKU\">lijst ned. stoom en motorschepen</a></li></ul></div>\n",
+ "code": "merkus",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-01-29 13:03:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1937",
+ "firstyearend": null,
+ "id": "4239",
+ "lastdate": "1942-03-04",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-7.9445918",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan",
+ "lon": "98.7363613",
+ "modified_on": "2025-06-16 23:01:43",
+ "name": "Merkus",
+ "type": "wreck"
+}

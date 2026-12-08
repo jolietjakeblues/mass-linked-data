@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Burgzand Noord 18 (BZN 18) is a 17<sup>th-</sup>century shipwreck.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Analysis of the multibeam sonar from 2009 revealed a new shipwreck (BZN 18) 40 m from the&nbsp;<a href=\"/burgzand-noord-3-bzn-3\">BZN 3</a> wreck. Prior to this, no clear structures had been visible. Dive research in 2013 revealed it to be a wreck approximately 25 m long. Little else is known about the site, except that it had already been severely attacked by shipworm.&nbsp;Since 1850, the area has deepened by approximately 6 m. It is striking that shortly after the appearance of the wreck at the seabed surface in 2009, a deep erosion pit quickly developed to the east side. In 2013, the pit reached its maximum depth of 3 m. Subsequently, the scour pit was filled and completely levelled out in 2015.</p> <p>During a dive survey in 2013, the height difference between the wreck and the east side was already more than 2 m. This, however, had disappeared in 2015, when the area around the wreck flattened out.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001315.png\" alt=\"image of a multibeam sonar, showing the height difference between the wreck and the east side\"></figure></div>\n",
+ "code": "burgzand-noord-18-bzn-18",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2018-01-03 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "584",
+ "lastdate": null,
+ "lastyear": "1700",
+ "lastyearend": null,
+ "lat": "53.0540000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wadden sea, Netherlands",
+ "lon": "4.9600000",
+ "modified_on": "2025-06-06 22:06:15",
+ "name": "Burgzand Noord 18 (BZN 18)",
+ "type": "wreck"
+}

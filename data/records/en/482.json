@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Historical Description</h2> <p><em>Rhoon</em> was built in the Netherlands by the Verenigde Oost-Indische Compagnie (VOC), the Dutch East India Company, in 1752, and made two successful voyages to the Dutch East Indies and back to the Netherlands.</p> <p>On the returning leg of her third voyage, <em>Rhoon</em>, along with the two other ships she was sailing with, <em>Sparenrijk</em> and<em> Rijder</em>, were caught in a violent storm, and all three ships were lost in the harbor of Matara in modern day Sri Lanka. The ship <a href=\"/marienbos\">Mari&euml;nbos</a> was wrecked in the same storm in the harbour of Colombo.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001167.jpg\" alt=\"Replica of a Dutch East Indiaman (18th century).\" width=\"2560\" height=\"2304\"><figcaption class=\"img-description\">Replica of a Dutch East Indiaman (18th century).</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: 1752 for the Dutch East India company (VOC) Chamber: Zeeland</p> <p>Wharf: Middelburg</p> <p>Length: 150 ft</p> <p>Tonnage: 1150 tons, 575 lasts</p> <p>Captain on final voyage: Jan Bernard Schaper</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001168.jpg\" alt=\"Rhoon\"><figcaption class=\"img-description\">A similar ship the Noord Nieuwland Cape town (anonymous).</figcaption></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.vocsite.nl/schepen/detail.html?id=10874\">Gegevens VOC-schip Rhoon</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=274&amp;accessor=search_in_text&amp;source=14_1&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D\">Generale missiven Deel 14, 261</a></li><li><em>Dutch-Asiatic Shipping in the 17th and 18th centuries</em></li><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94857\">Details of voyage 3806.3 from Rammekens to Ceylon</a></li></ul></div>\n",
+ "code": "rhoon",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-11-19 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1752",
+ "firstyearend": null,
+ "id": "482",
+ "lastdate": "1762-03-27",
+ "lastyear": "1762",
+ "lastyearend": null,
+ "lat": "5.9420519",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Matara, Sri Lanka",
+ "lon": "80.5428284",
+ "modified_on": "2025-04-07 11:33:57",
+ "name": "Rhoon",
+ "type": "wreck"
+}

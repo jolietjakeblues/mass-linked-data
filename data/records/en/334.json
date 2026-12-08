@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Overview</h2> <p>The ship the <em>Haan </em>was a yacht of the Dutch East India Company (VOC). This smaller type of ship was used in inter-Asian trade. On previous voyages the ship the <em>Haan</em> transported goods such as sugar, diamonds and pepper. She formed part of the fleet under Reijersen that attacked Macao and occupied the Pescadores Islands in 1622.</p> <p>On her last voyage she had Chinese porcelain and bars of silver on board. On the 20th of May 1628 the ship sank in the Bay of Batavia (present-day Jakarta). Batavia was the central hub of the VOC in Asia, making it one of the busiest ports in the region.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003827.jpg?modifiedon=1702900941\" alt=\"4.VElH 619.3. Gezicht op Batavia door J. Vingboons\"> <div class=\"img-source\">Nationaal Archief</div> </figure> <p>View of Batavia from the bay by Johannes Vingboons.</p> <p>The daily registers of Batavia mention that the ship was lost around five to six miles from Batavia in 28 fathoms of water. The cause was said to be a sudden tempest that became fatal to the ships since the aft gun ports were left open. One boy was lost with the ship, the rest were saved, but the cargo was lost (<em>Dagh-registers...</em>, volume 1, p. 334).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Tonnage: 75 last</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003835.jpg\" alt=\"Replica van de Duyfken onder zeil.\"> <div class=\"img-source\">Wikimedia Commons</div> </figure> <p class=\"figcaption\">Picture of a replica of a VOC yacht, the <em>Duyfken</em>, a ship similar in its type as the <em>Haan</em>.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>150 ton (75 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of the <em>Haan </em>has been discovered in the beginning of the 21st century and excavated by the salvage company Maritime Explorations. This project was led by Michael Flecker, the director of Maritime Explorations. Reports regarding this excavation are not available at the moment and have yet to be released. Thus there is no archaeological information available on the site and its contents. Hopefully there will be an excavation report available in the future. All that is known comes from a short description by Michael Flecker in the Newsletter of the Nautical Archaeology Society stating the following:</p> <p>\"The VOC yacht <em>Den Haan</em> sank near Batavia. A European wreck on the outskirts of Jakarta Bay, 32 m long, with six visible iron cannon, Chinese porcelain, and silver bars, is thought to be the <em>Den Haan</em>.\"<br>Michael Flecker, 'Unreported shipwrecks in Indonesia', Nautical Archaeology (newsletter of the Nautical Archaeology Society UK) 2005.4, p. 6.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91306\">Details of voyage 0268.1 from Texel to Jacatra</a></li><li><a href=\"https://archive.org/details/daghregistergeh01kologoog/page/n349/mode/2up?q=Haen\">Dagh-Register Batavia 1624-1629, 1896. Dagh-Register gehouden int Casteel Batavia vant passerende daer ter plaetse als over geheel Nederlandts-India Anno 1624-1629. - 's-Gravenhage: Martinus Nijhoff, 1896. [nl]</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0032?query=4932&amp;start=0&amp;search-type=item_code\">NL-HNL-HaNA_1.04.02_4932_0032aNA_1.04.02_4932_0032</a></li><li>Michael Flecker<br /><a href=\"https://www.academia.edu/33566466/Unreported_Shipwrecks_in_Indonesia\">Unreported shipwrecks in Indonesia', Nautical Archaeology (newsletter of the Nautical Archaeology Society UK) 2005.4, p6</a></li></ul></div>\n",
+ "code": "haan-1628",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-10-04 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1620",
+ "firstyearend": null,
+ "id": "334",
+ "lastdate": "1628-05-20",
+ "lastyear": "1628",
+ "lastyearend": null,
+ "lat": "-5.9670000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Teluk Jakarta, Indonesia",
+ "lon": "106.8330000",
+ "modified_on": "2025-07-14 11:52:14",
+ "name": "Haan",
+ "type": "wreck"
+}

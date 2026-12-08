@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em><strong>De Terschelling</strong></em> lag van november 1627 tot 1 juli 1628 op het eiland Maio.<br>Ze werd opgeblazen nabij Negapatnam tijdens een gevecht met de Portugezen op 14 april 1630.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91391\">Details of voyage 0353.1 from Texel to Pulicat.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em><strong>Terschelling&nbsp;</strong></em>&nbsp;was een jacht van de VOC. Ze vertrok op 12-10-1627 naar de Oost De vloot van dat najaar (de kermisvloot) bestond uit de schepen Delfshaven, Vliegende Draak, Kampen, Kamphaan, Nassau, Ter Veere, Vlieland, Terschelling, . Vlissingen, Wieringen, Prins Willem en Zeeburg.</p> <p>Een maal in Azi&euml; hadden de schepen&nbsp;Vlieland, Terschelling, Vlissingen en Kamphaan de bestemming Paliacatta (Pulicat) op de Coromandel kust (zuidoostkust van India).</p> <p>De Terschelling werd gestationeerd op de Coromandel kust.</p> <p>Op 24 april 1630 waren de 2 jachten Terschelling en Vlieland aan het kruisen voor de Portugese stad Negapatnam. De Terschelling werd verrast door 15 Portugese Fusto's toen ze uit het gezicht van de Vlieland was gelopen.&nbsp;Na lang vechten is de Terschelling in brand geraakt en gezonken. 16 man werden gevangen genomen waaronder de schipper en naar Ceylon afgevoerd.</p> <p>Het uitloop boek vermeld: \"op de custe van Cormandel in't slaen tegen de vijant gesprongen.\"</p>  <p class=\"note\">Daar had de VOC sinds 1610 een fort en haar belangrijkste handelskantoor in India gebouwd Geldria/Gelderland bij de stad Paliacatte.*</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Complement: 40<br>Bewapening: 12 stukken</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91391\">Details of voyage 0353.1 from Texel to Pulicat</a></li><li>Nationaal Archief, VOC<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1099/file/NL-HaNA_1.04.02_1099_0068\">ref. no. 1099, pp 68</a></li></ul></div>\n",
  "code": "terschelling-2ng",
  "country": "Nederland",
  "countrycode": "NL",
@@ -8,7 +8,7 @@
  "deleted_on": null,
  "feet": "feet",
  "firstdate": null,
- "firstyear": null,
+ "firstyear": "1627",
  "firstyearend": null,
  "id": "625",
  "lastdate": "1630-04-14",
@@ -21,7 +21,7 @@
  },
  "location": "Nagapattinam, India",
  "lon": "80.0167239",
- "modified_on": "2024-10-15 11:33:02",
+ "modified_on": "2026-05-02 16:43:22",
  "name": "Terschelling",
  "type": "wreck"
 }

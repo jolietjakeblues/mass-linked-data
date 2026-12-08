@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Archeology and history</h2> <p>The wreck was discovered on plot 36 OZ in the Flevopolder. The Flevopolder was part of the Zuiderzee, which is now reclaimed land. The Zuiderzee was an important inner sea that served as a transport hub in the central Low Countries for centuries. 450 shipwrecks are found in the province of Flevoland. 80 of these wrecks still lie buried in the soil and each year 1 or 2 new shipwreck sites are discovered. The OZ 36 was discovered in 1981 and excavated in 1983. Wood samples from the OZ 36 suggests a building date after just 1335 AD. The used wood for the construction was made of local wood (region Apeldoorn, Veluwe). The OZ 36 was probably deliberately sunken.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001109.jpg\" alt=\"Seal from Harderwijk.\"> <figcaption class=\"img-description\">Seal from Harderwijk.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001110.gif\" alt=\"Caravel and cog rigging.\"> <figcaption class=\"img-description\">Caravel&nbsp;and cog rigging.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: The OZ 36 was a 14th century cog. The cog was a spacious transport ship. Especially used during the Hanseatic period ca. 1200-1500 AD in Northwestern Europe. The bulk carrier of its time so to speak. OZ 36 is one of the best documented and researched Cogs.</p> <p>Length: 21.58 m, Keel: 19.6 <br>Width: 6.56 m <br>Speed: 7.7 kt.<br>Draught: 2.2<br>Sail: 140 m2<br>Capacity: 60 tons <br>Length: width = 2.5 (compare an East Indiaman 4.2)</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001108.jpg\" alt=\"Kamper cog.\" width=\"530\" height=\"735\"> <figcaption class=\"img-description\">Kamper cog.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.kamperkogge.nl/\">De Kamper Kogge</a></li><li><a href=\"http://www.verganeschepen.nl/\">Website Vergane schepen op nieuw land</a></li><li>Reinders, H.R. (1985)<br /><em>Cog finds from the Ijsselmeerpolders</em><br />Flevobericht, nr. 248</li></ul></div>\n",
+ "code": "oz-36-cog",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-02-14 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1335",
+ "firstyearend": null,
+ "id": "451",
+ "lastdate": null,
+ "lastyear": "1375",
+ "lastyearend": null,
+ "lat": "52.2810000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Zeewolde, Flevoland, Netherlands",
+ "lon": "5.4170000",
+ "modified_on": "2025-06-22 11:51:06",
+ "name": "ZO36",
+ "type": "wreck"
+}

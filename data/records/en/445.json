@@ -1,0 +1,27 @@
+{
+ "author": "Remko van de Peppel",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Wrecking of the <em>Utrecht</em></h2> <p>Throughout the period of the Napoleonic Wars (1803-1815), Britain was at war with the French Republic. For the Kingdom of Holland (1806-1810), a French client-state and predecessor to the Kingdom of the Netherlands, British naval supremacy presented a serious obstacle in the contacts with its colonies in the East and West Indies. Therefore, when a supply mission to the Dutch colony of Curacao was planned in late 1806, this called for a secretive approach.</p> <p>On 15 February 1807, the 32 gun frigate <em>Utrecht</em>, previously known as the Admiralty vessel <em>Orpheus</em>, set sail from Hellevoetsluis in the Netherlands, carrying 200 soldiers and various supplies destined for Curacao. To avoid the blockade, the normal route through the Channel was not chosen, they went north of Scotland in stead of this. Captain Albertus Costerus (Albert Koster) managed to successfully direct the ship through the North Sea without attracting the attention of patrolling British warships. When they had nearly reached the Atlantic, a heavy storm set in. The storm kept growing more severe, and finally at Sanday, one of the Orkney Islands, the <em>Utrecht</em> was smashed against the cliffs. Some thirty men were lost in the incident, along with the ship. The survivors were taken prisoner by the British.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001089.png\" alt=\"An example of a late 18th century Dutch Frigate. Copper engraving by Gerrit Groenewegen, 1789 (source: Fries Scheepvaart Museum)\"><div class=\"img-source\">Fries Scheepvaart Museum</div><figcaption class=\"img-description\">An example of a late-18th century Dutch frigate. Copper engraving by Gerrit Groenewegen, 1789.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Associated with: Dutch Royal Navy, Kingdom of Holland.</p><p>Condition: Unknown.</p><p>Institutions involved: Nautical Archaeology Society, Royal Commission on the Ancient and Historical Monuments of Scotland.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><h2>The search for the <em>Utrecht</em></h2> <p>Since 2006, several surveys of the site where the <em>Utrecht </em>was wrecked were organised by Kevin Heath and Bobby Forbes of the Nautical Archaeology Society. The aim of the project is not only to locate the wreck, but also to locate the last resting place of the sailors that died in the incident and were reportedly buried on shore. When this is found, the team hopes to raise a memorial to these men. Some traces of the <em>Utrecht </em>have been found on the seabed.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001090.jpg?modifiedon=1705654351\" alt=\"The cliffs of Sanday in 2006 (source: bbc.co.uk)\"><div class=\"img-source\">BBC</div><figcaption class=\"img-description\">The cliffs of Sanday in 2006.</figcaption></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Jonge, J. C., de &amp; J.K.J. de Jonge<br /><em>Geschiedenis van het Nederlandsche Zeewezen</em><br />A.C. Kruseman Haarlem</li><li><a href=\"https://canmore.rcahms.gov.uk/en/site/223820/details/utrecht+holms+of+ire+sanday+orkney+north+sea/&amp;biblio=more\">Article on the Utrecht by RCAHMS</a></li><li>Archaeology orkney<br /><a href=\"https://archaeologyorkney.com/2016/03/18/finding-the-utrecht/\">Finding the Utrecht</a></li></ul></div>\n",
+ "code": "utrecht",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-01-13 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1781",
+ "firstyearend": null,
+ "id": "445",
+ "lastdate": null,
+ "lastyear": "1807",
+ "lastyearend": null,
+ "lat": "59.2600000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sanday, United Kingdom",
+ "lon": "-2.6580000",
+ "modified_on": "2024-04-02 11:36:18",
+ "name": "Utrecht",
+ "type": "wreck"
+}

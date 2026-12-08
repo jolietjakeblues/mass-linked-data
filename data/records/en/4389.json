@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Papenburg</em> was a flute in the service of the Dutch East India Company (VOC). The ship made two return voyages to Asia (from Texel to Batavia), in 1667 and 1670.</p> <p>On February 4th, 1673, the return fleet left Batavia (present-day Jakarta) with the Netherlands as its destination, under the command of commander Abraham Huybertsz. The fleet from Batavia consisted of six flutes: the <em>Wapen van Ter Veere</em>, <em>Alphen</em>, <em>Papenburg</em>, <em>Franse Europa</em>, <em>Pijnacker</em> and <em>Stermeer</em>.</p> <h2>Third Anglo-Dutch War</h2> <p>In the mean time, war had broken out in Europe. The Dutch Republic was under attack from three sides by Enland, France and the Bishop of M&uuml;nster (in the so-called <em>Rampjaar</em>, 'disaster year').</p> <p>To hit the British, the Dutch fleet attacked them wherever they could. A Dutch fleet squadron under the command of general Jacob van Gens had attacked the English supply island Saint Helena. The Dutch were able to conquer the island on January 1st, 1673, with little resistance.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004693.jpg?modifiedon=1778778171\" alt=\"A coloured etching of a bay with ships in front of it.\"> <div class=\"img-source\">Royal Museums Greenwich</div> <figcaption class=\"img-description\">The island of St. Helena belonging to the East India Company, by Jan van Ryne, ca. 1780.</figcaption> </figure> <h2>Return fleet</h2> <p>On May 13th, a British fleet squadron let by commander Richard Munden arrived at Saint Helena. The English managed to easily retake the island. There they heard from prisoners that the VOC return fleet was due to arrive. Shortly after this, one VOC ship appeared on the roads of Saint Helana. On the fort the Dutch colors still flew. The ship, the <em>Franse Europa</em>, fell into British hands. Later also the <em>Alphen</em> and the <em>Wapen van Ter Veer</em> were also taken by the British fleet whilst underway to the island of Ascension.</p> <h2>Chase</h2> <p>The Papenbrug, Pijnacker and Stermeer managed to escape and sailed to Europe as fast as they could. They took the so-called 'backdoor route' along the western coast of Ireland and the northern coast of Scotland towards the North Sea. This was common practice during wartime to avoid the English Channel.</p> <p>Munden gave chase. He was slowed down because of his prizes but he had the advantage that he could take the shorter route through the Channel. At the height of Texel he found the three remaining VOC ships. There, the <em>Papenburg</em> was also taken. The <em>Pijnacker</em> and the <em>Stermeer </em>managed to escape and safely arrived in the Netherlands. What became of the <em>Papenburg</em> in the end is not (yet) known.</p> <p>Munden arrived in Portsmouth on 20 August with four Dutch prizes. Later that year he was knighted for his action at Saint Helena and the taking of such a rich prize.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0146?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">NA 1.11.01.01 inv.nr. 551</a></li></ul></div>\n",
+ "code": "papenburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-05-31 09:54:54",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1667",
+ "firstyearend": null,
+ "id": "4389",
+ "lastdate": null,
+ "lastyear": "1673",
+ "lastyearend": null,
+ "lat": "53.2752756",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, ter hoogte van Texel, Netherlands",
+ "lon": "4.5785062",
+ "modified_on": "2026-06-29 09:19:52",
+ "name": "Papenburg",
+ "type": "wreck"
+}

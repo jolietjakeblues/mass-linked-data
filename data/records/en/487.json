@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2><strong>Historical research</strong></h2> <p>Research undertaken by Australian and Dutch archaeologists over the past several years started with British and French and documents, indicating that a Dutch ship anchored at Christmas Island and ran ashore at night.</p> <p>Recent research in Dutch archives by the Dutch maritime historian Pablo Boorsma revealed that in April 1724 the skipper of the outgoing Dutch ship&nbsp;<em>Graveland</em>&nbsp;found floating wreckage from the missing <em>Fortuyn</em> in the latitude of the Cocos and the longitude of Christmas Island.</p> <h2>A rare VOC chart of the Indian Ocean</h2> <p>The VOC chart of the Indian ocean made by Abraham Anias (1694-1750), official examiner of the steersmen and chart-maker of the VOC Zeeland Chamber is an important vellum manuscript chart of the Dutch East India Company. The plane chart of the Indian Ocean not only served for the crossing to Sunda Strait, but also for the journey to Ceylon. Approximately 700 miles east of the Cape, the course changed north, as is testified on our chart by faint traces of a plotted track in pencil (of which unfortunately only the number 14 is decipherable, tracks were drawn in pencil and erased later).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001172.jpg\" alt=\"Fortuyn, de\"> <figcaption class=\"img-description\">VOC vellum chart by Abraham Anias.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The&nbsp;<em>Fortuyn</em>&nbsp;was a Dutch East Indiaman built for the Dutch East India Company (VOC) Amsterdam chamber in 1722.</p> <ul> <li>Armament: 36 cannons and eight swivel guns</li> </ul> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001171.jpg\" alt=\"Noord Nieuwland at the cape (ca. 1760)\" height=\"725\"> <figcaption class=\"img-description\">Noord Nieuwland at the cape (ca. 1760)</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pieter Westrik</td></tr><tr><th scope=\"row\">People on board</th><td>225</td></tr><tr><th scope=\"row\">Length</th><td>145 Amsterdam&nbsp;feet (41.1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>800 ton (400 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>In 2015 and 2016 a team of Australian shipwreck archaeologists and a student from Indonesia and the Netherlands did research at the suggested locations found in the archives of Christmas Island and the Cocos Keeling Islands.</p> <p>Team members Graeme Henderson from Perth, Andrew Viduka from Canberra, Alex Moss from Adelaide, James Parkinson from Melbourne, student Shinatria Adhityatama from Indonesia and student Robert de Hoop from the Netherlands conducted magnetometer surveys along targeted coastlines seeking iron objects such as cannon and anchors from the outgoing Dutch ships <em>Fortuyn</em> and <em>Aagtekerke</em>, and several missing homeward bound vessels.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nationaal Archief, NL-HaNA_1.04.02_7613<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7613/file/NL-HaNA_1.04.02_7613_0005?eadID=1.04.02&amp;unitID=7613&amp;query=7613\">ref. no. 7613</a></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93593\">DAS 2555.1</a></li><li><a href=\"https://english.cultureelerfgoed.nl/latest/weblog/2019/more-insight-in-the-thirty-shipwrecks-around-christmas-island\">Search the Fortuyn blog project 2016</a></li><li>P.A. Boorsma Mendoza (2014)<br /><a href=\"https://www.academia.edu/21691991/Concerning_the_locations_of_the_missing_Dutch_East_Indiamen_Fortuin_1724_and_Aagtekerke_1726_\">Concerning the locations of the missing Dutch East Indiamen Fortuin (1724) and Aagtekerke (1726)</a><br />Report for the Cultural Heritage Agency of the Netherlands</li></ul></div>\n",
+ "code": "fortuin-1722",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-01-22 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1722",
+ "firstyearend": "1723",
+ "id": "487",
+ "lastdate": null,
+ "lastyear": "1724",
+ "lastyearend": null,
+ "lat": "-10.7383340",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Near Christmas Island, Australia",
+ "lon": "105.6643066",
+ "modified_on": "2025-06-22 12:06:19",
+ "name": "Fortuin",
+ "type": "wreck"
+}

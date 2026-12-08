@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Nassau sailed in convoy from Cura&ccedil;ao to the Netherlands. Soon after departure the ship appeared to be leaking seriously. It could be kept afloat for another eight weeks with 24/7 pumps Eventually the ship had to be abandoned and it sank on the Atlantic Ocean in June 1783. <br><br>Karel Christiaan Nassau Weilburg was the brother-in-law of Stadtholder Willem V.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Armament: 54</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Smissaert, G.</td></tr><tr><th scope=\"row\">People on board</th><td>326</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Jonge,  J.C.  (1861)<br /><a href=\"https://www.dbnl.org/arch/jong102gesc11_01/pag/jong102gesc11_01.pdf\">Geschiedenis van Het Nederlandsche Zeewezen, V 67</a></li><li>delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Weilburg&amp;coll=ddd&amp;sortfield=date&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C18e_eeuw%7C1780-1789%7C1783%7C&amp;identifier=ddd:010716700:mpeg21:a0005&amp;resultsidentifier=ddd:010716700:mpeg21:a0005&amp;rowid=4\">Amsterdamse courant 26-06-1783</a></li><li>delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Weilburg&amp;coll=ddd&amp;sortfield=date&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C18e_eeuw%7C1780-1789%7C1783%7C&amp;identifier=ddd:010716709:mpeg21:a0006&amp;resultsidentifier=ddd:010716709:mpeg21:a0006&amp;rowid=9\">Amsterdamse courant 17-07-1783</a></li></ul></div>\n",
+ "code": "nassau-weilburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-09 17:07:44",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1760",
+ "firstyearend": null,
+ "id": "2297",
+ "lastdate": null,
+ "lastyear": "1783",
+ "lastyearend": null,
+ "lat": "37.7975861",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantic Ocean",
+ "lon": "-32.8702430",
+ "modified_on": "2025-10-27 15:09:46",
+ "name": "Nassau-Weilburg",
+ "type": "wreck"
+}

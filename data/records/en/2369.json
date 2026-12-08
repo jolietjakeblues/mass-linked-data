@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On 23 Dec 1940, the Tuva was attacked and damaged by German He111 aircraft in Ardmucknish Bay, Scotland. Seven crew members were killed.</p> <p>At 07.09 hours on 2 Oct 1941, U-575 fired three torpedoes at the three ships in convoy ON-19A and heard two detonations on a first ship and one detonation on a second. However, only The Tuva was hit aft on the port side and sank in a short time after breaking in two. <br><br>The crew abandoned ship in two lifeboats and two rafts, but had to left a man behind who was trapped under a piece of debris. The survivors were picked up after about one hour by HMCS St. Croix (I 81).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Duijn, A. van,</td></tr><tr><th scope=\"row\">People on board</th><td>35</td></tr><tr><th scope=\"row\">Power</th><td>3650 hp</td></tr><tr><th scope=\"row\">Speed</th><td>12 knots ~ 14 mph (22 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>374 feet (114 m)</td></tr><tr><th scope=\"row\">Width</th><td>53 &frac14; feet (16.2 m)</td></tr><tr><th scope=\"row\">Draft</th><td>29 &frac14; feet (8.9 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>4752 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van, (1947)<br /><em>Scheepsrampen in  oorlogstijd pp. 57-58</em></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=6730\">TUVA - ID 6730 Stichting Maritieme Historische Data</a></li><li><a href=\"https://www.uboat.net/allies/merchants/ship/1144.html\">U boat net</a></li></ul></div>\n",
+ "code": "tuva",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-16 12:44:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1934",
+ "firstyearend": null,
+ "id": "2369",
+ "lastdate": "1941-10-02",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "48.4350379",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische oceaan",
+ "lon": "-32.6953125",
+ "modified_on": "2025-06-12 12:18:16",
+ "name": "Tuva",
+ "type": "wreck"
+}

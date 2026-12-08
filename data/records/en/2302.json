@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Oranje</em> was a Dutch ship of the line of the Maze admiralty college. Earlier, Cornelis van der Hoeve was captain of this ship, but it seems that during this last voyage, van der Kolk was captain. A number of sources mention the final fate of an unnamed Dutch warship from Rotterdam around the date the <em>Oranje</em> was lost according to official admiralty sources, and since no other ships of the Maze admiralty were lost in this period, all evidence points to the&nbsp;<em>Oranje</em>.</p> <h2>Sunk in action</h2> <p>The Oranje was on a convoy voyage, on its way to Lisbon and Setubal in Portugal (then called <em>Sint Ubes</em> by the Dutch), and to Cad&iacute;z in Spain. At the end of December 1692, the convoy was attacked near the Isles of Scilly by two French warships under De Fourbin (or Forbin, possibly on <em>La Perle</em>) and d'Amfreville (another source mentions four ships). The ship was badly damaged during the gun fight and could not be boarded due to the bad weather. It was lost with all crew. A number of merchant ships were taken.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001676.jpg?modifiedon=1705654383\" alt=\"A painting of a naval battle with burning ships.\"> <div class=\"img-source\">Royal Museums Greenwich</div> <figcaption class=\"img-description\">The Burning of the Royal James at the Battle of Solebay, Willem van de Velde the Younger, after 1672.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: ship of the line of the third rate</p> <p>Yard: Rotterdam (Admiralty yard?), master Salomon Janszoon van den Tempel</p> <p>Armament: 50 guns in 1667<br>Possible in refit in 1690 (though this amount of extra cannon is not very likely) to 70 guns:</p> <p>14 x 18-pounds<br>40 x 12 pounds<br>8 x 8 pounds<br>4 x 4 pounds<br>4 x 3 pounds</p> <p>The sources from 1692 on the loss mention 50 or 52 guns</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Kolk, van der</td></tr><tr><th scope=\"row\">Length</th><td>136 &frac14; feet (41.5 m)</td></tr><tr><th scope=\"row\">Width</th><td>36 &frac34; feet (11.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck has not been found.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender, J. (2014)<br /><em>Dutch warships in the age of sail (1600-1714)</em></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2201-01-1693%22%29&amp;cql%5B%5D=%28date+_lte_+%2201-02-1693%22%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtitel&amp;identifier=ddd:011025698:mpeg21&amp;rowid=5\">Delpher, Amsterdamse Courant</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2201-01-1693%22%29&amp;cql%5B%5D=%28date+_lte_+%2201-02-1693%22%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtitel&amp;identifier=ddd:011226844:mpeg21&amp;rowid=6\">Delpher, Oprechte Haerlemsche Courant</a></li></ul></div>\n",
+ "code": "oranje-1667",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-09 19:56:24",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1666",
+ "firstyearend": null,
+ "id": "2302",
+ "lastdate": null,
+ "lastyear": "1692",
+ "lastyearend": null,
+ "lat": "49.8003176",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Isles of Scilly, United Kingdom",
+ "lon": "-6.6310588",
+ "modified_on": "2026-01-07 14:01:23",
+ "name": "Oranje",
+ "type": "wreck"
+}

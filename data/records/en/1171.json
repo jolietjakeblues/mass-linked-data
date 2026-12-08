@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Frigatte<br>Built: hired 1783, bought 1788,<br>Owner: DEIC chamber Zeeland<br>Tonnage: 286 last, 592 tns<br>Complement: 34<br>Master: Jacob Veer</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95659\">Details of voyage 4621.3 from Rammekens to Batavia</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4935/file/NL-HaNA_1.04.02_4935_0242?eadID=1.04.02&amp;unitID=4935&amp;query=\">NL-HaNA_1.04.02_4935_0242</a></li></ul></div>\n",
+ "code": "jonge-frank",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-27 14:46:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1783",
+ "firstyearend": null,
+ "id": "1171",
+ "lastdate": null,
+ "lastyear": "1789",
+ "lastyearend": null,
+ "lat": "-6.0538535",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Baai van Jakarta, Indonesia",
+ "lon": "106.8171027",
+ "modified_on": "2025-06-24 18:40:58",
+ "name": "Jonge Frank, De",
+ "type": "wreck"
+}

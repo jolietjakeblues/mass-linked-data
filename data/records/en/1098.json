@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>After the sinking of De Rijnsburg in the mouth of the Pearl River in China, a replacement ship was sought. In Macau, the Portuguese ship St<br>Sim&atilde;o was thought to be a good repoacement. A delegation inspected the ship and it was decided to proceed with the purchase. The ship was bought for 38,000 taels and renamed Herstelder. (Yong, Liu, 103)</p> <p>The Herstelder makes 3 more return trips before remaining in the Indies from 1780 on. Perished in 1783, Indies.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Macau<br>Owner: bought VOC chamber Rotterdam (1772)<br>Length: 125 ft (65,9 cubits)<br>Width: 25,4 cubits<br>Tonnage: 300 last</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Frederik Goders Weever</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Yong, Liu (2007)<br /><a href=\"https://scholarlypublications.universiteitleiden.nl/handle/1887/5421\">The Dutch East India Company's tea trade with China 1757 - 1781</a><br />Leiden</li><li>Bruijn et al. (eds)<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/98879\">DAS 8059.3</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0088?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 85</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/6691/file/NL-HaNA_1.04.02_6691_0024?eadID=1.04.02&amp;unitID=6691&amp;query=herstelder\">Grootboek Herstelder 1780-81</a></li><li>Stadarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/409.1.208/start/250/limit/10/highlight/2\">ref. no. 15435, pp 252-253</a></li></ul></div>\n",
+ "code": "herstelder",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-26 12:46:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1772",
+ "firstyearend": null,
+ "id": "1098",
+ "lastdate": null,
+ "lastyear": "1783",
+ "lastyearend": null,
+ "lat": "-2.2568205",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Azie, onbekend",
+ "lon": "93.0078066",
+ "modified_on": "2026-04-22 21:17:45",
+ "name": "Herstelder",
+ "type": "wreck"
+}

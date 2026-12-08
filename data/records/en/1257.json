@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Dutch Eastindiaman<br>Built: Amsterdam, 1758<br>Owner: VOC chamber Amsterdam<br>Length: 150 ft<br>Tonnage: 550 last<br>Complement: 318, 113 died before reaching the Cape<br>Master: Jan Zacharias Nauwman</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94882\">DAS 3831.2</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=347&amp;accessor=search_in_text&amp;source=14_2&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D\">Generale missiven deel 14, 2, p 874</a></li></ul></div>\n",
+ "code": "oosterbeek",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-26 11:37:39",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1758",
+ "firstyearend": null,
+ "id": "1257",
+ "lastdate": "1765-05-08",
+ "lastyear": "1765",
+ "lastyearend": null,
+ "lat": "-5.8809038",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "pulau Bawaen, Gresik, Indonesia",
+ "lon": "112.6383421",
+ "modified_on": "2025-01-07 17:31:51",
+ "name": "Oosterbeek",
+ "type": "wreck"
+}

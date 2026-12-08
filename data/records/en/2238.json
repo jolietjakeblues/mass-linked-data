@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Zeelelie did not call at the Cape but at Simon's Bay. In 1764 the ship was wrecked during a voyage to Banda.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Festus de Groot</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bruijn et al. (eds)<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94774\">DAS 3623.1</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=531&amp;accessor=search_in_text&amp;source=14_1&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D\">Generale missiven Deel 14, 1, 518</a></li></ul></div>\n",
+ "code": "zeelelie-1755",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-13 16:19:50",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1755",
+ "firstyearend": null,
+ "id": "2238",
+ "lastdate": "1764-02-14",
+ "lastyear": "1764",
+ "lastyearend": null,
+ "lat": "-5.4080385",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Oroha, komponaone, Indonesia",
+ "lon": "123.5824185",
+ "modified_on": "2025-06-11 19:25:28",
+ "name": "Zeelelie",
+ "type": "wreck"
+}

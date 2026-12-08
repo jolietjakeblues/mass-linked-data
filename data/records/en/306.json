@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00000613.jpg\" alt=\"Nassau\"> <figcaption class=\"img-description\">Exhibition of finds, Muzium Negara Malaysia.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0008?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">NA_1.04.02_4932_0008</a></li><li>Flecker, M. (2011)<br /><a href=\"https://www.academia.edu/26076286/Wrecked_Twice_Shipwrecks_as_a_Cultural_Resource_in_Southeast_Asia\">Wrecked Twice: Shipwrecks as a Cultural Resource in Southeast Asia.</a><br />Rethinking Cultural Resource Management in Southeast Asia. preservation, development and neglect. Pp. 15-36. Anthem Press.<br />pp 15-36</li><li>Matelief, Cornelis (1648)<br /><a href=\"https://dn720001.ca.archive.org/0/items/journaelendehist00mate/journaelendehist00mate.pdf\">Historische verhaal van de trefelijcke reyse</a><br />pp 30,31</li><li>Troost Wouter<br /><a href=\"https://books.google.nl/books?id=exg5AAAAMAAJ&amp;pg=PA397&amp;lpg=PA397&amp;dq=%22Jacob+van+Groenewegen%22&amp;source=web&amp;ots=BhieYIglDt&amp;sig=yy8pvWlnQgU0MD9wLyFlqBX4lX4&amp;hl=en&amp;sa=X&amp;oi=book_result&amp;ct=result&amp;redir_esc=y#v=onepage&amp;q=Malakka&amp;f=false\">Historische verhaal van de VOC</a></li><li>Wikipedia<br /><a href=\"https://en.wikipedia.org/wiki/Battle_of_Cape_Rachado\">Battle of Cape Rachado</a></li></ul></div>\n",
+ "code": "nassau",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-05-25 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1598",
+ "firstyearend": null,
+ "id": "306",
+ "lastdate": "1606-08-18",
+ "lastyear": "1606",
+ "lastyearend": null,
+ "lat": "2.3884034",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bambek Shoal, Malaysia",
+ "lon": "101.8812510",
+ "modified_on": "2025-05-27 16:45:39",
+ "name": "Nassau",
+ "type": "wreck"
+}

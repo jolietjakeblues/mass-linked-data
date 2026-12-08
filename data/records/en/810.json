@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>De <em><strong>Borsselen</strong></em> made 5 outward- bound trips before staying in Asia.*</p> <p>The last voyage starts in Wielingen October 29, 1728 (Zeeland). She arrives in Batavia May 19, 1729.</p> <p>On May 10, 1731, De Borsselen left Gamron in Persia for Batavia together with the Chialoep <em>Miss Maria Lourentia</em>. Due to heavy weather the ship got into difficulties off the Malabar coast.<br>The top-gallant sails were blown to pieces. Skipper Nes tried to anchor but the anchor rope broke and they lost one anchor. Also the rudder pin broke. The main and foremast went overboard.</p> <p>They anchored again about 1/2 mile from shore. The ship is taking on a lot of water. It was decided to beach the ship. It is smashed to pieces in the surf in less than half an hour. 53 Europeans most hurt and four blacks reached the beach and the Portuguese fort nearby. (<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2248/file/NL-HaNA_1.04.02_2248_1324?eadID=1.04.02&amp;unitID=2248&amp;query=2248\">report skipper Nes</a>).</p> <p>I also send here a list of the people who came back alive from the ship, a total of 53, of approximately 90 DEI servants, excluding three passengers, Mr. Schorer Coopman.</p> <p>Cargo<br>Part of the cargo and part of the canons were recovered. But the local authorities confiscated everything.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Middelburg Zeeland, 1715</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hendrik van Nes</td></tr><tr><th scope=\"row\">Length</th><td>150 Amsterdam&nbsp;feet (42.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>800 ton (400 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2248/file/NL-HaNA_1.04.02_2248_1321?eadID=1.04.02&amp;unitID=2248&amp;query=2248\">betreffende het verongelukken van de Borsselen  NL-HaNA_1.04.02_2248_1321</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2201/file/NL-HaNA_1.04.02_2201_0713?eadID=1.04.02&amp;unitID=2201&amp;query=2201\">verslag NA_1.04.02_2201_0713</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000174.jpg\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol. 14</a></li><li><em>NA 1.05.02 (VOC) 10230 Missive van Mallabar 31 Meij 1732</em></li></ul></div>\n",
+ "code": "borsele",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-09 08:39:53",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": "1716-10-27",
+ "firstyear": "1716",
+ "firstyearend": null,
+ "id": "810",
+ "lastdate": "1731-06-06",
+ "lastyear": "1731",
+ "lastyearend": null,
+ "lat": "12.1213731",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ezhimala t.n.v., India",
+ "lon": "75.1602292",
+ "modified_on": "2025-06-20 09:48:30",
+ "name": "Borsele",
+ "type": "wreck"
+}

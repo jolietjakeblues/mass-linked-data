@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Schuilenburg</strong></em> left Cape Town for Simonstown with provisions, but ran into a violent storm and disappeared. It was thought to have been the wreck at Clifton 2nd beach, but this was later identified as being the <em>Sao Jose</em>.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Toon, Jan Tobias</td></tr><tr><th scope=\"row\">People on board</th><td>57</td></tr><tr><th scope=\"row\">Tonnage</th><td>300 ton (150 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The location of this wreck remains unknown.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94506\">DAS 3433.1</a></li><li><em>SAHRA Database</em></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li></ul></div>\n",
+ "code": "schuilenburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-27 10:47:58",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1747",
+ "firstyearend": null,
+ "id": "1576",
+ "lastdate": "1756-06-03",
+ "lastyear": "1756",
+ "lastyearend": null,
+ "lat": "-33.9519408",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Table bay, South Africa",
+ "lon": "18.3632079",
+ "modified_on": "2024-10-15 08:48:50",
+ "name": "Schuilenburg",
+ "type": "wreck"
+}

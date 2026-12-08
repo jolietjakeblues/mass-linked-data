@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>A class of steel minesweepers</h2> <p>The ship was named after the Dutch commander Jan van Amstel (1618-1669). The <em>Hr. Ms. Jan van Amstel</em> was the name giver of a special class of steel minesweepers that could also be deployed as minelayers. A total of nine of this class have been built.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004480.jpg\" alt=\"A black and white photo of four minesweepers sailing in one line.\"> <div class=\"img-source\">Netherlands Navy</div> <figcaption class=\"img-description\">Four van Amstel klasse minesweepers sailing in line before the war.</figcaption> </figure> <h2>Second World War</h2> <p>During the outbreak of WWII, the <em>Jan van Amstel </em>was stationed in the former Dutch East Indies and formed part of the 2nd division of minesweepers in Surabaya.</p> <p>On the evening of March 6th, 1942, the <em>Jan van Amstel</em> left the port of Surabaya together with her sister ship <em>Eland Dubois</em> to attempt the crossing to Australia. The navy command wanted to evacuate a number of ships in the light of the threat of the Japanese invasion. The <em>Jan van Amstel</em> and <em>Eland Dubois</em> were not camouflaged and the commanders had orders not to let the ships fall into enemy hands under any circumstance.</p> <p>On March 7th, the ships dropped anchor near the island of Gili Radja to resupply. During this day, the ships were spotted by a Japanese reconnaissance plane.</p> <p>The commanders of both ships decided to destroy the <em>Eland Dubois</em>, because one of her boilers was not functioning and there were not enough crewmen to man both ships due to desertion in Surabaya.</p> <p>After the <em>Eland Dubois</em> had been destroyed, the <em>Jan van Amstel </em>continued the crossing to Australia. Yet on the night of 8 March, the ship was spotted by the Japanese destroyer<em> Arashio</em>, that opened fire and continued firing after the ship had turned over and began to sink. No help was given to the crewmen who ended up in the water. 23 of them died during this attack, amongst whom the commander of the <em>Eland Dubois</em>, navy Lieutenant de Jong. A part of the crew was picked up by a different Japanese destroyer after having drifted around for 43 hours. They were taken to Makassar as prisoners of war. Another part of the survivors washed ashore on Bali a few days later and were taken prisoner there.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: minesweeper class: Jan van Amstel class<br>Nuilt: 1936, P.Smit Rotterdam</p> <p>Commisioned: 15 maart 1937</p> <p>Dimensions: 56.8 x 7.8 x 2.2 m<br>Tonnage: 525</p> <p>Complement: 45</p> <p>Propulsion: steam<br>Engine: 2 &times; Stork triple expansion engines, 2 &times; Yarrow 3-drum boilers,dual shaft, 2 screws<br>Power: 1600 h.p. (rhp)<br>Speed: 15 knots</p> <p>Armament: 1 x 3 inch gun, 4 x 0,50 inch A.A. (2x2), 40 mines</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001548.jpg?modifiedon=1705654375\" alt=\"A black and white photo of the ship under way.\"> <div class=\"img-source\">Koninklijke Marine</div> <figcaption class=\"img-description\">The Hr. Ms. Jan van Amstel at sea, photographer unknown, 1937.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>45</td></tr><tr><th scope=\"row\">Power</th><td>1600 hp</td></tr><tr><th scope=\"row\">Speed</th><td>15 knots ~ 17 mph (28 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>183 &frac34; feet (56 m)</td></tr><tr><th scope=\"row\">Draft</th><td>7 &frac14; feet (2.2 m)</td></tr><tr><th scope=\"row\">Beam</th><td>25 &frac12; feet (7.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>525 ton</td></tr><tr><th scope=\"row\">Displacement</th><td>460 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://nl.wikipedia.org/wiki/Hr.Ms._Jan_van_Amstel_(1937)\">lemma wikipedia</a></li><li>tracesofwar.nl<br /><a href=\"https://www.tracesofwar.nl/articles/1887/Stalen-mijnenvegers-van-de-Jan-van-Amstel-klasse.htm\">Stalen mijnenvegers van de Jan van Amstelklasse.</a></li><li>Marinemuseum<br /><a href=\"https://www.marinemuseum.nl/nl/stories/jan-van-amstel/\">Jan van Amstel</a></li></ul></div>\n",
+ "code": "jan-van-amstel-hr-ms",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-16 14:15:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1936",
+ "firstyearend": null,
+ "id": "807",
+ "lastdate": "1942-03-08",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-7.6862736",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bali, Indonesia",
+ "lon": "114.6671545",
+ "modified_on": "2025-06-09 17:29:27",
+ "name": "Hr.Ms. Jan van Amstel",
+ "type": "wreck"
+}

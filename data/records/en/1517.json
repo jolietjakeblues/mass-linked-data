@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Heijink",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Dutch yacht Caroline had het home port at Scheveningen. On 16 January 1959, around 23:00, the yacht ran aground in low tide at beach head 6 in Bredene. This caused the hull to tear. Almost immediately, the vessel began to flood. The people on board sent a distress signal. The yacht sank around midnight, but the people on board were rescued by the tug Zeetijger.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>2</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Pieters, M.<br /><a href=\"http://www.maritieme-archeologie.be/WK_Ship_GenView.aspx\">Maritieme Archeologie</a></li><li>Dirk Termote en Tomas Termote (2009)<br /><em>Schatten en scheepswrakken: boeiende onderwaterarcheologie in de Noordzee</em><br />z.p., Schuyt</li></ul></div>\n",
+ "code": "caroline",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2020-07-31 15:34:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1959",
+ "firstyearend": null,
+ "id": "1517",
+ "lastdate": "1959-01-16",
+ "lastyear": "1959",
+ "lastyearend": null,
+ "lat": "51.2514330",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bredene bad, Belgium",
+ "lon": "2.9414000",
+ "modified_on": "2025-06-10 16:48:37",
+ "name": "Caroline",
+ "type": "wreck"
+}

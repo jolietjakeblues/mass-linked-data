@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De schoener <em><strong>H.M. Castor</strong></em> werd in de jaren 1820 en 1830 ingezet voor bestuurlijke inspecties, de bestrijding van zeeroverij en hydrografische opmetingen (het in kaart brengen van de Indische archipel, o.a. rond Sumatra, Borneo en Singapore).</p> <p>Het schip was in de zomer van 1840 bezig met een hydrografische verkenning in de straat van Riouw toen het op 27-7-1840 op een koraalrif liep.</p> <p><strong>Locatie<br></strong>Het rif was bij de inheemse bevolking bekend als de <em>Karang Maling Orang</em> (het mensenroof koraalrif). Het rif stond op geen enkele kaart tot de Castor er boven op liep. Het exacte rif dat destijds als Karang Maling Orang (of Maling Oranje) werd aangeduid, staat op moderne navigatiekaarten bekend onder de Engelse maritieme naam<em> Orion Rock</em>.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004827.jpg?modifiedon=1793814224\" alt=\"\"> <div class=\"img-source\">Javasche Courant 23-8-1840</div> <figcaption class=\"img-description\">krantenartikel Castor</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hasselt, van  lt. ter zee 1e klasse</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Javasche Courant 18-9-1840<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Castor&amp;page=10&amp;sortfield=date&amp;coll=ddd&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bperiode%5D%5B%5D=2%7C19e_eeuw%7C1840-1849%7C1840%7C&amp;identifier=ddd:010503321:mpeg21:a0012&amp;resultsidentifier=ddd:010503321:mpeg\">scheepsberigten</a></li></ul></div>\n",
+ "code": "castor",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-11-02 11:10:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1821",
+ "firstyearend": null,
+ "id": "4466",
+ "lastdate": "1840-07-27",
+ "lastyear": "1840",
+ "lastyearend": null,
+ "lat": "1.1260331",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Malik Orang, Indonesia",
+ "lon": "104.1652562",
+ "modified_on": "2026-11-06 18:05:36",
+ "name": "Castor",
+ "type": "wreck"
+}

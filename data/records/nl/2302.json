@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Gezonken in actie.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: linieschip 3th rate</p> <p>Gebouwd in Rotterdam door Salomon Janszoon van den Tempel, 1666</p> <p>Bewapening in 1667 met 50 kanonnen</p> <p>Vervangen in 1690 <br>14 x 18 ponders<br>40 x 12 <br>8 x 8 <br>4 x 4 <br>4 x 3</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Hoeven, Cornelis v.d.</td></tr><tr><th scope=\"row\">Lengte</th><td>136 &frac14; voet (41,5 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>36 &frac34; voet (11,2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Bender, J. (2014).<br /><em>Dutch warships in the age of sail (1600-1714).</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Oranje</em> was een linieschip van de admiraliteit op de Maze. Eerder was Cornelis van der Hoeven kapitein op dit schip, maar het lijkt erop dat tijdens de laatste reis van der Kolk kapitein was. Een aantal bronnen melden het vergaan van een Nederlands oorlogschip uit Rotterdam in die periode rond de datum dat de Oranje volgens de offici&euml;le admiraliteitsbronnen vergaan is, en omdat er geen andere schepen van de Admiraliteit Maze vergaan zijn in deze periode, wijst dit naar de <em>Oranje</em>.</p> <h2>Gezonken in actie</h2> <p>De <em>Oranje</em> was op een konvooireis, onderweg naar Lissabon en Setubal in Portugal (toen St.Ubes genoemd door de Nederlanders), en naar Cad&iacute;z in Spanje. Eind december 1692 werd het konvooi door twee Franse oorlogsschepen onder De Fourbin (of Forbin, mogelijk op&nbsp;<em>La Perle</em>)&nbsp;en d'Amfreville aangevallen bij de Scilly eilanden (een andere bron noemt vier schepen). Het schip werd door het vuurgevecht zwaar beschadigd en kon door het ruige weer niet ge&euml;nterd worden. Het ging verloren met alle bemanningsleden. Een aantal koopvaarders werden buitgemaakt.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001676.jpg?modifiedon=1705654383\" alt=\"Schilderij van een zeeslag met brandende schepen.\"> <div class=\"img-source\">Royal Museums Greenwich</div> <figcaption class=\"img-description\">Het verbranden van de Royal James bij de slag bij Solebay, Willem van de Velde de Jongere, na 1672.</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: linieschip van de derde klasse</p> <p>Werf: Rotterdam (Admiraliteitswerf) door bouwmeester Salomon Janszoon van den Tempel</p> <p>Bewapening : 50 kanonnen in 1667</p> <p>In 1690 mogelijk vervangen en vermeerderd tot 70 kanonnen (hoewel een dergelijke hoeveelheid extra kanonnen niet erg waarschijnlijk is):<br>14 x 18 ponders<br>40 x 12 ponders<br>8 x 8 ponders<br>4 x 4 ponders<br>4 x 3 ponders</p> <p>De bronnen uit 1692 melden 50 of 52 kanonnen</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Kolk, van der</td></tr><tr><th scope=\"row\">Lengte</th><td>136 &frac14; voet (41,5 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>36 &frac34; voet (11,2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Het wrak is niet gevonden.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Bender, J. (2014)<br /><em>Dutch warships in the age of sail (1600-1714)</em></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2201-01-1693%22%29&amp;cql%5B%5D=%28date+_lte_+%2201-02-1693%22%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtitel&amp;identifier=ddd:011025698:mpeg21&amp;rowid=5\">Delpher, Amsterdamse Courant</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2201-01-1693%22%29&amp;cql%5B%5D=%28date+_lte_+%2201-02-1693%22%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtitel&amp;identifier=ddd:011226844:mpeg21&amp;rowid=6\">Delpher, Oprechte Haerlemsche Courant</a></li></ul></div>\n",
  "code": "oranje-1667",
  "country": "Nederland",
  "countrycode": "NL",
@@ -8,20 +8,20 @@
  "deleted_on": null,
  "feet": "feet",
  "firstdate": null,
- "firstyear": "1677",
+ "firstyear": "1666",
  "firstyearend": null,
  "id": "2302",
  "lastdate": null,
  "lastyear": "1692",
  "lastyearend": null,
- "lat": "45.1758430",
+ "lat": "49.8003176",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "At sea",
- "lon": "-25.7519531",
- "modified_on": "2025-03-26 14:56:01",
+ "location": "Isles of Scilly, Verenigd Koninkrijk",
+ "lon": "-6.6310588",
+ "modified_on": "2026-01-07 14:01:23",
  "name": "Oranje",
  "type": "wreck"
 }

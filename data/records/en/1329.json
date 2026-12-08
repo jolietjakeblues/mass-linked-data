@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: East Indiaman<br>Built: Yard in Zeeland, 1765 <br>Owner/Eigenaar: VOC chamber Amsterdam</p> <p>Tonnage: 440 last<br>Complement:&nbsp;<br>Armament:</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Roelof Schot</td></tr><tr><th scope=\"row\">Length</th><td>140 Amsterdam&nbsp;feet (39.6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/98687\">DAS 7842.2</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/3359/file/NL-HaNA_1.04.02_3359_0141?eadID=1.04.02&amp;unitID=3359&amp;query=3359\">NL-HaNA_1.04.02_3359_0141</a></li><li>NL-HaNA_1.04.02_4409_0626<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4409/file/NL-HaNA_1.04.02_4409_0626?eadID=1.04.02&amp;unitID=4409&amp;query=4409\">Dagregister Kanton 1772</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0163?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol. 160</a></li></ul></div>\n",
+ "code": "rijnsburg-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-05-28 10:51:24",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1765",
+ "firstyearend": null,
+ "id": "1329",
+ "lastdate": "1772-07-17",
+ "lastyear": "1772",
+ "lastyearend": null,
+ "lat": "21.6504287",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Manghzou, China",
+ "lon": "112.4547101",
+ "modified_on": "2025-06-30 11:14:25",
+ "name": "Rijnsburg",
+ "type": "wreck"
+}

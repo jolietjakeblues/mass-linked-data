@@ -1,0 +1,27 @@
+{
+ "author": "Thomas Dresscher",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The<em> Koopman van Soria</em> ('Merchant of Soria' referring to Syria) was a Dutch merchant vessel that traded with the Mediterranean and the Levant (the Middle East).</p> <h2>Attacked by the French</h2> <p>The ship was on its way from Amsterdam with a special cargo. According to the sources, it carried wooden goods (possibly statues) that were to be transported to Jaffa and were intended for the Church of the Holy Sepulchre in Jerusalem (according to another source they were on their way to Alexandretta/Iskenderun in Turkey). The goods were donated by Catholic inhabitants of Amsterdam.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004625.jpg\" alt=\"An old nautical chart of Cyprus.\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">Section of a chart of Cyprus from the 'Zee-fakkel' van Gerard van Keulen, 1717-1753, showing Cape Greco. North is left.</figcaption> </figure> <p>On December 22nd, 1697, near Cape Greco, around nine kilometres (two <em>legua</em>, though another source gives a much larger distance) from Cyprus, the ship met two French warships, the <em>L'Entreprenant</em> and the <em>Vailland</em>, with 56 and 44 guns. The French stated that the peace (of the Nine Years' War) had been signed and wanted to come on board. Here the accounts differ. The French accounts state that the Dutch flat out refused this. The Dutch report states that it was night and that the Dutch captain van Beveren did not want them to come aboard in the dark. He also stated that he would defend himself if he were to be provoked. Upon this, the French fired a volley but this did not change van Beveren's mind. So they decided to board the ship from the <em>Vailland</em>, yet a fire broke out on the Dutch ship, causing both ships to explode. It is not clear if this was an accident or that the fire was intentionally set by van Beveren. The French state on this that some say the captain let the ship explode on purpose, but sources also mention that the captain was killed during the boarding attempt. The other French ship rescued 65 Dutch and around 200 French sailors.</p> <p>The Dutch sailors were put ashore on Cyprus. Because the attack happened in peace time, there was talk about reparations.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: unclear, but judging by the period, trade route and armament, it is likely that it was a flute</p> <p>Armament: 40 cannon</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001203.jpg\" alt=\"A drawing of a sailing vessel with three masts at anchor.\"> <div class=\"img-source\">Het Scheepvaartmuseum</div> <figcaption class=\"img-description\">An armed flute at an anchorage, Abraham Allard, 1650-1700.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Beveren, van</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nationaal Archief, Den Haag, Staten Generaal<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02\">ref. no. 1.01.02, nr 6921</a></li><li>Nationaal Archief, Den Haag, Levantse Handel<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.03.01\">ref. no. 1.03.01, nr 128</a></li><li>Google Books, Europische Mercurius<br /><a href=\"https://books.google.nl/books?id=jqs1AAAAMAAJ&amp;printsec=frontcover&amp;lr=#v=onepage&amp;q=Soria&amp;f=false\">ref. no. Maart 1698</a></li></ul></div>\n",
+ "code": "koopman-van-soria",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-01-09 12:35:40",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4356",
+ "lastdate": "1697-12-22",
+ "lastyear": "1697",
+ "lastyearend": null,
+ "lat": "34.9049081",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cyprus, Cyprus",
+ "lon": "34.1945998",
+ "modified_on": "2026-08-06 13:36:18",
+ "name": "Koopman van Soria",
+ "type": "wreck"
+}

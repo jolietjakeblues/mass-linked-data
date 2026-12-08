@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship made one succesful voyage to Asia and Back to the Republic. On the second voyage, she left the Dutch Republic on 19-05-1737. She arrived in Batavia on 28-04-1740. Since 22-09-1740, the ship was missing at the island \"Careduvo at Calpetty\". This is currently known as the peninsula Kalpitiya.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: 1736 for the Dutch East India company (VOC) Chamber: first Amsterdam, then Enkhuizen</p> <p>Tonnage: 650 tons (325 lasts)</p> <p>Captain on final voyage: Hendrik Orsel</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001216.jpg\" alt=\"Replica of a Dutch East Indiaman.\" width=\"648\" height=\"583\"> <figcaption class=\"img-description\">Replica of a Dutch East Indiaman.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Orsel, Hendrik van</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94189\">DAS 3152.2</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2519/file/NL-HaNA_1.04.02_2519_0153\">VOC archief Inv. nr. 2519 (scan 155)</a></li></ul></div>\n",
+ "code": "streefkerk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-05-26 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1736",
+ "firstyearend": null,
+ "id": "531",
+ "lastdate": "1740-09-21",
+ "lastyear": "1740",
+ "lastyearend": null,
+ "lat": "8.3809707",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Caredivo, Karaitivu, Sri Lanka",
+ "lon": "79.7838950",
+ "modified_on": "2026-05-20 13:31:22",
+ "name": "Streefkerk",
+ "type": "wreck"
+}

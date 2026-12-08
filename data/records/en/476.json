@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>Zandloper</em> made one successful voyage to the Indies and back to the Netherlands. The second outward voyage from Wielingen (22-2-1700) to Ceylon (20-9-1700) was her last.&nbsp;<br><br>The Zandloper capsized and sank in a storm on 20 November 1701. This happened off the coast of Trinconomale in modern day Sri Lanka on a journey from Bengal to Galle. Captain Kornelis van de Kriek is recorded as having gone down with his ship, although some members of the crew swam to the shore and reached a coastal place called \"Caddrawally\".</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001157.jpg\" alt=\"Zandloper\"> <figcaption class=\"img-description\">Model of a 1639 Dutch fluyt.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Wharf: Delftshaven</p> <p>master: Kornelis van de Kriek</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001156.png\" alt=\"Engraving of a fluyt, 1677.\" width=\"284\" height=\"177\"> <figcaption class=\"img-description\">Engraving of a fluyt, 1677.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch National Archives, NA 1.04.02, inv. nr. 8915<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8915/file/NL-HaNA_1.04.02_8915_0462?eadID=1.04.02&amp;unitID=8915&amp;query=8915\">ref. no. 8915, 442</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000122.jpg\">NA 1.04.01.01. 551, Lijst van alle zoodanige Schepen</a></li></ul></div>\n",
+ "code": "zandloper",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-10-29 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1695",
+ "firstyearend": null,
+ "id": "476",
+ "lastdate": "1701-11-20",
+ "lastyear": "1701",
+ "lastyearend": null,
+ "lat": "8.6455373",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Trincomalee, Sri Lanka",
+ "lon": "81.2430769",
+ "modified_on": "2025-06-22 12:04:21",
+ "name": "Zandloper",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Katwijk aan den Rijn</em></strong> ran aground in Simon's Bay during a gale. The Company's authorities at the Cape then decided to have it broken up.</p> <p>Fortunately, no lives were lost during the incident.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Christiaan de Cerff</td></tr><tr><th scope=\"row\">Tonnage</th><td>750 ton (375 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95437\">Details of voyage 4386.5 from Texel to The Cape</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives</a><br />Cape Town: South African Heritage Resources Agency</li></ul></div>\n",
+ "code": "katwijk-aan-den-rijn",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-27 17:10:52",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1774",
+ "firstyearend": null,
+ "id": "1176",
+ "lastdate": "1786-10-07",
+ "lastyear": "1786",
+ "lastyearend": null,
+ "lat": "-34.1931810",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Simon's town, South Africa",
+ "lon": "18.4332660",
+ "modified_on": "2025-04-02 13:21:09",
+ "name": "Katwijk aan den Rijn",
+ "type": "wreck"
+}

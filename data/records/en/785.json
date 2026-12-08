@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Brinio</em> was a Dutch gunboat. She was named after a leader of the Germanic tribe of the Cananefaten who lived in Holland in Roman times. Gunboats are a class of small vessels armed with relatively large caliber guns. The Dutch gunboats from the first half of the 2oth century were originally designed for harbour defense and the assistance of minelayers. By World War II, these gunboats were outdated due to their lack of anti-aircraft armament. A group of them were assigned guard duties in the northern territorial waters of the Netherlands, of which the <em>Brinio</em> was one. Together wit the <a title=\"Hr. Ms. Friso\" href=\"https://mass.cultureelerfgoed.nl/friso1915\"><em>Hr. Ms.&nbsp;Friso</em></a>,&nbsp;she was stationed in the IJsselmeer and the <em>Gruno </em>was stationed in the vicinity of the island of Terschelling. They could be quite effective with their large main battery.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004463.jpg\" alt=\"A black and white photo of the ship under way.\"> <div class=\"img-source\">Public Domain</div> <figcaption class=\"img-description\">The Hr. Ms. Brinio, photographer unknown, ca. 1930-1940.</figcaption> </figure> <p>The ships aided the land troops during the German invasion of the Netherlands in May 1940. The <em>Brinio</em> was attacked on the 14th of May by a German Stuka (a Junkers Ju 87 aircraft) and badly damaged. She was later scuttled by the crew. In October 1942 she was salvaged and dismantled.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Class: <em>Brinio</em> class (sometimes called <em>Gruno</em> class)</p> <p>Yard: Rijkswerf (Royal Navy Yard), Amsterdam</p> <p>Propulsion: 2x 750 hp (560 kW) diesel engines, two shafts/screws</p> <p>Crew: originally 52, 63 at the time of her demise</p> <p>Armament:</p> <p>1 x 40 mm gun<br>2 x 12.7 mm Vickers</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001530.jpg?modifiedon=1705654375\" alt=\"A black and white photo of the Friso.\"> <div class=\"img-source\">Public Domain</div> <figcaption class=\"img-description\">The Hr. Ms.&nbsp;Friso, which served in the IJsselmeer area together with the Brinio when she was lost, photographer unknown, ca. 1930-1940.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>63</td></tr><tr><th scope=\"row\">Length</th><td>182 &frac12; feet (55.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>28 feet (8.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>9 feet (2.8 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>634 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck was salvaged and demolished during the Second World War.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Münching, L.L. Koninklijke Marine in de 2e wereldoorlog, Alkmaar 1978. p 55.</em></li></ul></div>\n",
+ "code": "brinio",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-02 12:55:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1911",
+ "firstyearend": "1914",
+ "id": "785",
+ "lastdate": "1940-05-14",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "52.7182608",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Krabbengat Enkhuizen, Netherlands",
+ "lon": "5.3163306",
+ "modified_on": "2025-05-27 15:58:47",
+ "name": "Brinio",
+ "type": "wreck"
+}

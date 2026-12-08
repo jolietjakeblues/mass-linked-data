@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship ran aground between Batavia and the Cape in March 1697, due to the loss of the main mast.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: galjoot<br>Built: yard in Amsterdam, 1692<br>Owner: DEIC chamber of Amsterdam<br>Dimensions:<br>Tonnage: 35 last<br>Complement: 10<br>Master: Willem Gerritsz. Blok<br>Armament:</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92726\">Details of voyage 1666.1 from Texel to Ceylon</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0161?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">NL-HaNA_1.04.02_4932 uitloopboek</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/47/file/NL-HaNA_1.11.06.18_47_0133?eadID=1.11.06.18&amp;unitID=47&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap 1697  NA_1.11.06.18_47_0133</a></li><li>Leenstra, M.<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000281.pdf\">Transcriptie relevante tekst</a></li></ul></div>\n",
+ "code": "kers",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-14 16:21:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1691",
+ "firstyearend": null,
+ "id": "1055",
+ "lastdate": null,
+ "lastyear": "1697",
+ "lastyearend": null,
+ "lat": "-21.5417003",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan",
+ "lon": "85.9705007",
+ "modified_on": "2025-02-14 14:13:58",
+ "name": "Kers",
+ "type": "wreck"
+}

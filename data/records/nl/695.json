@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>Deployed as.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Armament: 12 iron cannon</p> <p>Complement: crew and soldiers 134</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li><em>De Laet, II, 112.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>Deployed as.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Armament: 12 iron cannon</p> <p>Complement: crew and soldiers 134</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li><em>De Laet, II, 112</em></li></ul></div>\n",
  "code": "adam-en-eva-1629",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Recife, Brazilië",
  "lon": "-34.8612327",
- "modified_on": "2025-05-23 10:51:09",
+ "modified_on": "2025-10-23 16:44:32",
  "name": "Adam en Eva",
  "type": "wreck"
 }

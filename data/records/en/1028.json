@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On June 6 1765, the Pollux and Het Hof in Souburg left Hellevoetsluis. The visibility was very poor on 7 June. The Hof in Souburg came too close to the island of Schouwen and got stuck at the Oosterbank / point of Schouwen. Moments later, the Pollux also got stuck. The Souburg could come loose again, but not the Pollux. The crew had to leave the ship. In the coming days, as much as possible was saved from the Pollux equipage.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001670.png\" alt=\"Pollux in de Schelde 1784\"> <figcaption class=\"img-description\">Fregat Pollux bij het wachtschip in de Schelde, 1784</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: fregat, rate<br>Built: Rotterdam, 1758, L. v. Zwijndregt<br>Owner: Admiralty Maaze<br>Dimensions: 137 x 37 x 17 ft<br>Complement:<br>Master: J. van Gennep<br>Armament: 36</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "pollux-1765",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-08 12:05:55",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1758",
+ "firstyearend": null,
+ "id": "1028",
+ "lastdate": "1765-06-07",
+ "lastyear": "1765",
+ "lastyearend": null,
+ "lat": "51.7529790",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Oosterbank, Brouwershavense gat, Netherlands",
+ "lon": "3.7997589",
+ "modified_on": "2025-06-09 13:13:52",
+ "name": "Pollux",
+ "type": "wreck"
+}

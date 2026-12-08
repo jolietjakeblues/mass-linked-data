@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship left the Dutch Republic on 16-04-1672 and arrived in Ceylon on 25-12-1672.&nbsp;She stayed in Asia.<br>On december 15th 1677 she was wrecked near Colombo (<a href=\"https://archive.org/details/daghregistergeh00hullgoog/page/53/mode/2up?q=Loery\">dagregister 1678</a>)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Year built: 1671, on the wharf of Amsterdam and for the VOC-Chamber of Amsterdam.<br>Length: 78 ft.<br>Width: 20 ft.<br>Depth: 11 ft.<br>Tonnage: 90 tons.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>78 Amsterdam&nbsp;feet (22.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>20 Amsterdam&nbsp;feet (5.7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://archive.org/details/daghregistergeh00hullgoog/page/53/mode/2up?q=Loery\">daghregister 1-2-1678</a></li><li>Dam, Pieter van<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=521&amp;accessor=toc&amp;view=&amp;source=1\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.1  482</a></li></ul></div>\n",
+ "code": "loeri",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-05-26 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1671",
+ "firstyearend": null,
+ "id": "528",
+ "lastdate": "1677-12-15",
+ "lastyear": "1677",
+ "lastyearend": null,
+ "lat": "6.9930129",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Colombo, Sri Lanka",
+ "lon": "79.8632684",
+ "modified_on": "2025-08-04 16:10:52",
+ "name": "Loeri",
+ "type": "wreck"
+}

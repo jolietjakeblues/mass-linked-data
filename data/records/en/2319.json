@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Breda was part of a relief fleet for Dutch Brasil.</p> <p><strong>The First Anglo-Dutch War (1652 - 1654)</strong></p> <p>Slag bij de Hoofden/ Battle of Kentish Knock (8-10 - 1652)<br>Slag bij de Singles / Battle of Dungeness (10-12-1652)<br>Driedaagse zeeslag /Battle of Portland (28-2 t/m 3-3 - 1653)<br>Slag bij Ter Heijde / Battle of Scheveningen (8-10-8 -1653 )</p> <p>Battle of Sound (29-10-1658)</p> <p>Ge&euml;nterd, daarna weer verlaten en daarna weer ingenomen.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Bruynsveld, Adriaan</td></tr><tr><th scope=\"row\">People on board</th><td>100</td></tr><tr><th scope=\"row\">Length</th><td>120 feet (36.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>28 &frac34; feet (8.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Three Decks - Warships in the Age of Sail<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=14664\">Dutch Fifth Rate ship 'Breda' (1637)</a></li></ul></div>\n",
+ "code": "breda-1637",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-19 13:10:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1637",
+ "firstyearend": null,
+ "id": "2319",
+ "lastdate": "1658-10-29",
+ "lastyear": "1658",
+ "lastyearend": null,
+ "lat": "56.3262850",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Netherlands",
+ "lon": "12.3046875",
+ "modified_on": "2025-06-12 11:43:09",
+ "name": "Breda",
+ "type": "wreck"
+}

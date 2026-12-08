@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>The Merenberg</strong></em> ran aground off Crookhaven in Ireland. Its cargo was taken over by the outward-bound ship <em><strong>Eikenwoud</strong></em> (renamed <em><strong>Merenberg</strong></em>) which departed from Texel in March, 1787. The stranded Merenberg was broken up in 1787.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: East Indiaman<br>Built: Hoorn, 1773<br>Owner: DEIC chamber Enkhuizen<br>Tonnage: 425 last<br>Complement:&nbsp;<br>Master:&nbsp;Willem de Wijn</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95573\">DAS 4535.4</a></li></ul></div>\n",
+ "code": "merenberg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-10 11:00:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1773",
+ "firstyearend": null,
+ "id": "1197",
+ "lastdate": "1786-11-02",
+ "lastyear": "1786",
+ "lastyearend": null,
+ "lat": "51.4492643",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Crookhaven, Ireland",
+ "lon": "-9.7577133",
+ "modified_on": "2024-12-17 17:45:42",
+ "name": "Merenberg",
+ "type": "wreck"
+}

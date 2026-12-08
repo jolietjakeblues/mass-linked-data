@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><em>De Juno </em>is <em>o</em>p de terugreis uit Oost-Indi&euml; bij het eiland Wight vergaan.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Cornelis de Wit</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/428.1.13/start/90/limit/10/highlight/8\">ref. no. 16576, pp 98-99</a></li><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/409.1.196/start/220/limit/10/highlight/4\">ref. no. 15423, pp 224-225</a></li></ul></div>\n",
+ "code": "juno",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-06 11:44:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1782",
+ "firstyearend": null,
+ "id": "2195",
+ "lastdate": "1786-12-11",
+ "lastyear": "1786",
+ "lastyearend": null,
+ "lat": "50.6611924",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wight, United Kingdom",
+ "lon": "-1.5999527",
+ "modified_on": "2026-04-22 21:08:25",
+ "name": "Juno",
+ "type": "wreck"
+}

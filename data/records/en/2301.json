@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ships that participated in the Battle of Lowestoft, a naval engagement between the English and Dutch off the English port of Lowestoft on 13 June 1665 during the Second Anglo-Dutch War. 95 English ships (later rising to 100 when ships joined during the battle), commanded by James Stuart, Duke of York, faced 107 Dutch ships led by Jacob van Wassenaer, Baron Obdam. The battle ended in a victory for the English, capturing 9 Dutch ships and sinking 8 others, for the loss of only one ship (the Charity).</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Aitzema, L.<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/aitzema/#page=460&amp;accessor=toc&amp;source=5\">Saken van Staet en oorlogh , boek 45, 381- ev</a></li><li>De Jong, J.C. (1866)<br /><a href=\"https://archive.org/details/gri_33125011133994/page/244/mode/1up\">Leven en bedrijf van den vermaarde zeeheld Cornelis Tromp</a><br />pp 242-257</li><li><a href=\"https://archive.org/details/gri_33125011133994/page/244/mode/1up?view=theater\">Leven en bedrijf van den vermaarde zeeheld Cornelis Tromp</a></li><li>Military Wiki<br /><a href=\"https://military-history.fandom.com/wiki/Battle_of_Lowestoft?utm_source=chatgpt.com\">Battle of Lowestoft</a></li><li>Wouw<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000069.jpg\">Lijst van deelnemende schepen in de slag bij Lowestoft</a></li></ul></div>\n",
+ "code": "lowestoft-slag-bij",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2020-11-09 19:27:38",
+ "deleted_on": null,
+ "firstdate": "1665-06-11",
+ "firstyear": "1665",
+ "firstyearend": null,
+ "id": "2301",
+ "lastdate": "1665-06-13",
+ "lastyear": "1665",
+ "lastyearend": null,
+ "lat": "52.0093156",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lowestoft, Noordzee, United Kingdom",
+ "lon": "1.9442988",
+ "modified_on": "2026-11-20 10:49:37",
+ "name": "Lowestoft, slag bij",
+ "type": "site"
+}

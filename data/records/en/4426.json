@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The King David was a yacht in the service of the Dutch West India Company (WIC).</p> <p>In 1682/1683, the <em>King David</em>made its first transatlantic voyage. Six hundred enslaved people were taken on board in Africa; of these, 417 arrived alive in Cura&ccedil;ao (slave voyages ID 10081).</p> <p><strong>Captured and brought in</strong><br>Around 1700, the <em>King David</em> was seized by Spanish privateers and taken to Cartagena de Indias (Colombia). At that time, Cartagena was the most important city and port in the Spanish territory of South America. The Spanish authorities would verify the legitimacy of the capture (for instance, because the Dutch Republic and Spain were at war, or because the ship had been caught smuggling in Spanish waters). Almost invariably, the ship and its cargo were officially declared forfeit (<em>buen viaje</em>). This is what happened to the <em>King David</em>. Captain Jan Draighs (?) sent a letter to the Netherlands in 1701.*</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004796.jpg\" alt=\"\"> <div class=\"img-source\">NWIC-inv78_8</div> </figure> <p>The WIC records state:<br>\"Ship *De Coninck David* taken by the Spanish; loss 92,128\" (WIC account)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>slavevoyages.org<br /><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">voyage ID 10081</a></li><li>NWIC<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/78/file/NL-HaNA_1.05.01.02_78_0008\">NA 1.05.01.02 inv. 78 0008</a></li></ul></div>\n",
+ "code": "koning-david-4",
+ "country": "Spain",
+ "countrycode": "ES",
+ "created_on": "2026-08-30 14:42:58",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1681",
+ "firstyearend": null,
+ "id": "4426",
+ "lastdate": null,
+ "lastyear": "1700",
+ "lastyearend": null,
+ "lat": "10.3951196",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cartagena, Colombia",
+ "lon": "-75.5746082",
+ "modified_on": "2026-09-23 18:02:05",
+ "name": "Koning David",
+ "type": "wreck"
+}

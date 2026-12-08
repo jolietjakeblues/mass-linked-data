@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Zwemmer made one succesful voyage to the East Indies and back. On 5 January 1680, the ship ran ashore and was wrecked in Colombo. By then she was in the service of the Chamber of Amsterdam.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001302.jpg\" alt=\"Hoeker\"> <figcaption class=\"img-description\">The Zwemmer was a hoeker, This shiptype can be seen on the above image.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Delftshaven, 1669<br>Chamber: Delft, later Amsterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>25</td></tr><tr><th scope=\"row\">Length</th><td>80 Amsterdam&nbsp;feet (22.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>80 ton (40 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>VOC site<br /><a href=\"https://www.vocsite.nl/schepen/detail.html?id=11260\">Reizen Zwemmer</a></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92379\">DAS 1296.2</a></li><li><a href=\"https://babel.hathitrust.org/cgi/pt?id=pst.000053235381&amp;seq=162&amp;q1=Swemmer\">Dagregister 9-4-1680</a></li></ul></div>\n",
+ "code": "zwemmer",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-05-25 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1669",
+ "firstyearend": null,
+ "id": "527",
+ "lastdate": "1680-01-03",
+ "lastyear": "1680",
+ "lastyearend": null,
+ "lat": "6.9359261",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Colombo, Sri Lanka",
+ "lon": "79.8476627",
+ "modified_on": "2026-10-16 17:35:09",
+ "name": "Zwemmer",
+ "type": "wreck"
+}

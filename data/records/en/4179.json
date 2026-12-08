@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 09.13 hours on 26 June 1942 the unescorted Jagersfontein (Master M.A. van der Est) was hit by one of two torpedoes fired by U-107 about 500 miles east of Bermuda. The torpedo struck on the port side between #4 and #5 hold and destroyed the bulkhead. The explosion was weakened by the cargo of cotton. Distress signals were immediately sent and the master tried to reach Bermuda. The U-boat chased the ship on the surface but was forced to submerge after the vessel opened fire with the 105mm stern gun. However, soon her rudder jammed as the ship sank slowly by the stern and the engines broke down at 12.15 hours. So the ship was abandoned by the 108 crew members, 14 gunners and 98 passengers (86 US Army officers and 12 civilians, among them women and children) in four lifeboats. At 14.59 hours, the U-boat fired a coup de gr&acirc;ce which hit underneath the bridge and caused the ship to sink by the stern within minutes in 32&deg;02N/54&deg;53W.</p> <p>The occupants of the lifeboats later observed the U-boat surfacing and searching for traces between the debris and could hear them speaking German before it disappeared on a westerly course.</p> <p><strong>Rescued<br></strong>One of the boats had a transmitter, which led the Swiss steam merchant <em>St. Cergue</em> to them on 27 June. Later the same day, <em>USS Bernadou</em> (LtCdr R.E. Braddy, Jr., USN) took the 86 officers and 13 gunners off the Swiss ship and landed them at Bermuda on 28 June. St. Cergue proceeded with the remaining survivors to Gibraltar, arriving on 7 July.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>M.A. van der Est</td></tr><tr><th scope=\"row\">People on board</th><td>220</td></tr><tr><th scope=\"row\">Length</th><td>490 &frac14; feet (149.4 m)</td></tr><tr><th scope=\"row\">Width</th><td>63 &frac14; feet (19.3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>10083 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=3122\">marhisdata id 3122</a></li><li><em>Uboat.net</em></li><li><a href=\"https://www.wrecksite.eu/wreck.aspx?15517\">wrecksite.eu</a></li></ul></div>\n",
+ "code": "jagersfontein",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2024-04-02 10:34:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1934",
+ "firstyearend": null,
+ "id": "4179",
+ "lastdate": "1942-06-26",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "32.0200000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan, t.o.v. Bermuda",
+ "lon": "-54.5300000",
+ "modified_on": "2025-06-16 20:52:53",
+ "name": "Jagersfontein",
+ "type": "wreck"
+}

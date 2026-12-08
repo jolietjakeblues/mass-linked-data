@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1633, the Kemphaan, a VOC (Dutch East India Company) yacht (or pinnace?) of 100 tons, built in 1627 under the command of Captain Pruyt Tobias, was wrecked in Vietnam. The vessel departed from Galle in Sri Lanka (formerly Ceylon) on December 17, 1632 for Hirado in Japan. During the return voyage via Taiwan, the vessel ran ashore during a storm off the coast of 'Cochin China' on October 22, 1633. The crew of 150 and cargo were saved.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: yard Amsterdam<br>Tonnage: 50 last</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Kornelis Hendriksz. Denijs</td></tr><tr><th scope=\"row\">People on board</th><td>150</td></tr><tr><th scope=\"row\">Tonnage</th><td>100 ton (50 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91381\">Details of voyage 0343.1 from Texel to Pulicat</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0043?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">NA_1.04.02 4932 0043</a></li></ul></div>\n",
+ "code": "kemphaan-1627",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-27 17:30:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1627",
+ "firstyearend": null,
+ "id": "1178",
+ "lastdate": "1633-09-23",
+ "lastyear": "1633",
+ "lastyearend": null,
+ "lat": "16.1493349",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Da Nang, Vietnam",
+ "lon": "108.2121048",
+ "modified_on": "2024-12-13 13:56:11",
+ "name": "Kemphaan",
+ "type": "wreck"
+}

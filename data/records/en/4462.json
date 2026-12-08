@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>White Horse </em></strong>(Het Witte Paard) was a fluytship (a type of Dutch merchant vessel) belonging to the VOC (Dutch East India Company). The ship departed from Texel for Batavia on May 15, 1646. *Het Witte Paard* remained in service in Asia, operating on routes that included those to Japan and Taiwan.</p> <p><strong>Banten War</strong><br>In 1656, war broke out between the Sultanate of Banten and the VOC. Banten remained an important port for the pepper trade. Banten carried out successful operations in the hinterland of Batavia, to which the VOC responded by imposing a naval blockade on Banten, aiming to cripple the port city's economy.</p> <p>By 1658, <em>Het Witte Paard </em>was stationed as a blockade vessel off Banten. An attack by Bantenese war *praus* (traditional boats) was reported (DR, February 26, 1659). Records concerning the naval forces in 1659 indicate that *Het Witte Paard* had remained in the Anke River.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004322.png\" alt=\"\"> <div class=\"img-source\">NA_4.VELH_213A</div> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Swart, Jan Cornelis</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>navale macht Indië 1659<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1229/file/NL-HaNA_1.04.02_1229_0341?eadID=1.04.02&amp;unitID=1229&amp;query=1229\">NL-HaNA_1.04.02_1229_0341</a></li></ul></div>\n",
+ "code": "witte-paard",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-10-16 17:49:51",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1645",
+ "firstyearend": null,
+ "id": "4462",
+ "lastdate": null,
+ "lastyear": "1659",
+ "lastyearend": null,
+ "lat": "-6.0261535",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Anke rivier, Indonesia",
+ "lon": "106.5674044",
+ "modified_on": "2026-10-27 09:26:09",
+ "name": "Witte Paard",
+ "type": "wreck"
+}

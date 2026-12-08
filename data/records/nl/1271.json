@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em>De Valk</em> verging bij Fort Gelria op de Coromandel kust in India. Hier was het hoofdkantoor van de VOC voor de Coromandel kust. Op grote schaal werd hier katoenen kleding gemaakt. V.a. 1620 was er een buskruit fabriek die de VOC in Azi&euml; bevoorraadde.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003465.jpg\" alt=\"landkaart van de Coromandel kust in India\"> <div class=\"img-source\">4VEL-255-det</div> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd/Built: Zeeland<br>Tonnage: 60 last<br>Bemanning: 54<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Huygens ING.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91516\">DAS 0478.1.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><strong><em>De Valk</em></strong>&nbsp;is verongelukt bij <em>Fort Gelria</em> op de Coromandel kust in India. Hier was het hoofdkantoor van de VOC voor de Coromandel kust. Op grote schaal werd hier katoenen kleding gemaakt. V.a. 1620 was er een buskruit fabriek die de VOC in Azi&euml; bevoorraadde.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003465.jpg\" alt=\"landkaart van de Coromandel kust in India\"> <div class=\"img-source\">4VEL-255-det</div> </figure> <p>De Valk was een oorlogsjacht in 1637 gestationeerd op de Coromandel kust samen met de <em>Klein Hollandia</em> en<em> Doornenburg</em>. Het schip was 12 september 1638 te Paliacatta. De Valk werd 13 oktober door storm van z'n ankers geslagen en op de klippen verongelukt.<a href=\"https://htrhub.dekok.xyz/document/voc/yK7aEAZI?query=Valck&amp;page=1&amp;position=0&amp;spelling=0&amp;sensitivities=0&amp;semantic=1&amp;invFrom=1053&amp;invTo=11024&amp;periodFrom=1640&amp;periodTo=1641\">&sup1;</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd/Built: Zeeland<br>Tonnage: 60 last<br>Bemanning: 54<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Willemsz.</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Huygens ING<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91516\">DAS 0478.1</a></li><li><a href=\"https://htrhub.dekok.xyz/document/voc/yK7aEAZI?query=Valck&amp;page=1&amp;position=0&amp;spelling=0&amp;sensitivities=0&amp;semantic=1&amp;invFrom=1053&amp;invTo=11024&amp;periodFrom=1640&amp;periodTo=1641\">Inv. nr. 1129 (scan 415)</a></li></ul></div>\n",
  "code": "valk-1636",
  "country": "Nederland",
  "countrycode": "NL",
@@ -14,14 +14,14 @@
  "lastdate": "1638-10-13",
  "lastyear": "1638",
  "lastyearend": null,
- "lat": "13.4207504",
+ "lat": "13.4198438",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
  "location": "Pulicat, India",
- "lon": "80.3188691",
- "modified_on": "2025-06-24 19:08:08",
+ "lon": "80.3346828",
+ "modified_on": "2026-10-13 09:14:54",
  "name": "Valk",
  "type": "wreck"
 }

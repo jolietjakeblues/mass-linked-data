@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Cargo, steamer<br>Owner: N.V. Halcyon Lijn te Rotterdam<br>Dimensions: 415.0 x 55.5 x 26.6 feet <br>Tonnage: 5918.00 gross tonnage</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Twenty casualties</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=6146\">Stad Schiedam ID 6146</a></li></ul></div>\n",
+ "code": "stad-schiedam",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-04 16:05:22",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1911",
+ "firstyearend": null,
+ "id": "1008",
+ "lastdate": "1940-09-16",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "45.3511153",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantic Ocean",
+ "lon": "-30.1816385",
+ "modified_on": "2023-09-16 09:19:26",
+ "name": "Stad Schiedam",
+ "type": "wreck"
+}

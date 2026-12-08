@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Yacht, warship<br>Tonnage: 100 last (200 ton)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=46&amp;accessor=search_in_text&amp;source=2&amp;view=&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5\">Generale missiven van gouverneurs-generaal en raden aan heren XVII der Verenigde Oostindische Compagnie</a></li><li>Stadsarchief Rotterdam, 18<br /><a href=\"https://hdl.handle.net/21.12133/42E2627C3CBB4635A281AF88E2EB3F22\">ref. no. 210, pp 113</a></li></ul></div>\n",
+ "code": "rijnsburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-20 13:13:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1637",
+ "firstyearend": null,
+ "id": "1231",
+ "lastdate": "1648-06-28",
+ "lastyear": "1648",
+ "lastyearend": null,
+ "lat": "12.4924930",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cabo Spiritu Sanctu, Samar, Philippines",
+ "lon": "125.2994156",
+ "modified_on": "2026-09-20 17:39:51",
+ "name": "Rijnsburg",
+ "type": "wreck"
+}

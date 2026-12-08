@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Heijink",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>SS Laura was built in Canada in 1918 and was originally named War Storm. The British Shipping Controller sold it in 1919 to Vincenzo de Luca of Naples. Shortly after, it was sold to the 'Gulf Stoomboot Maatschappij' and renamed SS Laura. On 13 December 1924, Laura collided with SS Lorenzo and sank one mile southeast of the light ship West-Hinder. It was supposedly loaded with salt and phosphate.</p> <p>SS Laura was an F1 Standard Cargo Ship, this was a simplified British standard type of the First World War. These vessels all had the prefix 'War' in their names. 821 ships were ordered from British and foreign shipyards, of which 416 were delivered to the British government. After the 1918 armistice, orders for the vessels were cancelled. Many ships under construction were sold off.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Power</th><td>303 hp</td></tr><tr><th scope=\"row\">Displacement</th><td>3202 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Investigated by navy divers in 1978. Stands at a right angle from the sea bottom, rises 9 meters. Front is destroyed, holds are empty, superstructure is gone, except for the rafters. The rear ship stands up straight, rudder and screw are present.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Agentschap Onroerend Erfgoed<br /><a href=\"http://www.maritieme-archeologie.be/WK_Ship_GenView.aspx?ObjCId=1764&amp;type=1&amp;utype=guest\">Laura SS</a></li><li>Dirk Termote en Tomas Termote (2009)<br /><em>Schatten en scheepswrakken: boeiende onderwaterarcheologie in de Noordzee</em><br />z.p., Schuyt</li></ul></div>\n",
+ "code": "ss-laura",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-31 14:57:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1918",
+ "firstyearend": null,
+ "id": "1513",
+ "lastdate": "1924-12-13",
+ "lastyear": "1924",
+ "lastyearend": null,
+ "lat": "51.3855670",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Belgium",
+ "lon": "2.4743170",
+ "modified_on": "2025-06-10 16:47:10",
+ "name": "SS Laura",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Nieuwe <em><strong>Bantam</strong></em> vertrok op 23 januari 1616 naar Oost Indi&euml;. Ze bleef vervolgens in Azi&euml;.</p> <p>De Bantam was ingedeeld in de <em>vloot van Defensie; e</em>en vlooteenheid met de Engelsen in de strijd tegen Portugezen en Spanjaarden.</p> <p>De Bantam is uiteindelijk op de rede van Batavia op 24 maart 1627 in brand geraakt: t<em>' schip Nieuwe Bantam in brant geraect, ende tot de water toe verbrant, niet sooder merckelyck peryckel van d'ander byleggende schepen. (Heeres 306)</em></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Tonnage: 400 last</p> <p>Bewapening: 44</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Heeres J.E. (ed.) (1896)<br /><a href=\"https://archive.org/details/daghregistergeh01kologoog/page/n321/mode/2up\">Dagregister Batavia 24-3-1627</a><br />pp 306<br />Martinus Nijhoff, 's-Gravenhage</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0019?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">NL-HaNA_1.04.02_4932_0019</a></li></ul></div>\n",
+ "code": "bantam-1616",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-11 14:06:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1614",
+ "firstyearend": null,
+ "id": "906",
+ "lastdate": "1627-03-24",
+ "lastyear": "1627",
+ "lastyearend": null,
+ "lat": "-6.0738654",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Teluk Jakarta, Indonesia",
+ "lon": "106.8024115",
+ "modified_on": "2026-03-24 17:25:03",
+ "name": "Bantam",
+ "type": "wreck"
+}

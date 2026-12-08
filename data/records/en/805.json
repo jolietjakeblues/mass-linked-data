@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>De Duinbeek started her third outward trip on May 20, 1736 from Texel destination Batavia. From there it went back to the Netherlands on February 6, 1737.</p> <p>She arrived at <em>Robben Island</em> at the entrance to Table Bay (Cape Town) on 12 May. It was not until May 16 that she was able to anchor in the bay itself.*</p> <p>There were already 8 DEIC East indiaman: Iepenburg, Goudriaan, Flora, Paddenburg, Buis, Westerwijk, Papenburg and Rodenrijs. On May 20, all ships were ready to leave in convoy for the Netherlands.</p> <p><strong>Disaster May 21, 1737</strong><br>At 8 o'clock the next morning the masters of the fleet were on land to collect the last papers, letters and instructions from the Governor of the Cape.</p> <p>When the wind became stronger and stronger, the skippers of the ships could not return. The first emergency shots sounded around 11:00 in the morning. The first ship to lose its anchor and become stranded and shattered by the surf was the Iepenrode. Subsequently, a similar fate befell all ships in the roadstead during the course of the day:</p> <p>The Duinbeek got of her anckers at 5:30 PM and stranded head on near the mouth of Soute Rivier . There she was smashed to peaces by the sea.<em>&nbsp;</em></p> <p>The ship Papenburg was the only ship miraculously spared during the storm. She left for the Republics on May 30 and arrived in Texel three months later without any further problems.</p> <p>Loss<br>A total of nine ships sank that day, causing a total of 208 lives to be lost and 531 men survived the disaster.* Ultimately, the VOC lost 1,921,532 guilders due to a single storm. (Daily register 29-6-1738)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The <em>Duinbeek</em> was built in Middelburg in 1727</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan van Thiel</td></tr><tr><th scope=\"row\">Length</th><td>145 feet (44.2 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>800 ton (400 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000166.pdf\">Dagregister kaap 21-5-1737</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/87/file/NL-HaNA_1.11.06.18_87_0067?eadID=1.11.06.18&amp;unitID=87&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">1.11.06.18/invnr/87</a></li></ul></div>\n",
+ "code": "duinbeek",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-09 12:54:45",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1727",
+ "firstyearend": null,
+ "id": "805",
+ "lastdate": "1737-05-21",
+ "lastyear": "1737",
+ "lastyearend": null,
+ "lat": "-33.9072593",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Salt River Mouth, Cape Town, South Africa",
+ "lon": "18.4720975",
+ "modified_on": "2025-06-23 12:25:51",
+ "name": "Duinbeek",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>These minesweepers were in fact small craft of the \"Dienst der Gewestelijke Vaartuigen\", known as \"police cruisers\". Before the war, they were used to transport small amounts of cargo and government officials, for fishery inspection and to counter smuggling. After the invasion of the Netherlands, these six craft were requisitioned and converted to auxiliary mineweepers. Their sweeping capabilities were limited to moored mines.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002334.png\" alt=\"Five little boats in a Row\"> <figcaption class=\"img-description\">Boats in a row</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Patrol boat (ABC-class) 1940 rebuilt minensweeper<br>Built: Droogdokmaatschappij, Tandjong Priok, 1938<br>Owner: Gouvernementsmarine. Dienst der Gewestelijke vaartuigen<br>Armament : 2 x 3,7 cm canon, 2 x 7,7 mm mitrailleur</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>17</td></tr><tr><th scope=\"row\">Speed</th><td>125 knots ~ 144 mph (232 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>103 &frac34; feet (31.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>18 feet (5.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>6 feet (1.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>145 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Wikiwand<br /><a href=\"https://www.wikiwand.com/nl/Hr.Ms._Bogor_(1940)\">Hr.Ms. Bogor</a></li></ul></div>\n",
+ "code": "hrms-bogor",
+ "country": "Indonesia",
+ "countrycode": "ID",
+ "created_on": "2020-12-28 13:03:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1938",
+ "firstyearend": null,
+ "id": "2391",
+ "lastdate": "1942-03-02",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-6.0649056",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Djakarta, Tandjung Priok, Indonesia",
+ "lon": "106.9244385",
+ "modified_on": "2025-07-06 20:20:12",
+ "name": "Hr.Ms. Bogor (HMV 3)",
+ "type": "wreck"
+}

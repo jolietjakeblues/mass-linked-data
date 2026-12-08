@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>In 1889 is een boomstamboot aangetroffen in een veentje ten zuidwesten van Gieten. De boot is niet geheel bewaard gebleven, maar gefragmenteerd. Op basis van C14-onderzoek is vastgesteld dat de boomstamboot dateert uit 1890&plusmn;30 BP.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "gieten",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-18 10:35:40",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-20",
+ "firstyearend": null,
+ "id": "1546",
+ "lastdate": null,
+ "lastyear": "200",
+ "lastyearend": null,
+ "lat": "53.0033118",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gieten, Netherlands",
+ "lon": "6.7639081",
+ "modified_on": "2023-04-17 12:33:24",
+ "name": "Gieten",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: adm yard Amsterdam, 1686<br>Armament: 50</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Lijnslager, Herman</td></tr><tr><th scope=\"row\">Length</th><td>135 Amsterdam&nbsp;feet (38.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>adm. Maze, verbalen van de Haagsche besognes<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/13/file/NL-HaNA_1.01.46_13_010?eadID=1.01.46&amp;unitID=13&amp;query=\">NL-HaNA_1.01.46_13_009</a></li><li>Bender.J.A. (2014)<br /><em>Dutch ships in the age of sail. p. 290</em></li></ul></div>\n",
+ "code": "beemster",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-22 10:58:51",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1686",
+ "firstyearend": null,
+ "id": "1402",
+ "lastdate": "1690-12-22",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "51.4703579",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Thames monding, United Kingdom",
+ "lon": "1.2978589",
+ "modified_on": "2025-11-02 12:04:12",
+ "name": "Beemster",
+ "type": "wreck"
+}

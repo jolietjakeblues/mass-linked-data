@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Viskorf</em> was being loaded at the roads of the island Goeree (Gor&eacute;e in Senegal). It is very likely that it concerned enslaved people. On January 31st, 1664, the roads and the fortress were attacked by commodore Robert Holmes and the <em>Viskorf </em>sank. From a book about the life of Michiel de Ruiter:</p> <p>\"<em>Robert holmes, on the thirty-first of that month having claimed the stronghold of Kabo Verde, on the Island of Goederede, and after that bombarded it, and had forced them to surrender on the first of February, with the yacht the Krokodil. And that the night before he had also taken two small ships, the Vischkorf and the Visscher.</em>\" (see Brandt under references).</p> <p>In a declaration of two survivors that is found in the Amsterdam City Archives (see references), they mentioned that the Viskorf was shot in the ground and sunk by gunfire from their own side from Fort Nassau. When boats of Holmes attacked the ship in the darkness, they opened fire on the <a title=\"Visser\" href=\"https://mass.cultureelerfgoed.nl/visser-1640\"><em>Visser</em></a> and the <em>Viskorf </em>from the fort. The first ship was taken but sank later, the <em>Viskorf</em> sank on the roads. The fort surrendered the next day because of the bad state of the walls and the lack of gunpowder.</p> <p>Holmes was surprised by this windfall. His ship had also been heavily damaged and the chance that he could take the fort by force was small. The Dutch lost four ships during the action of Holmes: the <a title=\"Gekroonde Bril\" href=\"https://mass.cultureelerfgoed.nl/gekroonde-bril\"><em>Gekroonde Bril</em></a>, <a title=\"Neptunus\" href=\"https://mass.cultureelerfgoed.nl/neptunus-3\"><em>Neptunus</em></a>, Visser, and the Viskorf. With the surrender, the <a title=\"Krokodil\" href=\"https://mass.cultureelerfgoed.nl/krokodil\"><em>Krokodil</em></a> also had to be given over.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004658.jpg\" alt=\"A watercolor of the island of Gor&eacute;e with sailing vessels in the foreground.\"> <div class=\"img-source\">Nationaal archief</div> <figcaption class=\"img-description\">View of the island of Goeree, by J. Vingboons, 1665.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><h2>Slave voyage</h2> <p>According to Slavevoyages.org the <em>Viskorf</em> transported enslaved people (the ship is called <em>Groene Viskorf</em> there) in 1664. 309 people were taken on board on Goeree and takend to Cayenne. 250 of them survived the voyage.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Amsterdams notarieel archief, Notaris Adriaen Lock &gt; 1664 Oct-1664 Dec<br /><a href=\"https://htrhub.dekok.xyz/document/amsnotarial/f2981365?query=Drago&amp;collection=amsnotarial&amp;page=2&amp;position=2&amp;spelling=0&amp;semantic=1&amp;sensitivities=0&amp;invFrom=56&amp;invTo=16098&amp;periodFrom=1660&amp;periodTo=1900\">ref. no. Inv. nr. 2217B (scan 226)</a></li><li>Brandt, Geeraardt (1687)<br /><a href=\"https://www.dbnl.org/tekst/bran002leve01_01/bran002leve01_01_0009.php\">Het leven en het bedrijf van den Heere Michiel de Ruyter</a><br />pp 290</li><li>slavevoyages.org<br /><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">Slavevoyages</a></li></ul></div>\n",
+ "code": "viskorf",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-03-09 12:33:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1660",
+ "firstyearend": null,
+ "id": "4375",
+ "lastdate": "1664-01-30",
+ "lastyear": "1664",
+ "lastyearend": null,
+ "lat": "14.6694779",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dakar, Senegal",
+ "lon": "-17.3982759",
+ "modified_on": "2026-08-18 12:03:40",
+ "name": "Viskorf",
+ "type": "wreck"
+}

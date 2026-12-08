@@ -1,12 +1,12 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Op de thuis reis niet aangekomen bij de Kaap.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: VOC werf Middelburg, 1733<br>Eigenaar: VOC kamer van Zeeland<br>Lengte: 145 vt<br>Tonnage: 425 last<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/98131\">DAS 7238.4.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Nieuwland maakte 4 retourreizen naar Azi&euml; tussen 1733 en 1746.</p> <p>De thuis reis begon op 10 januari Batavia 1746. Ze is nooit aangekomen op de tussenstop de Kaapkolonie.</p> <p>De Nieuwland zal vergaan zijn ergens in de Indische oceaan.,</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: VOC werf Middelburg, 1733<br><br>Tonnage: 350 last (htr-hub: <a href=\"https://www.htrhub.nl/document/voc/M8BztAQT?query=Nieuwland&amp;page=1&amp;position=2&amp;spelling=2&amp;sensitivities=2&amp;semantic=1&amp;invFrom=1053&amp;invTo=11024&amp;periodFrom=1747&amp;periodTo=1800\">specs nieuwland</a>)<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Zee, Jan de</td></tr><tr><th scope=\"row\">Lengte</th><td>145 Amsterdamse&nbsp;voet (41,1 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>37 &frac12; Amsterdamse&nbsp;voet (10,6 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>15 &frac12; Amsterdamse&nbsp;voet (4,4 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/98131\">DAS 7238.4</a></li></ul></div>\n",
  "code": "nieuwland-2",
  "country": "Nederland",
  "countrycode": "NL",
  "created_on": "2020-04-13 12:07:13",
  "deleted_on": null,
- "feet": "feet",
+ "feet": "adam_feet",
  "firstdate": null,
  "firstyear": "1733",
  "firstyearend": null,
@@ -21,7 +21,7 @@
  },
  "location": "Indische Oceaan",
  "lon": null,
- "modified_on": "2024-12-18 11:35:39",
+ "modified_on": "2026-10-31 11:19:40",
  "name": "Nieuwland",
  "type": "wreck"
 }

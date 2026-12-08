@@ -1,0 +1,27 @@
+{
+ "author": "Remko van de Peppel",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Service</h2> <p><em>SMS Dresden</em> was completed in 1907 as the sister ship to the&nbsp;<a href=\"/sms-emden\">SMS <em>Emden</em></a>, and was the first German cruiser to be equipped with modern turbines for propulsion. In 1914, on orders of admiral L&uuml;decke was preparing the ship to return to Germany from the Caribbean, where she had aided in the journey into exile of Mexican president Victoriano Huerto to Jamaica. As the <em>Dresden</em> was about to sail home, World War One broke out, and she was ordered to prepare to begin raids.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000960.jpg\" alt=\"The SMS Dresden in 1908, source: German Federal Archives/Bundesarchiv. Reference number DVM 10 Bild-23-61-30.\"><div class=\"img-source\">Bundesarchiv</div><figcaption class=\"img-description\">The SMS Dresden in 1908.</figcaption></figure> <p>Having rendezvoused with the German East Asia Squadron, under the command of admiral Maximilian von Spee, the <em>Dresden</em> participated in several battles, the most famous of these being the (for the Germans) disastrous Battle of the Falklands in December 1914, during which the entire squadron was destroyed, except for the&nbsp;<em>Dresden</em> which managed to escape thanks to her faster turbine engines.</p> <h2>Demise</h2> <p>A&nbsp;few months after this lucky escape, on 8 March 1915, the&nbsp;<em>Dresden</em> found herself in the vicinity of Robinson Crusoe Island (Chili) with only 80 tons of coal remaining, lacking ammunition for her main battery, and out of stores and supplies. A coded message was sent out to a nearby German collier, but it was intercepted by the&nbsp;<em>HMS Glasgow</em>. Thanks to the Allied capture of a German codebook by the Russian cruiser <a href=\"/pallada\"><em>Pallada</em></a>, the British were able to decode the message and set sail towards the<em> Dresden</em>. Once there, the Germans quickly surrendered, but not before scuttling their ship by detonating her remaining main ammunition magazine.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000961.jpg?modifiedon=1705654344\" alt=\"The SMS Dresden at Robinson Crusoe Island, moments before being scuttled, source: Imperial War Museums (reference number Q46012)\"><div class=\"img-source\">Imperial War Museums</div><figcaption class=\"img-description\">The SMS Dresden at Robinson Crusoe Island, moments before being scuttled.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Class: Dresden-class light cruiser.</p> <p>Yard: Blohm &amp; Voss, Hamburg.</p> <p>crew division: 18 officers, 343 enlisted men.</p> <p>Propulsion: 2 steam turbines, 12 water-tube boilers.</p> <p>Armament: 10 x 10.5 cm SK L/40 guns, 2 x 50 cm torpedo tubes.</p> <p>Armor: 50 mm - 100 mm.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004122.jpg\" alt=\"Line drawing of a Dresden class cruiser. Source. Jane, Fred T., ed. (1914). Jane's Fighting Ships. Brown &amp; Co.. ISSN 0075-3025.\"><div class=\"img-source\">Wikimedia Commons</div><figcaption class=\"img-description\">Line drawing of the Dresden class cruiser. Source: Jane 1914.</figcaption></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>452</td></tr><tr><th scope=\"row\">Speed</th><td>24 knots ~ 28 mph (44 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>387 &frac14; feet (118 m)</td></tr><tr><th scope=\"row\">Draft</th><td>17 &frac12; feet (5.3 m)</td></tr><tr><th scope=\"row\">Beam</th><td>44 feet (13.4 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>3364 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of the <em>SMS Dresden</em> lies at a depth of around 60 meters in Cumberland Bay, Robinson Crusoe Island. It remains in good condition and was declared an historic monument in 1985.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Jane, Fred T., ed. (1914)<br /><em>Jane's Fighting Ships.</em><br />Brown &amp; Co.</li></ul></div>\n",
+ "code": "sms-dresden",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2013-06-13 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1906",
+ "firstyearend": "1907",
+ "id": "409",
+ "lastdate": "1915-03-14",
+ "lastyear": "1915",
+ "lastyearend": null,
+ "lat": "-33.6070000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Robinson Crusoe Island, Chile",
+ "lon": "-78.8220000",
+ "modified_on": "2024-03-06 12:44:22",
+ "name": "SMS Dresden",
+ "type": "wreck"
+}

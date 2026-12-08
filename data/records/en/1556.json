@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Groot houten schip. Eventueel zeevarend.</p> <p>Periode is onbekend.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"http://www.expeditie-overdemaas.nl/\">Expeditie over de Maas</a></li></ul></div>\n",
+ "code": "odm-iv",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-23 11:53:25",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "100",
+ "firstyearend": null,
+ "id": "1556",
+ "lastdate": null,
+ "lastyear": "1500",
+ "lastyearend": null,
+ "lat": "51.8126478",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dreumel, Netherlands",
+ "lon": "5.4505920",
+ "modified_on": "2025-06-10 19:06:20",
+ "name": "ODM IV",
+ "type": "wreck"
+}

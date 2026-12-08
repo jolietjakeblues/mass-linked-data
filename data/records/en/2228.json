@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00002208.jpg\" alt=\"Bird's-eye view of a city\"> <figcaption class=\"img-description\">Lot 11635-4: Allied Air Raids on Europe, WWII. German industrial city of Dusseldorf, Germany, after one week of heavy Royal Air Force raid on June 11, 1943. (Library of Congress, USA)</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Stirling III, Bomber<br>Built: Short Brothers, GB<br>Owner: RAF<br>Unit: 149 Squadron<br>Length: 26,51 m<br>Hight: 6,91 m<br>Width: 30,11 m<br>Motoren: 4 Bristol Hercules XVI, 1650 pk<br>Speed: 430 km/u<br>Armament: 8 x 7,7 mm Browning mitrailleurs<br>Complement:</p> <p>pilot: Sgt. Jack Henry Uden <br>boordwerktuigkundige: Sgt. Leslie George Hadden <br>navigator F/O.: Walter Edwin Lawrence Morse&nbsp;<br>Bombardier F/O. Howard Stephen Winchester<br>radiotelegrafist: Sgt. Frederick Arthur Williams, <br>rugkoepelschutter: Sgt. Horace Stephen Scott<br>Reargunner: Sgt. Charles John Percival.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002206.jpg\" alt=\"A warplane flying low over land\"> <figcaption class=\"img-description\">.</figcaption> </figure> <h2>The Short Stirling</h2> <p>The Short Stirling was a British four-engined heavy bomber of the Second World War. It has the distinction of being the first four-engined bomber to be introduced into service with the Royal Air Force (RAF). The Stirling was designed during the late 1930s by Short Brothers. In early 1941 the Stirling entered squadron service.</p> <p>During its later service, the Stirling was used for mining German ports; new and converted aircraft also flew as glider tugs and supply aircraft during the Allied invasion of Europe during 1944&ndash;1945. In the aftermath of the Second World War, the type was rapidly withdrawn from RAF service, having been replaced in the transport role by the Avro York, a derivative of the Lancaster that had previously displaced it from the bomber role. A handful of ex-military Stirlings were rebuilt for the civil market.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.zzairwar.nl/dossiers/354.html\">bk710</a></li><li>Wikipedia<br /><a href=\"https://en.wikipedia.org/wiki/Short_Stirling\">Short Stirling</a></li><li>Flevoland Erfgoed<br /><a href=\"https://www.flevolanderfgoed.nl/home/erfgoed/zuidelijk-flevoland-2/vliegtuigwrakken/stirling-lll-bk710-oj-a.html\">Short Stirling lll BK710</a></li></ul></div>\n",
+ "code": "bk710",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2020-10-10 14:11:15",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1942",
+ "firstyearend": null,
+ "id": "2228",
+ "lastdate": "1943-05-26",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "53.2343097",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Texel, Netherlands",
+ "lon": "4.6224214",
+ "modified_on": "2025-07-06 18:54:28",
+ "name": "BK710",
+ "type": "plane"
+}

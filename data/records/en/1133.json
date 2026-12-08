@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><em>De Makreel</em> was een fluitschip gebouwd voor de VOC kamer Amsterdam. Ze vertrok 14 april 1644 naar Batavia. Het schip bleef vervolgens dienst doen in Azi&euml;. Het schip is vergaan in Straat Soenda in 1656.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: werf te Amsterdam, 1643<br>Tonnage: 50 last (100 ton)<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/91741\">DAS 0624.1</a></li></ul></div>\n",
+ "code": "makreel-1643",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-17 16:21:22",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1643",
+ "firstyearend": null,
+ "id": "1133",
+ "lastdate": null,
+ "lastyear": "1656",
+ "lastyearend": null,
+ "lat": "-6.2790804",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sunda Strait, Indonesia",
+ "lon": "105.2545167",
+ "modified_on": "2025-04-14 09:12:14",
+ "name": "Makreel",
+ "type": "wreck"
+}

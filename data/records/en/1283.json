@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>The <strong><em>Nagel</em></strong> departed Texel on 28 December 1707 and arrived at the Cape on 10 May 1708. According to the Dagregister, the <em>Nagel</em> was being used to transport goods around the colony. At the time that the <em>Nagel</em> was lost, she was on a fishing expedition to Saldanha.</p> <p>The vessel was at anchor in front of the posthuis at the Saldanha buitepost on 27 May 1709. At about 2pm the skipper and four men rowed to the shore to repair their fishing net in their tent on the beach. The first officer and medic remained on board, in the forecastle. In the evening they had reportedly lit a lamp in the cabin and returned to the forecastle.</p> <p>Subsequently, the lamp started a fire in the cabin and the flames quickly spread to the rest of the vessel. The skipper and postholder, corporal F van der Werf, noticed the fire and rowed out to the vessel. The men decided to try and douse the flames with water, but to no avail. As a last resort, axes were used to cut holes in the hull so that the ship would sink and extinguish the inferno, and the vessel proceeded to burn down to the waterline. Fortunately, there were no casualties during the incident.</p> <p>The hulk of the <em>Nagel</em> eventually floated to the western shore and lay exposed at low tide. Once the wreck was onshore, the lead, iron, two cannons, three bassen (rear end loading brass cannon), anchors, etc. could be salvaged.</p> <p>The captain and the crew lost their food, bedding, clothes and boxes during the incident and decided to stay at the posthuis while they were waiting for orders. In the meantime, the first officer and the medic travelled to the Cape castle to report the incident.</p> <p>The Dagregister for 31 May 1709 states that Governor Van Assenburg placed the first officer and the medic under arrest. Assenburg also gave orders that any salvagable material be retrieved and kept at the posthuis until the Amy could fetch it.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>70 Amsterdam&nbsp;feet (19.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>18 Amsterdam&nbsp;feet (5.1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>130 ton (65 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93097\">DAS 2037.1</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives</a><br />Cape Town: South African Heritage Resources Agency</li><li>NL-HaNA_1.11.06.18_59_0165<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/59/file/NL-HaNA_1.11.06.18_59_0165?eadID=1.11.06.18&amp;unitID=59&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister kaap 31-5-1709</a></li></ul></div>\n",
+ "code": "nagel",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-04-06 16:29:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1702",
+ "firstyearend": null,
+ "id": "1283",
+ "lastdate": "1709-05-27",
+ "lastyear": "1709",
+ "lastyearend": null,
+ "lat": "-33.1382000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kraal Bay, Langebaan lagoon, South Africa",
+ "lon": "18.0268000",
+ "modified_on": "2024-07-18 13:24:16",
+ "name": "Nagel",
+ "type": "wreck"
+}

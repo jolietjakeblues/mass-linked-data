@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 07.14 hours on 7 July 1940 the unescorted and unarmed Lucrecia (Master Cornelis Smit) was hit on the starboard side underneath the bridge by one G7e torpedo from U-34 about 70 miles west of the Isles of Scilly. The explosion broke the back of the ship, ignited a fuel tank ahead of the bridge and killed the master who was probably asleep in his cabin. The crew immediately abandoned ship in one lifeboat and some rafts.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Steam tanker<br>Tonnage 2,584 tons<br>Built: 1928 - Cantiere Federale per Construzione Navale Triestino, Monfalcone <br>Owner: Cura&ccedil;aosche Scheepvaart Mij., Willemstad</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://uboat.net/allies/merchants/ships/413.html\">U boat net</a></li><li><em>Haersolte J. van (ed), Scheepsrampen in  oorlogstijd, Amsterdam 1947. no. 19</em></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=3810\">Maritiem Historische Data ID 3810</a></li></ul></div>\n",
+ "code": "lucrecia",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-26 14:59:46",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1928",
+ "firstyearend": null,
+ "id": "960",
+ "lastdate": "1940-07-07",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "49.6891917",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "100 miles west of Land's End",
+ "lon": "-9.7448728",
+ "modified_on": "2025-06-09 12:04:58",
+ "name": "SS Lucrecia",
+ "type": "wreck"
+}

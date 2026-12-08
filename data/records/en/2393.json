@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Hr. Ms. A was a Dutch minesweeper of the A class named after this ship. She was the first Dutch minesweeper to actually be built as a minesweeper. All minesweepers that were in service for the A in the Dutch navy were minesweepers converted tugs.</p> <p>The 4 A class ships (A,B,C,D) left for the Dutch East Indies on 6 August 1930.</p> <p>During the Second World War, the A served in the Dutch East Indies. There she was damaged by a Japanese air raid on February 28, 1942. On March 1, 1942 the A was disabled and sunk in the port of Surabaya by its own crew.</p> <p>After the capture of Surabaya, the A was lifted by the Japanese forces. The Japanese Navy repaired the ship and took it into service on January 17, 1943 as auxiliary submarine fighter CHA 113.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002337.jpg\" alt=\"Large submarine at sea\"> <figcaption class=\"img-description\">Submarine</figcaption> </figure> <p>The CHA 113 was torpedoed in the Java Sea on 23 June 1945 by the American submarine USS Hardhead (SS-365).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>38</td></tr><tr><th scope=\"row\">Power</th><td>700 hp</td></tr><tr><th scope=\"row\">Speed</th><td>14 knots ~ 16 mph (26 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>140 &frac12; feet (42.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>19 &frac34; feet (6 m)</td></tr><tr><th scope=\"row\">Draft</th><td>6 feet (1.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>179 ton</td></tr></tbody></table></div>\n",
+ "code": "hrms-a-cha-113",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-28 14:42:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1929",
+ "firstyearend": null,
+ "id": "2393",
+ "lastdate": "1945-07-23",
+ "lastyear": "1945",
+ "lastyearend": null,
+ "lat": "-5.6892362",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Java sea, Near Pulua Masalembu, Indonesia",
+ "lon": "114.2344666",
+ "modified_on": "2025-07-06 20:21:30",
+ "name": "Hr. Ms. A (CHA 113)",
+ "type": "wreck"
+}

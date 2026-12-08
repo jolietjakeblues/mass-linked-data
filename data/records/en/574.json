@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>The Burgzand Noord 15 (BZN 15) is the wreck of a 17<sup>th</sup>-century ship.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The Burgzand Noord 15 (BZN 15) wreck site was first assessed in 1999. It consisted of partly disarticulated ship parts and cargo. The most protruding element was a cargo of iron rods. The wreck was dated to the 17<sup>th</sup> century, and was recorded with multibeam for the first time in October 2012. A comparison with the recordings in 2013 and 2014 revealed various long objects (one even as long as 4 m) to the south of the earlier recorded iron rods. The area itself is deepening, which is also apparent in the recording from 2015 (although the resolution of this recording is considerably lower than those made previously).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001313.png\" alt=\"the multibeam recording of December 2015 and October 2012\"></figure></div>\n",
+ "code": "burgzand-noord-15-bzn-15",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2018-01-03 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1640",
+ "firstyearend": null,
+ "id": "574",
+ "lastdate": null,
+ "lastyear": "1680",
+ "lastyearend": null,
+ "lat": "53.0490000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wadden sea, Netherlands",
+ "lon": "4.9290000",
+ "modified_on": "2025-06-06 16:10:29",
+ "name": "Burgzand Noord 15 (BZN 15)",
+ "type": "wreck"
+}

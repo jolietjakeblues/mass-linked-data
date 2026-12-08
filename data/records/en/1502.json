@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Heijink",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On 2 March 1940, SS Sint Annaland was anchored in the mouth of the Tyne near Newcastle, with six other Dutch ships. This small fleet was unexpectedly attacked by German bombers. The Sint Annaland was lightly damaged, but this did not influence her journey. On 17 March, Sint Annaland again left Newcastle with a load of coal for Sluiskil. She sailed together with the vessels SS Schieland, SS Nieuwland and SS Schokland, all owned by the Scheepvaart- en Steenkolenmaatschappij in Rotterdam. The ships were sailing in keel line, with about 500 meters between each. Schieland was sailing first and Sint Annaland last. Between Fairey Bank and Westhinder, Sint Annaland hit a mine. This had been laid on 9 March by the German minelayer Ulm. Sint Annaland sank quickly, but the 21 people on board could lower a boat and were taken on board by the other ships.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>C. Vinke</td></tr><tr><th scope=\"row\">People on board</th><td>21</td></tr><tr><th scope=\"row\">Power</th><td>1200 hp</td></tr><tr><th scope=\"row\">Speed</th><td>10 knots ~ 12 mph (19 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>272 feet (82.9 m)</td></tr><tr><th scope=\"row\">Draft</th><td>21 feet (6.4 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>2247 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of Sint Annaland is completely turned over at a maximum depth of 34 meters. It is broken in three places and shows many large holes. Everywhere around it are pieces of coal.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Agentschap Onroerend Erfgoed<br /><a href=\"http://www.maritieme-archeologie.be/WK_Ship_GenView.aspx?ObjCId=2074&amp;type=1&amp;utype=guest\">Sint Annaland SS</a></li><li>Stichting Maritiem-Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=5914\">Sint Annaland - ID 5914</a></li><li>Dirk Termote en Tomas Termote (2009)<br /><em>Schatten en scheepswrakken: boeiende onderwaterarcheologie in de Noordzee</em><br />z.p., Schuyt</li><li>L.L. von Münching (1978)<br /><em>De Nederlandse koopvaardijvloot in de Tweede Wereldoorlog</em><br />Bussum en Middelburg, De Boer Maritiem</li><li>K.W.L. Bezemer (1986)<br /><em>Geschiedenis van de Nederlandse Koopvaardijvloot in de Tweede Wereldoorlog</em><br />Amsterdam, Elsevier</li></ul></div>\n",
+ "code": "ss-sint-annaland",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-31 11:24:56",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1916",
+ "firstyearend": null,
+ "id": "1502",
+ "lastdate": "1940-03-17",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "51.4647170",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Belgium",
+ "lon": "2.4849500",
+ "modified_on": "2025-06-10 16:43:43",
+ "name": "SS Sint Annaland",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On 2 September 1742, during her sixth journey to <em>patria, </em>she&nbsp;ran aground near the Faroe Islands.&nbsp;In the accident 11&nbsp;men drowned, while 79 crew members including the skipper were rescued. The cargo was completely lost.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type:&nbsp;Hekboot<br>Year of Construction:&nbsp;Built in 1722&nbsp;for the Chamber&nbsp;of&nbsp;Amsterdam on the VOC shipyard in Amsterdam<br>In use from 1722&nbsp;to 02/09/1742 (wrecked, Faroe Islands)<br>Length: 130 feet<br>Displacement: 325 last (650 tons)<br>Complement: 120-162</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Schutte, Herman</td></tr><tr><th scope=\"row\">People on board</th><td>94</td></tr><tr><th scope=\"row\">Tonnage</th><td>650 ton (325 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/98038\">DAS 7145.6</a></li><li>Leon Mijderwijk<br /><a href=\"https://historiek.net/voc-schip-westerbeek-1742-faeroer/140663/\">Historien</a></li></ul></div>\n",
+ "code": "westerbeek",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-02-12 17:17:50",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1722",
+ "firstyearend": null,
+ "id": "607",
+ "lastdate": "1742-09-02",
+ "lastyear": "1742",
+ "lastyearend": null,
+ "lat": "61.3672513",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": " Suðuroy klippen , Faroe Islands",
+ "lon": "-6.7785645",
+ "modified_on": "2024-09-02 09:38:23",
+ "name": "Westerbeek",
+ "type": "wreck"
+}

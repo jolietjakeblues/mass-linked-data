@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>SS Rotterdam </em></strong>was the first ship of the company Plate, Reuchlin &amp; Co., founded in 1871 with the aim of creating a direct connection with America. In 1873, Plate, Reuchlin &amp; Co. was converted into the NV Nederlandsch-Amerikaansche Stoomvaart-Maatschappij (NASM). Predecessor of the Holland America Line (HAL)</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004708.png\" alt=\"\"> <div class=\"img-source\">Collectie Maritiem Museum, Rotterdam</div> <figcaption class=\"img-description\">Schilderij gemaakt door Antonio Jacobsen 1877</figcaption> </figure> <p>The transatlantic connection between Rotterdam and New York existed from 1873 to 1978 and played a major role in the migrations from Europe to America.</p> <p><strong>Last voyage</strong><br>On her 65th voyage from New York to Rotterdam, the SS Rotterdam ran aground on the southwestern tip of the Zeehondenplaat (Banjaard) near Schouwen on the morning of September 26, 1883, at 10:30 a.m. in foggy weather, a stiff breeze, and rough seas.</p> <p>The 56 passengers and 45 crew members were all able to reach land safely, and the cargo could also be unloaded later. The ship initially remained stranded on the sandbank, but due to bad weather conditions (high waves and storm), it broke in two on October 12, 1883, due to the force of the waves pounding against the sandbank. The wreck was eventually cleared using dynamite in 1903 and 1907.</p> <p><br>Johan George Reuchlin, founder and director of HAL, was one of the three Dutch people on the Titanic that sank on April 15, 1912. Reuchlin, who sailed at the invitation of the White Star Line management, did not survive the disaster.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Henderson, Coulborn &amp; Co., Renfrew, UK, 1872</p> <p>2 decks. <br>She had a four-cylinder quadruple expansion engine driving a single screw propeller but she could also use her ten sails for propulsion. The engine was rated at 1,300&nbsp;indicated horsepower&nbsp;(970&nbsp;kW).[</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>268 &frac14; feet (81.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>35 feet (10.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1735 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00004710.jpg\" alt=\"\"> <div class=\"img-source\">Nehallenia Archeologisch Duikteam</div> <figcaption class=\"img-description\">side scan sonar beeld van de SS Rotterdam gemaakt door de heer Sterkendries in 2024</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004709.jpg?modifiedon=1781082135\" alt=\"\"> <div class=\"img-source\">Nehallenia Archeologisch Duikteam</div> <figcaption class=\"img-description\">side scan sonar beeld van de SS Rotterdam in 2024 gemaakt door de heer Sterkendries</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=8332\">marhisdata id 8332</a></li><li>Nehallenia Archeologisch Duikteam<br /><a href=\"https://www.nehallenia.com/\">Nehallenia Archeologisch Duikteam</a></li></ul></div>\n",
+ "code": "ss-rotterdam",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-16 18:06:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1872",
+ "firstyearend": null,
+ "id": "3191",
+ "lastdate": "1883-09-26",
+ "lastyear": "1883",
+ "lastyearend": null,
+ "lat": "51.6761649",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Banjaard, Netherlands",
+ "lon": "3.6313393",
+ "modified_on": "2026-06-10 13:40:49",
+ "name": "SS Rotterdam",
+ "type": "wreck"
+}

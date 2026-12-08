@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Mercuur is gezonken volgens de Indische navale macht in 1782,. <a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4935/file/NL-HaNA_1.04.02_4935_0232?eadID=1.04.02&amp;unitID=4935&amp;query=\">NA VOC 4935</a></p> <p>Brief aan de koning van Bantam, wegens het stranden van <em>De Mercuur en het begen van kanonnnen en andere zaken van het wrak.&nbsp;</em> afgelopen en verbrand bij Lampong Tilok.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: VOC werf in Delfshaven , 1770<br>EIgenaar: VOC Kamer Delft, kamer Amsterdam (1775-1782)<br><br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>140 Amsterdam&nbsp;feet (39.6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95438\">DAS 4387.5</a></li></ul></div>\n",
+ "code": "mercuur",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-10 10:48:45",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1770",
+ "firstyearend": null,
+ "id": "1196",
+ "lastdate": null,
+ "lastyear": "1782",
+ "lastyearend": null,
+ "lat": "-5.8967924",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Besij Lampong , Indonesia",
+ "lon": "105.5356581",
+ "modified_on": "2025-06-10 11:38:14",
+ "name": "Mercuur",
+ "type": "wreck"
+}

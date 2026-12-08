@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Maria</em></strong> was sailing back to the Netherlands from Ceylon. However, by the 13th of August 1788 the <em>Maria</em> was leaking and 21 out of a crew of 40 had succumbed to scurvy. Only the captain and 4 of the crew were still able to walk. This forced the <em>Maria</em> to anchor off the coast of Plettenberg Bay. Fortunately, the vessel was later found by the <em>Meermin</em> and accompanied into the Bay. After 10 days at anchor in Plettenberg Bay, a violent south-easterly gale cause the ship to capsize, and the vessel was quickly destroyed.</p> <p>The Cape authorities placed great importance on salvaging the material and made sure to regain and establish as much of the washed-up cargo as was possible over the next two years. This included sending guards and commissioners to the wreck site. Guards were stationed near the wreck site to prevent any pillaging of the cargo, though some of the linen from two of the linen bales was stolen. The spice and the coffee in the cargo could not be saved. Conversely, the sappanwood, which is used to make red dye, and linen was successfully recovered. The linen was washed and dried in a timber shed but much of the linen had to be rewashed once it got to Cape Town.</p> <p>Franz Karl Phillip Von Winckelmann, who belonged to one of the last mercenary regiments to be stationed at the Cape, also travelled with the contingent of guards and supervisors to study the local tribes of indigenous peoples.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pieter Seskes</td></tr><tr><th scope=\"row\">People on board</th><td>40</td></tr><tr><th scope=\"row\">Tonnage</th><td>908 ton (454 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The <em>Maria&rsquo;s</em> cargo, along with the shipment from the <em>Drietal Handelaars</em>, was sent to the Netherlands aboard the <em>Sara Hendrina</em>.</p> <p>The wreck of the <em>Maria</em> itself was sold at a public auction in the Bay, which attracted a large crowd.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/99027\">DAS 8207.1</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</a><br />SAHRA</li><li>Parkess, M. (1988)<br /><em>Knysna, the Forgotten Port</em><br />Emu Publishers</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/139/file/NL-HaNA_1.11.06.18_139_0095?eadID=1.11.06.18&amp;unitID=139&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap 1788</a></li></ul></div>\n",
+ "code": "maria-1786",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-17 16:37:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1786",
+ "firstyearend": null,
+ "id": "1135",
+ "lastdate": "1788-08-25",
+ "lastyear": "1788",
+ "lastyearend": null,
+ "lat": "-34.0651705",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Plettenberg bay, South Africa",
+ "lon": "23.3950662",
+ "modified_on": "2025-03-03 11:08:56",
+ "name": "Maria",
+ "type": "wreck"
+}

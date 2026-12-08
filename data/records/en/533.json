@@ -1,0 +1,27 @@
+{
+ "author": "Leon Derksen",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>From the Netherlands to the East</h2> <p>The Rode Hert was built on a VOC yard in Amsterdam, in the year 1658. The vessel first sailed from Goeree (the Netherlands) on 27 May 1658, arriving in Batavia (Jakarta, Indonesia) on the 19th of November that same year. It was dispatched on various voyages within the East, including several trips from Batavia to Tonkin (Vietnam) and back.</p> <h2>It ends with fire</h2> <p>After returning home to the Netherlands in 1663, the vessel was again dispatched to Batavia in 1664, where it arrived on 14 December. In 1665 the Rode Hert was sent from Malacca (Malaysia) to Nagasaki (Japan) arriving there on the 4th of July. Three days later, a fire erupted on board and soon after the vessel foundered. Luckily the Dutchmen managed to salvage a great deal of the cargo.</p> <h2>Dejima</h2> <p>From 1641 to 1859, the Dutch held a trading post on a small, artificial island called Dejima, situated right at the waterfront of Nagasaki city. This island of approximately 13,696 m&sup2; served as the bottle-neck through which Japan remained connected to the western world throughout a period now known as the Sakoku-Jidai (1641-1853). This was a period during which Japan had virtually shut itself off from the outside world, in order to marginalize foreign influences. At the time, the Dutch were the only western country to trade with Japan. Apart from trade, Japan looked to the Dutch for importing rarities, documents, literature and all things foreign in order to keep updated on developments in the outside world. This brought about a whole new branch of study which was called rangaku or 'Dutch Learning'. It encompassed myriad subjects related to western sciences and world views, including subjects such as medicine, the military arts and philosophy. After Japan reopened its borders to the rest of the outside world in 1853, the Dutch lost their trading privilege and other nations such as the USA soon took hold of business.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>TBuilt: 1658</p> <div>Yard: Amsterdam</div> <div>Tonnage: 340 <figure class=\"img-wrapper\"><img src=\"/photos/l/00001217.jpg\" alt=\"A fluyt at an anchorage (not the Rode Hert). Source: Amsterdam Maritime Museum.\" width=\"826\" height=\"692\"> <figcaption class=\"img-description\">A fluyt at an anchorage (not the Rode Hert). Source: Amsterdam Maritime Museum.</figcaption> </figure> </div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://babel.hathitrust.org/cgi/pt?id=mdp.39015020146075&amp;ui=embed&amp;seq=362\">Dagregister 25-11-1665</a></li></ul></div>\n",
+ "code": "rode-hert",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-06-01 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1658",
+ "firstyearend": null,
+ "id": "533",
+ "lastdate": "1665-07-07",
+ "lastyear": "1665",
+ "lastyearend": null,
+ "lat": "32.6570000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nagasaki bay, Nagasaki-Pref., Japan",
+ "lon": "129.7960000",
+ "modified_on": "2025-06-22 13:47:26",
+ "name": "Rode Hert",
+ "type": "wreck"
+}

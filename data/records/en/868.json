@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type of ship: yacht<br>Built: yard in Amsterdam<br>Owner:&nbsp;Chamber of Amsterdam<br>Tonnage: 300</p> <p>Date of departure: 18-12-1630<br>Place of departure: Texel<br>Arrival at Cape <br>Departure from Cape <br>Date of arrival at destination 20-09-1631<br>Place of arrival Batavia<br>Particulars: stayed in the Indies and was wrecked near the river Patrapa, 19-02-1637.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jansz, Floris</td></tr><tr><th scope=\"row\">Tonnage</th><td>300 ton (150 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/230/file/NL-HaNA_1.04.02_230_0296?eadID=1.04.02&amp;unitID=230&amp;query=230\">NA 1.04.02 (VOC) 230 (Res K Amst) scan 296,304,314</a></li><li>Commelin 1646  (1646)<br /><em>begin ende voortgangh 21 -  p. 110</em></li></ul></div>\n",
+ "code": "noordwijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-25 16:54:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1629",
+ "firstyearend": null,
+ "id": "868",
+ "lastdate": "1637-02-19",
+ "lastyear": "1637",
+ "lastyearend": null,
+ "lat": "10.0218233",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Mekong Delta, Vietnam",
+ "lon": "106.6923386",
+ "modified_on": "2026-05-13 10:28:27",
+ "name": "Noordwijk",
+ "type": "wreck"
+}

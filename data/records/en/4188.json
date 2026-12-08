@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>In 2021 maakten Texelse sportduikers melding van de ontdekking van een deels vrij gespoeld houten scheepswrak in de Waddenzee ten zuidoosten van Oudeschild (Archis 5135435100). Het zogenaamde <em><strong>Zwavelwrak</strong></em>.</p> <p>Dit schip vervoerde een lading zwavelbrokken en is vermoedelijk in het tweede kwart van de 18de eeuw gezonken. Waarschijnlijk gaat het om een&nbsp;<em>Straatvaarder.*</em></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004179.png\" alt=\"Twee gele steenachtige brokken van zwavel met een witte achtergrond.\"></figure> <p>Gebruiksvoorwerpen van waarschijnlijk Spaans aardewerk maken aannemelijk dat het om een Straatvaarder gaat.**</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004180.jpg\" alt=\"5 verschillende keukengerei van aardewerk, allemaal een beetje gescheurd of gebroken.\"> <div class=\"img-source\">PAN-S-00254-004</div> </figure> <p><strong>Datering</strong><br>De keramiekvondsten pleiten voor een datering in het tweede kwart van de 18e eeuw. Voor een strakkere datering van de ondergang van het schip zijn objecten met een exact jaartal erop belangrijk. Naast een stapeltje aan elkaar gekoekte munten, waaronder een Utrechtse duit uit 1711, is een bakenlood van de Zuiderzeese Vuurbakens uit 1729 gevonden. Het bakenlood is de jongste gedateerde vondst. Het schip is dus in ieder geval in of na 1729 gezonken.</p> <p>Het zou kunnen dat het Zwavelwrak bij de storm van 19 januari 1735 is gezonken, toen maar liefst zestig schepen hun einde vonden op de Rede van Texel.</p> <p class=\"note\"><br>*) Straatvaarders zijn schepen die handel drijven met gebieden in de Middellandse Zee. Ze varen door de straat van Gibraltar.<br>**) Sinds 2021 is portable antiquities.nl (PAN) begonnen met het invoeren van vondsten uit wrakken waaronder Het Zwavel wrak.(<a href=\"https://www.portable-antiquities.nl/pan/#/ensemble/public/254\">1</a>)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><em>Archisnummer: 5135435100; NCN: 32064.</em></li><li>PAN<br /><a href=\"https://www.portable-antiquities.nl/pan/#/ensemble/public/254\">zwavelwrak</a></li><li>Michiel Bartels (ed.)<br /><a href=\"https://www.hollandskroon.nl/wp-content/uploads/2023/07/Jaarverslag-AWF-2022.pdf\">Jaarverslag Archeologie West Friesland 2022</a></li></ul></div>\n",
+ "code": "zwavelwrak",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2024-05-24 09:13:05",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1720",
+ "firstyearend": null,
+ "id": "4188",
+ "lastdate": null,
+ "lastyear": "1729",
+ "lastyearend": null,
+ "lat": "53.0185938",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Burgzand, Netherlands",
+ "lon": "4.8783855",
+ "modified_on": "2025-11-07 09:12:41",
+ "name": "Zwavelwrak",
+ "type": "wreck"
+}

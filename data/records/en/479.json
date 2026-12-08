@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Hertog van&nbsp;Brunswijk</em> stayed in Asia for a few years after her first outward voyage, making at least one trip to Japan. She was probably lost on her homeward voyage from the Dutch East Indies, when she ran aground in Sri Lanka between Navekarre and Kalpitiya in 1769.&nbsp;<br><br></p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004315.jpg\" alt=\"This is a map of the west coast of Ceylon (present day Sri Lanka) from Manaar to Negombo.\"> <div class=\"img-source\">NL-HaNA_4.VELH_112</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Amsterdam, 1765</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan Schellinger</td></tr><tr><th scope=\"row\">Length</th><td>150 Amsterdam&nbsp;feet (42.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1150 ton (575 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0086?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen</a></li><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95023\">Details of voyage 3972.1 from Texel to Batavia</a></li></ul></div>\n",
+ "code": "hertog-van-brunswijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-10-29 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1765",
+ "firstyearend": null,
+ "id": "479",
+ "lastdate": "1769-11-13",
+ "lastyear": "1769",
+ "lastyearend": null,
+ "lat": "8.0552980",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Koyyawadi, ter hoogte van, Sri Lanka",
+ "lon": "79.7056182",
+ "modified_on": "2025-06-22 12:05:33",
+ "name": "Hertog van Brunswijk",
+ "type": "wreck"
+}

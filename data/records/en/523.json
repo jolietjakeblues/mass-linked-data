@@ -1,0 +1,27 @@
+{
+ "author": "Leon Derksen",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Vollenhoven was bought in 1660 in Zaandam.</p> <p>The Vollenhoven arrived at Batavia on January the 17th, 1661 and made several journeys between Siam, Batavia and Japan.</p> <h2>Demise</h2> <p>According to the daily diaries kept at Casteel Batavia of the year 1663, the Vollenhoven was supposed to sail from Siam to Japan, but she never reached her destination. According to the diaries, she was last spotted near Canton. It is thus uncertain whether or not the Vollenhoven indeed shipwrecked at the Danjo-Gunto Islands as the Dutch Asiatic Shipping database states.</p> <h2>Dejima</h2> <p>From 1641 to 1859, the Dutch held a trading post on a small, artificial island called Dejima, situated right at the waterfront of Nagasaki city. This island of approximately 13,696 m&sup2; served as the bottle-neck through which Japan remained connected to the Western world throughout a period now known as the Sakoku-Jidai (1641-1853). This was a period during which Japan had virtually shut itself off from the outside world, in order to marginalize foreign influences. At the time, the Dutch were the only western country to trade with Japan. Apart from trade, Japan looked to the Dutch for importing rarities, documents, literature and all things foreign in order to keep updated on developments in the outside world. This brought about a whole new branch of study which was called rangakuor 'Dutch Learning'. It encompassed myriad subjects related to western sciences and world views, including subjects such as medicine, the military arts and philosophy. After Japan reopened its borders to the rest of the outside world in 1853, the Dutch lost their trading privilege and other nations such as the USA soon took hold of business.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Master: Bastiaan Jansz. van Nieuwendam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>138 Amsterdam&nbsp;feet (39.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>29 &frac12; Amsterdam&nbsp;feet (8.4 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/92044\">DAS 0927.1</a></li><li>Chijs, van der, J.A. (1891)<br /><a href=\"https://babel.hathitrust.org/cgi/pt?id=mdp.39015020146059&amp;view=2up&amp;seq=658&amp;skin=2021&amp;ui=embed\">Dagh-Register Batavia 1663.</a></li><li>NA 1.04.02 (VOC) 236 (scan 238, 239)<br /><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.02/invnr/236/file/NL-HaNA_1.04.02_236_0239\">Res K Amst 26-2-1660.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7612/file/NL-HaNA_1.04.02_7612_0431\">NA_1.04.02_7612_0431</a></li><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/95.2.42/start/110/limit/10/highlight/8\">ref. no. 2218A, pp 118</a></li></ul></div>\n",
+ "code": "vollenhoven",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-05-25 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1659",
+ "firstyearend": null,
+ "id": "523",
+ "lastdate": null,
+ "lastyear": "1663",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Oost-Chinese zee",
+ "lon": null,
+ "modified_on": "2026-04-21 18:46:50",
+ "name": "Vollenhoven",
+ "type": "wreck"
+}

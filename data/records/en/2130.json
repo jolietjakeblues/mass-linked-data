@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Dit schip is gevonden op de grens tussen de kavels G33 en G34 in Oostelijk Flevoland aan de Visvijverweg en de Klokbekerweg in de gemeente Lelystad. Het wrak is in 1967 opgegraven. Het scheepswrak is een karveel gebouwd vissersschip van het type waterschip. Waterschepen waren de grootste en belangrijkste vissersschepen van de Zuiderzee gedurende de 16de en 17de eeuw. Ze zijn voorzien van een bun gevuld met water, waar de gevangen vis levend in vervoerd kan worden. De vroegste types waterschepen werden overnaads gebouwd, maar vanaf het tweede kwart van de zestiende eeuw werden deze schepen karveel gebouwd, dat wil zeggen gladboordig. Het schip had een gebogen voorsteven en een rechte achtersteven. Het schip heeft een lengte van 20 meter en een breedte van 6,25 meter. Het schip is karveel gebouwd op een kielbalk. Het schip is in de 17de eeuw vergaan.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Een karveel gebouwd waterschip uit de zeventiende eeuw, Lelystad</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"nl\"><figure class=\"img-wrapper\"><img src=\"/photos/l/00001971.jpg\" alt=\"Vier of meer geperforeerde bungaten boven elkaar.\"> <div class=\"img-source\">Batavialand te Lelystad, Maritiem Archeologisch Depot</div> <figcaption class=\"img-description\">Vier of meer geperforeerde bungaten boven elkaar.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Gijsbers, W., L. Koehler &amp; J.-M.A.W. Morel (2010)<br /><em>Licht aan boord: Verlichtingsobjecten uit het Nationaal Scheepsarcheologisch Depot in Lelystad</em><br />Lelystad: Nationaal Scheepsarcheologisch Depot &amp; Rijksdienst voor het Cultureel Erfgoed</li><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-xkt-ssv8\">Opgravingsdocumentatie scheepswrak OG34</a></li></ul></div>\n",
+ "code": "og34",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-14 16:35:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2130",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "52.5744400",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lelystad, Netherlands",
+ "lon": "5.5607600",
+ "modified_on": "2025-06-11 17:40:51",
+ "name": "OG34",
+ "type": "wreck"
+}

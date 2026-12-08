@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Goudriaan</em> </strong>wrecked when it was caught in a north-westerly gale in anchorage and was then driven ashore with its stern into the mouth of the Salt River. The vessel broke apart at once, and most of those aboard were lost.</p> <p>Eight other vessels wrecked that day, which resulted in a total of 208 lives and &pound;160 000 of cargo being lost. At the time of the gale, the commanders of the ships were onshore to get the documentation for the fleet to leave for the Netherlands.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>130 feet (39.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>650 ton (325 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The <em>Goudriaan</em> has not yet been found as it lies beneath reclaimed land.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=29&amp;accessor=search_in_text&amp;source=10&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%\">Generale missiven Deel 10, 18</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li>Dijkman, A.E. (2019)<br /><em>Ramp van 21 mei 1737. Het verhaal van de grootste scheepsramp uit de VOC-geschiedenis. [Unpublished paper]</em><br />Leiden University</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/13933/file/NL-HaNA_1.04.02_13933_0001?eadID=1.04.02&amp;unitID=13933&amp;query=13933\">Grootboek Goudriaan 1725</a></li></ul></div>\n",
+ "code": "goudriaan",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-23 15:13:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1719",
+ "firstyearend": null,
+ "id": "862",
+ "lastdate": "1737-05-21",
+ "lastyear": "1737",
+ "lastyearend": null,
+ "lat": "-33.9071000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Salt River Mouth, Cape Town, South Africa",
+ "lon": "18.4718371",
+ "modified_on": "2025-06-23 12:32:57",
+ "name": "Goudriaan",
+ "type": "wreck"
+}

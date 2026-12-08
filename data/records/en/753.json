@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Hr.Ms. Gouden Leeuw was designed for service in the Dutch East Indies. She was scuttled during World War II by her own crew.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: minelayer class<br>Built: 1930<br>Commissioned: 24-2-1932</p> <p>Displacement: 1291 tons<br>Length: 66.0 m (216 ft 6 in)<br>Beam: 11.0 m (36 ft 1 in)<br>Draft: 3.55 m (11 ft 8 in)<br><br>Propulsion: 2 &times; triple-expansion engines, 2 &times; screws<br>Speed: 15 kn (28 km/h; 17 mph)</p> <p>Complement: 121<br>Armament: 2x 75 mm (3.0 in) guns, 2x 40 mm (1.6 in) machine guns, 2x 12.7 mm (0.5 in) machine guns,150 mines</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Van der Horst</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Münching, L.L.<br /><a href=\"https://www.tracesofwar.nl/articles/2080/Nederlandse-mijnenleggers.htm\">Prins van Oranje-klasse mijnenleggers</a></li><li>Wikimedia Commons<br /><a href=\"https://nl.wikipedia.org/wiki/Hr.Ms._Gouden_Leeuw_(1932)\">Hr. Ms. Gouden Leeuw</a></li></ul></div>\n",
+ "code": "gouden-leeuw-1942",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-04 18:39:55",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1932",
+ "firstyearend": null,
+ "id": "753",
+ "lastdate": "1942-03-07",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-7.2017257",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Surabaya, Indonesia",
+ "lon": "112.8136597",
+ "modified_on": "2026-08-17 08:45:25",
+ "name": "Hr.Ms. Gouden Leeuw",
+ "type": "wreck"
+}

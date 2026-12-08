@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Heijink",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Buiten Ratel wreck was most likely a DEIC ship on an outbound voyage, which sank shortly after departure. No objects with the DEIC mark have yet been found on board.</p> <p>In terms of dating and equipment, the ship <em><strong>Bethlehem</strong></em> is the most suitable. The Bethlehem was a Eastindia man that left Texel on December 24, 1741 on it's 3rd outward bound destination Ceylon. She was wrecked on the Flemish banks 29 -12- 1741. 57 from the 250 men on board managed to escape. The cargo was lost.<a title=\"B-07_551\" href=\"https://cultureelerfgoed.info/mass/?file=00000175.jpg\" target=\"_blank\" rel=\"noopener\">*</a></p> <p>A brand new precious gold pocket watch was found in the outer rattle wreck with mark (G) and style features dating it exactly to 1741.</p> <p>The watch was made by the Amsterdam watchmaker Bernd Scal&eacute; who worked in Beursstraat. Other finds also point towards an Amsterdam origin.</p> <p>The wreck is located on the Buiten Ratel sandbank, at a minimal depth of 6.5 meters. Parts of the wreck rise up to 1.5 meters from the sea bottom. Items found in the wreck are similar to those found in the wrecks of several eighteenth century VOC ships. It should be noted that no items marked with the VOC's monogram were found, which is usually the case in other wrecks. The utensils date from the first half of the eighteenth century. A pocket watch, found in the wreck, was almost certainly presented for calibration in Amsterdam between December 1740 and December 1741. As it is still in very good shape, the ship probably sank shortly after that.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: VOC yard Amsterdam 1731<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>IJsbrand Moens.</td></tr><tr><th scope=\"row\">People on board</th><td>250</td></tr><tr><th scope=\"row\">Length</th><td>145 Amsterdam&nbsp;feet (41.1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Wreck is mostly dismantled and in poor condition. In 2014, it was largely covered in sand.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Inge Zeebroek et al. (2010)<br /><a href=\"https://docplayer.nl/5196514-Een-18de-eeuwse-wraksite-op-de-buiten-ratelzandbank-belgische-territoriale-wateren-i-multidisciplinair-onderzoek-van-het-vondstenmateriaal.html\">Een 18de-eeuwse wraksite op de Buiten Ratelzandbank (Belgische territoriale wateren) (I): multidisciplinair onderzoek van het vondstenmateriaal</a><br />Relicta 6</li><li>Ine Demerre en Inge Zeebroek (2009)<br /><a href=\"https://www.cultureelerfgoed.nl/onderwerpen/bronnen-en-kaarten/documenten/publicaties/2010/01/01/machu-reports-2007-2008-2009\">The ‘Buiten Ratel’ case study</a><br />MACHU report 3</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0022?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol. 19</a></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94271\">DAS 3233.4</a></li></ul></div>\n",
+ "code": "buiten-ratel-wrak",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-24 08:51:33",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1731",
+ "firstyearend": null,
+ "id": "1412",
+ "lastdate": "1741-12-29",
+ "lastyear": "1741",
+ "lastyearend": null,
+ "lat": "51.3379046",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Buiten Ratel zandbank, Belgium",
+ "lon": "2.6549149",
+ "modified_on": "2024-06-11 13:02:54",
+ "name": "Buiten Ratel Wrak",
+ "type": "wreck"
+}

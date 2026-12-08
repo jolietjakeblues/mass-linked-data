@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: jacht<br>Built: yard Delfshaven 1621<br>Owner: DEIC chamber Delft<br>Length: 113 ft<br>Tonnage: 200 last (400 ton)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>112 &frac34; feet (34.4 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/91395\">DAS 0357.3</a></li><li><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.02/invnr/1107/file/NL-HaNA_1.04.02_1107_0143?query=1107&amp;start=0&amp;search-type=item_code\">NA 1.04.02 (VOC) 1107, II p. 37/38 [scan 143/4]</a></li></ul></div>\n",
+ "code": "delfshaven-",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-24 10:30:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1621",
+ "firstyearend": null,
+ "id": "952",
+ "lastdate": "1633-11-12",
+ "lastyear": "1633",
+ "lastyearend": null,
+ "lat": "-6.0663850",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Teluk Jakarta, Indonesia",
+ "lon": "106.7831268",
+ "modified_on": "2024-06-13 12:04:25",
+ "name": "Delfshaven",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Leon Derksen",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Galiasse was a fluyt, built and dispatched by the VOC Chamber of Hoorn in 1627. Between 1627 and 1632 she made several journeys between the Netherlands and the East Indies. When the Galiasse set sail from Texel to the East Indies in 1634, she would stay in the East until the year 1639. After twelve years of service she was finally deemed beyond repair and therefore demolished in Hirado on the 24th of September 1639.</p> <h2>Hirado</h2> <p>Hirado is a small fishing village situated in the south west of Japan, in the north western part of Kyushu. In the year 1609 the Dutch had established a trading post in Hirado. The port of Hirado was the centre for foreign trade in Japan until Japan closed most of its borders for the outside world in 1641. All Portuguese merchants, Jesuits and their Japanese following were banned from the country, while only the Dutch and Chinese merchants were allowed to continue their trade with Japan through the port of Nagasaki, until Japan reopened its doors to the outside world in 1853.</p> <p><strong>Jan Pietersz Coen</strong><br>In 1627 Jan Pietersz Coen traveled incognito on the Galliasse from Holland to Batavia. He was reappointed as governor-general but the English and part of the Dutch Staten General were not in favour of his reassignment. After his arrival in Batavia, the English abandoned Batavia and established their headquarters in Bantam.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00001170.jpg\" alt=\"Fluyt ship (anonymous, maritime museum Amsterdam).\" height=\"738\"><figcaption class=\"img-description\">Fluyt ship (anonymous, maritime museum Amsterdam).</figcaption></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>300 ton (150 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91490\">DAS 0452.4</a></li></ul></div>\n",
+ "code": "galiasse-1627",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-01-14 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1627",
+ "firstyearend": null,
+ "id": "486",
+ "lastdate": "1639-09-24",
+ "lastyear": "1639",
+ "lastyearend": null,
+ "lat": "33.3260000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kawachi, Hirado, Nagasaki, Japan",
+ "lon": "129.5350000",
+ "modified_on": "2024-10-30 10:13:10",
+ "name": "Galiasse",
+ "type": "wreck"
+}

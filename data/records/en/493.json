@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2><em>The Gulden Buis</em> was built by the VOC chamber of Amsterdam in a yard in Amsterdam in 1640. She departed the Netherlands for the Dutch East Indies in 1640, and arrived in Batavia in 1641. It is possible that <em>Gulden Buis</em> was intended to stay in the Indies and make short trips within Asian waters, since she was a fluyt, and as such, much smaller than the larger Dutch East Indiamen. Later in 1641, however, <em>Gouden Buis&nbsp;</em>sank off the coast of Vietnam.</h2> <p>&nbsp;\"de schepen Coninginne en Gulde Buijs op 26 November laatsleden [1641] door extremen storm op de cust van Quinam, ontrent 26 a 30 mijlen bij zuijden Champello 10 mijlen van den anderen waren gestrant; van 't schip Maria waren maer 52 en van de Buijs 30 persoonen te lande gecomen, 't resterende volcq (daaronder de cooplieden Guilelmo de Wilt, Jan de Waert, en den schipper Jacob Jansen, waeren met alle de Japanse vrouwen jammerlijck verdroncken. Van de costelijcke cargasoenen zijn veel goederen te lande gecomen, die alle bij den coninck aengeslagen sijn, neffens 18 stucken geschut, zijnde de resterende onder 't sant bewelt.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Fluyt</p> <p>Built: 1640</p> <p>Yard: Amsterdam</p> <p>Chamber: Amsterdam</p> <p>Captain: Gerrit Vinkenburg</p> <p>Sailors: 44</p> <p>Soldiers: 15</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001415.jpg\" alt=\"ill_2_fluit_waddenzee\" height=\"3567\"> <figcaption class=\"img-description\">A depiction of a fluyt ca. 1650.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Veltensz.,  Joris</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0068\">NL-HaNA_1.04.02_4932_0068</a></li><li>Colenbrander, H.T. (1900)<br /><a href=\"https://babel.hathitrust.org/cgi/pt?id=wu.89095845517&amp;seq=135\">Dagregister Batavia 1642 p 125 ev</a></li></ul></div>\n",
+ "code": "gulden-buis",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-01-29 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1640",
+ "firstyearend": null,
+ "id": "493",
+ "lastdate": "1641-11-26",
+ "lastyear": "1641",
+ "lastyearend": null,
+ "lat": "15.5118677",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tam Ky, t.z.v., Vietnam",
+ "lon": "108.7092739",
+ "modified_on": "2025-06-06 15:34:55",
+ "name": "Gouden Buis",
+ "type": "wreck"
+}

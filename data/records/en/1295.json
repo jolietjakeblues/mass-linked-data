@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Nieuwland maakte 4 retourreizen naar Azi&euml; tussen 1733 en 1746.</p> <p>De thuis reis begon op 10 januari Batavia 1746. Ze is nooit aangekomen op de tussenstop de Kaapkolonie.</p> <p>De Nieuwland zal vergaan zijn ergens in de Indische oceaan.,</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: VOC werf Middelburg, 1733<br><br>Tonnage: 350 last (htr-hub: <a href=\"https://www.htrhub.nl/document/voc/M8BztAQT?query=Nieuwland&amp;page=1&amp;position=2&amp;spelling=2&amp;sensitivities=2&amp;semantic=1&amp;invFrom=1053&amp;invTo=11024&amp;periodFrom=1747&amp;periodTo=1800\">specs nieuwland</a>)<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Zee, Jan de</td></tr><tr><th scope=\"row\">Length</th><td>145 Amsterdam&nbsp;feet (41.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>37 &frac12; Amsterdam&nbsp;feet (10.6 m)</td></tr><tr><th scope=\"row\">Draft</th><td>15 &frac12; Amsterdam&nbsp;feet (4.4 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/98131\">DAS 7238.4</a></li></ul></div>\n",
+ "code": "nieuwland-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-04-13 12:07:13",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1733",
+ "firstyearend": null,
+ "id": "1295",
+ "lastdate": null,
+ "lastyear": "1746",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan",
+ "lon": null,
+ "modified_on": "2026-10-31 11:19:40",
+ "name": "Nieuwland",
+ "type": "wreck"
+}

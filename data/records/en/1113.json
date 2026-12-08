@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The German freighter Rheinland was moored in Padang, Java. When Germany invaded the Netherlands on May 10, 1940, the German ship was confiscated and brought under the Dutch flag and renamed Berhala and given to the Rotterdamsche Lloyd.</p> <p><strong>Uboat attack 23 may 1941</strong><br>The Berhala had left Hull on April 28, 1941 with destination Turkey and Greece. Until May 11, the convoy (OB 318) sailed, after which the Berhala continued the journey independently according to the prescribed route.</p> <p>About 50 miles from Freetown (Sierra Leone) the Berhala was attacked by the German U38. The first attack took place at 4.30 pm. Already at the first explosion the 3rd engineer J. Brons, the 5th engineer J. Manuhutu and Chinese fireman Chan Kan killed.</p> <p>Half an hour later the ship was hit again by a torpedo, after which the ship began to sink. After the first explosion, the Chinese crew members had already cut through the talies of the surviving lifeboats that were still intact and had left. The other crew still on board could only survive by jumping over board. The survivors were picked up by the English warship HMS Boreas and put ashore at Freetown.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: 1927, Deutsche Werft A.G., Hamburg, Germany<br>Owner 1: Hamburg-Amerikanische Packetfahrt A.G., Hamburg<br>Owner 2: N.V. Nederlandsch-Indische Maatschappij voor Zeevaart, Batavia,</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Lieuwe Jan Tijmons</td></tr><tr><th scope=\"row\">People on board</th><td>64</td></tr><tr><th scope=\"row\">Length</th><td>452 &frac12; feet (137.9 m)</td></tr><tr><th scope=\"row\">Width</th><td>59 &frac12; feet (18.1 m)</td></tr><tr><th scope=\"row\">Draft</th><td>27 feet (8.2 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>6622 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Maritiem Historische Data<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=910\">BERHALA - ID 910</a></li><li>Uboat.net<br /><a href=\"https://www.uboat.net/allies/merchants/ship/945.html\">Berhala</a></li></ul></div>\n",
+ "code": "berhala",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-04 11:18:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1927",
+ "firstyearend": null,
+ "id": "1113",
+ "lastdate": "1941-05-23",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "9.6325233",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantic Ocean, Sierra Leone",
+ "lon": "-18.8701161",
+ "modified_on": "2025-06-09 16:29:10",
+ "name": "Berhala MS",
+ "type": "wreck"
+}

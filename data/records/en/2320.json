@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Armament: 68</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Huys, J.N.</td></tr><tr><th scope=\"row\">People on board</th><td>450</td></tr><tr><th scope=\"row\">Length</th><td>167 &frac34; feet (51.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>47 feet (14.3 m)</td></tr><tr><th scope=\"row\">Draft</th><td>20 feet (6.1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>NIHM<br /><a href=\"https://mass.cultureelerfgoed.nl/photos/l/00004596.png\">Admiraal de Ruyter</a></li><li>Wikipedia<br /><a href=\"https://nl.wikipedia.org/wiki/Vlieter-incident#:~:text=Het%20Vlieter%2Dincident%20op%2030,Russische%20inval%20in%20Noord%2DHolland.\">Vlieter incident</a></li></ul></div>\n",
+ "code": "admiraal-de-ruyter",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-19 14:11:59",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1780",
+ "firstyearend": null,
+ "id": "2320",
+ "lastdate": "1804-09-03",
+ "lastyear": "1804",
+ "lastyearend": null,
+ "lat": "17.1596865",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Antigua, Antigua and Barbuda",
+ "lon": "-61.6552734",
+ "modified_on": "2025-12-01 11:00:53",
+ "name": "Admiraal de Ruyter",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Thomas Dresscher",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Oldest Mediterranean shipwreck?</h2> <p>In 2024, archaeologists of the Turkish Akdeniz University found the remains of a shipwreck near the island of Kekova in Turkey at a depth of 30 meters. Even though no remnants of the ship itself have been preserved, the researchers found amphorae of possibly 4,700 years old, placing the find in the Early Bronze Age and possibly making it to the oldest shipwreck found in the Mediterranean. The discovery was disclosed in 2026.</p> <h2>Early Mediterranean trade</h2> <p>The research was led by underwater archaeologist Hakan &Ouml;niz. The cargo, mainly consisting of amphorae, provides insight in the trade routes of of this very early period. Analysis of the clay of the amphorae shows that they were made in the Jordan Valley. Similar amphorae have been found in Egypt, Troy and Crete, showing that trade routes for food existed long before the trade systems of the Late Bronze Age arose. The researched amphorae are quite different, which could indicate that they were used for different products.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004814.jpg\" alt=\"A photo of a diver near an amphora on the seabed.\"> <div class=\"img-source\">T&uuml;rkiye's Ministry of Culture and Tourism</div> <figcaption class=\"img-description\">A diver researches an amphora on the seabed.</figcaption> </figure> <p>One of the found amphorae has several markings and two holes. The researchers think that it was possibly used as a churning vessel for butter or cheese. If this can be proven, it shows that the crew prepared food during the voyage, which in turn can point to the fact that they made longer voyages.</p> <h2>Stone anchors</h2> <p>The only objects that could really be associated with the ship itself are three stone anchors that were found in the vicinity. Two of them have three holes and one of them has one single hole. Yet the archaeologists have not managed to determine whether these stones belonged to the ship. The anchors are similar to stone anchors from other Bronze Age finds from the east of the Mediterranean.</p> <p>Further research can yield more information, but based on what has been found so far, the researchers suggest that it concerns a small ship that sank while traveling across the Mediterranean from east to west.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004815.jpg\" alt=\"A diver working under water with a suction tube.\"> <div class=\"img-source\">T&uuml;rkiye's Ministry of Culture and Tourism</div> <figcaption class=\"img-description\">A diver working on the wreck site.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>This discovery significantly pushes back the archaeological evidence for organised Mediterranean trade compared to other discoveries, like the <a title=\"Uluburun\" href=\"https://mass.cultureelerfgoed.nl/uluburun\">Uluburun</a> wreck. The research continues under Hakan &Ouml;niz.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Öniz, H. &amp; Öztosun, C. (2026)<br /><a href=\"https://link.springer.com/article/10.1007/s11457-026-09532-3\">Preliminary Report on the Early Bronze Age Shipwreck in the Kekova Region of Antalya</a><br />Journal of Maritime Archaeology</li><li>Arkeo news<br /><a href=\"https://arkeonews.net/a-4700-year-old-shipwreck-nine-mysterious-marks-and-an-unexpected-clue-to-life-at-sea/\">A 4,700-Year-Old Shipwreck, Nine Mysterious Marks, and an Unexpected Clue to Life at Sea</a></li></ul></div>\n",
+ "code": "kekova-wreck",
+ "country": "Turkey",
+ "countrycode": "TR",
+ "created_on": "2026-10-19 13:49:51",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4463",
+ "lastdate": null,
+ "lastyear": "-2700",
+ "lastyearend": "-2500",
+ "lat": "36.1796303",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kekova, Turkey",
+ "lon": "29.8993803",
+ "modified_on": "2026-10-19 22:47:16",
+ "name": "Kekova wreck",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship was wrecked off Bimelepatnam 09-11-1665.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: VOC yard Amsterdam, 1659<br>Complement: 45</p> <p>Master Banke, IJsbrant van</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92038\">Details of voyage 0921.1 from Vlie to Colombo</a></li><li>Pieter van Dam<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/vandam/#page=519\">Pieter van Dam’s Beschryvinge van de Oostindische Compagnie 1639-1701</a><br />Huygens ING</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1258/file/NL-HaNA_1.04.02_1258_0977?eadID=1.04.02&amp;unitID=1258&amp;query=1258\">NA 1.04.02 (VOC) 1258, 2299 [scan 977]</a></li></ul></div>\n",
+ "code": "parkiet",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-14 09:25:59",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1659",
+ "firstyearend": null,
+ "id": "926",
+ "lastdate": "1665-11-09",
+ "lastyear": "1665",
+ "lastyearend": null,
+ "lat": "16.1660112",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Machilipatnam, India",
+ "lon": "81.2264866",
+ "modified_on": "2025-06-30 13:16:56",
+ "name": "Parkiet",
+ "type": "wreck"
+}

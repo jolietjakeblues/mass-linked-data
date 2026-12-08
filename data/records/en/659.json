@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1974, the remains of a ship built in Scandinavian tradition were found in Waterstraat in Utrecht. The ship was demolished and the boards were reused in the quay of the Vecht.</p> <p>The planks are dated on archaeological grounds in the first quarter of the eleventh century. In that period the Vikings were active again in our country.&nbsp;The hull planks are kept at Batavialand in Lelystad.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00001477.jpg\" alt=\"Utrecht-04-nisa-01\"> <figcaption class=\"img-description\">Planks of the Utrecht 4 on workfloor of the RCE in lelystad (2005)</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Ex situ</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Brouwers W, Jansma E. Manders M. (2015)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000086.pdf\">Middeleeuwse scheepsresten in Nederland, de vroege middeleeuwen 500-1050</a><br />Archeobrief 3</li></ul></div>\n",
+ "code": "utrecht-4",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-08 11:33:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1000",
+ "firstyearend": null,
+ "id": "659",
+ "lastdate": null,
+ "lastyear": "1020",
+ "lastyearend": null,
+ "lat": "52.0852869",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Utrecht, Waterstraat, Netherlands",
+ "lon": "5.1258259",
+ "modified_on": "2025-10-16 10:30:08",
+ "name": "Utrecht 4",
+ "type": "wreck"
+}

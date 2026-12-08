@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Off the coast of&nbsp;Andros, Greek underwater archaeologists have found the cargo of an ancient merchant ship.&nbsp;Greece&rsquo;s Ministry of Culture made the announcement on July 31, 2026.</p> <p>The wreck sits 39 to 44 meters down, and it&rsquo;s carrying somewhere between 600 and 650 transport amphorae. Pottery pulled from the site suggests the ship went down sometime in the late fifth or early fourth century BC.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004737.jpg\" alt=\"\"> <div class=\"img-source\">Credit: Greece&rsquo;s Ministry of Culture</div> </figure>  <p>Greece&rsquo;s Ministry of Culture made the announcement on July 31, 2026. Per the ministry, the Ephorate of Underwater Antiquities went out to investigate after a tip from a private citizen.</p> <p><strong>Amphorae, wine trade</strong><br>Amphorae were the shipping containers of the ancient world. Archaeologists have so far distinguished three types on the shipwreck: amphorae from <em>Mende</em>, others tied to Peparethos, and a third group known as the <em>Solokha 2</em> type.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004736.jpg\" alt=\"\"> <div class=\"img-source\">Credit: Greece&rsquo;s Ministry of Culture</div> </figure> <p><em>More than 650 amfora's found</em></p> <p>Mende, on the Kassandra Peninsula in the northern Aegean, was a major trading hub. Peparethos sat on what&rsquo;s now the island of Skopelos. Both places built their reputations on wine &mdash; and on shipping it out by sea.</p> <p>The Solokha 2 type is murkier. It&rsquo;s really a shape classification more than a known city of origin, and scholars are split on whether it traces back to the northern Aegean or the Black Sea.<br><br><strong>Route<br></strong>Having three different amphora types on board hints that this wasn&rsquo;t a single producer&rsquo;s shipment. More likely, the cargo was picked up piecemeal at different stops before the ship pressed on toward a bigger market.</p> <p>One reasonable guess at the route: south out of the northern Aegean, maybe starting at Mende, swinging past Peparethos, and then into the waters near Andros &mdash; with&nbsp;Athens&nbsp;and Piraeus as a likely next stop, or perhaps another southern or central Aegean port</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p><strong>Research&nbsp;</strong><br>Notably absent from the ministry&rsquo;s report: any mention of surviving wooden hull. Right now, the case for the ship rests on the amphora field, that anchor fragment, and the possible ballast.<br>None of this is easy to study at nearly 44 meters down. Divers only get so much time on each trip, and every artifact has to be documented in place &mdash; without disturbing how it sits relative to the rest of the wreck. Eventually, the way the amphorae are arranged might reveal how they were packed into the hold, and whether the ship landed on the bottom intact or came apart on the way down.</p> <p><strong>Team</strong> <br>The inspection team included diving archaeologist Dionysios Evangelistis, diving conservator Angelos Tsompanidis, and seabed technician Louis Mersenier, all with the Ephorate of Underwater Antiquities.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.culture.gov.gr/el/Information/SitePages/view.aspx?nID=5751\">Εντοπισμός αρχαίου ναυαγίου στη νήσο Άνδρο</a></li><li>https://arkeonews.net<br /><a href=\"https://arkeonews.net/archaeologists-find-5th-century-bc-shipwreck-with-up-to-650-amphorae-off-andros/\">archaeologists find 5th century bc shipwreck</a></li></ul></div>\n",
+ "code": "andros",
+ "country": "Greece",
+ "countrycode": "GR",
+ "created_on": "2026-08-03 09:23:51",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-425",
+ "firstyearend": null,
+ "id": "4403",
+ "lastdate": null,
+ "lastyear": "-425",
+ "lastyearend": "-375",
+ "lat": "37.9364986",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Andros, Greece",
+ "lon": "24.5906165",
+ "modified_on": "2026-08-03 09:53:05",
+ "name": "Andros",
+ "type": "wreck"
+}

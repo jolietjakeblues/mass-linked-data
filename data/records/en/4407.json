@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>In een oude geul ten zuid oosten van de Balgzand spuisluis is scheepshout en een deel van een zware kielbalk gevonden. De melding komt uit Westerheem 1972. In de buurt zijn nederzetting sporen uit de Middeleeuwen gevonden. 11e en 12 eeuw.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Smit, P. (1972)<br /><a href=\"https://collectie.huisvanhilde.nl/pdf/1972.pdf\">Middeleeuwse bewoningsresten op het balgzand</a><br />Westerheem XXI-1<br />pp 3-18</li></ul></div>\n",
+ "code": "balgzand-kielbalk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-08-07 10:45:10",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4407",
+ "lastdate": null,
+ "lastyear": "1200",
+ "lastyearend": "1850",
+ "lat": "52.9437261",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Balgzand, geul, Netherlands",
+ "lon": "4.7978345",
+ "modified_on": "2026-08-12 12:08:50",
+ "name": "Balgzand, kielbalk",
+ "type": "wreck"
+}

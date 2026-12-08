@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The 'Wapen van Delft' was a yacht of the WIC chamber Maze.</p> <p>In a letter from the WIC leadership, (the Gentlemen XIX), to Johannes Mauritsz, Governor in Brazil (resolutions 19-6-1642, Amsterdam), it is mentioned that 2 ships from the Maze were wrecked at sea: 'The ship Jager and the Wapen van Delft, both of which remained on the voyage.' (OWIC, inv,9_45)</p> <p>Where, what, and how remains unmentioned. The Wapen van Delft was already in the service of the WIC in 1630.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004734.png?modifiedon=1785491537\" alt=\"\"> <div class=\"img-source\">OWIC</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>280 ton (140 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.htrhub.nl/document/owic/NgS-L0_0mPg?query=Jager&amp;page=1&amp;position=9&amp;spelling=0&amp;sensitivities=0&amp;semantic=1&amp;invFrom=1&amp;invTo=85&amp;periodFrom=1621&amp;periodTo=1674\">OWIC inv. 9 scan 43</a></li><li>De Laet, Johannes<br /><a href=\"https://books.google.nl/books?id=8QJjAAAAcAAJ&amp;printsec=frontcover&amp;hl=nl&amp;source=gbs_ge_summary_r&amp;cad=0#v=onepage&amp;q&amp;f=false\">Kort verhael, 6</a></li><li><a href=\"https://www.htrhub.nl/document/owic/PD8GP0KX_WY?query=Jaeger&amp;page=1&amp;position=3&amp;spelling=1&amp;sensitivities=1&amp;semantic=1&amp;invFrom=1&amp;invTo=85&amp;periodFrom=1621&amp;periodTo=1643\">Schepen in Brazilie, 1630</a></li><li>Stadsarchief Rotterdam, Notarieel archief<br /><a href=\"https://stadsarchief.rotterdam.nl/notariele-akten-resultaten?mizk_alle=Wapen%20van%20Delft&amp;mizig=365\">ref. no. 104 attestatie</a></li></ul></div>\n",
+ "code": "wapen-van-delft",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-07-31 11:33:24",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1629",
+ "firstyearend": null,
+ "id": "4400",
+ "lastdate": null,
+ "lastyear": "1641",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": null,
+ "modified_on": "2026-08-12 12:37:42",
+ "name": "Wapen van Delft",
+ "type": "wreck"
+}

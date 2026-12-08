@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: yard Middelburg, 1656<br>Tonnage: 314 last, 628 ton<br>Complement: 100<br>Master: Adriaan Huibertsz</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>140 feet (42.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>32 &frac14; feet (9.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.02/invnr/1279/file/NL-HaNA_1.04.02_1279_1044?query=1279&amp;start=0&amp;search-type=item_code\">NA 1.04.02 (VOC) 1279 fol 936</a></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96439\">DAS 5529.2</a></li><li>Stadsarchief Rotterdam, 18<br /><a href=\"https://hdl.handle.net/21.12133/1D090222B05E499998645F45E82AAE08\">ref. no. 1017, pp 139-140</a></li></ul></div>\n",
+ "code": "ooievaar",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-04 13:19:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1656",
+ "firstyearend": null,
+ "id": "1117",
+ "lastdate": "1668-07-29",
+ "lastyear": "1668",
+ "lastyearend": null,
+ "lat": "21.5746540",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Hooghly riviermonding, India",
+ "lon": "87.9704110",
+ "modified_on": "2026-05-03 12:11:20",
+ "name": "Ooievaar",
+ "type": "wreck"
+}

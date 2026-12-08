@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Arche Troijana was a hired ship. She sank onm the first day of the battle of Portland 28-2- 1653.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: armed merchantman<br>Owner: directoraat Amsterdam, hired 1652<br>Armament: 28</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Kampen, Abraham Hendriksz. van</td></tr><tr><th scope=\"row\">People on board</th><td>106</td></tr><tr><th scope=\"row\">Length</th><td>116 Amsterdam&nbsp;feet (32.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender J.A. (2014)<br /><em>Dutch warships in the age of sail, p.206</em><br />pp 206</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.03.02/invnr/16/file/NL-HaNA_1.03.02_16_0001?eadID=1.03.02&amp;unitID=16&amp;query=\">NL-HaNA_1.03.02_16_0001 Arco Trojani</a></li></ul></div>\n",
+ "code": "arco-trojani",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-10 11:39:15",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1652",
+ "firstyearend": null,
+ "id": "1382",
+ "lastdate": "1653-02-28",
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "50.5172097",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Portland, United Kingdom",
+ "lon": "-2.2713141",
+ "modified_on": "2025-10-22 16:23:41",
+ "name": "Arco Trojani",
+ "type": "wreck"
+}

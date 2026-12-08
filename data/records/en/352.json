@@ -1,0 +1,27 @@
+{
+ "author": "Charlotte de Hoogd",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>Zeepaard</em>&nbsp;was a yacht of the Dutch East India Company (VOC), and made five voyages between Holland and Batavia in the East Indies during her career between 1656 and 1665. She wrecked on her last voyage off Ireland, on her way to Batavia. <em>Zeepaard</em>&nbsp;left Wielingen in Zeeland on 28 October and was at the beginning of a long journey to the Dutch East Indies when she was driven into Broadhaven Bay after enduring severe storms at sea, which left her in a bad condition. Once in the bay, the ship was smashed to pieces and she eventually sunk. About 74 men lost their lives when&nbsp;<em>Zeepaard</em>&nbsp;was lost.</p> <p>At the time, the sinking of&nbsp;<em>Zeepaard</em>&nbsp;was written about in a newspaper called the Oxford Gazette, which stated \"<em>...The ship ran ashore in the county of Mayo, proves a ship of Middleborough,..., the Sea Horse, bound for the East Indies,...., she was much beaten at sea,.....</em>\"(see references).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000822.jpg\" alt=\"Drawing of a big sailing ship with two masts.\"> <figcaption class=\"img-description\">Drawing of a yacht from 1671.</figcaption> </figure> <h2>Route Achterom</h2> <p>Because the Republic and England were at war (The Second Anglo-Dutch War 1665-1667) the northern route was taken to avoid the dangerous English Channel where English warships were patrolled. This route was called '<em>Achterom</em>' (around back).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The&nbsp;<em>Zeepaard</em>&nbsp;was built in 1655 in Middelburg. It was owned by the Zeeland Chamber of the VOC. The difference between a pinas and a yacht is not always clear, although in VOC archives both names are used. What is clear is that they were both designed to be small and fast, and were used for both war and commerce. One famous yacht was&nbsp;<em>Duyfken</em>. In 1606,&nbsp;<em>Duyfken</em>&nbsp;was the first European ship to explore and chart a part of the Western Australian coast. Another Dutch yacht,&nbsp;<em>Hoorn</em>, was wrecked in Puerto Deseado, Argentina, in 1615.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000824.jpg\" alt=\"Drawing of two big sailing ships next to eachother.\"> <div class=\"img-source\">Atlas van Stolk object nr. 16121</div> <figcaption class=\"img-description\">The ship to the left is a yacht on departure from Batavia to China (Pieter van Doornik 1668).</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>150</td></tr><tr><th scope=\"row\">Tonnage</th><td>400 ton (200 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of the&nbsp;<em>Zeepaard</em> was partly salvaged immediately after sinking due to its location in shallow waters. The present archaeological site is therefore incomplete as a result of these and later salvage attempts, but also due to the remains of another vessel, the&nbsp;<em>Santiago</em>&nbsp;of the Spanish Armada, that lies at the same location. No remains of the hull appear to survive at the site. Examples of artefacts found include bricks, coal, clay pipes, earthenware, and iron cannons. Most items recovered were heavily concreted or encrusted.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000823.jpg\" alt=\"Example of a \"> <figcaption class=\"img-description\">Example of a 'Baardmankruik' similar to the one found belonging to the Zeepaard.</figcaption> </figure> <p>The wreck site of the <em>Zeepaard </em>is protected under the National Monuments Act and the site is officially registered in the shipwreck inventory of Ireland database as W06783.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000821.jpg\" alt=\"Zeepaard\"> <figcaption class=\"img-description\">Broadhaven Bay, the location of the Zeepaard wreck.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Oxford Gazette (London, England) December 21, 1665 – December 25, 1665; Issue 12</em></li><li><em>Oxford Gazette (London, England) December 28, 1665 – January 1, 1666; Issue 14</em></li><li><a href=\"https://dahg.maps.arcgis.com/apps/webappviewer/index.html?id=89e50518e5f4437abfa6284ff39fd640\">National Monuments service (Ireland)</a></li></ul></div>\n",
+ "code": "zeepaard",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-11-27 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1656",
+ "firstyearend": null,
+ "id": "352",
+ "lastdate": null,
+ "lastyear": "1665",
+ "lastyearend": null,
+ "lat": "54.2741764",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Inver Point, Broadhaven Bay, Mayo, Ireland",
+ "lon": "-9.8786736",
+ "modified_on": "2025-06-21 19:54:56",
+ "name": "Zeepaard",
+ "type": "wreck"
+}

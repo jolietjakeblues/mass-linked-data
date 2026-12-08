@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The<em><strong> Middenrak</strong></em> was lying in Table Bay when, just after 3pm on Saturday 3 July 1728, her cables parted in a north, north-westerly gale and she was driven ashore. She came ashore just beyond the mouth of the Salt River. The storm and the raging ocean conditions made rescue attempts impossible. The <em>Middenrak</em> held together during the day, but by the next morning had gone to pieces, and her remains were scattered along the beach.</p> <p>Everyone onboard, a total of 116 people, were lost when the <em>Middenrak</em> wrecked. Two other vessels, the <em>Stabroek </em>and the <em>Haerlem</em>, were lost in the same gale with the loss of two lives.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hendrik van Beek</td></tr><tr><th scope=\"row\">Length</th><td>130 feet (39.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Salvage work under permit was done on the <em>Middenrak</em> and the excavated material is housed at Iziko Museum.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93810\">DAS 2728.1</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/78/file/NL-HaNA_1.11.06.18_78_0094?eadID=1.11.06.18&amp;unitID=78&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap 3-7-1728</a></li></ul></div>\n",
+ "code": "middenrak",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-11 10:34:50",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1718",
+ "firstyearend": null,
+ "id": "1204",
+ "lastdate": "1728-07-03",
+ "lastyear": "1728",
+ "lastyearend": null,
+ "lat": "-33.9063790",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tafel baai, South Africa",
+ "lon": "18.4733793",
+ "modified_on": "2025-06-30 18:09:11",
+ "name": "Middenrak",
+ "type": "wreck"
+}

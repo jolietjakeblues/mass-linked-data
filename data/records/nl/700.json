@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>The Schoppe was a small yacht from the fleet of admiral Jol. The fleet was intended to capture (part of) the Spanish silverfleet of 1640.</p> <p>A violent storm that raged on 11 september 1640 discarded the fleet. Four ships stranded near&nbsp;Habanna.&nbsp;The remainder of the fleet sailed in the bay of Matanzas. The Schoppe was badly damaged and stayed behind while the rest sailed back to Recife in Brasil.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Type: warship yacht<br>Built: Amsterdam &lt; 1636<br>Owner: WIC Amsterdam<br>Complement: 43, 25 crew, 18 soldiers<br>Tonnage: 60 last<br>Armament: 2 bronze, 6 iron</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li><em>De Laet, IV, 200.</em></li><li><em>OWIC, 1.05.01.01, 55,35,134.</em></li><li><em>OWIC 1.05.01.01. 68, 1567, fol 123.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Schoppe </em>was een klein jacht van de WIC dat behoorde tot de vloot van admiraal Jol. Het was de bedoeling dat deze vloot een (deel van de) Spaanse zilvervloot van 140 zou veroveren.</p> <p>Op 11 september <em>1</em>640 woedde er een hevige storm die de vloot verstrooide. Vier schepen strandden nabij Havana in Cuba (Bul, Alkmaar Keizerin en Cattenbau). De rest van de vloot zeilde door naar de baai van Matanzas. De Schoppe was zwaar beschadigd en bleef daar achter terwijl de rest terug voer naar Recife in Brazili&euml;.</p> <p>kapitein: Jan Hendriksz. Schaap</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Werf: Amsterdam (&nbsp;voor 1636)</p> <p>WIC kamer: Amsterdam<br>Bemanning: 43 (later 25) zeelieden, 18 soldaten<br>Tonnage: 60 last<br>Bewapening: 2 bronzen, 6 iron kanonnen</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001515.jpg?modifiedon=1705654374\" alt=\"Illustratie van drie schepen, aangeduid met de letters A, D en B.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">Verovering van Spaanse schepen door schepen van de WIC onder admiraal Pieter Adriaensz. Ita, 1628. Deel van een ets door Hessel Gerritsz, 1628.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/320/mode/2up\">Historie ofte Iaerlijck verhael..., deel IV</a><br />pp 200</li></ul></div>\n",
  "code": "schoppe",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Matanzas, Cuba",
  "lon": "-81.5074310",
- "modified_on": "2025-06-07 14:29:10",
+ "modified_on": "2026-09-26 10:04:35",
  "name": "Schoppe",
  "type": "wreck"
 }

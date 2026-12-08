@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Lost in a storm near Madagascar, 18-03-1625.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: spiegelretourschip<br>Built: Amsterdam, in 1620<br>Owner: VOC Kamer Amsterdam<br>Tonnage: 400 last (800 ton)<br>Master: Dijk, Jan Willemsz.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Pieter van Dam<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/vandam/#page=49&amp;accessor=searchText&amp;view=htmlPane&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=2\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.2.68 p. 40</a></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95996\">DAS 5168.2</a></li><li><em>NA 1.04.02 (VOC) 659, fol 106 (scan 215)</em></li><li>Bontekoe, Willem Ysbrantsz.<br /><a href=\"https://www.dbnl.org/tekst/nijg001jour01_01/nijg001jour01_01_0023.php#23\">Journael ofte gedenkwaardige beschrijving van de oostindische reise van Willem Ysbrandtsz. Bontekoe van Hoorn</a></li></ul></div>\n",
+ "code": "gouda-1620",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-30 14:38:44",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1620",
+ "firstyearend": null,
+ "id": "981",
+ "lastdate": "1625-03-18",
+ "lastyear": "1625",
+ "lastyearend": null,
+ "lat": "-21.6655946",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "In between Madagascar and Mauritius",
+ "lon": "51.2841797",
+ "modified_on": "2025-06-23 12:43:59",
+ "name": "Gouda",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Avenhorn</em></strong> wrecked on Woodstock Beach in a north-westerly gale on the night of 16-17 May.</p> <p>Fortunately, no lives were lost when the <em>Avenhorn</em> ran aground. No cargo was lost either because the vessel was about to proceed to Mossel Bay to pick up a cargo of wheat for Batavia.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Thobiasz., A. Arend</td></tr><tr><th scope=\"row\">People on board</th><td>100</td></tr><tr><th scope=\"row\">Tonnage</th><td>880 ton (440 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The whereabouts of the <em>Avenhorn</em> is currently unknown as it lies beneath reclaimed land.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/99021\">Details of voyage 8201.1 from Batavia</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li></ul></div>\n",
+ "code": "avenhorn-1780",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 17:01:56",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1780",
+ "firstyearend": null,
+ "id": "760",
+ "lastdate": "1788-05-17",
+ "lastyear": "1788",
+ "lastyearend": null,
+ "lat": "-33.9211000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Woodstock Beach, Cape Town, South Africa",
+ "lon": "18.4482000",
+ "modified_on": "2024-06-10 10:05:50",
+ "name": "Avenhorn",
+ "type": "wreck"
+}

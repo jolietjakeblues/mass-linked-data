@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Am,sterdam was part of a squadron under command of admiral Tromp to Hitland (Shetland) in the summer of 1652. Sunk in a violent storm</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Armament: 30</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Dorreveld, Barend Pietersz.</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Aitzema, L.<br /><a href=\"https://resources.huygens.knaw.nl/retroapp/service_aitzema/aitzema_3/images/Boek_3_0721.jpg?size=1200x\">Zaken van staat en oorlog, XXXII, 721</a></li><li><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=24067\">Dutch Warships in the Age of Sail 1600 - 1714 p. 156</a></li></ul></div>\n",
+ "code": "amsterdam-1652",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-17 21:01:09",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1652-01-01",
+ "firstyear": "1652",
+ "firstyearend": null,
+ "id": "1541",
+ "lastdate": "1652-08-05",
+ "lastyear": "1652",
+ "lastyearend": null,
+ "lat": "59.8797964",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Shetland, ZW van, United Kingdom",
+ "lon": "-1.4098501",
+ "modified_on": "2026-01-22 14:36:47",
+ "name": "Amsterdam",
+ "type": "wreck"
+}

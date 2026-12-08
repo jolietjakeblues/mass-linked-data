@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The<em><strong> Serooskerke</strong></em> was a yacht outfitted by the Zeeland Chamber of the WIC (Dutch West India Company).</p> <p>The yacht (also referred to as a frigate) departed for Elmina in late 1684. There, the ship was deployed to patrol and combat smuggling. On February 1, 1686, the yacht was overpowered or sunk by interlopers.<br>Some of the crew and the captain later returned to the Ntherlands. Upon his return, the captain, Huibrecht Pieters Court, requested payment of his outstanding wages.<a href=\"https://www.htrhub.nl/document/wic/bxF56PjY?query=Serooskerke&amp;page=4&amp;position=8&amp;spelling=1&amp;sensitivities=1&amp;semantic=1&amp;invFrom=1&amp;invTo=1382\">**</a></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004358.jpg\" alt=\"\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">Gezicht op Fort Elmina door Gerard van Keulen, 17e eeuw.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nationaal archief<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/834/file/NL-HaNA_1.05.01.02_834_0097\">HaNA_1.05.01.02_834_0097</a></li><li>Zeeuws Archief<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000330.jpg\">RAZ lijst verongelukte schepen WIC zeeland 1674-1740</a></li></ul></div>\n",
+ "code": "serooskerk-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-09-17 11:06:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4440",
+ "lastdate": "1686-02-01",
+ "lastyear": "1686",
+ "lastyearend": null,
+ "lat": "5.1926721",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Guinee, kust van , Ghana",
+ "lon": "-0.6454959",
+ "modified_on": "2026-09-18 16:43:18",
+ "name": "Serooskerk",
+ "type": "wreck"
+}

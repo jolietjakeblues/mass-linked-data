@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 05:24 hours on 7 Dec, 1939, the neutral Tajandoen (Master J.B. Roederink) was hit amidships by one torpedo from U-47 and sank in flames after a heavy detonation, only a few minutes after the hit. Six crew members were lost.</p> <p>The U-boat had spotted the ship only four minutes before firing and misidentified the type as tanker. The master, 47 crew members and 14 passengers abandoned ship in the lifeboats and had to avoid burning fuel on the water surface.</p> <p>The Belgian steam merchant Louis Scheid witnessed the attack and picked up the survivors, despite of the fear of her master of also being torpedoed.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Cargo vessel T-class</p> <p>Built: Amsterdam, 1931<br>Owner: N.V. Stoomvaartmaatschappij Nederland, Amsterdam</p> <p>Dimensions: 149,4 x 19 x 9,9 m<br>Tonnage:&nbsp;8159 grt</p> <p>Propulsion: 1 x 8 cyl. Sulzer 2 SCDA Diesel engine, single shaft, 1 screw, 1 double boiler</p> <p>Speed: 14,5</p> <p>Complement: 54<br>Passengers: 14<br>Master: J.B. Roeterink</p> <p>War grave: 6 casualties</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=6380\">Maritiem Historische Data 6380</a></li></ul></div>\n",
+ "code": "tajandoen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-11-12 10:01:05",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1931",
+ "firstyearend": null,
+ "id": "883",
+ "lastdate": "1939-12-07",
+ "lastyear": "1939",
+ "lastyearend": null,
+ "lat": "48.5515010",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ouessant, France",
+ "lon": "-5.1004028",
+ "modified_on": "2025-06-07 21:26:03",
+ "name": "MV Tajandoen",
+ "type": "wreck"
+}

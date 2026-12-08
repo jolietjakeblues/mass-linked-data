@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The '<strong><em>Poseidon</em></strong>' was a tanker in service with the Dutch East Indies Tank Steamship Company and was commissioned in 1914. In 1918 (WW I), the ship was seized by the American government pursuant to the Droit d'Angarie and placed under the USA flag. After the First World War, the Poseidon was returned to the NITSM.</p> <p><strong>WW II; Poseidon becomes Hosei Maru</strong><br>On March 6, 1942, the Poseidon was in the port of Tjilatjap (Cilacap, Java). During the Japanese invasion, she was set on fire by her own crew and sank. The ship was salvaged and repaired by the Japanese on August 8, 1943. She subsequently sailed under the Japanese flag as the 'Hosei Maru'.</p> <p><strong>Sinking</strong><br>On April 10, 1945, she was attacked by the Dutch submarine Hr. Ms. O-19 sunk by gunfire in the Java Sea at 05&ordm;-25' S and 106&ordm;-39' E.</p> <p>At 12:22, O-19 fires two bow torpedoes at the port side of the 'Hosei Maru' from a distance of only 450 meters, but both torpedoes pass under the target without exploding.</p> <p>The lookouts on 'Hosei Maru' see the torpedoes pass under the ship. The ship turns desperately to port to prepare for another torpedo attack, but at 12:25, O-19 surfaces behind 'Hosei Maru' and prepares for gun action.</p> <p>The Japanese respond with small arms. The machine guns of the O-19 immediately suppress the resistance. At a distance of only 250 to 300 meters, the O-19 86 fires 8.8 cm shells into the tanker before her onboard gun jams.</p> <p>Due to the short range, almost every shot hits its target and sets the ship on fire. Captain Muranaka Ribee orders &ldquo;Abandon ship.&rdquo; Because the only lifeboat was destroyed by shellfire, the men jump into the water. About 25 survivors cling to a capsized lifeboat and to anything else that floats.</p> <p>At about 1:00 PM, the 'Hosei Maru' sinks bow first. Around 2:30 PM, the survivors are spotted by a seaplane requesting help via radio.</p> <p>In the evening, the 'Kairyu Maru' arrives and picks up 38 survivors, including all 9 crew members, but 10 passengers are missing.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.tracesofwar.nl/articles/2233/Nederlandse-Onderzeeboten-van-de-O-19-klasse.htm\">tracesofwar.nl</a></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=5243\">marhisdata id 5243</a></li><li>combinedfleet.com/Hosei_t.htm<br /><a href=\"https://www.combinedfleet.com/Hosei_t.htm\">Hosei Maru (ex-Poseidon)</a></li></ul></div>\n",
+ "code": "poseidon-hosei-maru",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-02-06 17:29:09",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1914",
+ "firstyearend": null,
+ "id": "4249",
+ "lastdate": "1945-04-10",
+ "lastyear": "1945",
+ "lastyearend": null,
+ "lat": "-4.7729999",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Java Zee, Indonesia",
+ "lon": "106.8628452",
+ "modified_on": "2026-08-07 12:49:00",
+ "name": "Poseidon (Hosei Maru)",
+ "type": "wreck"
+}

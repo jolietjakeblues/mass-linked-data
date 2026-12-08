@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In augustus 1683 was een vlooteskader onder het bevel van luitenant-admiraal Willem Bastiaensz Schepers uitgezonden naar Gotenburg om Zweden bij te staan tegen Denemarken dat gesteund werd door Frankrijk.Pas laat in oktober kwam het eskader bij Gotenburg maar kon niets meer uitrichten.</p> <p>Op thuisreis werd het eskader op de Noordzee overvallen door een zware storm (11-15 november). Hierbij vergingen 8 van de 24 schepen: <a href=\"/woerden-1667\">Woerden</a>, Hollandia, <a href=\"/tijdverdrijf\">Tijdverdrijf</a>, <a href=\"/prins-te-paard-1658\">Prins te Paard</a>, <a href=\"/leeuwen\">Leeuwen</a>, Gouda, Wapen van Monnickendam.</p> <p>Van de Westfriesland werd niets meer vernomen. Alle opvarenden kwamen om. (De Jonge, III, p. 19)</p> <p>In totaal kost deze ramp aan circa 1200 mensen het leven, waarmee het tot de grootste rampen uit de Nederlandse geschiedenis behoort. (wikipedia)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Eigenaar: Admiraliteit Noorderkwartier<br>Bewapening: 90 (28x 24 ponders , 28 x 12 p. 24 x 8 p., 10 4 p. )</p> <p>Commandeur: Thomas Vlugh was Vice-Admiraal</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Vlugh Thomas</td></tr><tr><th scope=\"row\">Lengte</th><td>170 voet (51,8 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>43 voet (13,1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>De Westfriesland verging met man en muis.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>De Jonge, J.C. (1860).<br /><em>Geschiedenis van het Nederlandsche zeewezen, III. p.19.</em><br />Haarlem, Kruseman, 2e.</li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In augustus 1683 was een vlooteskader onder het bevel van luitenant-admiraal Willem Bastiaensz Schepers uitgezonden naar Gotenburg om Zweden bij te staan tegen Denemarken dat gesteund werd door Frankrijk.Pas laat in oktober kwam het eskader bij Gotenburg maar kon niets meer uitrichten.</p> <p>Op thuisreis werd het eskader op de Noordzee overvallen door een zware storm (11-15 november). Hierbij vergingen 8 van de 24 schepen: <a href=\"/woerden-1667\">Woerden</a>, <a href=\"https://mass.cultureelerfgoed.nl/hollandia-1664\">Hollandia</a>, <a href=\"/tijdverdrijf\">Tijdverdrijf</a>, <a href=\"/prins-te-paard-1658\">Prins te Paard</a>, <a href=\"/leeuwen\">Leeuwen</a>, Gouda, Wapen van Monnickendam.</p> <p>Van de Westfriesland werd niets meer vernomen. Alle opvarenden kwamen om. (De Jonge, III, p. 19)</p> <p>In totaal kost deze ramp aan circa 1200 mensen het leven, waarmee het tot de grootste rampen uit de Nederlandse geschiedenis behoort.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Eigenaar: Admiraliteit Noorderkwartier<br>Bewapening: 90 (28x 24 ponders , 28 x 12 p. 24 x 8 p., 10 4 p. )</p> <p>Commandeur: Thomas Vlugh was Vice-Admiraal</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Vlugh Thomas</td></tr><tr><th scope=\"row\">Lengte</th><td>170 voet (51,8 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>43 voet (13,1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>De Westfriesland verging met man en muis.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>De Jonge, J.C. (1860)<br /><em>Geschiedenis van het Nederlandsche zeewezen, III. p.19</em><br />Haarlem, Kruseman, 2e</li><li><a href=\"https://babel.hathitrust.org/cgi/pt?id=mdp.39015030981800&amp;seq=804&amp;q1=Vlugh\">Hollandtsche Mercurius, november 1683</a></li></ul></div>\n",
  "code": "westfriesland-1682",
  "country": "Nederland",
  "countrycode": "NL",
@@ -14,14 +14,14 @@
  "lastdate": "1683-11-15",
  "lastyear": "1683",
  "lastyearend": null,
- "lat": "53.0135474",
+ "lat": "53.0307943",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "Noorzee, Nederland",
- "lon": "4.6283398",
- "modified_on": "2025-06-10 16:08:50",
+ "location": "Texel Noordzee, Nederland",
+ "lon": "4.6632976",
+ "modified_on": "2025-11-28 14:26:23",
  "name": "Westfriesland",
  "type": "wreck"
 }

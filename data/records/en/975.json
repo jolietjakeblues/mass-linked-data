@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: jacht<br>Built: in 1654 een werf in Middelburg<br>Owner: VOC Kamer van Zeeland<br>Tonnage: 230 last (460 ton)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>450 ton (225 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91938\">Details of voyage 0821.1 from Wielingen to Batavia</a></li><li><a href=\"http://www.atlasofmutualheritage.nl/nl/De-kust-Vietnam-Danang-tot-monding-Mekong.6372\">Atlas of Mutual Heritage</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1237/file/NL-HaNA_1.04.02_1237_0151?eadID=1.04.02&amp;unitID=1237&amp;query=1237\">1.04.02 1237, 67 e.v.</a></li></ul></div>\n",
+ "code": "goes-ter",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-28 15:48:56",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1654",
+ "firstyearend": null,
+ "id": "975",
+ "lastdate": "1661-03-06",
+ "lastyear": "1661",
+ "lastyearend": null,
+ "lat": "15.9370332",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Hoi An, ter hoogte van, Vietnam",
+ "lon": "108.3181572",
+ "modified_on": "2025-06-23 12:42:55",
+ "name": "Ter Goes",
+ "type": "wreck"
+}

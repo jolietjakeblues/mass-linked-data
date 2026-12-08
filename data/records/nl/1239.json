@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Nadat het schip samen met de Langerode en Vliegend Hert op 21 augustus 1731 van Batavia was vertrokken op weg naar Suratte, is de <em><strong>Stadhuis van Delft</strong></em> op 22 augustus vergaan in Straat Soenda.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: VOC werf in Delfshaven, 1718<br>Lengte: 130 vt<br>Tonnage: 300 last<br>Bemanning: 100 <br>Schipper: Marten Harting</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93617\">DAS 2579.3.</a></li><li><a href=\"https://www.vocsite.nl/schepen/detail.html?id=10243\">VOC site Delft, Stadhuis van,</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Nadat het schip samen met de Langerode en Vliegend Hert op 21 augustus 1731 van Batavia was vertrokken op weg naar Suratte, is de <em><strong>Stadhuis van Delft</strong></em> op 22 augustus op een rif bij het eiland Kleine Kombuis gestrand.</p> <p>Volgens de bron een uiterst merkwaardig ongeluk:<br><em>\"het droevige ongeluk den scheepe 'T stadhuis van Delft in het gesigt van dese rhede bejegent, door het vast zeijlen en blijven op zeker riff aan het Eijland de klijne Combuijs, zo bekend bij alle zeevarende dat wij waarlijk als versteld staan hoedanig dit ongeval den gem: bodem is overgekomen, te meer den schipper Marten Harting: die daar op het gesag heeft gevoert bij ons alle en soo ook bij VEd: hoog agtb: bekend is voor Een wacker, nugter, en vigilant zeeman, aan wien VEd: hoog agtb: te meermalen haere scheepen en wij selve in den Jaere 1726. het Commando over de gantsche retour-vloot hebben aan toe [vertrouwd]... \"<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2171/file/NL-HaNA_1.04.02_2171_0382\">&sup1;</a></em></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: VOC werf in Delfshaven, 1718<br>Lengte: 130 vt<br>Tonnage: 300 last<br>Bemanning: 100 <br>Schipper: Marten Harting</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93617\">DAS 2579.3</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2171/file/NL-HaNA_1.04.02_2171_0382\">HaNA_1.04.02_2171_0382</a></li></ul></div>\n",
  "code": "stadhuis-van-delft",
  "country": "Nederland",
  "countrycode": "NL",
@@ -14,14 +14,14 @@
  "lastdate": null,
  "lastyear": "1731",
  "lastyearend": null,
- "lat": "-5.9888992",
+ "lat": "-5.9439330",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "Selat Sunda, Indonesië",
- "lon": "105.7479330",
- "modified_on": "2024-10-15 10:13:30",
+ "location": "Pulau Bokor, Indonesië",
+ "lon": "106.6309363",
+ "modified_on": "2026-05-20 13:18:21",
  "name": "Stadhuis van Delft",
  "type": "wreck"
 }

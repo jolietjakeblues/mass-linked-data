@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Vrouwe Maria Isabella</em> left from Texel to Hispaniola on January 25, 1757. The ship passed Hispaniola and appeared to be north of Cuba. There they heard the surf and turned the ship. Then the main shot went awry and the ship hit a reef and got stuck. The crew tried to pull the ship into open water with the boat and anchors. Because of the current, the opposite happened.</p> <p>Then they tried to put all kinds of items overboard to make the ship lighter. This proved to all be in vain as the<em> Vrouwe Maria Isabella</em> stayed on the reef and sank.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan Snyder</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Type: merchantmen</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Referentie : Archivo nacional de cuba. CORRESPONDENCIA DE LOS CAPITANES GENERALES. Legajo 8, exp.: 277.Año: 1757.</em></li><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/342.1.205/start/620/limit/10/highlight/6\">ref. no. 10502, pp 626-627</a></li><li>Stadsarchief Amsterdam3, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/393.1.11/start/330/limit/10/highlight/2\">ref. no. 14300, pp 332-333</a></li></ul></div>\n",
+ "code": "vrouwe",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-02 16:10:44",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1750",
+ "firstyearend": null,
+ "id": "618",
+ "lastdate": "1757-08-15",
+ "lastyear": "1757",
+ "lastyearend": null,
+ "lat": "21.6747854",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "3 leagues (ca. 12 km) from Las Nuevitas, Cuba",
+ "lon": "-77.1742859",
+ "modified_on": "2026-06-15 18:32:07",
+ "name": "Vrouwe Maria Isabella",
+ "type": "wreck"
+}

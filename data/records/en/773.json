@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At the arrival at Batavia the crew included 10 stowaways from the return fleet, who had come on board at the Cape. On 22-02-1663 she wrecked off the coast of China; the crew was saved.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: yacht<br>Built: yard in Amsterdam, 1660<br>VOC chamber of Amsterdam<br>Length: 120 ft<br>Width: 25,5 ft<br>Tonnage: 283 tons, 141 last<br>Complement: 121<br>Master: Barend Joachimsz.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>120 Amsterdam&nbsp;feet (34 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>NL-HaNA_1.04.02_150_1466<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/150/file/NL-HaNA_1.04.02_150_1466?eadID=1.04.02&amp;unitID=150&amp;query=150\">Bouw Ankeveen</a></li><li>NA 1.04.02 (VOC) 1243, 92 [scan 132]<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1243/file/NL-HaNA_1.04.02_1243_0132?eadID=1.04.02&amp;unitID=1243&amp;query=1243\">vergaan Ankeveen</a></li><li><a href=\"https://babel.hathitrust.org/cgi/pt?id=nyp.33433082429972&amp;seq=106&amp;q1=Anckeveen\">Dagregister 1663, 98</a></li></ul></div>\n",
+ "code": "ankeveen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-18 17:19:15",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1660",
+ "firstyearend": null,
+ "id": "773",
+ "lastdate": "1663-02-22",
+ "lastyear": "1663",
+ "lastyearend": null,
+ "lat": "26.1400000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Fuzhou, China",
+ "lon": "119.6600000",
+ "modified_on": "2025-06-30 11:08:26",
+ "name": "Ankeveen",
+ "type": "wreck"
+}

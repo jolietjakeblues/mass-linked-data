@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>In een zware storm verloor het gehuurde schip haar masten en is op de dijk van Zuid Beveland gedreven en vergaan. (bron NIMH)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Bewapening: 22</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "hof-van-zeeland-1747",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-25 17:50:27",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1747",
+ "firstyearend": null,
+ "id": "1565",
+ "lastdate": "1747-12-12",
+ "lastyear": "1747",
+ "lastyearend": null,
+ "lat": "51.4022043",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Zuid Beveland, Netherlands",
+ "lon": "3.7580109",
+ "modified_on": "2020-08-25 17:50:27",
+ "name": "Hof van Zeeland",
+ "type": "wreck"
+}

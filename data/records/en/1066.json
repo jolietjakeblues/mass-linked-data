@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Sailing from Batavia to the Cape the Gouverneur Falck was wrecked.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Dutch East Indiaman<br>Built: yard in Amsterdam, 1786<br>Owner: DEIC chamber of Amsterdam<br>Tonnage: 575 last (1150 ton)<br>Complement: 225<br>Master: Jan Anthonie Lubben</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>150 Amsterdam&nbsp;feet (42.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95708\">Details of voyage 4670.2 from Texel to Batavia</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/6801/file/NL-HaNA_1.04.02_6801_0007?eadID=1.04.02&amp;unitID=6801&amp;query=Falck\">Grootboek en journaal, 1790 1790</a></li></ul></div>\n",
+ "code": "gouverneur-falck",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-16 14:30:03",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1784",
+ "firstyearend": null,
+ "id": "1066",
+ "lastdate": null,
+ "lastyear": "1792",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vermist tussen Batavia en de Kaapkolonie",
+ "lon": null,
+ "modified_on": "2024-07-25 11:04:54",
+ "name": "Gouverneur Falck",
+ "type": "wreck"
+}

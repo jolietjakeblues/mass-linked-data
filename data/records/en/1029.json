@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "dolfijn-1766",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-08 12:55:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1738",
+ "firstyearend": null,
+ "id": "1029",
+ "lastdate": null,
+ "lastyear": "1766",
+ "lastyearend": null,
+ "lat": "51.0254674",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Calais, France",
+ "lon": "1.7894669",
+ "modified_on": "2025-06-09 13:14:24",
+ "name": "Dolfijn",
+ "type": "wreck"
+}

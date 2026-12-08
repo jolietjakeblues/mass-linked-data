@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Alkmaar</em> was a merchantman hired by the Dutch West India Company (&nbsp;WIC) to participate in the expedition of admiral Jol to conquer the Spanish silver fleet in 1640. The<em> Alkmaar</em> stranded on the coast of Cuba west of Havana during a violent storm on September 11th, 1640. Only 22 of the 130 crew members survived and managed to make it to the beach. They were imprisoned and taken to Havana.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001389.jpg?modifiedon=1705654366\" alt=\"Several places marked in red on an old chart.\"> <div class=\"img-source\">Open source, editing RCE</div> <figcaption class=\"img-description\">Detail of a chart of the coast of Cuba with several locations of stranded WIC ships.</figcaption> </figure> <p>Admiral Jol himself remained unharmed as he was on board a different ship. Jol was commissioned by the WIC to conquer the Spanish silver fleet bound for Havana. Throughout the 1630's, Jol chased down many Spanish ships whilst hoping to catch the biggest prize: a silver fleet. While he never managed to conquer a silver fleet, his efforts would continue to instill fear into the hearts and minds of the Spanish inhabitants of Cuba for many years.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: large merchant vessel (possibly a flute) hired by the WIC</p> <p>Tonnage: 200 <em>last</em></p> <p>Crew: ca. 130</p> <p>Armament: 12 bronze and 20 iron cannon</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>130</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The ship was reportedly destroyed in the surf after it stranded.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Archivo General de Indias, Audiencia de Santo Domingo<br /><a href=\"https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/agi/portada.html\">ref. no. Legajo: 101. No.: 143B, pp Fecha: 11 de septiembre de 1640</a></li><li>Wright, I. A. (1934)<br /><a href=\"https://www.delpher.nl/nl/boeken/view?coll=boeken&amp;identifier=MMKB05:000038084:00092\">Nederlandsche zeevaarders op de eilanden in de Caraïbische zee en aan de kust van Columbia en Venezuela gedurende de jaren 1621-1648(9)..., II</a><br />pp 45</li></ul></div>\n",
+ "code": "nlwcw05",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-03-28 13:54:04",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "612",
+ "lastdate": "1640-09-11",
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "23.0372901",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Banes, Cuba",
+ "lon": "-82.6436019",
+ "modified_on": "2026-09-26 10:01:04",
+ "name": "Alkmaar",
+ "type": "wreck"
+}

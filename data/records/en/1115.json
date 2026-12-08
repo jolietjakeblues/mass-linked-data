@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>&nbsp;At 20.24 hours on 6 June 1941 the Yselhaven (Master M.P. de Waard), dispersed from convoy OB-328 on 2 June, was hit by two torpedoes from U-43 and sank within two minutes about 600 miles east of Newfoundland.</p> <p>The remaining crew members abandoned ship in two lifeboats, but one of them with 15 occupants was never seen again. The other boat with 10 men under command of the first mate A. Boutkan set sail for Cape Race but was hit by a gale, so they had to lower the mast and dropped a sea anchor.</p> <p>On 15 June, the 10 survivors were picked up by the Finnish steam merchant Hammarland and taken to Norfolk, Virginia.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Freighter<br>Built: 1921, William Dobson &amp; Co., Newcastle on Tyne, Great Britain<br>Owner: N.V. Gebroeders van Uden's Scheepvaart- en Agentuur Maatschappij, Rotterdam<br>Dimensions: 360 x 52 x 31.5 Feet <br>Tonnage: 4802<br>Propulsion: Steam, Triple Expansion, Power: 1800<br>Speed: 10<br>Complement: 34, 24 casualties <br>Master: M.P. de Waard)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=2992\">Maritiem Historische Data ID 2992</a></li></ul></div>\n",
+ "code": "ijselhaven",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-04 12:28:56",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1921",
+ "firstyearend": null,
+ "id": "1115",
+ "lastdate": "1941-06-06",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "48.9032442",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantic Ocean, 600 miles from New Foundland",
+ "lon": "-45.0351520",
+ "modified_on": "2025-06-09 16:30:55",
+ "name": "SS Yselhaven",
+ "type": "wreck"
+}

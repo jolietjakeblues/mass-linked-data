@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Service from 1706 - 1728. Wrecked near Japara, Java in 1728.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: flute ship<br>Yard: Amsterdam in 1706<br>VOC Chamber Amsterdam<br>Complement: 92<br>Master: Vos, Jan de</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>130 feet (39.6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=227&amp;accessor=search_in_text&amp;source=8&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26\">Generale missiven Deel VIII, 216</a></li></ul></div>\n",
+ "code": "ouwerkerk-1728",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-04 11:12:58",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1706",
+ "firstyearend": null,
+ "id": "796",
+ "lastdate": null,
+ "lastyear": "1728",
+ "lastyearend": null,
+ "lat": "-6.5891321",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Jepara, Indonesia",
+ "lon": "110.6402862",
+ "modified_on": "2025-06-23 12:24:49",
+ "name": "Ouwerkerk",
+ "type": "wreck"
+}

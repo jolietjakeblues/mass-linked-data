@@ -1,0 +1,27 @@
+{
+ "author": "Leon Derksen",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "vleuten-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2017-12-06 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "956",
+ "firstyearend": null,
+ "id": "569",
+ "lastdate": null,
+ "lastyear": "1000",
+ "lastyearend": null,
+ "lat": "52.1320000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Leidsche Rijn, Netherlands",
+ "lon": "5.1130000",
+ "modified_on": "2025-06-06 16:05:27",
+ "name": "Vleuten 2",
+ "type": "wreck"
+}

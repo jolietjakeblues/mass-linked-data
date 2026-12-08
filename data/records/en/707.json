@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Velsen left Texel for her first trip on 10 April 1627 together with the Double Eagle. The ships are the first known to have made the route around Scotland (achterom) to avoid Duinkerk privateers.</p> <p>After 7 years of service the Velsen ran a reef at the end of 1635 or early 1636 off the island of Wawony in the Strait of Bouton (Sulawesi, Indonesia).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Tonnage: 360 , 180 last</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91387\">Details of voyage 0349.1 from Texel to Batavia</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/229/file/NL-HaNA_1.04.02_229_0244?eadID=1.04.02&amp;unitID=229&amp;query=229\">NA 1.04.02 229 (Res Kamer Amst) 5-2-1627 scan 244 -8-2-245</a></li><li>Stadsarchief Rotterdam, 18<br /><a href=\"https://hdl.handle.net/21.12133/E43F9AC2DD284104AA478D28ABCE0A08\">ref. no. 474, pp 65</a></li></ul></div>\n",
+ "code": "velsen-1627",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-21 13:19:04",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1627",
+ "firstyearend": null,
+ "id": "707",
+ "lastdate": null,
+ "lastyear": "1635",
+ "lastyearend": null,
+ "lat": "-4.2574009",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wowony pulau , Indonesia",
+ "lon": "123.1708343",
+ "modified_on": "2026-10-17 14:31:16",
+ "name": "Velsen",
+ "type": "wreck"
+}

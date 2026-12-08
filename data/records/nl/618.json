@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Vrouwe Maria Isabella</em> vertrok op 25 januari 1757 van Texel naar Hispaniola. Het schip passeerde Hispaniola en leek zich ten noorden van Cuba te bevinden. Daar hoorde men de branding en draaide het schip om. Toen ging het hoofdschot mis en raakte het schip een rif en kwam vast te zitten. De bemanning probeerde het schip met de boot en de ankers in open water te trekken. Door de stroming gebeurde het tegenovergestelde.</p> <p>Vervolgens probeerden ze allerlei spullen overboord te zetten om het schip lichter te maken. Dit bleek allemaal tevergeefs, want de <em>Vrouwe Maria Isabella</em> bleef op het rif en zonk.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><em>Referentie : Archivo nacional de cuba. CORRESPONDENCIA DE LOS CAPITANES GENERALES. Legajo 8, exp.: 277.Año: 1757.</em></li><li><em>Amsterdam archief, S.A.A, aktes no. 10502/974.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <strong><em>Vrouwe Maria Isabella</em></strong> vertrok op 25 januari 1757 van Texel naar Hispaniola. Het schip passeerde Hispaniola en leek zich ten noorden van Cuba te bevinden. Daar hoorde men de branding en draaide het schip om. Toen ging het hoofdschot mis en raakte het schip een rif en kwam vast te zitten. De bemanning probeerde het schip met de boot en de ankers in open water te trekken. Door de stroming gebeurde het tegenovergestelde.</p> <p>Vervolgens probeerden ze allerlei spullen overboord te zetten om het schip lichter te maken. Dit bleek allemaal tevergeefs, want de <em>Vrouwe Maria Isabella</em> bleef op het rif en zonk.</p> <p>Porto princes is verongelukt</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Jan Snyder</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><em>Referentie : Archivo nacional de cuba. CORRESPONDENCIA DE LOS CAPITANES GENERALES. Legajo 8, exp.: 277.Año: 1757.</em></li><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/342.1.205/start/620/limit/10/highlight/6\">ref. no. 10502, pp 626-627</a></li><li>Stadsarchief Amsterdam3, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/393.1.11/start/330/limit/10/highlight/2\">ref. no. 14300, pp 332-333</a></li></ul></div>\n",
  "code": "vrouwe",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "3 leagues (ca. 12 km) from Las Nuevitas, Cuba",
  "lon": "-77.1742859",
- "modified_on": "2025-06-06 22:43:56",
+ "modified_on": "2026-06-15 18:32:07",
  "name": "Vrouwe Maria Isabella",
  "type": "wreck"
 }

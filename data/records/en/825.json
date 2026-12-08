@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On March 6th 1943, the Dutch minesweeper Pieter de Bitter, was not fit enough to escape the Japanese invasion of Soerabaja, was scuttled with depth charges in the port.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>netherlandsnavy.nl<br /><a href=\"http://www.netherlandsnavy.nl/Abcclass.htm\">ABC-class auxiliary minesweepers</a></li></ul></div>\n",
+ "code": "pieter-de-bitter-hrms",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-16 12:44:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1936",
+ "firstyearend": null,
+ "id": "825",
+ "lastdate": "1942-03-06",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-7.2082730",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Surabaja, Indonesia",
+ "lon": "112.7000428",
+ "modified_on": "2025-06-07 20:31:48",
+ "name": "Hr.Ms. Pieter de Bitter",
+ "type": "wreck"
+}

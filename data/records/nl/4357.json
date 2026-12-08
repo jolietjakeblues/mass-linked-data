@@ -1,0 +1,27 @@
+{
+ "author": "Thomas Dresscher",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Maria Geertruida </em>was een Nederlands koopvaardijschip. Het heette eerder <em>Buchanan</em>, wat suggereert dat het mogelijk eerder onder Engelse vlag voer. Ook de naam van de kapitein (Forrester) suggereert een connectie met Engeland. Het schip was een zg. Straatvaarder (naar de Straat van Gibraltar), dat voer op de Middellandse Zee.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004627.jpg\" alt=\"Een gekleurde gevelsteen met een driemaster.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">\"Inde Stretsvarer\"(straatvaarder), Een gevelsteen in Hoorn, 17e eeuw.</figcaption> </figure> <h2>Vergaan met een lading munten</h2> <p>Het schip was eind 1752 onderweg van Cad&iacute;z in Spanje naar Londen en Amsterdam. Het had een grote lading muntgeld en cochenille (een kleurstof) aan boord, hoewel de bronnen verschillen over wat voor munten en hoeveel. Het is in een storm in de omgeving van Ierland vergaan, maar verder is er weinig over bekend.</p> <p>Op 6 december werd de sloep van de <em>Maria Geertruida</em> met daarin de overlevenden door een Iers schip uit Limerick dat onderweg was uit Lissabon gevonden voor de Ierse kust. De <em>Maria Geertruida </em>was op 20 mijl (waarschijnlijk gaat het in dit geval om de zg. 'Legua', dat is rond de 90 kilometer) van de Ierse kust vergaan. De bemanning had 48 uur in de sloep gezeten en waren er slecht aan toe.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: onduidelijk, maar gezien de periode en de handelsroute is het mogelijk dat het een fluit was</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004629.jpg\" alt=\"Een schilderij van een schip op een rede, van achter gezien.\"> <div class=\"img-source\">Gemeentearchief Dordrecht</div> <figcaption class=\"img-description\">Het fluitschip Dordrecht, Martinus Schouman (1770-1848).</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Forrester</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>39</td></tr><tr><th scope=\"row\">Tonnage</th><td>400 ton (200 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Nationaal Archief, Den Haag, Staten Generaal<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02\">ref. no. 1.01.02, nr 5969</a></li><li>Nationaal Archief, Den Haag, Staten Generaal<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02\">ref. no. 1.01.02, nr 1970</a></li><li>National Library Dublin, Faulkners Dublin Journal<br /><a href=\"https://www.nli.ie/\">ref. no. December 12, 1752</a></li><li>Delpher, Oprechte Haerlemsche Courant<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2227-12-1752%22%29&amp;cql%5B%5D=%28date+_lte_+%2231-12-1752%22%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtitel&amp;identifier=ddd:011230167:mpeg21&amp;rowid=2\">ref. no. 28-12-1752</a></li><li>Delpher, Amsterdamse Courant<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2227-12-1752%22%29&amp;cql%5B%5D=%28date+_lte_+%2231-12-1752%22%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtitel&amp;identifier=MMSAA06:165538312:mpeg21&amp;rowid=3\">ref. no. 28-12-1752</a></li></ul></div>\n",
+ "code": "maria-geertruida",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2026-01-10 11:23:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4357",
+ "lastdate": "1752-12-04",
+ "lastyear": "1752",
+ "lastyearend": null,
+ "lat": "52.1830755",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan, Ierland",
+ "lon": "-11.5004420",
+ "modified_on": "2026-01-14 09:44:05",
+ "name": "Maria Geertruida",
+ "type": "wreck"
+}

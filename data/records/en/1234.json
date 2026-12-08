@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Tulp leaves Texel on 23-12-1653 with destination Cape Colony, where the galleot arrives on 18-4-1654.&sup1;</p> <p>&nbsp;14 -8- 1655 the galleot leaves the Cape colony under Frederik Verburgh for Madagascar and Mauritius. Rice had already been purchased there before.</p> <p>After leaving Mauritius, the Tulip visited a number of places near Antongil Bay in Madagascar and bought rice there. While the galleon was anchored between the east coast of Madagascar and the island of St Marie, which is close to that coast, it was struck by a hurricane, lost its anchors and foundered on the coast of Madagascar on 2-12-1655.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91902\">DAS 0785.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/5/file/NL-HaNA_1.11.06.18_5_0167?eadID=1.11.06.18&amp;unitID=5&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap 14-8-1655</a></li></ul></div>\n",
+ "code": "tulp",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-21 12:00:03",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1653",
+ "firstyearend": null,
+ "id": "1234",
+ "lastdate": "1655-12-02",
+ "lastyear": "1655",
+ "lastyearend": null,
+ "lat": "-16.8064371",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Madagascar",
+ "lon": "49.8275411",
+ "modified_on": "2024-11-11 09:37:51",
+ "name": "Tulp",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Dutch East Indiaman<br>Built: yard in Middelburg, 1694<br>Owner: DEIC chamber Zeeland<br>Length: 145 x 35.5 x 14.75 ft<br>Tonnage: 378 last 759 tons<br>Complement: 175-250<br>Master: Kornelis de Geus</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=612&amp;accessor=search_in_text&amp;source=6&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26\">Gen Miss Deel 6,597</a></li><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93072\">Details of voyage 2012.5 from Texel to Batavia</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0031?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01_551  lijst</a></li></ul></div>\n",
+ "code": "kattendijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-27 15:44:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1694",
+ "firstyearend": null,
+ "id": "1175",
+ "lastdate": null,
+ "lastyear": "1709",
+ "lastyearend": null,
+ "lat": "-6.1130638",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sunda Strait",
+ "lon": "105.5489501",
+ "modified_on": "2024-12-13 13:48:58",
+ "name": "Kattendijk",
+ "type": "wreck"
+}

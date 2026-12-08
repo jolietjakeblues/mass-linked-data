@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Batavia van de Knoninklijke Paketvaart maatschappij was in februari 1942 gehuurd door Ministry of War Transport in Brits-Indi&euml;.</p> <p>Als zodanig was het schip onderweg van Calcutta naar Karachi (vertrokken Calcutta op 4 april). Twee dagen later op 20 zeemijl ten oosten van Calingapatam werd de Batavia aangevallen door 3 Japanse vliegtuigen.</p> <p>Met het aanwezige luchtafweer geschut (Lewis gun) werd een vliegtuig neergehaald. Een uur (8:55) later kwam een Japanse kruiser in zicht. Daarop maakte de bemanning van de Batavia haar schip onklaar en verliet het schip. Tijdens het neerlaten van de reddingsboten werd het schip beschoten door de Japanse kruiser. Hierbij kwamen 4 opvarenden om het leven. De Batavia raakte in brand en zonk om 10:00.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Type: vracht - en passagiersschip</p> <p>Gebouwd: N.V. Scheepsbouwwerf Gebroeders Pot, Bolnes</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Reinders, H.</td></tr><tr><th scope=\"row\">Length</th><td>225 feet (68.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>39 &frac34; feet (12.1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1279 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Haersolte, J.W.J. van (ed)<br /><em>Scheepsrampen in  oorlogstijd, nr. 171</em></li></ul></div>\n",
+ "code": "batavia-1939",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-11-23 15:23:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1939",
+ "firstyearend": null,
+ "id": "2691",
+ "lastdate": "1942-04-06",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "18.2877773",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kalingapatnam, India",
+ "lon": "84.4244385",
+ "modified_on": "2025-06-14 20:31:53",
+ "name": "Batavia",
+ "type": "wreck"
+}

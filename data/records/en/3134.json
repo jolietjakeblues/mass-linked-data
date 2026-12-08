@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Sirius</em> was a steam ship, commissioned by the <em>Gouvernements Marine</em> in 1923. The ship was originally stationed in Tandjong Priok. In the 1930's, the <em>Sirius</em> was stationed in Makassar. In this period, the Indonesian engineer Pieter Octavianus Putuhena worked on the ship.</p> <h2>Natural science expedition</h2> <p>In 1928-1929, Leopold II, then the crown prince of Belgium, traveled along with a scientific expedition through the Dutch East Indies on the <em>Sirius</em>. He collected many natural artefacts, amongst other things butterflies, that he donated to the Museum van Van Straelen (the present-day Museum for Natural Sciences in Brussels). Experts studied the large collection and devoted a special series of treatises to it (Van Straelen 1933).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003638.jpg?modifiedon=1705654496\" alt=\"A black and white photo of the ship under steam.\"> <div class=\"img-source\">STIWOT</div> <figcaption class=\"img-description\">The Hr.Ms. Sirius steaming, photographer and date unknown. Ships of the Gouvernement were usually painted white.</figcaption> </figure> <h2>WWII</h2> <p>From the militarisation in 1939 onward, the <em>Sirius</em>, commanded by C. Hokke, was replaced by the <em>Hr. Ms. Gemma</em>. After this, the Sirius was added to the <em>Hr. Ms. Bellatrix</em> to guard the Sunda Strait. The two ships patrolled in turn so the were stationed in Tjandong Priok half of the time. On February 26th, 1940, the Sirius got a 7.7 mm machine gun for air defense. On February 19th, 1942, the West-Java Guard Service saw the light and the Sirius formed a part of this.</p> <h2>Demise</h2> <p>On February 28th, the <em>Sirius</em> was lying in the Bay of Banten together with the <em>Hr. Ms. Reiger</em>, where the ships were attacked four times by Japanese bombers. The <em>Sirius</em> was struck with much shrapnel on her port side by a near miss. In the beginning of the night, the <em>Sirius</em> fired up the kettles and commander Hokke readied to leave enter the port of Tandjong Priok when the ships were caught in a search light and were subjected to gunfire of Japanese ships. Because his ship was also surrounded by flares that had been dropped by airplanes and thus was an easy prey, Hokke decided to ground the <em>Sirius </em>and open the seacocks. The crew could reach the shore wading through the mud and escape to Batavia (present day Jakarta), where they arrived the next day.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: IJsselyart, Gorinchem (the Netherlands)</p> <p>Crew: 8 Dutch and 47 Indonesian crewmembers</p> <p>Propulsion: 1x triple expansion steam engine</p> <p>Armament:<br>1x 7,7 mm machine gun for air defense.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003637.jpg\" alt=\"Building plan of the Sirius.\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">Sheet 1 of the building plans of the Sirius class.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hokke, C.</td></tr><tr><th scope=\"row\">People on board</th><td>55</td></tr><tr><th scope=\"row\">Power</th><td>900 hp</td></tr><tr><th scope=\"row\">Speed</th><td>12 knots ~ 14 mph (22 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>182 &frac12; feet (55.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>31 &frac14; feet (9.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>10 &frac34; feet (3.3 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>1018 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>It is unclear what happened to the wreck, but since it was lying in shallow waters, it is possible that it has been salvaged or cleared.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Hokke, C., (1950)<br /><em>Opkomst en ondergang van de Gouvernements marine</em></li><li>tracesofwar.nl<br /><a href=\"https://www.tracesofwar.nl/articles/2506/Gemilitariseerde-schepen-van-de-Gouvernements-Marine.htm#h4264\">Hr. Ms. Sirius</a></li><li>Nationaal Archief, 4.MST Inventaris van de bouwtekeningen van schepen van de Nederlandse Marine, 1683-1996<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/4.MST/invnr/5230/file/NL-HaNA_4.MST_5230?eadID=4.MST&amp;unitID=5230&amp;query=5230\">ref. no. 4.MST/5230, pp 1</a></li><li>Straelen, V. van (1930)<br /><a href=\"https://archive.org/details/resultatsscienti61stra\">Résultats Scientifiques du Voyage aux Indes Orientales Néerlandaises de LL.AA.RR. le Prince et la Princess Léopold de Belgique. Vol.I-IV</a></li></ul></div>\n",
+ "code": "sirius",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-09-26 09:50:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1922",
+ "firstyearend": null,
+ "id": "3134",
+ "lastdate": "1942-02-28",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-5.9913989",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Doea ten zuiden van , Indonesia",
+ "lon": "106.2415759",
+ "modified_on": "2026-10-17 16:27:52",
+ "name": "Sirius",
+ "type": "wreck"
+}

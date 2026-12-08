@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>Popkensburg</em> was built in 1646 for the VOC chamber of Zeeland on a wharf in Middelburg. She was named for a castle north of Middelburg which was built in the 13th century by a member of the Popken family. It was common for ships of the era to be given names of this type.</p> <p>Due to being worn out, the ship was lost between Coromandel and what was then Ceylon,13 miles north of Punte Pedra (Point Pedro), which is on the northern coast of modern day Sri Lanka. She carried 22 cannons and 100 tons of rice. Her crew was saved.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: 1646 on a wharf in Middelburg</p> <p>Tonnage: 260</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.vocsite.nl/schepen/detail.html?id=11823\">Gegevens VOC-schip Popkensburg</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1215/file/NL-HaNA_1.04.02_1215_0977\">NL-HaNa, VOC, 1.04.02, inv. nr. 1215, fol. 931</a></li><li><em>NL-HaNa, VOC, 1.04.02, inv. nr. 1217,section Ceylon, fol. 56</em></li></ul></div>\n",
+ "code": "popkensburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-10-22 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1646",
+ "firstyearend": null,
+ "id": "474",
+ "lastdate": null,
+ "lastyear": "1656",
+ "lastyearend": null,
+ "lat": "9.8942341",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Point Pedro , Sri Lanka",
+ "lon": "80.2537232",
+ "modified_on": "2024-07-26 15:46:46",
+ "name": "Popkensburg",
+ "type": "wreck"
+}

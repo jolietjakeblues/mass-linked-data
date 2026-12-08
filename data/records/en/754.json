@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Berenice was en route from the Mediterranean to Amsterdam when the war broke out. The Berenice had to divert and ended up in Bordeaux. There, 22 Dutch refugees were taken on board.</p> <p>On June 20 she had to leave Bordeaux and a course was set for Falmouth in England. She sailed in convoy with the SS Orpheus, Arie Scheffer and the M.S. Nettie. During the night the ships lost each other.</p> <p>At 7:15 am the Berenice was hit by a German submarine U 65 torpedo. The Berenice sank so fast that there was no time to lower the lifeboats. All persons below deck perished.</p> <p>One of the passengers who died was the poet Hendrik Marsman. He was on his way to England with his wife.</p> <p>There were eight survivors: the captain (who died shortly thereafter), six crew members and Rien Marsman. They were the only ones who had been on the deck at the time of the explosion.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: freight ship with accomodation for passengers<br>Built: Bodewes Lobith&nbsp;1919<br>BRT: 1166 tons<br>Length: 76.92 m&nbsp;<br>Width: 11.10 m&nbsp;<br>Draught: 4.08 m<br>Propulsion: steamengine AMF triple expansion<br>Speed: 11 kn<br>Complement: 25 crew, 22 passengers</p> <p>Casualties: 18 crew, 4 passengers</p> <p>Master: A.J. Huijgens</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Students NHL Stenden Game Development &amp; 3D<br /><a href=\"https://mass.cultureelerfgoed.nl/game/index.html?fbclid=IwAR3dlCimAXHCgscCvoBzunIOsxWgYCvJixtOhOYn-XURxUWOPch9HCcag-Q\">Berenice game</a></li><li>VPRO nooit meer slapen<br /><a href=\"https://www.vpro.nl/nooitmeerslapen/speel~WO_VPRO_1221146~de-nachtcorrespondent-de-laatste-dagen-van-h-marsman~.html\">https://www.vpro.nl/nooitmeerslapen/speel~WO_VPRO_1221146~de-nachtcorrespondent-de-laatste-dagen-van-h-marsman~.html</a></li><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li><li><a href=\"https://uboat.net/boats/u65.htm\">U boat.net</a></li></ul></div>\n",
+ "code": "berenice",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 11:31:10",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1930",
+ "firstyearend": null,
+ "id": "754",
+ "lastdate": "1940-06-21",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "47.2180756",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Belle-Île-en-Mer, France",
+ "lon": "-3.2497557",
+ "modified_on": "2025-03-20 12:32:46",
+ "name": "SS Berenice",
+ "type": "wreck"
+}

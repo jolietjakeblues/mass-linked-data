@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Avenhorn was wrecked at Pipely (Belasore) in a heavy storm 22-10-1662; the crew was saved. (Gen. Misiven)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: yacht<br>Built: yard in Noord Holland, 1652<br>VOC chamber of Hoorn</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>92</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>.R. Bruijn, F.S. Gaastra, I. Schöffer<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91882\">DAS 0765.1</a></li><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=458&amp;accessor=search_in_text&amp;source=3&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26id\">Generale missiven van gouverneurs-generaal en raden aan heren XVII der Verenigde Oostindische Compagnie</a></li></ul></div>\n",
+ "code": "avenhorn-1652",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 16:48:04",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1652",
+ "firstyearend": null,
+ "id": "759",
+ "lastdate": "1662-10-22",
+ "lastyear": "1662",
+ "lastyearend": null,
+ "lat": "21.5351025",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Baleshware, India",
+ "lon": "87.3612213",
+ "modified_on": "2024-06-10 10:03:34",
+ "name": "Avenhorn",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Flora</strong>, Iepenrode</em> and <em>Paddenburg</em> were enroute to the Netherlands from Batavia. However, prior to reaching the Cape, the convoy was separated in a storm off the Agulhas reef. During the incident, the <em>Flora</em> sustained light damage and needed some light repairs before the ship was able to make the trip back to the Netherlands.</p> <p>On the 21st of May 1737, the Flora broke free from her anchors in the violent north-westerly gale and the vessel went ashore by the mouth of the Salt River, at the same place as the <em>Goudriaan</em> had struck an hour or so previously. She went to pieces immediately, and only six of her crew survived.</p> <p>During the disaster, the ships <em>Iepenrode</em>, <em>Goudriaan</em>, <em>Flora</em>, <em>Buis</em> and <em>Duinbeek</em> were smashed. The ships <em>Westerwijk, Rodenrijs</em> and <em>Victoria</em> stranded. Only the <em>Papenburg</em> escaped destruction.</p> <p>208 crew members died during the tragedy. Additionally, a total of &pound;160 000 of cargo was lost.</p> <p>Following this disaster, it was investigated whether Saldahna bay, 100 km to the North, would be a better rendezvous place for the VOC. This ultimately did not happen.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gerrit Pik</td></tr><tr><th scope=\"row\">People on board</th><td>115</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97823\">DAS 6992.3</a></li><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=29&amp;accessor=search_in_text&amp;source=10&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26id\">Generale missiven van gouverneurs-generaal en raden aan heren XVII der Verenigde Oostindische Compagnie</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li><em>SAHRA Database</em></li></ul></div>\n",
+ "code": "flora",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-12 08:55:45",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1730",
+ "firstyearend": null,
+ "id": "917",
+ "lastdate": "1737-05-21",
+ "lastyear": "1737",
+ "lastyearend": null,
+ "lat": "-33.9087000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Salt River Mouth, Cape Town, South Africa",
+ "lon": "18.4725000",
+ "modified_on": "2024-06-20 10:13:28",
+ "name": "Flora",
+ "type": "wreck"
+}

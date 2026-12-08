@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Schoppe</em> was a small yacht of the Dutch West India Company&nbsp;(WIC) and belonged to the fleet of admiral Jol. This fleet was intended to capture (part of) the Spanish silver fleet of 1640.</p> <p>A violent storm that raged on 11 September 1640 discarded the fleet. Four ships stranded near&nbsp;Havana in Cuba.&nbsp;The remainder of the fleet sailed in the bay of Matanzas. The Schoppe was badly damaged and stayed behind while the rest sailed back to Recife in Brasil.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Amsterdam (before 1636)<br>WIC chamber: Amsterdam<br>Bemanning: 43, (later 25) sailors, 18 soldiers<br>Tonnage: 60 <em>last</em><br>Armament: 2 bronze, 6 iron cannon</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001515.jpg?modifiedon=1705654374\" alt=\"Illustration of three ships, designated by the letters A, D and B.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">Conquest of Spanish ships by the WIC under admiral Pieter Adriaensz. Ita, 1628. Part of an etching by Hessel Gerritsz, 1628.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/320/mode/2up\">Historie ofte Iaerlijck verhael..., deel IV</a><br />pp 200</li></ul></div>\n",
+ "code": "schoppe",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-17 13:31:03",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1630",
+ "firstyearend": null,
+ "id": "700",
+ "lastdate": null,
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "23.0772050",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Matanzas, Cuba",
+ "lon": "-81.5074310",
+ "modified_on": "2026-09-26 10:04:35",
+ "name": "Schoppe",
+ "type": "wreck"
+}

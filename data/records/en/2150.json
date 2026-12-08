@@ -1,0 +1,27 @@
+{
+ "author": "Ruud Stelten",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Background</h2> <p>A number&nbsp;of shipwrecks have been identified in the Oranje Bay of Sint Eustatius which have been given names starting with SE.</p> <p>SE-505, located approximately 60 meters to the west of SE-504, is part of the 'Triple Wreck' dive site. The site is 109 meters long and 25 meters wide, and oriented in a north-south direction along its main axis. The site is located on a sandy sea floor at a depth of 20 meters and consists of a ballast pile of which the entire western side is a ballast scatter. It is believed that this resulted from the vessel&rsquo;s side spilling open as the ship decomposed. The piles of ballast stones are completely overgrown with a variety of sponges and corals and inhabited by large numbers of fish and invertebrates. Most wood has been completely destroyed by shipworm (<em>Teredo navalis</em>), a species of saltwater clam that is notorious for burrowing through submerged wood. The site&rsquo;s northern and southern ends, and the entire eastern side, rise approximately 1 meter from the sea floor. The southern part of the site contains a double set of anchor chains and a metal object that may be associated with an anchor.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002086.jpg?modifiedon=1705654407\" alt=\"Drawing of the SE-505 shipwreck site.\"> <div class=\"img-source\">Kathryn Bequette</div> <figcaption class=\"img-description\">Drawing of the SE-505 shipwreck site. Source: Bequette 1992.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>No excavations have been conducted on this site and the limited research performed in 1987 and 1988 by East Carolina University did not produce sufficient information necessary to support any conclusions about this vessel regarding its age, origin, or nature (Bequette 1992, p. 138).</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Kathryn Bequette (1992)<br /><em>An Archaeological Reconnaissance of the Anchorage, Seawalls, and Shipwrecks within Oranje Bay, St. Eustatius, Netherlands Antilles</em><br />East Carolina University</li><li>Ruud Stelten (2019)<br /><em>From Golden Rock to Historic Gem: A Historical Archaeological Analysis of the Maritime Cultural Landscape of St. Eustatius Dutch Caribbean</em><br />Leiden: Sidestone Press</li></ul></div>\n",
+ "code": "se-505",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2020-09-15 17:09:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2150",
+ "lastdate": null,
+ "lastyear": "1750",
+ "lastyearend": null,
+ "lat": "17.4790315",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Oranje Bay, Caribbean Netherlands",
+ "lon": "-62.9924276",
+ "modified_on": "2026-05-08 18:01:51",
+ "name": "SE-505",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 07-08-1613 the ship sailed aground near Makkasar and was lost.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Enkhuizen 1609<br>Tonnage: 40 last<br>Master IJsbrandsz., Jakob</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>30</td></tr><tr><th scope=\"row\">Length</th><td>74 &frac14; feet (22.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>19 feet (5.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>80 ton (40 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91190\">Details of voyage 0136.1 from Texel to Bantam</a></li><li><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.02/invnr/1056/file/NL-HaNA_1.04.02_1056_0281\">NL-HaNA_1.04.02_1056_0281</a></li></ul></div>\n",
+ "code": "brak-1613",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-28 18:59:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1609",
+ "firstyearend": null,
+ "id": "730",
+ "lastdate": "1613-08-07",
+ "lastyear": "1613",
+ "lastyearend": null,
+ "lat": "-5.7086899",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Makassar, ten zuiden van, Sulawesi, Indonesia",
+ "lon": "119.6982646",
+ "modified_on": "2024-06-11 11:32:37",
+ "name": "Brak",
+ "type": "wreck"
+}

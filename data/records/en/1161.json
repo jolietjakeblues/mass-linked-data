@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: yard Amsterdam, 1647</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Thijs Andriesen van Couden</td></tr><tr><th scope=\"row\">Tonnage</th><td>400 ton (200 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91782\">Details of voyage 0665.1 from Texel to Batavia</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=3&amp;page=102&amp;view=imagePane\">Gen Mis dl III, p. 89 </a></li><li><a href=\"https://www.atlasofmutualheritage.nl/nl/page/7090/fredrik-hendrik-fort-solor\">Solor</a></li></ul></div>\n",
+ "code": "hulst",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-24 14:49:50",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1646",
+ "firstyearend": null,
+ "id": "1161",
+ "lastdate": "1656-07-19",
+ "lastyear": "1656",
+ "lastyearend": null,
+ "lat": "-8.1257149",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Samparong, pulau Sukun, Indonesia",
+ "lon": "122.1348091",
+ "modified_on": "2025-06-30 18:06:17",
+ "name": "Hulst",
+ "type": "wreck"
+}

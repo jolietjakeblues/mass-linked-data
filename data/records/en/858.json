@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>No ports of call. The ship was lost near Taiwan with all hands on October 3rd, 1652.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: yard Delfshaven, 1641<br>Tonnage: 350 last<br>Master:&nbsp;Roggeveen, Kornelis Pietersz.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91858\">DAS 0741.4</a></li><li><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.21/invnr/286/file/NL-HaNA_1.04.21_286_0012?query=286&amp;start=0&amp;search-type=item_code\">NA 1.04.21 [Factory Japan] 286, p. 16</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=2&amp;page=794&amp;view=imagePane\">Generale missiven Deel II, 781</a></li></ul></div>\n",
+ "code": "delft-1652",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-22 10:58:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1641",
+ "firstyearend": null,
+ "id": "858",
+ "lastdate": "1652-10-03",
+ "lastyear": "1652",
+ "lastyearend": null,
+ "lat": "20.7133611",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dongsha atoll, Pratas island, Taiwan, R.O.C.",
+ "lon": "116.7305290",
+ "modified_on": "2025-06-23 12:31:49",
+ "name": "Delft",
+ "type": "wreck"
+}

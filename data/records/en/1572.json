@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Vergaan in 1692.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Bewapening: 24 stukken</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Vreugdenhil, A. (1938)<br /><em>Ships of the United Netherlands, 1648-1702</em></li></ul></div>\n",
+ "code": "bark",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-26 21:27:31",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1666",
+ "firstyearend": null,
+ "id": "1572",
+ "lastdate": null,
+ "lastyear": "1692",
+ "lastyearend": null,
+ "lat": "52.6863727",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noord Zee",
+ "lon": "4.4879150",
+ "modified_on": "2020-09-03 13:57:22",
+ "name": "Bark",
+ "type": "wreck"
+}

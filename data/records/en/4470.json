@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The fluyt ship <strong><em>Maria</em></strong> was a merchant ship from Rotterdam.</p> <p>It was chartered from Jan Joosten Bras, a Rotterdam merchant who dealt in goods including (cast-iron) cannons.* <br>Captain Quirijn Van der Kerckhof was in command, having sailed from Texel. The vessel was chartered to the Admiralty of the Meuse for a period of six months in the spring of 1652. It was also provided with two additional iron cannons, on loan from the state arsenal.&sup1;</p> <p>The *Maria* took part in the Battle of Dover and the Battle of the Kentish Knock (*De Hoofden*). During the latter engagement, it sustained severe battle damage to its hull and rigging. It did not sink, but only narrowly managed to escape. Upon its return to the Netherlands, the ship was found to be beyond repair.<br>Decommissioned<br>The ship was subsequently decommissioned. On April 26, 1653, Jan Joosten Bras&mdash;acting on behalf of Mr. De Geer and Captain Quirijn Van de Kerckhof&mdash;submitted a request to the Admiralty of the Meuse for compensation for repairs and charter fees.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Kerckhof,</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.htrhub.nl/document/admiraliteiten/2qPdBaUJ?query=Schip%20maria&amp;page=1&amp;position=1&amp;spelling=1&amp;sensitivities=1,1&amp;semantic=1&amp;near=1&amp;collections=admiraliteiten%2Cprizepapers%2Cbrinck&amp;periodFrom=1652&amp;periodTo=1653\">resolutie adm. Maze 1653 26-4-1653</a></li></ul></div>\n",
+ "code": "sint-maria-3",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-11-21 16:45:57",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4470",
+ "lastdate": null,
+ "lastyear": "1652",
+ "lastyearend": null,
+ "lat": "51.9103313",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Goeree, Netherlands",
+ "lon": "3.8706220",
+ "modified_on": "2026-11-28 16:36:42",
+ "name": "Sint Maria",
+ "type": "wreck"
+}

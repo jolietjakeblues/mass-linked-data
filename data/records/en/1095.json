@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The pinas <em><strong>Hasselt</strong></em> was built at the end of 1656 at the VOC shipyard in Amsterdam. The ship's construction decree explicitly stated that it would be used to transport slaves.*</p> <p>The Hasselt left from Het Vlie on 10-4-1657. She arrived at the Cape on August 16, 1657. The Hasselt now had 271 enslaved people bought in Guinea and Angola on board. By the time they arrived at the Cape, 43 slaves had died. Of the 228 survivors, 128 remained at the Cape</p> <p>The rest of these enslaved people sailed on to Batavia. Subsequently, the Hasselt was mainly used for the transport of slaves bought by the VOC in the kingdom Arakan (Myanmar). Between 1659 and 1664 the yacht delivered a group of enslaved people to Batavia four times.</p> <p><strong>Last voyage</strong><br>De Hasselt, together with Ter Veer, left Batavia for Arakan on September 18, 1664 to buy rice and slaves.</p> <p>In early November the two ships were caught by storm in the Bay of Bengal. After cutting down the main mast, the Ter Veer managed to reach Narsapur on the east coast of India. De Hasselt was never heard from again. Given the place and date of Ter Veer's arrival, the ships must have already been quite deep in the Bay of Bengal.</p> <p>One of the most famous passengers on the Hasselt was Wouter Schouten. He was a chief surgeon in the service of the VOC. He made a journey of almost a year on the Hasselt through, among others, the Moluccas and Arakan. He wrote a travelogue The East Indian Voyage</p> <p>* sources Hasselt</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: 1656 VOC yard in Amsterdam. (<a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=519&amp;accessor=toc&amp;source=1&amp;view=\">Van Dam, 480</a>)<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Moocker, Jakob Hendriksz.</td></tr><tr><th scope=\"row\">Length</th><td>120 Amsterdam&nbsp;feet (34 m)</td></tr><tr><th scope=\"row\">Width</th><td>26 &frac12; Amsterdam&nbsp;feet (7.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91987\">DAS 0870.1</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000059.pdf\">Hasselt bronnen</a></li><li>Pieter van Dam<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=519&amp;accessor=toc&amp;source=1&amp;view=\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.1  480</a></li></ul></div>\n",
+ "code": "hasselt",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-25 13:25:39",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1656",
+ "firstyearend": null,
+ "id": "1095",
+ "lastdate": null,
+ "lastyear": "1664",
+ "lastyearend": null,
+ "lat": "15.9782298",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Narasapuram Golf van Bengalen ter hoogte van, India",
+ "lon": "83.4741211",
+ "modified_on": "2025-06-18 19:47:32",
+ "name": "Hasselt",
+ "type": "wreck"
+}

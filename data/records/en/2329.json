@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>'The Panter'</em> was a 16-gun cutter. In 1795, she served in the navy of the Batavian Republic under Captain Lieutenant Kraft.</p> <p>On January 9th, she departed from Texel in a squadron bound for the North Sea.</p> <p><br>The Panter subsequently went missing during a voyage to Norway. She likely sank with all her crew.<br>One of the drowned crew members was Hendrik (Johan Heinrich?) Wolvekamp.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Kraft</td></tr><tr><th scope=\"row\">People on board</th><td>80</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Glavimans<br /><a href=\"http://rjb.x-cago.com/GARJB/1900/12/19001231/GARJB-19001231-0129/story.pdf\">Glavimans, schepen op de admiraliteitswerf gebouwd</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/84/file/NL-HaNA_1.01.46_84_0277?eadID=1.01.46&amp;unitID=84&amp;query=\">schepen lijst 1-12-1794</a></li></ul></div>\n",
+ "code": "panter",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-25 11:04:52",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1784",
+ "firstyearend": null,
+ "id": "2329",
+ "lastdate": null,
+ "lastyear": "1796",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee",
+ "lon": null,
+ "modified_on": "2025-10-25 12:40:51",
+ "name": "Panter",
+ "type": "wreck"
+}

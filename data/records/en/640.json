@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Brak stayed in the East after her first trip from Texel to Batavia 1641. The Brak was part of the fleet of three ships with which Abel Tasman, on board the Seagull, departed on January 29, 1644 for his second expedition to Nova Hollandia (Australia).</p> <p>The third ship in his fleet was the yacht The Limmen. The expedition sailed along the south coast of New Guinea and the Bay of Carpentaria (Australia).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001441.png\" alt=\"Tasman routes\"> <figcaption class=\"img-description\">Abel Tasman routes in 1642 and 1644</figcaption> </figure> <p>De Brak doesn't appear any more on the list of the VOC in the Indies of December 31 1647. From a letter of the Registers of Batavia to Coromandel dated August 10 1648, it appears that the Brak broke up in the river the Ganges.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Galjoot, Quelpaert<br>Built: Enkhuizen, 1640</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91654\">DAS 0537.1</a></li><li><a href=\"http://www.hendrick-hamel.henny-savenije.pe.kr/Dutch/debrack.htm\">Het Quelpaer de Brack: Op 17 Jan. 1640 uitgevaren (Uitloopboekje Kol. Arch. no. 4389) ..........</a></li><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=340&amp;accessor=search_in_text&amp;source=2&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26id\">Generale missiven Deel II, 328</a></li></ul></div>\n",
+ "code": "brak",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-15 10:12:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1640",
+ "firstyearend": null,
+ "id": "640",
+ "lastdate": null,
+ "lastyear": "1647",
+ "lastyearend": null,
+ "lat": "21.7151074",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ganges, India",
+ "lon": "87.8797066",
+ "modified_on": "2025-06-22 14:22:39",
+ "name": "Brak",
+ "type": "wreck"
+}

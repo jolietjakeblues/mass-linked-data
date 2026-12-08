@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1976 the front part of the ship was discovered and rescued. This part is preserved at&nbsp;Batavialand&nbsp;in Lelystad.</p> <p>In 2006 other parts of the same wreck were identified in situ. Between 2006 and 2008 research campaigns revealed new parts of the ship.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000437.jpg\" alt=\"drawing of two elongated boats on the water, with two people in them\"></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000440.jpg\" alt=\"top view and side view of a boat\"> <figcaption class=\"img-description\">In the drawing the backpart of the ship (color light) is found in 2006.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p class=\"figcaption\">Built in an old Rhine tradition. Upstream called Oberl&auml;nder-Schiff.<br>Length ca 8.50 m</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000435.jpg\" alt=\"an illustration of the transformation of a tree trunk into a kind of trough or gutter\"> <figcaption class=\"img-description\">Building an Oberlander.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000438.jpg\" alt=\"The image shows a reconstruction of an object, probably part of a boat or ship\"> <figcaption class=\"img-description\">Meinerswijk 3.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000439.jpg\" alt=\"photo of a shipwreck in the ground\"> <figcaption class=\"img-description\">Meinerswijk 3 in 1976.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://www.devliet.com/Meinerswijk%20web/index.htm\">Meinerswijk 3</a></li><li>Vermeersch, J. &amp; M. Manders  (2010)<br /><a href=\"https://www.narcis.nl/publication/RecordID/oai%3Aeasy.dans.knaw.nl%3Aeasy-dataset%3A201097\">De boomstamboot Meinerswijk 3</a><br />Amersfoort: Rijksdienst voor het Cultureel Erfgoed.</li><li>Reinders, R. (1983)<br /><em>Drie middeleeuwse rivierschepen gevonden bij Meinerswijk(Arnhem):</em><br />Opgravingsverslagen 5, 6, en 7. Flevobericht 221.</li></ul></div>\n",
+ "code": "meinerswijk-3",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2011-02-23 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1210",
+ "firstyearend": null,
+ "id": "251",
+ "lastdate": null,
+ "lastyear": "1240",
+ "lastyearend": null,
+ "lat": "51.9000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Meinerswijk, Netherlands",
+ "lon": "5.8290000",
+ "modified_on": "2025-06-19 16:10:47",
+ "name": "Meinerswijk 3",
+ "type": "wreck"
+}

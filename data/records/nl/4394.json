@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><h2>Boot uit de vroege ijzertijd</h2> <p>Tijdens opgravingen op het geplande bedrijventerrein Vergulde Hand West in Vlaardingen is in 2006 een boomstamboot uit de vroege ijzertijd aangetroffen.</p> <p>De boomstamboot is ruim 10 meter lang. In het midden is circa 0,85 meter breed, maar de boot is sterk vervormd. De werkelijke breedte kon daardoor niet worden herleid. De op zijn kop liggende kano is door de bovenliggende grond platgedrukt en op verschillende plaatsen gescheurd, onder meer bij de voorpunt en aan de achterzijde.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004716.png?modifiedon=1781517320\" alt=\"Een foto van een deel van de kano met een vierkant gat.\"> <div class=\"img-source\">RCE</div> <figcaption class=\"img-description\">Foto van het gat in de voorsteven.</figcaption> </figure> <h2>Vierkante gaten en bouwsporen</h2> <p>Vanwege de verwering aan de buitenkant, de sterke vervorming van de bodem en het ontbreken van breukvlakken in het midden is helaas onduidelijk gebleven of de kano aan de onderzijde rond liep of dat de kano een platte bodem heeft gehad. Er zijn op de kano een aantal sporen gevonden die iets vertellen over de bouw en het gebruik. De voorzijde bevat vierkante gaten die mogelijk gebruikt zijn om een touw aan te bevestigen. Dergelijke gaten komen vaker voor in boomstamkano's. Verder zijn er bijvoorbeeld sporen van bewerking met een dissel gevonden.</p> <p>Op basis van de knoesten en vorm van het hout is een tekening gemaakt&nbsp;(niet gebaseerd op de werkelijke vorm) die aangeeft hoe de kano mogelijk uit de boom is gehaald (RAM 200, p. 405).</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004715.png?modifiedon=1781516075\" alt=\"Een tekening van een boom met daarin de vorm van een kano geprojecteerd.\"> <div class=\"img-source\">RCE</div> <figcaption class=\"img-description\">Zo is de kano mogelijk uit de boom gehaald.</figcaption> </figure> <h2>Datering</h2> <p>De boomstamboot leverde dateerbaar eikenhout op met een (<em>post quem</em>) datering van 683 BCE (met een mogelijke afwijking van 6 jaar). Een complicerende factor is het feit dat de boomstamkano niet in veen of klei uit de vroege ijzertijd bewaard is gebleven maar in oudere veenlagen. De kano is dus niet in zijn oorspronkelijke, maar in een secundaire context gevonden, waardoor de grondlaag waarin hij aangetroffen is, niet gebruikt kan worden voor datering.</p> <h2>Onderspoeling</h2> <p>Dit komt doordat tussen circa 250-200 BCE, als gevolg van frequent terugkerende overstromingen, het veen is gaan drijven en uiteindelijk is losgescheurd van de ondergrond en in veel gevallen ook van de omgeving. Hierdoor kon het overstromingswater met alles wat het meevoerde onder deze lagen terechtkomen. Dit fenomeen, waardoor jonger materiaal als gevolg van overstroming en veenscheuring in oudere niveaus terechtkomt, wordt onderspoeling genoemd. Ook van de boomstamkano wordt verondersteld dat deze door dit fenomeen in het veen uit de midden- en late bronstijd is geraakt.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><h2>Ribben</h2> <p>Aan de binnenkant van de kano zit op circa 2 meter vanaf de voorzijde een opstaande rand of rib. Achterin, op circa 1 meter van de achterzijde, zit nog een opstaand element dat lijkt op het restant van een rib. De functie van deze interne verdeling is onduidelijk. In de literatuur wordt dit soort verdelingen ge&iuml;nterpreteerd als intern scheidingselement en eventueel, wanneer een dergelijke opstaande rand zich dicht bij de zitplek bevindt, zoals hier aan de achterzijde het geval is, als voetensteun voor de peddelaar. Hun functie als versterkende elementen van de kano wordt door verschillende auteurs betwijfeld, maar dit zou verder moeten worden onderzocht.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004714.png?modifiedon=1781515510\" alt=\"Een foto van de op zijn kop in de grond liggende boomstamboot.\"> <div class=\"img-source\">RCE</div> <figcaption class=\"img-description\">De boomstamboot in situ.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Y. Eijskoot, O. Brinkkemper en T. de Ridder (red.) (2011)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000321.pdf\">Vlaardingen. De Vergulde Hand-West</a><br />RAM 200</li></ul></div>\n",
+ "code": "vlaardingen",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2026-06-15 10:40:58",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-700",
+ "firstyearend": null,
+ "id": "4394",
+ "lastdate": null,
+ "lastyear": "-685",
+ "lastyearend": null,
+ "lat": "51.9028858",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vergulde hand Vlaardingen, Nederland",
+ "lon": "4.3128099",
+ "modified_on": "2026-07-30 14:39:50",
+ "name": "Vlaardingen boot",
+ "type": "wreck"
+}

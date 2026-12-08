@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Stad Tholen</strong></em> (usually <em>Tholen</em>) was a small frigate in the service of the 'Second WIC' (1674-1791). The ship was acquired from the bankrupt estate of the First WIC.<br>The Stad Tholen departed from the Netherlands in late January 1675 and was ordered to take on 80 to 100 slaves in 'Goeree' (Cabo Verde). The ship departed from there on March 12 with 103 enslaved people to the WIC colony of Essequebo in South America (present-day Guyana).*</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004777.jpg\" alt=\"\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">De monding van de rivier Essequebo</figcaption> </figure> <p><em>The colony of Essequebo. On the left, Fort Kijk Overal is located within the square.&nbsp;</em><em>On the right, the delta and the location where the Stad Tholen ran aground and was wrecked. (<em><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/4.VELH/invnr/@268/file/NL-HaNA_4.VELH_268?searchField=unitid&amp;searchTerm=268\">View the entire map NA VELH_ 268</a>)</em>)</em></p> <p><strong>Essequebo</strong><br>Upon arrival, De Stad Tholen anchored in the roadstead of Essequebo. All ships then sailed into the broad mouth of the Essequibo and dropped anchor off the small island where Fort Kijk Overal (near Bartica, 85 km upstream) was located. There, the 83 unfortunate survivors who were still alive were sold.</p> <p>And a cargo was taken on for the Netherlands. Usually sugar and dyewood. Shortly after leaving Fort Kijk Overal, the Tholen perished 'in the river Essequibo'.</p> <p>The crew managed to save themselves. Skipper Convent was later called to account in the Netherlands. He was not deemed responsible for the sinking of the Stad Tholen. In 1678 he was once again captain of the ship Issequibo..<a href=\"https://www.htrhub.nl/document/wic/LYHrGJm3?query=Frederick%20Convent&amp;page=2&amp;position=3&amp;spelling=1&amp;sensitivities=1,1&amp;semantic=1&amp;near=1&amp;invFrom=1&amp;invTo=1382\">&sup1;</a></p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004775.jpg\" alt=\"\"> <div class=\"img-source\">RAZ_L105-187</div> <figcaption class=\"img-description\">fragment uit de lijst van verongelukte WIC schepen</figcaption> </figure> <p class=\"note\">*) Essequebo (called Isekepe in the 18th century) was a colony owned by the West India Company (WIC) from 1616 to 1815 in the region of the river of the same name on the northern coast of South America. Today, the area is part of independent Guyana.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Convent, Frederick</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>RAZ, verzameling (afschriften van) stukken betreffende de West-Indische Compagnie (WIC) en betreffende diverse zaken, met inhoudsopgave, 1565-1730. 1 band<br /><a href=\"https://www.zeeuwsarchief.nl/onderzoek-het-zelf/archief/?mivast=239&amp;mizig=210&amp;miadt=239&amp;miview=inv2&amp;milang=nl&amp;micode=105&amp;minr=993221\">ref. no. 105 Recueil L, pp 187</a></li><li>Nationaal Archief, 1.05.01.02<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/330/file/NL-HaNA_1.05.01.02_330_0293\">ref. no. 330, pp 293</a></li><li>slavevoyages<br /><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">VOyage ID 10326</a></li></ul></div>\n",
+ "code": "stad-tholen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-09-02 17:08:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4429",
+ "lastdate": "1676-04-23",
+ "lastyear": "1676",
+ "lastyearend": null,
+ "lat": "6.8732688",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Essequibo, Guyana",
+ "lon": "-58.4455540",
+ "modified_on": "2026-09-04 10:25:17",
+ "name": "Stad Tholen",
+ "type": "wreck"
+}

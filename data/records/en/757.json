@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Originally named De Ruyter but renamed to van Ghent in 1934 to name the newly built cruiser&nbsp;Hr.Ms. De Ruyter.</p> <p>Hr. Ms. Van Ghent took part in the action off Kangean against Japanese bombers on 4 February 1942. Later she took part in the Allied sortie against the invasion convoy for Palembang on 15 February, but during the transfer through Stolze Strait, Van Ghent ran aground on the reef of Bamidjo between Bangka and Belliton island. There were no casualties and the entire crew was taken off by&nbsp;Hr.Ms. Banckert.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: destr0yer, admiralen klasse<br>Built: Koninklijke Maatschappij De Schelde (Vlissingen) 1925<br>Commissioned: 22-10-1929</p> <p>Armament: 4 x 1 120 mm guns (Bofors No. 5), 2 x 75 mm-gun en 4 x .50 inch machinegun (Browning)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pieter Schotel</td></tr><tr><th scope=\"row\">People on board</th><td>149</td></tr><tr><th scope=\"row\">Speed</th><td>34 knots ~ 39 mph (63 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>321 &frac34; feet (98.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>31 &frac14; feet (9.5 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>1316 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://uboat.net/allies/warships/ship/2858.html\">U boat.net</a></li><li>Munching, L.L. von, (1978)<br /><em>Schepen van de koninklijke marine in de 2e wereldoorlog.</em><br />pp 27</li></ul></div>\n",
+ "code": "van-ghent-hrms",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 14:22:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1925",
+ "firstyearend": null,
+ "id": "757",
+ "lastdate": "1942-02-15",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-3.0297150",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bamijo, tussen Bangka and Beliton islands, Indonesia",
+ "lon": "107.3520813",
+ "modified_on": "2025-06-07 14:48:17",
+ "name": "Hr.Ms. Van Ghent",
+ "type": "wreck"
+}

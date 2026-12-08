@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Foundered&nbsp;in 1703.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Bombard galiot</p> <p>Built: 's lands werf Rotterdam</p> <p>Eigenaar: Admiraliteit Maze</p> <p>Measurements: 90 x 25 x11</p> <p>Armament: 6</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>90 feet (27.4 m)</td></tr><tr><th scope=\"row\">Width</th><td>25 feet (7.6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://rjb.x-cago.com/GARJB/1900/12/19001231/GARJB-19001231-0129/story.pdf\">Glavimans, schepen op de admiraliteitswerf gebouwd</a></li><li>Vreugdenhil, A.<br /><a href=\"https://nla.gov.au/nla.obj-33239056/view?partId=nla.obj-82160583#page/n53/mode/1up\">Lists of Men-of-War 1650-1700: Part IV Ships Of The United Netherlands 1648-1702, nr 1052</a></li></ul></div>\n",
+ "code": "salamander-1700",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-11-07 11:23:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1701",
+ "firstyearend": null,
+ "id": "882",
+ "lastdate": null,
+ "lastyear": "1703",
+ "lastyearend": null,
+ "lat": "51.8210098",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Netherlands",
+ "lon": "4.0947418",
+ "modified_on": "2026-01-16 17:57:18",
+ "name": "Salamander",
+ "type": "wreck"
+}

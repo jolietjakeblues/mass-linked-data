@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>These minesweepers were in fact small craft of the \"Dienst der Gewestelijke Vaartuigen\", known as \"police cruisers\". Before the war, they were used to transport small amounts of cargo and government officials, for fishery inspection and to counter smuggling. After the invasion of the Netherlands, these six craft were requisitioned and converted to auxiliary mineweepers. Their sweeping capabilities were limited to moored mines.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Patrouilleboot van de ABC-klasse. In 1940 omgebouwd tot mijnenveger</p> <p>Gebouwd: Droogdokmaatschappij, Tandjong Priok, 1938</p> <p>Eigenaar: Dienst der Gewestelijke vaartuigen.<br>Bewapening : dieptebommen</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>17</td></tr><tr><th scope=\"row\">Speed</th><td>12 knots ~ 14 mph (22 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>103 &frac34; feet (31.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>18 feet (5.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>6 feet (1.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>145 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Wikiwand<br /><a href=\"https://www.wikiwand.com/nl/Lijst_van_Nederlandse_marineschepen_in_de_Tweede_Wereldoorlog#/B\">Lijst van Nederlandse marineschepen in de Tweede Wereldoorlog</a></li><li>Wikiwand<br /><a href=\"https://www.wikiwand.com/nl/Gouvernementsmarine\">Gouvernementsmarine</a></li></ul></div>\n",
+ "code": "aroe",
+ "country": "Indonesia",
+ "countrycode": "ID",
+ "created_on": "2020-12-28 12:52:08",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1938",
+ "firstyearend": null,
+ "id": "2390",
+ "lastdate": "1942-03-02",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-6.0782884",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tandjung Priok, Indonesia",
+ "lon": "106.8966293",
+ "modified_on": "2025-07-06 20:19:07",
+ "name": "Hr. Ms. Aroe (HMV 1)",
+ "type": "wreck"
+}

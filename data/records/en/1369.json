@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>De 's Gravenland was sent to Fort Zeelandia (Taiwan) in 1661, together with the Hector and two smaller ships.<br>In April 1661, Zheng Chenggong (Koxinga) raided the VOC controlled Taiwan. In February 1662, he forced Governor Frederick Coyett to surrender Fort Zeelandia. From then on, he called himself King of Taiwan. Taiwan only became part of China in 1683.</p> <p><a href=\"/hector-1655\">The Hector</a> was attacked and blown up. De 's-Graveland, although affected, was able to put out the fire and flee the battlefield.<br>Eventually, the 's Graveland perished on its way back from Nagasaki to Batavia in 1663.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001520.jpg\" alt=\"painting of a sandbank with a village on it and ships in the water\"> <div class=\"img-source\">Atlas Blaeu</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: VOC werf Oostenburg Amsterdam, 1659<br>Owner: VOC chamber Amsterdam<br>Armament: 20</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Andries Pietersz.</td></tr><tr><th scope=\"row\">People on board</th><td>207</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92029\">DAS 0912.1</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=480&amp;accessor=search_in_text&amp;source=3&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26\">Generale missiven Deel 3, 467</a></li></ul></div>\n",
+ "code": "s-graveland",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-01 09:32:27",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1659",
+ "firstyearend": null,
+ "id": "1369",
+ "lastdate": null,
+ "lastyear": "1663",
+ "lastyearend": null,
+ "lat": "19.2240283",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Zuid Chines Zee",
+ "lon": "116.0375977",
+ "modified_on": "2025-06-25 00:10:11",
+ "name": "'s Graveland",
+ "type": "wreck"
+}

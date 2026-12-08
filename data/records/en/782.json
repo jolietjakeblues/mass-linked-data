@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Wieringen was at Maio Island from November 1627 untill 07-01-1628 .</p> <p>Part of the fleet of 25 ships, under command of Cornelis Symonsz. van der Veer, were involved in a battle in the street of Malacca against the Portuguese.&nbsp;<br>The Wieringen was hit and sank 02-06-1636. Only 14 sailors were rescued. Also&nbsp;three Portuguese ships sank during the battle. The biggest loss was The Madre de Dios with ca. 400 casualties.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type of ship jacht<br>Built Amsterdam 1627<br>VOC chamber Amsterdam</p> <p>Tonnage 120, 80 last</p> <p>Blown up, fighting the Portuguese near Malacca, 02-06-1636.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>75</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91393\">DAS 0355.1</a></li><li>Stadsarchief Rotterdam, 18<br /><a href=\"https://hdl.handle.net/21.12133/963249DD764B46A0B1AB69DC3458FE90\">ref. no. 112, pp 88-89</a></li></ul></div>\n",
+ "code": "wieringen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-02 11:42:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1627",
+ "firstyearend": null,
+ "id": "782",
+ "lastdate": "1636-06-02",
+ "lastyear": "1636",
+ "lastyearend": null,
+ "lat": "2.2096266",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tanjung Kling, Malacca, Malaysia",
+ "lon": "102.1547928",
+ "modified_on": "2026-09-17 17:34:02",
+ "name": "Wieringen",
+ "type": "wreck"
+}

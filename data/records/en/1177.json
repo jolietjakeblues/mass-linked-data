@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>The Keizerin</strong></em> stayed in the Indies and ran ashore or was lost coming from Taiwan to Vietnam. On October 1937 she was lost in the Bay of Padaran, off the coast of Champa. The cargo was said to have consisted of porcelain. Recent attempts to locate the wreck have been unsuccesful.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>200 ton (100 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91505\">Details of voyage 0467.1 from Texel to Batavia</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=720&amp;accessor=search_in_text&amp;source=1&amp;view=&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%\">generale missiven I,697</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/5271/file/NL-HaNA_1.04.02_5271_0001?eadID=1.04.02&amp;unitID=5271&amp;query=Keizerin\">Keizerin grootboek en journaal</a></li></ul></div>\n",
+ "code": "keizerin-1635",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-27 17:24:01",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1635",
+ "firstyearend": null,
+ "id": "1177",
+ "lastdate": "1637-10-29",
+ "lastyear": "1637",
+ "lastyearend": null,
+ "lat": "11.5136320",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Phan Rang Thap Cham, Vietnam",
+ "lon": "109.0151728",
+ "modified_on": "2025-06-30 18:07:47",
+ "name": "Keizerin",
+ "type": "wreck"
+}

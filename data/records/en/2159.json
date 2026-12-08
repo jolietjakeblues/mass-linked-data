@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Battle of Cape St Vincent of 1641 took place on 4 November 1641 when a Spanish fleet commanded by Don Juan Alonso de Idi&aacute;quez y Robles intercepted a Dutch fleet led by Artus Gijsels during the Eighty Years' War. After a fierce battle two Dutch ships were lost but the Dutch claimed only a hundred of their men were killed; the Spanish fleet also lost two ships but over a thousand dead. The damaged Dutch fleet was forced to abandon its planned attack on the Spanish treasure fleet. (<a href=\"https://en.wikipedia.org/wiki/Battle_of_Cape_St._Vincent_(1641)\">wiki</a>)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gerrit van Lemme</td></tr><tr><th scope=\"row\">People on board</th><td>94</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender, J.<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=24157\">Ships of the United Netherlands, 1648-1702</a></li><li>Wikipedia<br /><a href=\"https://nl.wikipedia.org/wiki/Zeeslag_bij_Kaap_Sint-Vincent_(1641)\">Zeeslag bij Kaap Sint-Vincent (1641)</a></li><li>Brandt, Geeraardt<br /><a href=\"https://www.dbnl.org/tekst/bran002leve01_01/bran002leve01_01_0004.php\">Het leven en het bedrijf van den Heere Michiel de Ruyter, I, 13</a></li></ul></div>\n",
+ "code": "zwaan-1641",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-16 17:12:57",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1641",
+ "firstyearend": null,
+ "id": "2159",
+ "lastdate": "1641-11-04",
+ "lastyear": "1641",
+ "lastyearend": null,
+ "lat": "37.0227023",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cabo de Sao Vincente, Portugal",
+ "lon": "-8.9987898",
+ "modified_on": "2025-11-04 10:08:44",
+ "name": "Zwaan",
+ "type": "wreck"
+}

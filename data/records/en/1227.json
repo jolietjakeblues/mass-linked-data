@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Build: VOC yard Middelburg, 1696 <br><br></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>100 Amsterdam&nbsp;feet (28.3 m)</td></tr><tr><th scope=\"row\">Width</th><td>27 &frac12; Amsterdam&nbsp;feet (7.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>300 ton (150 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000122.jpg\">NA-1.11.01.01-551, Lijst van alle zoodanige Schepen</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=6&amp;page=274&amp;view=imagePane\">Generale missiven Deel 6, 259</a></li></ul></div>\n",
+ "code": "schellach-1696",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-19 10:53:39",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1696",
+ "firstyearend": null,
+ "id": "1227",
+ "lastdate": "1702-11-21",
+ "lastyear": "1702",
+ "lastyearend": null,
+ "lat": "19.1915196",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Mumbai, Indonesia",
+ "lon": "71.9454339",
+ "modified_on": "2024-10-11 11:11:03",
+ "name": "Schellach",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Wrecked in november 1652 due to a pilots' error</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type Spiegel;retourschip<br>Owner: hired from VOC chamber Amsterdam<br>Dimensions: 36,8 x8,5 x 3.5 m (Amsterdam feet)<br>Armament: 34 (4 br x 12 pds., 14 iron x 12 pds., 10 iron x 8 p.,4 iron x 6 pds., 2 x 3 pds. )</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>With, Nicolaes de</td></tr><tr><th scope=\"row\">People on board</th><td>125</td></tr><tr><th scope=\"row\">Length</th><td>130 feet (39.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>29 &frac34; feet (9.1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><br /><em>NIMH scheepsdocumentatie nr 752</em></li></ul></div>\n",
+ "code": "prins-maurits-1652",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-21 11:04:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1652",
+ "firstyearend": null,
+ "id": "1398",
+ "lastdate": "1652-11-19",
+ "lastyear": "1652",
+ "lastyearend": null,
+ "lat": "52.9512857",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee",
+ "lon": "4.5296624",
+ "modified_on": "2025-06-10 16:14:39",
+ "name": "Prins Maurits",
+ "type": "wreck"
+}

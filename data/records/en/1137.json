@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Built in 1744, Mari&euml;nbos sailed under the name Lekkerland until 1759, when her name became Mari&euml;nbos. She made four successful voyages to the Dutch East Indies and back as Lekkerland, and was homeward bound from her fifth voyage to the Dutch colonies in the east, her first voyage as Mari&euml;nbos, when she was struck by a heavy storm. She sank in the harbor of Colombo on 27 March, 1762. Three other ships , Rhoon, Sparenrijk and Rijder, were lost in the same storm in the harbor of Matara.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/94820\">DAS 3769.5</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=171&amp;accessor=search_in_text&amp;source=14_1&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5\">Generale missiven Deel 14, 158, 261</a></li></ul></div>\n",
+ "code": "marienbosch-ex-lekkerland",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-18 12:27:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1744",
+ "firstyearend": null,
+ "id": "1137",
+ "lastdate": "1762-03-27",
+ "lastyear": "1762",
+ "lastyearend": null,
+ "lat": "6.9770241",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Colombo, Sri Lanka",
+ "lon": "79.8467102",
+ "modified_on": "2025-04-07 11:57:24",
+ "name": "Marienbosch (ex Lekkerland)",
+ "type": "wreck"
+}

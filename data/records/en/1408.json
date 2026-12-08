@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>De Woerden 5 is a dugout canoe that was discovered in 1988 on the site of the former gas factory in Woerden. The starboard side and part of the bottom have been preserved. The trusses are separate from the bottom.</p> <p>&nbsp;The dugout was drilled with holes, 1 cm. diameter, probably reused as a fishwell.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "woerden-5",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-23 09:48:40",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "100",
+ "firstyearend": null,
+ "id": "1408",
+ "lastdate": null,
+ "lastyear": "200",
+ "lastyearend": null,
+ "lat": "52.0840295",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Woerden, Netherlands",
+ "lon": "4.8826375",
+ "modified_on": "2025-06-10 16:23:15",
+ "name": "Woerden 5",
+ "type": "wreck"
+}

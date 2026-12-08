@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Two ships were found in the Waterstraat in Utrecht in 1974: the Utrecht 2 (extended logboat) and the Utrecht 3 (an almost complete barge).</p> <p>The Utrecht 3 was discarded and reused as revetment /quay works.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>It was a large flat-bottomed vessel of 23 by 3.3 to 4 meters. Dendrochronological research dates the ship after around 1004. The wood comes from the Ardennes. The Utrecht 3 shows many construction similarities with Deventer I and II.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><ul> <li>Wynia, H., 2015: Pompeii aan de Rijn. Bijzondere Utrechtse scheepsvondsten, <em>Oud Utrecht</em> 88, juni, 80-87</li> <li>Brouwers, W./E. Jansma/M. Manders, <a href=\"https://www.academia.edu/27529112/Middeleeuwse_scheeps-_resten_in_Nederland\">Middeleeuwse scheeps- resten in Nederland</a></li> </ul></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Brouwers W, Jansma E. Manders M. (2015)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000086.pdf\">Middeleeuwse scheepsresten in Nederland, de vroege middeleeuwen 500-1050</a><br />Archeobrief, 3</li></ul></div>\n",
+ "code": "utrecht-3",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-10 12:35:24",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1000",
+ "firstyearend": null,
+ "id": "670",
+ "lastdate": null,
+ "lastyear": "1025",
+ "lastyearend": null,
+ "lat": "52.0947809",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Waterstraat, Utrecht, Netherlands",
+ "lon": "5.1135252",
+ "modified_on": "2025-10-16 10:28:48",
+ "name": "Utrecht 3",
+ "type": "wreck"
+}

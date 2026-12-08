@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Cargo vessel, general cargo</p> <p>Built: Dunlop, Bremner &amp; Co. Ltd., Port Glasgow, Great Britain</p> <p>Owner: Koninklijke Nederlandsche Stoomboot-Maatschappij N.V., Amsterdam (NL)</p> <p>Tonnage: 1930.00 Gross tonnage</p> <p>Complement: 3 crew members died</p> <p>Master: D. Sparrius</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 48</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=106\">Maritiem Historische Data ID 106</a></li></ul></div>\n",
+ "code": "agamemnon",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-10 11:55:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1914",
+ "firstyearend": null,
+ "id": "903",
+ "lastdate": "1940-11-08",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "51.5170468",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Southend on Sea, United Kingdom",
+ "lon": "0.7370453",
+ "modified_on": "2025-06-08 21:20:46",
+ "name": "Agamemnon",
+ "type": "wreck"
+}

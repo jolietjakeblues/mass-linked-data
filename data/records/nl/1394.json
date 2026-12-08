@@ -1,12 +1,12 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Neemt deel aan de tocht naar de Sont o.l.v. Witte de With om Zweden bij te staatn tegen Denemarken.</p> <p>Op de thuisreis in zware storm vergaan of gestrand Kop van Noord Holland of Texel.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gehuurd door admiraliteit van Zeeland, 1653<br>Bewapening: 30<br>Complement: 95, 30 soldaten</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Wolfertszoon, Jacob</td></tr><tr><th scope=\"row\">Lengte</th><td>116 &frac14; voet (35,4 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>27 voet (8,2 m)</td></tr></tbody></table></div>\n",
- "code": "nieuw-vlissingen",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Vlissingen wordt in de vlootlijst van augustus 1653 genoemd als:<br><em>\"Westcapelle nu Vlissinge</em>&nbsp;\".<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/5557/file/NL-HaNA_1.01.02_5557_0437?searchTerm=Jol\">&sup1;</a></p> <p>Eerste Engels-Nederlandse Oorlog.</p> <p>De vlootlijst geeft de staat van de vloot vlak voor de zeeslag bij Ter Heide.<br>De Vlissingen onder kapitein Cornelis Evertsz. de Jonge (1628-1679) Cornelis werd in juni 1652 kapitein op de Vlissingen.<br>In de Slag bij Ter Heijde was hij vlaggenkapitein van zijn vader; hij raakte in dat gevecht zwaargewond en de admiraliteit betaalde driehonderd guldens voor de geneesmiddelen.</p> <p>De Vlissingen nam deel aan de&nbsp;slag bij Ter Heide onder Jacob Wolphertsz.</p> <p>tocht naar de Sont o.l.v. Witte de With om Zweden bij te staat tegen Denemarken.</p> <p>Op de thuisreis in zware storm vergaan of gestrand Kop van Noord Holland of Texel.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gehuurd door admiraliteit van Zeeland, 1653<br>Bewapening: 30<br>Complement: 95, 30 soldaten</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Wolfertszoon, Jacob</td></tr><tr><th scope=\"row\">Lengte</th><td>116 Amsterdamse&nbsp;voet (32,8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/5557/file/NL-HaNA_1.01.02_5557_0437?searchTerm=Jol\">Vlootlijst 2-8-1653</a></li></ul></div>\n",
+ "code": "vlissingen",
  "country": "Nederland",
  "countrycode": "NL",
  "created_on": "2020-07-19 09:19:04",
  "deleted_on": null,
- "feet": "feet",
+ "feet": "adam_feet",
  "firstdate": null,
  "firstyear": "1643",
  "firstyearend": null,
@@ -14,14 +14,14 @@
  "lastdate": "1653-11-10",
  "lastyear": "1653",
  "lastyearend": null,
- "lat": "52.9370796",
+ "lat": "52.9138533",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
  "location": "Noordzee, Nederland",
- "lon": "4.6788025",
- "modified_on": "2025-06-10 16:12:12",
- "name": "Nieuw Vlissingen",
+ "lon": "4.7021484",
+ "modified_on": "2026-11-15 16:40:33",
+ "name": "Vlissingen",
  "type": "wreck"
 }

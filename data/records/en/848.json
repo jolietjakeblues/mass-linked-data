@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1940 the<em><strong> SS Slamat</strong></em> was converted to a British troopship. In 1941 she was bombed and sunk&nbsp;while evacuating British soldiers from Greece to Crete.</p> <p>The convoy steamed south down the Argolic Gulf, until at 06:45 a Luftwaffe aircraft attacked it. A 250 kg (550 lb) bomb exploded between Slamat's bridge and forward funnel, setting her afire. Her water system became disabled, hampering her crew's ability to fight the fire. Another bomb hit her and she listed to starboard. The captain ordered to abandon ship.</p> <p>Nearly 1,000 people were killed in the loss of Slamat, Diamond and Wryneck. Of the 500 or so soldiers that Slamat embarked, only eight survived. Of her complement of 193 crew and 21 Australian and New Zealand DEMS gunners and NZEF Medical Corps 11 survived.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type:&nbsp;twin-screw steamship<br>Built: Koninklijke Maatschappij De Schelde, Vlissingen, 1924<br>Owner:&nbsp;Rotterdamsche Lloyd<br>Tonnage: 11,406<br>Dimensions: 510.1 ft (155.5 m) x 62.0 ft (18.9 m) x 35.2 ft (10.7 m) (1931&ndash;41)<br>Propulsion: steam turbines; twin screw<br>Speed: 15 knots (28 km/h)<br>Complement: 193 + 21 DEMS gunners<br>Master, Tjalling Luidinga</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "slamat",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-16 14:29:02",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1923",
+ "firstyearend": null,
+ "id": "848",
+ "lastdate": "1941-04-27",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "36.9367209",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Route Nauplia, Crete, Greece",
+ "lon": "23.4146119",
+ "modified_on": "2025-06-07 20:55:06",
+ "name": "SS Slamat",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Fire ship. After 1667 cargo. Was an English ship captured in 1667.</p> <p>During the battle of Scarborough Tobago destroyed by the French fleet.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Sweers Frederick</td></tr><tr><th scope=\"row\">People on board</th><td>35</td></tr></tbody></table></div>\n",
+ "code": "hertog-van-york",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2020-08-25 15:21:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1667",
+ "firstyearend": null,
+ "id": "1564",
+ "lastdate": null,
+ "lastyear": "1677",
+ "lastyearend": null,
+ "lat": "11.1770546",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Scarborough, Trinidad and Tobago",
+ "lon": "-60.7394600",
+ "modified_on": "2025-07-03 10:22:53",
+ "name": "Hertog van York",
+ "type": "wreck"
+}

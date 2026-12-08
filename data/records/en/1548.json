@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "houten-boomstamboot",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-18 10:44:22",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-500",
+ "firstyearend": null,
+ "id": "1548",
+ "lastdate": null,
+ "lastyear": "10",
+ "lastyearend": null,
+ "lat": "52.0585493",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Houten, Netherlands",
+ "lon": "5.1647758",
+ "modified_on": "2020-08-18 10:46:56",
+ "name": "Houten, boomstamboot",
+ "type": "wreck"
+}

@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The site of the battle was identified by the wreck of the San Diego who sank during the Battle.</p> <p>The ship was in reasonably good condition because, over the years, the sand at the bottom covered it, forming a natural protective layer. In fact, it appeared to be a simple promontory and only one detail could attract the attention of divers and reveal the secret that was hidden: a cannon with the inscription Philippe II. That revealed that the measures of that hill, 25 meters long by 8 meters wide and 3 meters high, suspiciously matched those of a 17th century ship.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Jorge Álvarez<br /><a href=\"https://www.labrujulaverde.com/en/2019/05/the-sinking-of-the-san-diego-the-spanish-galleon-that-carried-japanese-mercenaries-to-stop-a-dutch-invasion/\">The sinking of the San Diego, the Spanish galleon that carried Japanese mercenaries to stop a Dutch invasion</a></li><li>Noort, Olivier van,<br /><em>Beschrijvinghe vande voyagie om de geheelen wereldt Cloot ghedaen.</em></li></ul></div>\n",
+ "code": "zeeslag-manila-baai-1600",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-02-02 17:19:06",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "2415",
+ "lastdate": "1600-12-14",
+ "lastyear": "1600",
+ "lastyearend": null,
+ "lat": "14.0669170",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Fortune island, Philippines",
+ "lon": "120.5183029",
+ "modified_on": "2025-06-12 18:01:04",
+ "name": "zeeslag Manila baai",
+ "type": "site"
+}

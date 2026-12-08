@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The SM <em>U-106</em> was a submarine that served in the Imperial German Navy in World War One. It was under the command of Kapit&auml;n leutnant (a rank similar to U.S. and British ranks of Lieutenant or Lieutenant Commander) Hans Hufnagel. <em>U-106</em> was officially commissioned for the Imperial German Navy 28 July, 1917, and began her first, and only, wartime patrol on September 2, 1917.</p> <p>A little over two weeks later, on September 18 and during the First Battle of the Atlantic, <em>U-106</em> was credited with the sinking of the <em>HMS Contest</em>, an Acasta-class destroyer, as well as with damaging a 5,867 ton steamer, <em>City of Lincoln</em>, in the Western Approaches. The Western Approaches, a term mostly used in naval warfare, refers to a geographical area of the Atlantic Ocean just west of the British Isles.</p> <p>After her military success in the First Battle of the Atlantic, <em>U-106</em> was in the North Sea, off the coast of the Dutch island Terschelling, where she fell out of radio contact on October 7th. She shortly there after struck a British mine, and sank with the entire crew of 41 men.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000459.jpg\" alt=\"photo of the side of a destroyer at sea\"> <figcaption class=\"img-description\">HMS Contest, sunk by U-106. Source: Wikipedia Commons.</figcaption> </figure> <h2>Discovery of <em>U-106</em></h2> <p>In 2009, the Royal Netherlands Navy, while charting sea routes, discovered the remains of an old submarine. First thought to be a Dutch submarine lost in 1940, it was soon realized to be a sub of much older origin.</p> <p>After official identification by German authorities, and the notification of the families of the lost crew, it was announced in 2011 that the remains of <em>U-106</em> had been discovered, and that the site would be declared a war grave.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><ul> <li><strong>Class:</strong> U-93 excellent seagoing abilities. Many features were used for type IX in WW II.</li> <li><strong>Built:</strong> Germania werft, Kiel</li> <li><strong>Navy:</strong> Imperial German Navy</li> <li><strong>Launched:</strong> 12 June 1917</li> <li><strong>Commissioned:</strong> 28 July 1917</li> <li><strong>Length:</strong> 71.55 m</li> <li><strong>Beam:</strong> 6.30 m</li> <li><strong>Draught:</strong> 3.94 m</li> <li><strong>Propulsion:</strong> 2400 hp surfaced; 1200 hp submerged</li> <li><strong>Speed:</strong> 16.8 (sf) , 8.6 (sm)</li> <li><strong>Tonnage:</strong> 838 ton</li> <li><strong>Armament:</strong> 16 torpedoes, 2 deck guns (10,5 cm)</li> </ul> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000458.jpg\" alt=\"U 86, similar to the U 106. Source: Wikipedia Commons.\" width=\"534\" height=\"131\"> <figcaption class=\"img-description\">U 86, similar to the U 106. Source: Wikipedia Commons.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of <em>U-106</em> was discovered by the Royal Netherlands Navy in December 2009 at a depth of 40 meters. In February 2010, a new survey led to the find of a copperplate which revealed the wreck's identity.</p> <p>The site now enjoys legal protection as a war grave of the 41 men lost on 7 September, 1917.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000461.jpg\" alt=\"Sonar image of the U 106\"> <figcaption class=\"img-description\">Sonar image of the U 106. Source: MACHU.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000460.jpg\" alt=\"Discovered part of the U 106 which led to the identification of the wreck\"> <figcaption class=\"img-description\">Discovered part of the U 106 which led to the identification of the wreck. Source: MACHU.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://nos.nl/artikel/225999-marine-vindt-duitse-u-boot-uit-wo-i.html\">Dutch newspaper article on the find of the U 106</a></li><li><a href=\"https://en.wikipedia.org/wiki/SM_U-106\">Wikipedia</a></li><li><a href=\"https://de.wikipedia.org/wiki/SM_U_106\">Wikipedia</a></li></ul></div>\n",
+ "code": "u-106",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2011-03-17 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1917",
+ "firstyearend": null,
+ "id": "256",
+ "lastdate": null,
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "53.8330000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Sea, Netherlands",
+ "lon": "5.0330000",
+ "modified_on": "2025-06-19 16:14:47",
+ "name": "U 106",
+ "type": "wreck"
+}

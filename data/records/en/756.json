@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: destroyer admiralen klasse<br>Built: Burgerhout , Rotterdam, 1925<br>Commissioned: 25-1-1929</p> <p>Displacement: 1316 tons<br>Length: 98,1 m<br>Width: 9,5 m<br>Speed: 34 kn</p> <p>Complement: 149<br>Armament: 4 x 1 120 mm guns (Bofors No. 5), 2 x 75 mm-gun en 4 x .50 inch machinegun (Browning)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://nl.wikipedia.org/wiki/Portaal:Marine\">Marine portaal</a></li></ul></div>\n",
+ "code": "piet-hein",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 13:35:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1929",
+ "firstyearend": null,
+ "id": "756",
+ "lastdate": "1942-02-19",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-8.6475534",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Denpasar, Selat Badung, Indonesia",
+ "lon": "115.3372879",
+ "modified_on": "2025-06-07 14:46:56",
+ "name": "Hr.Ms. Piet Hein",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Erfprins </em>was a frigate built in Amsterdam. It took part in the undecided Battle of Dogger Bank.</p> <h2>Lost in a storm</h2> <p>On June 25th, 1783, the ship left the Netherlands in a squadron (with the <em>Overijssel</em>, <em>Briel </em>and the <em>Windhond</em>) with the young United States as the destination. On board was the Dutch consul van Berckel.*</p> <p>The <em>Erfprins</em> was not in a very good shape and was leaking. This was not a very big obstacle except that it slowed down the rest of the squadron because of this. Commander Riemersma decided to leave the Erfprins behind to deliver the consul to Philadelphia in time.</p> <p>This also would not have been very problematic, if not for the fact that the <em>Erfprins</em> was caught in a long, violent storm in september 1783 and lost her main and mizzen masts. The ship was leaking even more because of the storm and limped on towards America. The ship and its crew had to endure weeks of adversity and storm, and the water on board was also running out. The crew was completely exhausted after ten weeks of non-stop pumping and little food.</p> <p>Finally, the rough seas became too much for the heavily damaged ship. It sank on November 25th 1783 near St. George's Bank, only about 50 nautical miles from Cape Cod, in 120 fathoms of water. The ship was deemed lost for days before that, and the sloops and temporarily constructed rafts were already prepared. When they saw a sail in the distance, they decided to leave the ship with these, yet their rescue aids were not up to the task and the largest part of the crew drowned. 310 people were taken by the sea and not more then 40 people, amongst whom was captain Aberson himself, managed to stay alive. The next morning, a ship reached them. This turned out to be one of the ships that was sent out to find them after the other Dutch ships had reached America. This ship carried provisions and water. If it had reached them 24 hours earlier, the tragedy may have been avoided.</p> <p>One of the crew, J. W. S. van Haersolte, wrote and published an exhaustive report about the shipwreck and the time before it in 1783 (see references).</p> <p class=\"note\">*) This was the first Dutch consul in the United States of America. The Dutch Republic had chosen the side of America against the British in 1780. This caused the <a title=\"Fourth Anglo-Dutch War\" href=\"https://en.wikipedia.org/wiki/Fourth_Anglo-Dutch_War\">Fourth Anglo Dutch War</a> (1781-1784).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Fregat<br>Yard: Admiralty yard, Amsterdam, master J. May<br>Armament: 54-56 cannon</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00000686.png?modifiedon=1705654329\" alt=\"A construction plan of a frigate.\"> <div class=\"img-source\">Het Scheepvaartmuseum</div> <figcaption class=\"img-description\">Construction plan of a frigate, most the Alphen, by Willem Lodewijk van Genth, 1762.</figcaption> </figure> <table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Aberson, L.</td></tr><tr><th scope=\"row\">People on board</th><td>350</td></tr><tr><th scope=\"row\">Length</th><td>166 &frac14; Amsterdam&nbsp;feet (47.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>46 &frac14; Amsterdam&nbsp;feet (13.1 m)</td></tr><tr><th scope=\"row\">Draft</th><td>21 &frac12; Amsterdam&nbsp;feet (6.1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Jonge,  J.C.<br /><a href=\"https://www.dbnl.org/arch/jong102gesc11_01/pag/jong102gesc11_01.pdf\">Geschiedenis van Het Nederlandsche Zeewezen, V</a></li><li>van Haersolte, J. W. S.  (1783)<br /><a href=\"https://www.maritiemdigitaal.nl/mmr/maridigi2011/index.cfm?event=search.getdetail&amp;id=201011346\">Verhaal van de ongelukkige schipbreuk van 's Lands schip van oorlog de &quot;Erfprins&quot;...</a><br />pp 1-24</li><li>De Jonge, J.C. (1861)<br /><a href=\"https://www.dbnl.org/tekst/jong102gesc11_01/index.php\">Geschiedenis van het Nederlandse Zeewezen, V.</a><br />pp 66</li></ul></div>\n",
+ "code": "erfprins-1770",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-10 13:38:35",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1770",
+ "firstyearend": null,
+ "id": "1044",
+ "lastdate": "1783-11-25",
+ "lastyear": "1783",
+ "lastyearend": null,
+ "lat": "41.7073348",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "St. George's Bank, United States of America",
+ "lon": "-68.6442260",
+ "modified_on": "2026-01-08 13:52:21",
+ "name": "Erfprins",
+ "type": "wreck"
+}

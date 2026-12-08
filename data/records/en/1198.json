@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Meteren</em></strong> was a small hooker that was built by the Enkhuizen yard. She was bound from Texel to the Cape to be used as a packet between Cape Town and Delagoa Bay but was wrecked between the Oliphants river and Elands Bay / Verloren Valei after dragging her anchors. According to other sources, she was lost North of the Oliphants River.</p> <p>During this ill-fated voyage, 6 of the <em>Meteren&rsquo;s</em> crew of 29 died of scurvy. Eventually, only 10 of the crew were still able to work, so the vessel anchored in a calm area close to the coast North of the mouth of the Oliphants River. At this time, a swell set in and she dragged her anchors. This caused the <em>Meteren</em> to be cast ashore and get completely wrecked.</p> <p>The remaining crew managed to get to shore, except for 5 that drowned. Then the 8 crew members who could walk wandered about for 25 days before being found. The remaining 9 are believed to have died of starvation or thirst.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Willem van Turenhout</td></tr><tr><th scope=\"row\">People on board</th><td>29</td></tr><tr><th scope=\"row\">Length</th><td>85 Amsterdam&nbsp;feet (24.1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>190 ton (95 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Wreck material was discovered by diamond divers and handed in to the National Monuments Council. There are also reports that two small bronze swivel guns were recovered from the beach in recent years.</p> <p>Further artefacts are reported to have been removed from the site in June 2001. Material consisted of a bronze swivel gun (badly abraded), approximately 25 kg of lead sheeting with diamond-shaped nail holes, a decorated pewter knife, and Dutch \"Klompie\" bricks.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93585\">DAS 2547.2</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0118?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 104</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J. (2024). (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives</a><br />Cape Town: South African Heritage Resources Agenc</li></ul></div>\n",
+ "code": "meteren",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-10 11:13:57",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1719",
+ "firstyearend": null,
+ "id": "1198",
+ "lastdate": "1723-11-07",
+ "lastyear": "1723",
+ "lastyearend": null,
+ "lat": "-31.6862561",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Olifants river, Western Cape, South Africa",
+ "lon": "18.1756306",
+ "modified_on": "2025-04-30 10:16:39",
+ "name": "Meteren",
+ "type": "wreck"
+}

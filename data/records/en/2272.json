@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Comming from Blyth (UK) with a cargo coal underway to Antwerpen hit a German mine south of Kentish Knock. She sank 3 men died.</p> <p>crew:</p> <p>J.Pinker, kapitein<br>H. Schutte, stuurman <br>H. Kamp, machinist +<br>C. Harms , matroos +<br>P.A.D. van het Padt, kok +</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: MS Coaster<br>Build: N.V. Scheepswerf Gebr. van der Werf, Deest, Gelderland, 1932 <br>Owner: Reint Jacob Kunst, Groningen , Arie Polder, Groningen (v.a. 1938)<br>Length 1: 36.80 Meters Length overall (Loa)<br>Beam: 6.46 Meters Breadth, moulded<br>Depth: 2.74 Meters Depth, moulded<br>Draught: 2.44 Meters<br>Motor: Motor, Oil, 2-stroke single-acting, N.V. Machinefabriek 'Bolnes' v/h J.H. van Cappellen, Bolnes, Zuid-Holland</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pinker, J.</td></tr><tr><th scope=\"row\">People on board</th><td>5</td></tr><tr><th scope=\"row\">Tonnage</th><td>197 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=6955\">Velocitas ID 6955</a></li><li>Bart FM Droog<br /><a href=\"https://www.droog-mag.nl/1939-1940/koopvaarderij-en-visserij.pdf\">Oorlogsslachtoffers Nederlandse koopvaardij en visserij</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;identifier=ddd:010986377:mpeg21:a0263\">Courant, nieuws van de dag 15-4-1940</a></li></ul></div>\n",
+ "code": "velocitas",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-02 12:09:10",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1932",
+ "firstyearend": null,
+ "id": "2272",
+ "lastdate": "1940-04-12",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "51.5183144",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kentish knock, United Kingdom",
+ "lon": "1.5113068",
+ "modified_on": "2025-07-06 19:08:40",
+ "name": "Velocitas",
+ "type": "wreck"
+}

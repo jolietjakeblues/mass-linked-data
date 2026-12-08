@@ -1,0 +1,27 @@
+{
+ "author": "Amber Krooder",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De '<em>boomstamboot van Angerlo'</em> is in 1965 aangetroffen tijdens werkzaamheden van het stoomgemaal Bevermeer.</p> <p>In juni 1965 stonden twee schooljongens te kijken bij werkzaamheden voor de aanleg van het gemaal Bevermeer. Een dragline had zojuist een bouwput uitgegraven, waarbij een houten voorwerp tevoorschijn kwam. De jongens maakten de uitvoerder van de bouw daarop attent, maar die wilde de vondst niet officieel melden. Daarop besloten de jongens om dat hout, wat een boot bleek, zelf maar uit te graven.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004607.jpg\" alt=\"\"> <div class=\"img-source\">L.M.F. Kemming</div> <figcaption class=\"img-description\">Loek Kemming en Evert Kloosterboer bij het uitgraven van de boot in juni 1965. (L.M.F. Kemming)</figcaption> </figure> <p>De boot belandde in de tuin van een van de ouders, maar al snel ontfermden archeologen zich over de vondst. Het bleek een boomstamboot te zijn, gemaakt van een uitgeholde eikenstam.</p> <p>De boot verhuisde naar een archeologisch depot in Ketelhaven, waar ze jarenlang in een bad van polyethyleenglycol (PEG) lag. Door deze manier van impregneren kon het hout worden geconserveerd.</p> <p>De boot was oorspronkelijk waarschijnlijk vier meter lang, maar de dragline heeft er een meter van afgehakt.</p> <p><strong>Datering</strong> <br>Uit koolstofdatering (C14) blijkt dat de boot is gebouwd 1700&plusmn;35 BP. (Lanting, J.N. &amp; J. van der Plicht, 321)&nbsp;Dat is rond het jaar 300 (met een foutmarge van 35 jaar). De vindplaats doet vermoeden dat de Oude IJssel in de Romeinse tijd belangrijker was dan tot nu toe aangenomen.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004606.jpg\" alt=\"\"> <div class=\"img-source\">museum de roode tooren</div> </figure> <p>De boot is al vanaf 1977 te zien in het Streekmuseum <a href=\"https://deroodetooren.nl/\">De Roode Tooren</a> in Doesburg.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"nl\"><p>De boomstamboot is later overgedragen aan RIJP Ketelhaven en is hier behandeld met PEG 4000.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.romeinen.nl/weten/nederland-in-de-romeinse-tijd/gelderland-in-de-romeinse-tijd/angerlo-boomstamboot\">Angerlo boomstamboot</a></li><li>Lanting, J.N. &amp; J. van der Plicht (2011)<br /><a href=\"https://ugp.rug.nl/Palaeohistoria/article/view/25177\">De 14C-chronologie van de Nederlandse Pre- en Protohistorie VI: Romeinse tijd en Merovingische Periode, Deel B: Aanvullingen, toelichtingen en 14C-dateringen. Palaeohistoria 53/54. pp.32</a></li></ul></div>\n",
+ "code": "angerlo",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-04-07 10:57:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "3064",
+ "lastdate": null,
+ "lastyear": "265",
+ "lastyearend": "300",
+ "lat": "51.9960497",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bevermeer, Angerlo, Netherlands",
+ "lon": "6.1577099",
+ "modified_on": "2025-12-05 12:22:00",
+ "name": "Angerlo",
+ "type": "wreck"
+}

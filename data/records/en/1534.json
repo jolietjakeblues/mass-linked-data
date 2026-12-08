@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Vliegende Draak was a yacht . Probably bought for the VOC chamber of Enkhuizen ca. 1626/27.</p> <p>12 October 1627 she departed from Texel in a fleet destined for The East Indies.*</p> <p>Trying to thread the Needles were four Dutch ships, Vliegende Draak, Prins Willem, Terschelling en Kampen.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004304.png\" alt=\"https://collectie.hetscheepvaartmuseum.nl/Details/collect/52925. S.4165\"> <div class=\"img-source\">scheepsvaart museum, Amsterdam</div> <figcaption class=\"img-description\">Ships on a Dutch painting of Adam Willaerts 1627. The third of the right is a Yacht.</figcaption> </figure> <p>The Prins Willem and the Terschelling managed to get through unscathed but the Vliegende Draak struck a rock in the gap and and ripped her bottom open. She managed to lurch through and founder not far up the Solent to be followed by the Kampen who struck fast on a rock in the centre of the gap.</p> <p>The Vliegende Draak was badly holed but limped into the Solent and was deliberately run ashore in a sandy bay near Yarmouth. Her cargo and stores were unloaded and cargo and specie were put into safe keeping. Van Ommermen, acting for the VOC, commenced protracted attempts to get the salvaged items [which were in the hands of Robert Newland] returned to their rightful owners. The specie [was] with the magistrates in Portsmouth but the matter dragged on for years.</p> <p>_________________________________</p> <ul> <li>The Fleet: Delfshaven, Vliegende Draak, Kampen, Nassau, Terschelling, Ter Veere, Vlieland, Vlissingen, Wieringen, Prins Willem en Zeeburg.</li> </ul></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>320 ton (160 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Historic England Research Records<br /><a href=\"https://www.heritagegateway.org.uk/Gateway/Results_Single.aspx?uid=b59d8ab1-298b-4559-a7e1-d4d5ecf089c1&amp;resourceID=19191\">Vliegende Draeck</a></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91388\">DAS  0350.1</a></li><li> A. RODDIE,  (1976)<br /><em>Jacob, the diver</em><br />The Mariner's Mirror 62 (1976) nr. 3<br />pp 259-261;267 noot 6</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7345/file/NL-HaNA_1.04.02_7345_0377?eadID=1.04.02&amp;unitID=7345&amp;query=7345\">Egalisatie lijst juni 1627</a></li></ul></div>\n",
+ "code": "vliegende-draak",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-14 10:58:05",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1626",
+ "firstyearend": null,
+ "id": "1534",
+ "lastdate": "1627-10-23",
+ "lastyear": "1627",
+ "lastyearend": null,
+ "lat": "50.7082564",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "yarmouth, United Kingdom",
+ "lon": "-1.4988704",
+ "modified_on": "2025-06-10 16:57:34",
+ "name": "Vliegende Draak",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>During the battle of The Sound by her own crew set on fire to prevent cpture by the Swedish navy.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: admiralty yard Amsterdam, 1658<br>Armament: 24</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Waerdenburgh, Abraham van</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=1419\">Threedecks.org</a></li></ul></div>\n",
+ "code": "deutekom",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-05 11:18:45",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1658",
+ "firstyearend": null,
+ "id": "2186",
+ "lastdate": "1659-10-29",
+ "lastyear": "1659",
+ "lastyearend": null,
+ "lat": "56.0539418",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sont, Denmark",
+ "lon": "12.6308441",
+ "modified_on": "2025-06-11 18:48:05",
+ "name": "Deutekom",
+ "type": "wreck"
+}

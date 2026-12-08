@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Brederode was built in 1780 and sailed to the Dutch holdings in Asia. On her homebound voyage to the Netherlands, she struck a reef during the night east of Cape Town, and sunk carrying a cargo of tea, silk, linen, spices, Chinese porcelain, gold and tin. 80 members of the crew were saved, and 12 members were lost. The rescued crew members were unable to identify the exact location of the wreck, as they had been afloat for four hours before being rescued.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00003773.jpg\" alt=\"Porcelain salvaged from the Brederode\"> <figcaption class=\"img-description\">Porcelain salvaged from the Brederode</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gottlieb Mulder</td></tr><tr><th scope=\"row\">People on board</th><td>92</td></tr><tr><th scope=\"row\">Length</th><td>150 Amsterdam&nbsp;feet (42.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1150 ton (575 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>In the second half of the 20th century, several salvors initiated searches for the wreck of the <em>Brederode</em>. The intention was to recover the cargo of porcelain and tin and dispose of it for commercial gain. The wreck was finally located and identified, in 1999, by Charlie Shapiro who found it 12 km off the coast lying in about 60 metres of water. The wreck was located in a survey by Aqua Exploration using a remote operating vehicle. Video taken at the site proved the identity of the wreck by detailing the VOC emblem on one of the cannons at the site. Initial exploratory dives revealed that crates of intact porcelain, cannons, the ship&rsquo;s bell and other structural features were visible on site.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003772.jpg\" alt=\"a diver coming up with his head above water\"></figure> <p>Diver at the&nbsp;<em>Brederode</em> Site</p> <p>After protracted negotiations, the National Monuments Council and a consortium, represented by Mr Shapiro, entered into an agreement for the excavation of the wreck and a permit for the work was issued. At the time, the National Monuments Act No. 28 of 1969 was still in place which allowed salvage for financial gain. For reasons related to the internal politics of the consortium, the permit for the work was withdrawn without any site work being undertaken. The introduction of the NHRA, later in 1999, saw a change in the legislation which meant that private individuals could no longer salvage shipwrecks for commercial gain. Without the promise of financial gain and due to the expense of operations, interest in an archaeological excavation of the site waned.</p> <p>Apart from being surveyed, no further work has been legally undertaken on the site since 1999. A collection of artefacts from the <em>Brederode</em> is held at Iziko Museums, Cape Town.</p> <p>The <em>Brederode</em> is protected in terms of the National Heritage Resources Act, No.25 of 1999. This act regards historic shipwrecks as well. The site may not be disturbed without permission of the South African Resources Agency (SAHRA) and artifacts removed from the wreck may not be traded without SAHRA's permission.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000699.png\" alt=\"The image shows the logo of the South African Heritage Resources Agency\"></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/98956\">DAS 8136.1</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J. (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives.</a></li></ul></div>\n",
+ "code": "brederode-1770",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-06-29 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1780",
+ "firstyearend": null,
+ "id": "326",
+ "lastdate": "1785-05-03",
+ "lastyear": "1785",
+ "lastyearend": null,
+ "lat": "-34.7718732",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cape Agulhas, South Africa",
+ "lon": "20.1642138",
+ "modified_on": "2025-06-19 20:57:43",
+ "name": "Brederode",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Lost in the Indian Ocean</h2> <p>The&nbsp;<em>Concordia </em>was a ship of the Dutch East India Company (VOC). She completed two successful return voyages to Asia between 1697 and 1706.</p> <p>She left for her third outward bound voyage from Wielingen in Zeeland, the Netherlands for the VOC chamber of Zeeland. She arrived in Batavia (present-day Jakarta) on April 6th 1707. From there she made voyages to places like Coromandel (departure 31 May 1707) as the bookkeeping of the VOC shows (see references).</p> <p>The sources that are still kept in the National Archives of Indonesia (ANRI) show that the <em>Concordia</em> left from Batavia on January 15th 1708 together with the flute <em>Zuiderburg</em>, for the return voyage to the Netherlands. They did not arrive at the in between point of the Cape like was intended. Both ships were lost with all hands in the Indian Ocean, near Mauritius according to a list of lost ships that is kept in the Dutch National Archives (the list mentions that the ship is a frigate, see references). The location is unknown.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: VOC yard of Delft<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>900 ton (450 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/97069\">DAS 6183.3</a></li><li>Huygens ING<br /><a href=\"https://resources.huygens.knaw.nl/bgb/voyage/15494\">Bookkeeper-General Batavia/Boekhouder-Generaal Batavia</a></li><li>ANRI<br /><a href=\"https://sejarah-nusantara.anri.go.id/pagebrowser/icaatom-dasa-anri-go-id_339-ead-xml-1-2532/#source=1&amp;page=45&amp;accessor=thumbnails\">Seraja Nusantari</a></li><li>Nationaal archief/RCE<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000224.jpg\">1.11.01.01.551 lijst van vergane schepen</a></li></ul></div>\n",
+ "code": "concordia-1696",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 18:40:36",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1696",
+ "firstyearend": null,
+ "id": "769",
+ "lastdate": null,
+ "lastyear": "1708",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": null,
+ "modified_on": "2025-06-20 09:29:16",
+ "name": "Concordia",
+ "type": "wreck"
+}

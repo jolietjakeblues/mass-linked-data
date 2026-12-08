@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Wilde Kust</em> was a ship in the service of the Dutch West India Company (WIC). It sailed under the command of captain Pieter Adriaansz. Ita. Pieter Ita would later become a successful WIC admiral and capture two so-called 'Honduras-sailers' (Spanish ships that transported goods from Honduras, mainly dyes).</p> <p>The ship itself was named after the <em>Wilde Kust </em>(the 'Wild Coast'). This was an area in South America roughly encompassing Guyana, Suriname and a part of Brazil. In this area, people from the Dutch provinces Holland and Zeeland had undertaken several attempts at founding colonies since 1590. Most did not survive for long, however.</p> <h2>Oranje and Nassau</h2> <p>In 1623, the Portuguese conquistador Pedro Teixeira mounted an attack to drive the English and Dutch intruders from the Amazon area.</p> <p>The forts of Oranje and <a title=\"Plan of Fort Nassau\" href=\"https://www.nationaalarchief.nl/onderzoeken/archief/4.VEL/invnr/684/file/NL-HaNA_4.VEL_684?eadID=4.VEL&amp;unitID=684&amp;query=684\">Nassau </a>(both named after the noble family of orange-Nassau) were in the mouth of the Xingu river near present-day Gurupa. The settlements were attacked in August 1623 by Teixeira. The forts surrendered and were destroyed.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004589.jpg?modifiedon=1764270744\" alt=\"An old map of the coast of Brazil with Fort Nassau.\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">Map of the coast of Brazil, between the Bocas del Para until Terra do Maranhaon, 17th century.</figcaption> </figure> <p>The ship the Wilde Kust was in the area and run on a sandbank before the place Okiari (the location is uncertain). The ship was set on fire and abandoned by its own crew.</p> <p>On the forts of Oranje and Nassau, more can be found at the <a title=\"Atlas of Mutual Heritage\" href=\"https://www.atlasofmutualheritage.nl/\">Atlas of Mutual Heritage</a> (see references).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li> L.A.H.C. Hulsman (2009)<br /><em>PhD thesis: Nederlands Amazonia : handel met indianen tussen 1580 en 1680</em><br />UvA-DARE AMsterdam<br />pp 103</li><li>Atlas of Mutal Heritage<br /><a href=\"https://www.atlasofmutualheritage.nl/page/1922/nassau-fort-berbice\">Fort Nassau</a></li><li>Atlas of Mutal Heritage<br /><a href=\"https://www.atlasofmutualheritage.nl/page/1744/oranje-fort-amazone\">Fort Oranje</a></li></ul></div>\n",
+ "code": "wilde-kust",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-11-27 13:20:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4337",
+ "lastdate": "1623-08-22",
+ "lastyear": "1623",
+ "lastyearend": null,
+ "lat": "-1.4011717",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gurupa, Brazil",
+ "lon": "-51.6444401",
+ "modified_on": "2025-12-29 20:13:49",
+ "name": "Wilde Kust",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Peter Lunshof",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship had been built around 890 A.D. She was later used as a burial of a powerful chieftain who died in or around 900 A.D. The Gokstad ship, although not as luxuriously outfitted as the Oseberg ship, was by far the more seaworthy of the two.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000067.jpg\" alt=\"black and white photo of a wooden shipwreck\"> <figcaption class=\"img-description\">During excavation in 1890.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000069.jpg\" alt=\"photo of the side of a viking ship\"> <figcaption class=\"img-description\">The Viking at the World's Columbian</figcaption> </figure> <p>It is the largest in the Viking Ship museum in Oslo. The ship was build to carry 21 oarsmen, and the oar holes could be hatched down when the ship was under sail. While the ship was travelling in shallow water, the rudder would be raised.<br>The Gokstad ship, was seaworthy. Just how seaworthy it had been, was demonstrated the first time when a copy of the Gokstad ship sailed the Atlantic from Bergen to the World Fair in Chicago in 1989.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Viking longship. <br>Subtype: Karve.</p> <p>Dimensions<br>Length : 23.24 m<br>Wide : 5.20 m</p> <p>Propulsion:<br>32 oars <br>sail 110 square m. <br>12 knots.</p> <p>The Gokstad ship is clinker-build. Constructed largely of oak. The ship is steered by a quarter rudder which is fastened to a large block of wood attached to the outside of the hull and supported by an extra stout&nbsp;rib.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000065.jpg\" alt=\"de voorkant van een groot schip, die in een museum staat\"> <figcaption class=\"img-description\">Gokstad ship in Oslo museum.</figcaption> </figure> <h2>Location</h2> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000066.jpg\" alt=\"satellite photo of part of norway\"></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Rolf Fabricius Warming (2023)<br /><a href=\"https://www.tandfonline.com/doi/full/10.1080/17416124.2023.2187199\">The Viking Age shields from the ship burial at Gokstad</a><br />Arms &amp; Armour, 2023 (1)</li></ul></div>\n",
+ "code": "gokstad-ship",
+ "country": "Norway",
+ "countrycode": "NO",
+ "created_on": "2010-02-01 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "900",
+ "firstyearend": null,
+ "id": "22",
+ "lastdate": null,
+ "lastyear": "950",
+ "lastyearend": null,
+ "lat": "60.3670000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Oslo, Norway",
+ "lon": "10.9000000",
+ "modified_on": "2025-06-18 22:11:16",
+ "name": "Gokstad ship",
+ "type": "wreck"
+}

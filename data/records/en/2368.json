@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Between 07.07 and 07.09 hours on 10 Sep 1941, U-432 fired three bow torpedoes and one stern torpedo at ships in convoy SC-42 and observed one ship sinking in two minutes and a hit on another ship. The ships hit were Winterswijk and Stargard.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Groot, J. de,</td></tr><tr><th scope=\"row\">People on board</th><td>33</td></tr><tr><th scope=\"row\">Length</th><td>320 feet (97.5 m)</td></tr><tr><th scope=\"row\">Width</th><td>47 &frac12; feet (14.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>23 feet (7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>3205 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=7356\">Stichting Maritieme Historiscxhw</a></li><li>Haersolte, J.W.J. van, (1947)<br /><em>Scheepsrampen in  oorlogstijd p.56</em></li><li><a href=\"https://www.uboat.net/allies/merchants/ship/1088.html\">U boat net</a></li></ul></div>\n",
+ "code": "winterswijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-16 12:17:04",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1914",
+ "firstyearend": null,
+ "id": "2368",
+ "lastdate": "1941-09-10",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "60.8106382",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cape Farewell, Greenland",
+ "lon": "-41.0888672",
+ "modified_on": "2025-06-12 12:15:33",
+ "name": "Winterswijk",
+ "type": "wreck"
+}

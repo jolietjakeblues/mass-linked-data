@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>The Paddenburg</strong></em> made two outwardbound voyages to Asia. The first started from Texel 5-11-1732 to Batavia and back to The Netherlands (14-8-1734)</p> <p>On 1 February 1735, the Paddenburg left Texel for Ceylon (modern-day Sri Lanka) and Batavia.&nbsp;For its return voyage, the Paddenburg left Batavia on 2 January 1737, together with the Flora and the Iepenrode. Near cape Agulhas, a storm caused the convoy to separate, and left the Paddenburg in a damaged state (18-4-1737. Still, the journey could continue, and it arrived at the Cape on 27 April 1737 where it underwent repairs.</p> <p>The Flora arrived two days later. On 20 May, the Iepenrode finally arrived. In the meantime, another six ships had entered the anchorage, which were the Goudriaan on 6 May, the Rodenrijs and Westerwijk on 7 May, the Papenburg on 10 May, the Buis on 11 May and the Duinbeek on 16 May.</p> <p><strong>Storm</strong><br>On the night of 20 May, however, just as the return fleet was complete, a north-westerly wind started to build up towards a crescendo of disaster. Unaware of the imminent danger, the command of the ships had gone to shore in the morning of the 21st to pick up the usual documents at the Castle so that the fleet could leave for the Republic.</p> <p>By the time they returned to the waterside, the storm was about to take its toll. The Iepenrode was torn from its anchors and the crew decided to beach at the mouth of the Salt River. There they hoped the ship, crew and cargo would stand a better chance of survival. However, once the vessel was beached, all three masts snapped and by the afternoon the ship had broken in two. Many men drowned or suffered fatal blows from the wooden debris flying around. Soon after, the same happened to the Goudriaan and its crew when it was beached near the Salt River. Only a few seamen survived.</p> <p>The anchors of the Flora also broke and when it was close to the Goudriaan, the ship was smashed to pieces . Only six men survived.</p> <p><strong>Paddenburg<br></strong>The Paddenburg could not escape the same fate and it too was driven onto the beach. The aft end of the ship broke into pieces when it collided with the others, losing all the precious cargo. The forecastle and foremast, however, miraculously remained standing, and still stood after a second night on the beach. The surviving crew could make it out of the wreck alive by a rope line fixed on the beach. Only twelve men died.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: The Paddenburg was built in 1732 for the Chamber of Amsterdam.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Arie van Veuren van Delft</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The <em>Paddenburg</em> has not been found as it lies beneath reclaimed land.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97824\">Details of voyage 6993.2 from Batavia</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/87/file/NL-HaNA_1.11.06.18_87_0074?eadID=1.11.06.18&amp;unitID=87&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister, 1737 NL-HaNA_1.11.06.18_87_0074</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J. (2024). (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives</a><br />Cape Town: South African Heritage Resources Agency</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/6009/file/NL-HaNA_1.04.02_6009_0005?eadID=1.04.02&amp;unitID=6009&amp;query=Paddenburg\">Grootboek 1735 Paddenburg</a></li></ul></div>\n",
+ "code": "paddenburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-14 10:18:09",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1732",
+ "firstyearend": null,
+ "id": "928",
+ "lastdate": "1737-05-21",
+ "lastyear": "1737",
+ "lastyearend": null,
+ "lat": "-33.9218740",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cape Town, South Africa",
+ "lon": "18.4516653",
+ "modified_on": "2026-03-09 18:54:40",
+ "name": "Paddenburg",
+ "type": "wreck"
+}

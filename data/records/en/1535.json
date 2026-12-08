@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De <em>Vredenho</em>f vertrok 15-11-1764 uit Texel naar Batavia en vervolgens naar China. Daar werd thee geladen om vervolgens met die lading zo snel mogelijk naar Nederland te varen.<br><br>Haar tweede uitreis ging van Texel ( 1-10-1766) naar Batavia (aankomst 7-5-1767).</p> <p>Ze vertrok voor haar laatste reis op 22 juni 1768 van Batavia naar Deshima. maar kwam nooit aan.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Aldertsz., Aldert</td></tr><tr><th scope=\"row\">People on board</th><td>354</td></tr><tr><th scope=\"row\">Length</th><td>150 feet (45.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1150 ton (575 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4935/file/NL-HaNA_1.04.02_4935_0204?eadID=1.04.02&amp;unitID=4935&amp;query=4935\">NL-HaNA_1.04.02_4935_0204</a></li></ul></div>\n",
+ "code": "vredenhof-1763",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-14 11:15:04",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1763",
+ "firstyearend": null,
+ "id": "1535",
+ "lastdate": null,
+ "lastyear": "1768",
+ "lastyearend": null,
+ "lat": "18.4170787",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Between Batavia and Nagasaki",
+ "lon": "113.4667969",
+ "modified_on": "2025-01-09 18:22:49",
+ "name": "Vredenhof",
+ "type": "wreck"
+}

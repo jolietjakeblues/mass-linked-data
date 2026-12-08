@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00001680.jpg\" alt=\"Slag bij Stromboli 1676\"> <figcaption class=\"img-description\">Slag bij Stromboli 8 januari 1676, Franse vloot en de gecombineerde Spaanse Nederlandse vloot onder Admiraal de Ruyter</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: ship of the line<br>Built: Admiralty yard in Amsterdam, 1667<br>Owner: Admiralty of Amsterdam<br>Dimensions: 142 x 36.75 ft <br>Complement: 250<br>Master: Gillis Schey<br>Armament: 50</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Rijksmuseum, Amsterdam,<br /><a href=\"https://www.rijksmuseum.nl/nl/collectie/RP-P-OB-82.439\">RP-P-OB-82.439 Object FMH 2581prentmaker: anoniem 1676 uitgever: Jacobus Robijn (vermeld op object)</a></li></ul></div>\n",
+ "code": "essen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-10 17:21:50",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1667",
+ "firstyearend": null,
+ "id": "1045",
+ "lastdate": "1676-01-09",
+ "lastyear": "1676",
+ "lastyearend": null,
+ "lat": "38.2008514",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Palermo, Italy",
+ "lon": "13.7444585",
+ "modified_on": "2025-06-09 13:29:47",
+ "name": "Essen",
+ "type": "wreck"
+}

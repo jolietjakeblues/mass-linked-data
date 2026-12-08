@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>A shipwreck from the Roman era has been discovered off the coast of Sicily. The wreck, dating from the second or first century BC, lies about five kilometers off the coast of Mazara del Vallo. According to Italian Culture Minister Alessandro Giuli, the find is \"<em>one of the most important underwater archaeological discoveries of recent years</em>.\"</p> <p><strong>Discovery</strong><br>The discovery was made by Giacomo De Mola, a highly experienced diver and former world champion underwater fisherman. During a dive, he stumbled upon the archaeological site by chance. After his discovery, De Mola immediately contacted a fellow archaeologist, who called in the Soprintendenza del Mare.</p> <p><iframe src=\"https://www.youtube-nocookie.com/embed/i7KWIM41JZI\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p> <p>Hundreds of amphorae (the modern-day equivalent of containers) lie near the wreck. Two anchor stocks and a lead structure were also discovered.</p> <p><strong>Dating</strong><br>The amphorae are of the Dressel 1A type. This type was used in the late Roman Republic and early Imperial period. 100 BC - 10 BC. The amphorae can be accurately dated thanks to their specific shape and stamps.</p> <p><strong>Cargo<br></strong>The Dressel 1A is a key indicator for the study of Roman trade, particularly the wine trade in the late Republic.</p> <p>Dressel 1A amphorae typically contain wine, especially Campanian wine, which was highly valued in the late Republic and early Imperial period.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004747.jpg\" alt=\"\"> <div class=\"img-source\">WB</div> </figure> <p><em>Location of the Mazara wreck near Sicily</em></p> <p><strong>Route?</strong><br>The location of the wreck allows us to say something about the ship's possible route. The trade route south of Sicily was already navigated by Greeks and Phoenicians long before the Roman era. A number of the largest Greek colonies are found on the southern coast of Sicily near Mazara. Selinunte and Akragas were already flourishing cities in the 5th century BC. Just across the water in Tunisia lay the wealthy Punic city of Carthage&mdash;until it was destroyed by arch-rival Rome in 149 BC. The route continued on to Spain.</p> <p>The ship was possibly en route with a cargo of wine (from Campania) to southern Spain. Further research will reveal more about the wreck, route, and cargo.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>65 &frac12; feet (20 m)</td></tr><tr><th scope=\"row\">Width</th><td>19 &frac34; feet (6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00004741.jpg\" alt=\"\"> <div class=\"img-source\">wikicommons</div> </figure> <p><em>Example of a Dressel 1A amfoor from Spain</em></p></div>\n",
+ "code": "mazara-roman-shipwreck",
+ "country": "Italy",
+ "countrycode": "IT",
+ "created_on": "2026-08-12 10:47:02",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-200",
+ "firstyearend": null,
+ "id": "4408",
+ "lastdate": null,
+ "lastyear": "-100",
+ "lastyearend": null,
+ "lat": "37.5381481",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "mazara, Italy",
+ "lon": "12.4807333",
+ "modified_on": "2026-10-21 10:17:49",
+ "name": "Mazara roman shipwreck",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Florine Blin",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>1975 : discovery of the Pommeroeul site and excavations by the SNF</h2> <p>During earthworks on the Hensies-Pommeroeul canal in Pommeroeul, Belgium, in the summer of 1975, archaeological objects were unearthed at a depth of 2.5 metres. L&eacute;once Demarez, an amateur archaeologist, was the first on the scene, followed by Guy de Boe and Fran&ccedil;ois Hubert, archaeologists from the Service National des Fouilles (SNF, the national archaeological service).</p> <p>The remains revealed a site occupied from the Neolithic period to the Roman era. The most important occupation is revealed in the form of a Gallo-Roman port town located at the junction of the Bavay-Blicquy road and the river Haine. This location gave it a predominant role in the commerce and industry commercial for the Nervii people.</p> <p>The Pommeroeul site is known for its outstanding archaeological material, including a large number of shoes and, above all, Gallo-Roman boats, including a barge and the dugout canoe.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The barge (dating from the turn of the 1st and 2nd centuries CE) is a flat-bottomed boat that sailed on rivers and streams. It is preserved at a length of 12.70 meters and was originally between 18 and 20 meters long.</p> <p>Considered the ancestor of today's barge, the boat was used to transport heavy goods in Roman times. It is a remarkable testament to inland waterway transport, trade and the economy of the Belgian countryside at the beginning of the last millennium. It is housed in the Espace Gallo-Romain museum and has been listed as one of the top archeological treasures of the Wallonia-Brussels Federation since 12 February 2010.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004647.jpg?modifiedon=1772206168\" alt=\"A photo of the remains of a barge in a museum.\"> <div class=\"img-source\">Espace Gallo-Romain</div> <figcaption class=\"img-description\">The barge in its museum exhibit.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>41 &frac34; feet (12.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>9 &frac12; feet (2.9 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Espace gallo-romain of Ath (museum)<br /><a href=\"https://espacegalloromain.be/en/50-years-excavations/\">The Pommeroeul's boats</a></li></ul></div>\n",
+ "code": "pommeroeul-iii",
+ "country": "Belgium",
+ "countrycode": "BE",
+ "created_on": "2026-03-02 14:18:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "29",
+ "firstyearend": "188",
+ "id": "4369",
+ "lastdate": null,
+ "lastyear": "188",
+ "lastyearend": null,
+ "lat": "50.4601439",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Belgium",
+ "lon": "3.7031382",
+ "modified_on": "2026-03-20 09:54:47",
+ "name": "Pommeroeul III",
+ "type": "wreck"
+}

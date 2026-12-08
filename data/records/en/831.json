@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Sunk by an German air attack off Brixham during trials.<br>Salvaged in October 1942.<br>Repaired and served with the Royal Navy.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: mine sweeper, class MMS 1<br>Yard: J.W. &amp; A. Upham Shipyard (Brixham, England, U.K.)</p> <p>Commisioned: 6 July 1942</p> <p>Tonnage: 219 tns<br>Dimensions: 36,4 x 7,2 x 2,5 m</p> <p>Complement: 18</p> <p>Propulsion: Diesel motor, 480 pk<br>Speed: 10 knots<br>Armament: 2 x 12,7 mm mitrailleur</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "terschelling-hrms-1942",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-25 12:25:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1942",
+ "firstyearend": null,
+ "id": "831",
+ "lastdate": "1942-07-12",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "50.4149937",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Brixham, United Kingdom",
+ "lon": "-3.4973603",
+ "modified_on": "2025-06-07 20:37:20",
+ "name": "Hr.Ms. Terschelling",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Wrecks of this age are rare finds and the Belitung wreck is the only 9<sup>th</sup>-century Arabic dhow that has been found.</p> <p>The Belitung wreck yielded two important archaeological discoveries: its cargo and its hull. The majority of the recovered cargo (60,000 pieces) consists of ceramics, most of which are Changsha ware.</p> <p>The cargo also represents the biggest single collection of Tang Dynasty artefacts found in one location, and because of that is also called the &lsquo;Tang Treasure&rsquo;.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The Belitung wreck is the first ancient Arabian ship to be found and excavated. The dhow is a traditional sailing vessel with one or more masts with lateen sails used in the Red Sea and Indian Ocean region. The Belitung wreck&rsquo;s planks were sewn together using a thin rope made of coconut fibres, rather than using the more traditional methods of pegs or nails used in Arabia in later centuries.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>58 feet (17.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>21 feet (6.4 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>UNESCO<br /><a href=\"https://en.unesco.org/silkroad/silk-road-themes/underwater-heritage/belitung-shipwreck\">The Belitung Shipwreck</a></li></ul></div>\n",
+ "code": "belitung-shipwreck",
+ "country": "Oman",
+ "countrycode": "OM",
+ "created_on": "2019-09-23 08:28:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "800",
+ "firstyearend": null,
+ "id": "829",
+ "lastdate": null,
+ "lastyear": "830",
+ "lastyearend": null,
+ "lat": "-2.7524369",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Belitung, Indonesia",
+ "lon": "107.6147080",
+ "modified_on": "2024-06-04 15:04:40",
+ "name": "Belitung shipwreck",
+ "type": "wreck"
+}

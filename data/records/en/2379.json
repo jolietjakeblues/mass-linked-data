@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Steamship Passenger-/cargo vessel<br>Built: N.V. Werf v/h Rijkee &amp; Co., Rotterdam/Katendrecht<br>Owner: N.V. Koninklijke Paketvaart-Maatschappij, Batavia</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Kooper, J.J.</td></tr><tr><th scope=\"row\">Power</th><td>1600 hp</td></tr><tr><th scope=\"row\">Length</th><td>325 &frac34; feet (99.3 m)</td></tr><tr><th scope=\"row\">Width</th><td>44 feet (13.4 m)</td></tr><tr><th scope=\"row\">Draft</th><td>22 &frac34; feet (6.9 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>3000 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=6902\">Van Rees ID 6902</a></li><li>Haersolte, J.W.J. van (ed) (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 125</em><br />Amsterdam 1947</li></ul></div>\n",
+ "code": "van-rees",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-18 16:41:01",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1914",
+ "firstyearend": null,
+ "id": "2379",
+ "lastdate": "1942-01-08",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-7.9863415",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Batu Karas, Indonesia",
+ "lon": "108.2043457",
+ "modified_on": "2025-06-12 12:28:30",
+ "name": "Van Rees",
+ "type": "wreck"
+}

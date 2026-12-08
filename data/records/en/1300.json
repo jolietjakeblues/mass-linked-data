@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Dutch East Indiaman<br>Built: yard Middelburg, 1707<br>Owner: VOC kamer Zeeland<br>Length: 145 vt<br>Tonnage: 430<br>Complement: 150<br>Master: Herman Brand</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>vocsite.nl<br /><a href=\"https://www.vocsite.nl/schepen/10742/\">Noordbeek reizen</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=136&amp;accessor=search_in_text&amp;source=9&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26\">Generale missiven Deel 9, 123, 150</a></li></ul></div>\n",
+ "code": "noordbeek-1707",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-04-21 12:54:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1707",
+ "firstyearend": null,
+ "id": "1300",
+ "lastdate": null,
+ "lastyear": "1730",
+ "lastyearend": null,
+ "lat": "-5.3419597",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Buton, Indonesia",
+ "lon": "123.2141918",
+ "modified_on": "2025-06-24 23:41:41",
+ "name": "Noordbeek",
+ "type": "wreck"
+}

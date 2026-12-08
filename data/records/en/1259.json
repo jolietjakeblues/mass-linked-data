@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The&nbsp;<strong><em>Stabroek</em></strong>&nbsp;wrecked during a violent storm, that also saw the destruction of the&nbsp;<em>Middenrak</em>&nbsp;and the grounding of the&nbsp;<em>Haerlem</em>.</p> <p>The Stabroek was grounded in a north-north-westerly gale at 1pm on Saturday 3 July 1728. Two of her anchors snapped on account of the rough seas and she was swept towards the shore. After crashing into the shore, the crew decided to beach the vessel near the Salt River mouth to save the lives of the crew and the cargo. Fortunately, she did not break up and only 2 lives were lost while the crew tried to get ashore.</p> <p>The Stabroek cargo that could be saved, beer and canvas to the value of 10,252 guilders, was later transferred to the <em>Delfland</em>.</p> <p>At the time that she wrecked, the <em>Stabroek&rsquo;s</em> captain had come onshore to file an official complaint. As a result, the captain was investigated for negligence but he was eventually acquitted.</p> <p>The gale that wrecked the <em>Stabroek</em>, <em>Middenrak</em> and <em>Haerlem</em> alerted the VOC to look for other anchorage places due to the unstable weather conditions that plagues Table Bay during the winter months. Ships were eventually directed to anchor in False Bay during the winter months in 1742, though Table Bay was still the preferred harbour due to its better security and infrastructure.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Barend van der Zalm</td></tr><tr><th scope=\"row\">People on board</th><td>180</td></tr><tr><th scope=\"row\">Length</th><td>145 feet (44.2 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>900 ton (450 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The Stabroek was likely dismantled after it was wrecked. However, any material that might remain currently lies beneath reclaimed land.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93806\">DAS 2724.3</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=191&amp;accessor=search_in_text&amp;source=8&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%\">Generale missiven Deel 8, 180</a></li><li> La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</a></li><li>Fick, J. (2018)<br /><em>The Wrecking of the VOC-Ship Stabroek and the changing Maritime Landscape of the Cape of Good Hope 1722-1743. [Unpublished Paper]</em><br />Leiden University</li></ul></div>\n",
+ "code": "stabroek",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-26 18:33:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1722",
+ "firstyearend": null,
+ "id": "1259",
+ "lastdate": "1728-07-03",
+ "lastyear": "1728",
+ "lastyearend": null,
+ "lat": "-33.9087000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Salt River Mouth, Cape Town, South Africa",
+ "lon": "18.4725000",
+ "modified_on": "2026-05-07 18:01:17",
+ "name": "Stabroek",
+ "type": "wreck"
+}

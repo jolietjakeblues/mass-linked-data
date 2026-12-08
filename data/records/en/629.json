@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>After departure from Texel the Bruinvisch stayed in the Indonesian archipelago.</p> <p>She sank in de bay of Andragiry, Andragiry was a small kingdom on the east coast of Sumatra in district Riau. It was strategically situated in the strait of Malacca</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Colenbrander H.T.<br /><a href=\"https://archive.org/details/janpieterszcoenb01coen/page/778/mode/2up\">Bescheiden Coen dl 1, p. 779 [Coen naar patria &gt; 20-6-1623]</a></li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/91293\">DAS 0255.1</a></li></ul></div>\n",
+ "code": "bruinvis-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-09 20:49:47",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1620",
+ "firstyearend": null,
+ "id": "629",
+ "lastdate": null,
+ "lastyear": "1622",
+ "lastyearend": null,
+ "lat": "-0.1604002",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indragiri, Sumatra, Indonesia",
+ "lon": "103.6472170",
+ "modified_on": "2025-03-05 08:50:14",
+ "name": "Bruinvis",
+ "type": "wreck"
+}

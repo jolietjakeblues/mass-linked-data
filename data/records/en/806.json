@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In the evening of 12 Nov 1942 she was ordered to cover the oilers until the morning and then return to the Force H.</p> <p>At 06.15 hours on 13 November, the destroyer was hit by two torpedoes from U-431 on the starboard side. One torpedo struck a oil tank, spreading burning oil over the ship and the water. The second torpedo hit the longroom and officers quarters, killing all 13 officers sleeping there.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004384.jpg\" alt=\"NL-HaNA_2.24.01.04_0_934-9827-groot\"> <div class=\"img-source\">NL-HaNA_2.24.01.04_0_934-9827</div> </figure> <p><br><br>The survivors were picked up by HMS Loch Oskaig (FY 175), which also tried to get alongside the burning ship but had to abandon the plan due to the heavy fires and exploding ammunition.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: torpedobootjager, Gerard Callenburgh classe.</p> <p>Build: Koninklijke Maatschappij De Schelde Vlissingen.</p> <p>Engine: 2 shaft, Parsons geared turbines, 3 Yarrow type boilers.<br>Speed: 37,5 kn</p> <p>Armament: 5 &times; 120 mm (4.7 in) guns, 4 &times; 37 mm (1.5 in) guns, 16 &times; 20 mm (0.79 in) guns, 6 &times; 53 mm (21.0 in) torpedo tubes</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>W. Harmsen</td></tr><tr><th scope=\"row\">People on board</th><td>194</td></tr><tr><th scope=\"row\">Length</th><td>348 &frac34; feet (106.3 m)</td></tr><tr><th scope=\"row\">Width</th><td>33 &frac34; feet (10.3 m)</td></tr><tr><th scope=\"row\">Draft</th><td>11 &frac12; feet (3.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1628 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>War grave</p> <p><a href=\"/namen bemanning Isaac Sweers\">Crewlist</a></p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Münching, L.L. (1978)<br /><em>Schepen van de koninklijke marine in de 2e wereldoorlog. p 26</em></li><li><a href=\"https://www.uboat.net/allies/merchants/ship/2420.html\">uboat.net</a></li><li><a href=\"https://oorlogsgravenstichting.nl/zoeken?section%5B%5D=persons&amp;q=isaac+sweers\">oorlogsgravenstichting.nl</a></li></ul></div>\n",
+ "code": "isaac-sweers-hrms",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-16 11:42:45",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1938",
+ "firstyearend": null,
+ "id": "806",
+ "lastdate": "1942-11-13",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "37.2307657",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "NW of Algiers, Algeria",
+ "lon": "2.0824585",
+ "modified_on": "2025-06-07 16:53:29",
+ "name": "Isaac Sweers Hr.Ms.",
+ "type": "wreck"
+}

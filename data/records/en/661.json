@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>During excavations preceding construction works in Domburg (Zeeland, the Netherlands) in 2010, three planks of a ship's hull were found. The whole excavation centered around a number of houses and yards, and the planks were found in one of the yards. They were later identified as a fragment of a ship.</p> <p>The planks were oak wood and formed part of a clinker built hull. Though they were loose, it was clear that they were originally joined together with treenails. Dendrochronological analysis of the wood provided a logging date of 769 CE. The providence of the would could also be established: the Anglo-Saxon trading post of Hemwic. Due to the extraordinary good conservation of the site, caulking was even found. It consisted of a certain type of moss that is found on large deciduous trees, earthen walls and chalk rocks.</p> <p>Even though only a small part of the ship was found and not much can be said about its overall appearance, the present evidence did provide a very specific provenance, making this an interesting find.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004349.png?modifiedon=1736852630\" alt=\"De plankfragmenten gevonden tijdens de opgravingen b=in de Badstraat in Domburg. Foto B. Silkens\"><div class=\"img-source\">ARC</div><figcaption class=\"img-description\">The planks as they were found in situ. Photo B. Silkens.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>A. Ufkes (2011)<br /><a href=\"https://www.academia.edu/1480248/Een_archeologische_opgraving_in_de_vroegmiddeleeuwse_ringwalburg_van_Domburg_gem_Veere\">Een archeologische opgraving in de  vroegmiddeleeuwse ringwalburg van  Domburg, gem. Veere (Z.</a><br />ARC Publicaties</li></ul></div>\n",
+ "code": "domburg-badstraat",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-08 11:52:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "760",
+ "firstyearend": null,
+ "id": "661",
+ "lastdate": null,
+ "lastyear": "780",
+ "lastyearend": null,
+ "lat": "51.5650290",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Domburg, Netherlands",
+ "lon": "3.4986327",
+ "modified_on": "2025-01-14 12:12:28",
+ "name": "Domburg badstraat",
+ "type": "wreck"
+}

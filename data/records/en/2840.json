@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>En route Vlissingen to Tilbury she struck a mine laid by UC-5 near the Sunk lightship, beached at Felixstowe and broke in two parts and sank during a gale on 29/03/1916</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: mauilboat, PQSF<br>Built: Fairfield Shipbuilding &amp; Engineering Co. Ltd., Glasgow (461)<br>accomodation: 356 passengers</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Buskop. A</td></tr><tr><th scope=\"row\">People on board</th><td>79</td></tr><tr><th scope=\"row\">Speed</th><td>22 knots ~ 25 mph (41 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>362 &frac34; feet (110.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>42 &frac34; feet (13 m)</td></tr><tr><th scope=\"row\">Draft</th><td>16 &frac12; feet (5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>3051 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://web.archive.org/web/20071223070339/http://zeevaart.web-log.nl/zeevaart/zeeland_nv_stoomvaart_mij_stena_line_bv/index.html\">zeevaart.web-log.nl</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=Juliana&amp;cql%5B%5D=%28date+_gte_+%2201-02-1916%22%29&amp;cql%5B%5D=%28date+_lte_+%2201-05-1916%22%29&amp;redirect=true&amp;sortfield=date&amp;page=1&amp;facets%5Btype%5D%5B%5D=artikel&amp;identifier=MMWFA01:000169088:mpeg\">Onze courant (1-2-1916)</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=Juliana&amp;coll=ddd&amp;sortfield=date&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bspatial%5D%5B%5D=Landelijk&amp;cql%5B%5D=%28date+_gte_+%2201-02-1916%22%29&amp;cql%5B%5D=%28date+_lte_+%2201-05-1916%22%29&amp;page=6&amp;redirect=tr\">De Telegraaf (4-2-1916)</a></li></ul></div>\n",
+ "code": "prinses-juliana-1",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-04-19 10:37:26",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1909",
+ "firstyearend": null,
+ "id": "2840",
+ "lastdate": "1916-03-23",
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "51.9358944",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Felixstowe, United Kingdom",
+ "lon": "1.3249896",
+ "modified_on": "2025-02-01 13:16:50",
+ "name": "Prinses Juliana 1",
+ "type": "wreck"
+}

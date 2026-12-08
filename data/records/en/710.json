@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Groene Wijf </em>was a ship in the service of the Dutch West India Company (WIC) and it is mentioned several times in the 17th-century standard work on the WIC, Historie ofte Iaerlijck Verhael by J. de Laet. The last reference to the ship is in a list of ships that arrived in Recife in 1639. It is not clear what became of the ship after that.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Owner: WIC chamber Noorderkwartier<br>Tonnage: 150 <em>last</em><br>Crew: 43<br>Armament: 2 bronze cannon, 14 cast iron cannon</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001397.jpg?modifiedon=1705654367\" alt=\"Print of the side view of a sailing ship, with clouds in the sky.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">The Dubbele Arend , a WIC ship, part of an etching by Reinier Nooms, ca. 1650.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/174/mode/2up?q=wijf\">Historie ofte Iaerlijck verhael...</a><br />pp 174-176, 196, 211-215</li></ul></div>\n",
+ "code": "groenewijf",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-21 17:49:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1625",
+ "firstyearend": null,
+ "id": "710",
+ "lastdate": null,
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "53.2066905",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Netherlands",
+ "lon": "4.7581787",
+ "modified_on": "2026-08-11 10:43:30",
+ "name": "Groene Wijf",
+ "type": "wreck"
+}

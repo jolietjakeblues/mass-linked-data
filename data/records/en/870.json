@@ -1,0 +1,27 @@
+{
+ "author": "Cimberly Symister",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>USS Erie was an American Navy ship that was torpedoed on November 12, 1942 by a German submarine. A total of&nbsp;seven crew members died that day. In 1952&nbsp;the ship was towed to her final resting place at Boca Sami.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "uss-erie",
+ "country": "United States of America",
+ "countrycode": "US",
+ "created_on": "2019-10-31 10:25:48",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1933",
+ "firstyearend": null,
+ "id": "870",
+ "lastdate": "1942-11-12",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "12.1132681",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Willemstad, Curaçao",
+ "lon": "-68.9643101",
+ "modified_on": "2026-05-08 18:08:25",
+ "name": "USS Erie",
+ "type": "wreck"
+}

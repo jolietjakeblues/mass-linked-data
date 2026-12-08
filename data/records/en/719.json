@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship was dispatched to bring news of the forthcoming Twelve Years' truce; stayed in the Indies and was wrecked near the Maldives in 1608.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: yacht<br>Built: Hoorn 1603<br>VOC chambre of Hoorn<br>Tonnage: 250, 125 last</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91185\">DAS 0131.2</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0013?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">uitreis boek, 1.04.02/invnr/4932</a></li></ul></div>\n",
+ "code": "medemblick-01",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-24 13:04:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1603",
+ "firstyearend": null,
+ "id": "719",
+ "lastdate": null,
+ "lastyear": "1609",
+ "lastyearend": "1610",
+ "lat": "4.7064352",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Maldives",
+ "lon": "73.3287853",
+ "modified_on": "2024-10-09 10:54:29",
+ "name": "Medemblik",
+ "type": "wreck"
+}

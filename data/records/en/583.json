@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>The Burgzand Noord 16 (BZN 16) is a 17<sup>th</sup>/18<sup>th</sup>-century shipwreck.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Wooden wreck parts were reported by government archaeologists in 2002.The first multibeam recording of the Burgzand Noord 16 (BZN 16) wreck area was made in 2011. In the 2011 recording, however, no evidence of any shipwreck was found in a radius of 50 m from the reported location. This may be because the location was not accurately recorded or the wreck parts had eroded and washed away. The latter is a plausible explanation as the area had deepened by 2 m since the first report of the wreck.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001314.png\" alt=\"The first multibeam recording of the Burgzand Noord 16\"></figure></div>\n",
+ "code": "burgzand-noord-16-bzn-16",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2018-01-03 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "583",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "53.0610000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wadden sea, Netherlands",
+ "lon": "4.9410000",
+ "modified_on": "2025-06-06 22:02:56",
+ "name": "Burgzand Noord 16 (BZN 16)",
+ "type": "wreck"
+}

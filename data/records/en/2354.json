@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><em><strong>De Eendracht</strong></em>, of Eendracht van Zierikzee, werd op 10 augustus 1653 tijdens de <a href=\"https://mass.cultureelerfgoed.nl/zeeslag-bij-ter-heijde\">Slag bij Terheijde</a> in brand geraakt en gezonken. Tijdens de Eerste Engelse Nederlandse Oorlog.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Bewapening: 24</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Andries Veertien</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><em>Leven en bedrijf van den vermaarde zeeheld Cornelis Tromp, 130</em></li></ul></div>\n",
+ "code": "eendracht-1652",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-30 11:30:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1652",
+ "firstyearend": null,
+ "id": "2354",
+ "lastdate": "1653-08-10",
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "52.0276556",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ter Heijde, Netherlands",
+ "lon": "4.1511154",
+ "modified_on": "2025-06-12 12:05:01",
+ "name": "Eendracht",
+ "type": "wreck"
+}

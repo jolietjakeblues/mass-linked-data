@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: tanker<br>Built: 1931<br>Owner:&nbsp;N.V. Nederlandsch-Indische Tankstoomboot Maatschappij, Den Haag <br>Dimensions: 91.26 (loa) x 14.60 x 4.50 m<br>Tonnage: 2086<br>Propulsion: Oil, 2-stroke single-acting, Power: 1020<br>Speed: 9<br>Complement: 36<br>Master: P. Schol</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Schol.  P.</td></tr><tr><th scope=\"row\">People on board</th><td>36</td></tr><tr><th scope=\"row\">Speed</th><td>9 knots ~ 10 mph (17 km/h)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2086 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 53</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=558\">marhisdata id 558</a></li></ul></div>\n",
+ "code": "apollonia-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-07 11:48:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1931",
+ "firstyearend": null,
+ "id": "1020",
+ "lastdate": "1940-11-25",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "49.9784869",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lizard Point, United Kingdom",
+ "lon": "-5.8551635",
+ "modified_on": "2025-02-06 11:28:06",
+ "name": "Apollonia",
+ "type": "wreck"
+}

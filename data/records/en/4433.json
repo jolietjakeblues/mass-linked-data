@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><strong><em>De Hoop</em></strong> was a small frigate of the Admiralty of Friesland. The ship was first mentioned during the Battle of Texel on August 21, 1673. The English and French fleets jointly attempted to destroy the fleet of the Republic. It was the last major battle during the Third Anglo-Dutch War. The battle ended inconclusively.* The captain was Cornelis Reindersz Eenarm. At the time, it was armed with 6 guns and manned by 26 men.</p> <p><strong>Captured Jean Bart</strong><br>On January 21, 1675, the frigate served in a convoy and escorted 3 merchant ships coming from Norway. They were unlucky. The Dutch were spotted by the young Dunkirk privateer Jean Bart, who was nearby. Jean Bart was only 24 years old and already very successful as captain of the frigate La Royale.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004483.jpg?modifiedon=1750503768\" alt=\"\"> <div class=\"img-source\">Mus&eacute;e national de la Marine ID: 9753</div> <figcaption class=\"img-description\">Jean Bart. Duinkerker kaper kapitein</figcaption> </figure> <p>Jean Bart immediately attacked the Admiralty ship. After just under an hour, he captured the frigate. The Dutch captain, lieutenant, and a number of crew members had been killed. The Frisian warship was taken in triumph to Dunkirk. The resounding victory brought Jean Bart honor and glory, and his reputation was immediately established. What became of De Hoop is unknown.</p> <p class=\"note\">*) Subsequently, the English completely abandoned their attempt to destroy the Dutch fleet so that troops could be landed, and both fleets turned back. Not a single ship had been sunk, but many were heavily damaged, and some 3,000 men had perished. Two-thirds of the casualties were English or French. Although the outcome was inconclusive, the battle must certainly be regarded as a strategic victory for the Dutch: for the third time, they had achieved their objective of preventing a landing and damaging the enemy fleet.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "hoop-5",
+ "country": "France",
+ "countrycode": "FR",
+ "created_on": "2026-09-06 18:25:39",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1673",
+ "firstyearend": null,
+ "id": "4433",
+ "lastdate": "1675-01-21",
+ "lastyear": "1675",
+ "lastyearend": null,
+ "lat": "53.3023333",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, buiten het Vlie , Netherlands",
+ "lon": "4.6643295",
+ "modified_on": "2026-09-07 16:43:27",
+ "name": "Hoop",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>Barbestein&nbsp;</em>was built in the Netherlands by the Verenigde Oost-Indische Compagnie (VOC), the Dutch East India Company, in 1717, and made five successful voyages to the Dutch East Indies and back to the Netherlands.</p> <p>On 23 October 1735, <em>Barbestein</em> sank on the cliffs in the bay of Galle because she had lost all of the anchors. The cargo was saved, except for the sugar and saltpeter in the bottom of the hold. The entire crew was also saved.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Most likely a Dutch East Indiaman (spiegelretourschip) based on known specifications.</p> <p>Built: in 1717 for the Dutch East India Company (VOC) Chamber: Zeeland</p> <p>Wharf: Middelburg</p> <p>Length: 160 ft</p> <p>Complement: 220-300</p> <p>Tonnage: 1100 tons, 550 lasts</p> <p>Captain on final voyage: Jan van Est</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001205.jpg\" alt=\"A painting of a Dutch East Indiaman off Hoorn before 1690.\" width=\"2501\" height=\"2098\"> <div class=\"img-source\">wikicommons</div> <figcaption class=\"img-description\">A painting of a Dutch East Indiaman off Hoorn before 1690.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>160 Amsterdam&nbsp;feet (45.3 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0021?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol 14</a></li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/93913\">DAS 2875.6</a></li></ul></div>\n",
+ "code": "barbestein",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-05-19 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1717",
+ "firstyearend": null,
+ "id": "518",
+ "lastdate": "1735-10-23",
+ "lastyear": "1735",
+ "lastyearend": null,
+ "lat": "5.9210000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Galle, Sri Lanka",
+ "lon": "80.4170000",
+ "modified_on": "2025-06-19 19:41:29",
+ "name": "Barbestein",
+ "type": "wreck"
+}

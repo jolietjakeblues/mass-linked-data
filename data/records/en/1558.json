@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1645 captured by The Rotterdam ship <em><strong>Aemilia</strong></em> off Dunkirke. It was a Dunkirk Privateer. <em><strong>Kasteel van Medemblik</strong></em> renamed <em><strong>Nijmegen</strong></em> in 1645.</p> <p>The Nijmegen was convoying 6 West India men to patria. When they were attacked by the English. The Nijmegen was bombarded and sank. The 6 loaden West India Men were captured.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Frigatte, 5th rate<br>Built: Originally a Dunkirke Privateer ship 'Kasteel van Medemblik' (1639) captured 1645.<br>Owner: Admiraliteit van Rotterdam (Maze)<br>Dimensions 105x 24,8 9,8 Rotterdam feet</p> <p>Armament: <br>2 Dutch 24-pounder (Brass)<br>10 Dutch 12-Pounder<br>3 Dutch 8-Pounder<br>7 Dutch 6-Pounder<br>2 Dutch 4-Pounder<br>Complement: 95 sailors, 25 soldiers</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Kerckhoff, Paulus van den</td></tr><tr><th scope=\"row\">People on board</th><td>120</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Elias, J.E. (1923)<br /><em>Schetsen uit de geschiedenis van ons zeewezen</em><br />Martinus Nijhof</li></ul></div>\n",
+ "code": "nijmegen-1645",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-23 12:03:03",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1645",
+ "firstyearend": null,
+ "id": "1558",
+ "lastdate": "1652-06-10",
+ "lastyear": "1652",
+ "lastyearend": null,
+ "lat": "51.0747551",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nauw van Calais, France",
+ "lon": "1.4854879",
+ "modified_on": "2026-11-28 18:07:10",
+ "name": "Nijmegen",
+ "type": "wreck"
+}

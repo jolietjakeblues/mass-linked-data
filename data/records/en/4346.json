@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Zeearend</em> (fishery number <em>YM 307</em>) was a sailing lugger from the Dutch port of IJmuiden.</p> <h2>Probably lost by war causes.</h2> <p>The ship left IJmuiden on June 11th, 1918. She was supposed to go fishing in the so-called 'free shipping lane'* near the light ships <em>Doggerbank Noord</em> and <em>Doggerbank Zuid</em>. She was supposed to stay at sea for 42 days.</p> <p>The ship left together with the <em>Stern I</em>. On July 10th, the <em>Stern</em> lost sight of the <em>Zeearend</em> between buoys 2 and 4. Nothing was heard of the ship after this and it was probably lost with all hands. The report of the Shipping Council states: <em>\"The cause can not be established with certainty, but the council believes it likely that this is connected to the wartime circumstances\" </em>(see references).</p> <p class=\"note\">*) The 'free shipping lane' was a dedicated shipping route on the North Sea that was indicated by the German government as the only area where neutral ships could still sail in relative safety. The waters outside of this zone were considered to be war areas and there a total U-boat war was waged and sea mines were placed. It ran through the North Sea, roughly in a corridor between waters controlled by the Dutch and the British.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: steel sailing lugger</p> <p>Yard: Industrie/Vooruitgang, Boot (Alphen aan de Rijn)</p> <p>Owners: N.V. Zeearend</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004608.jpg?modifiedon=1765187917\" alt=\"Old, colored postcard of the fishing port of IJmuiden.\"> <div class=\"img-source\">Zuiderzee collectie</div> <figcaption class=\"img-description\">Sailing luggers in the port of IJmuiden.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Schaap, J.</td></tr><tr><th scope=\"row\">People on board</th><td>8</td></tr><tr><th scope=\"row\">Length</th><td>82 feet (25 m)</td></tr><tr><th scope=\"row\">Width</th><td>21 &frac34; feet (6.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>113 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40032343\">Visserijregister-40032343</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=Zeearend&amp;coll=ddd&amp;sortfield=datedesc&amp;page=2&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1918%7C&amp;identifier=MMKB08:000189759:mpeg21:a0004&amp;resultsidentifier=MMKB08:000189759:mpeg21:a0004&amp;rowid=4\">uitspraak van de raad voor de scheepsvaart</a></li></ul></div>\n",
+ "code": "zeearend",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-12-08 10:19:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1916",
+ "firstyearend": null,
+ "id": "4346",
+ "lastdate": "1918-07-10",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "54.8830591",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Doggersbank",
+ "lon": "3.4952222",
+ "modified_on": "2026-01-01 15:05:36",
+ "name": "Zeearend (IJM 307)",
+ "type": "wreck"
+}

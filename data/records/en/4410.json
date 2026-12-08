@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>Het Hart</strong></em> was a jacht in the service of the Dutch West India Company (WIC), Zeeland Chamber. The ship departed from Vlissingen in the spring of 1630, bound for the West Indies as part of a squadron commanded by Jan Gijsbertsz Booneter; the mission was to reinforce Admiral Jansz Pater, who had been active in the Caribbean since 1628.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.01/invnr/2/file/NL-HaNA_1.05.01.01_2_0124\">&sup1;</a></p> <p>In late August, the combined fleets of Admiral Pater and Commander Booneter took up positions near Cuba, intending to ambush the expected Spanish Treasure Fleet. However, the Spanish were forewarned, and the Treasure Fleet was already well on its way to Spain. Consequently, Jansz Pater returned to the Netherlands with a large part of his fleet, while Booneter remained behind to capture as many Spanish ships as possible. <br>Het Hart continued to cruise the Caribbean in search of Spanish vessels under Booneter's command. (Booneter's letter) Booneter's squadron eventually departed for the Netherlands in August 1631.</p> <p>The jacht Hart was lost off the coast of Guinea on June 5, 1633.<br>The gold on board was salvaged.</p> <p>O<em>p reeckeninge ende op alle de coopmanschappen ende t' Schip t' hart&nbsp;</em><em>ende t Jacht, T voorsz. Schip t'hart gebleven synde op de reyse hier&nbsp;</em><em>vooren gemelt op de custe van Guinea den 5e. Junij 1633,&nbsp;</em><em>Syn geberght van t voorss. Schip ende Jacht Gelevert binnen dese</em><br><em>Stede 868&frac14; oncen suyver gout twelck het Jacht heeft geb.&nbsp;</em><em>alhier heeft gebracht Ende den Capiteyn Guillaume Truchot</em>.<a href=\"https://www.htrhub.nl/document/amsnotarial/4deb2ba2?query=Hart&amp;page=2&amp;position=8&amp;spelling=0&amp;sensitivities=0&amp;semantic=1&amp;invFrom=56&amp;invTo=16098&amp;periodFrom=1633&amp;periodTo=1635\">&sup1;</a></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hendrick Worst.</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Laet, Johannes<br /><a href=\"https://books.google.nl/books?id=8QJjAAAAcAAJ&amp;printsec=frontcover&amp;hl=nl&amp;source=gbs_ge_summary_r&amp;cad=0#v=onepage&amp;q=hart&amp;f=false\">Historie ofte Iaerlijck verhael..., VII,216</a></li><li><a href=\"https://www.htrhub.nl/document/amsnotarial/4deb2ba2?query=Hart&amp;page=2&amp;position=8&amp;spelling=0&amp;sensitivities=0&amp;semantic=1&amp;invFrom=56&amp;invTo=16098&amp;periodFrom=1633&amp;periodTo=1635\">Attestatie archief Amsterdam</a></li><li>Nationaal Archief, OWIC 1.05.01.01<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.01/invnr/2/file/NL-HaNA_1.05.01.01_2_0124\">ref. no. 2, pp 119 (scan 124)</a></li></ul></div>\n",
+ "code": "hart",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-08-14 10:21:48",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1629",
+ "firstyearend": null,
+ "id": "4410",
+ "lastdate": "1633-06-05",
+ "lastyear": "1633",
+ "lastyearend": null,
+ "lat": "3.8025119",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kust van Guinea",
+ "lon": "-10.1177833",
+ "modified_on": "2026-09-17 12:52:18",
+ "name": "Hart",
+ "type": "wreck"
+}

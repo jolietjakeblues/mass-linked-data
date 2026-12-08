@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: admiralty yard Amsterdam, 1652<br>Armament: 32</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>E. Azn, de Marre</td></tr></tbody></table></div>\n",
+ "code": "hollandia-1652",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-06 10:51:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1652",
+ "firstyearend": null,
+ "id": "2190",
+ "lastdate": "1653-08-10",
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "52.0419542",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ter Heijde, Netherlands",
+ "lon": "4.1547203",
+ "modified_on": "2023-11-05 12:14:41",
+ "name": "Hollandia",
+ "type": "wreck"
+}

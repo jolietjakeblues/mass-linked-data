@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>De <em>Eendracht</em> was a ship of the Dutch West India Company (WIC), active shortly after it was founded. It sailed as the vice admiral ship with the first official reconnaissance squadron (together with the <em>Hoop</em> and the <em>Trouw</em>) of the WIC under <a title=\"Pieter Schouten\" href=\"https://en.wikipedia.org/wiki/Pieter_Schouten\">Pieter Schouten</a>.</p> <p>Early in 1624, Schouten had risen to the rank of admiral or squadron commander within the WIC. Het was co-commander of the first WIC squadron that was sent out that year. On January 26th, the three ships left the Netherlands.</p> <p>Together with the parallel squadron of Hendrick Jacobsz Kat, the command of Schouten was aimed at taking Spanish ships and performing reconnaissance in the Caribbean. Yet the <em>Eendracht</em> was separated from the other two ships near Cuba.</p> <p>Later, near Cabo San Anton, the <em>Eendracht</em> encountered two Spanish ships of the so-called Honduras fleet en route to Havana. One of them was captured and was taken in tow. Subsequently, the two ships were driven deep into the Gulf of Mexico by currents and wind. Somewhere near the Dry Tortuga Islands, the <em>Eendracht</em> ran aground and was lost. The crew then had to transfer to the Spanish ship. With this, Zeeland (in the Netherlands was reached safe and sound on September 16th, 1624 (see de Laet under references).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Tonnage: 150 <em>last</em></p> <p>Armament: 14 cast iron guns (<em>gotelingen</em>)</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001397.jpg\" alt=\"Illustration of a sailing ship at sea, side view.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">The Dubbele Arend, a West Indiaman, part of an etching by Reinier Nooms, ca. 1650.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hillebrandt Jansz.</td></tr><tr><th scope=\"row\">People on board</th><td>95</td></tr><tr><th scope=\"row\">Tonnage</th><td>150 ton (75 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li> De Laet, J. (1644)<br /><a href=\"https://books.google.nl/books?id=8QJjAAAAcAAJ&amp;printsec=frontcover&amp;hl=nl&amp;source=gbs_ge_summary_r&amp;cad=0#v=onepage&amp;q=Eendracht&amp;f=false\">Historische of Jaarlijkse verhaal</a><br />pp I, 24, 32</li></ul></div>\n",
+ "code": "eendracht-3",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-03-28 14:39:47",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1620",
+ "firstyearend": null,
+ "id": "614",
+ "lastdate": null,
+ "lastyear": "1624",
+ "lastyearend": null,
+ "lat": "24.2589846",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dry Tortugas, United States of America",
+ "lon": "-82.8446046",
+ "modified_on": "2026-09-12 17:10:30",
+ "name": "Eendracht",
+ "type": "wreck"
+}

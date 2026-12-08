@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>In 1968 is tijdens het mengwoelen (het doorwoelen en mengen van grond) op kavel G116 in Oostelijk Flevoland, tussen de Runderweg en de Neushoorntocht, een scheepswrak aangetroffen. Een jaar later is door de Oudheidkundige afdeling van de Rijksdienst voor de IJsselmeerpolders een verkennend onderzoek uitgevoerd. Het betreft een zeer compleet wrak van een vrachtschip. Het schip is 12 meter lang en 2,40 meter breed. De verhouding tussen de lengte en de breedte is opmerkelijk; het kan wijzen op het vervoer van mensen. Het schip is overnaads gebouwd en vertoont op scheepsbouwkundig gebied merkwaardige constructies. In het scheepje was geen losse ballast in de vorm van zwerfkeien te vinden, maar in de vorm van aangebrachte tegel- en bakstenenfragmenten. Dit wijst vermoedelijk op een speciaal gebruik van het vaartuig. Van binnen is het schip geheel glad afgewerkt met een aaneengesloten bewegering. Dit geeft de indruk dat het schip niet alleen als vrachtschip dienst heeft gedaan. De mast is nogal ver op het voorschip geplaatst, wat er op kan wijzen dat het schip als jaagschip is gebruikt. Ook de ronde bouw van het voor- en achterschip is opmerkelijk. De achtersteven is hoger opgetrokken dan normaal. De interessante inventaris geeft een duidelijke kijk in het leven van de mens aan boord van een schip. Het scheepswrak is gebouwd in het laatste kwart van de zestiende eeuw. Twee duiten uit West-Friesland en Overijssel en een stuiver uit Friesland dateren de ondergang van het schip rond 1630. Na documentatie is het schip gelicht en geborgen.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Een overnaads gebouwd vrachtschip uit het midden van de zeventiende eeuw, Lelystad.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"nl\"><figure class=\"img-wrapper\"><img src=\"/photos/l/00001975.jpg\" alt=\"Een scheepswrak tentoongesteld\"> <div class=\"img-source\">Batavialand te Lelystad, Maritiem Archeologisch Depot</div> <figcaption class=\"img-description\">Het wrak over de voorsteven gezien.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001978.jpg\" alt=\"Een oude sandaal en een rond schijfje\"> <div class=\"img-source\">Batavialand te Lelystad, Maritiem Archeologisch Depot</div> <figcaption class=\"img-description\">De gerestaureerde schoen en een pompleertje.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001977.jpg\" alt=\"Oude potten, pannen en ander keukengerij\"> <div class=\"img-source\">Batavialand te Lelystad, Maritiem Archeologisch Depot</div> <figcaption class=\"img-description\">Een deel van de scheepsinventaris: twee kookpotjes, een bordje, twee testen, twee gliedestenen, een haalmes, een schaar, drie breeuwijzers e.d.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001976.jpg\" alt=\"tien wandtegeltjes met diverse patronen\"> <div class=\"img-source\">Batavialand te Lelystad, Maritiem Archeologisch Depot</div> <figcaption class=\"img-description\">De wandtegels die in het wrak zijn aangetroffen.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001974.jpg\" alt=\"Een scheepswrak die uit de grond wordt getakeld\"> <div class=\"img-source\">Batavialand te Lelystad, Maritiem Archeologisch Depot</div> <figcaption class=\"img-description\">Het schip wordt na de verkenning gelicht.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-277-w6hy\">Opgravingsdocumentatie scheepswrak OG116</a></li></ul></div>\n",
+ "code": "og116",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2020-09-14 16:35:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1575",
+ "firstyearend": null,
+ "id": "2118",
+ "lastdate": null,
+ "lastyear": "1630",
+ "lastyearend": null,
+ "lat": "52.5286600",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lelystad, Netherlands",
+ "lon": "5.5498900",
+ "modified_on": "2025-07-05 11:02:26",
+ "name": "OG116",
+ "type": "wreck"
+}

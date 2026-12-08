@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Complement<br>vluchtcommandant 1/Lt. Ralph W. Holcombe, <br>co-piloot 1/Lt. Edward H. Horner, <br>navigator annex radio operator 1/Lt. Charles A. Haupt, <br>bommenrichter 2/Lt. John W. Baber, <br>waarnemer 2/Lt. William H. Barrett, <br>radio operator S/Sgt. Steven F. Martin, <br>boordwerktuigkundige T/Sgt. Thomas D. Kennedy, <br>boordschutters S/Sgt. Henry Raemer, S/Sgt. Bryce W. Long, S/Sgt. Harold M. Booth, S/Sgt. William M. Blake en van de 385th BG <br>missiecommandant Capt. Gerald D. Binks&nbsp;<br>navigator 2/Lt. Joel Dean Punches. Holcombe</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Steijger, C. (2019)<br /><em>B-17 Crazy Horse</em><br />Cees Steijger BV</li><li>Wikipedia<br /><a href=\"https://nl.wikipedia.org/wiki/B-17_Flying_Fortress\">B-17 Flying Fortress</a></li><li>Flevoland Erfgoed<br /><a href=\"https://www.flevolanderfgoed.nl/home/erfgoed/zuidelijk-flevoland-2/vliegtuigwrakken/boeing-b-17g-crazy-horse.html\">Boeing B-17GSH 42-30280, Crazy Horse</a></li><li><a href=\"https://www.zzairwar.nl/dossiers/164.html\">File 164. 1944-02-21/21 B-17 42-30280 Holcombe IJsselmeer Zeewolde</a></li></ul></div>\n",
+ "code": "b-17-crazy-horse",
+ "country": "United States of America",
+ "countrycode": "US",
+ "created_on": "2020-10-16 12:19:26",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1942",
+ "firstyearend": null,
+ "id": "2244",
+ "lastdate": "1944-02-22",
+ "lastyear": "1944",
+ "lastyearend": null,
+ "lat": "52.3268918",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Zeewolde, Netherlands",
+ "lon": "5.4951383",
+ "modified_on": "2025-07-06 18:59:41",
+ "name": "B-17, Crazy Horse",
+ "type": "plane"
+}

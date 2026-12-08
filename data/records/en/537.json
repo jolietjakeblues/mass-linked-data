@@ -1,0 +1,27 @@
+{
+ "author": "Leon Derksen",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>A brief history</h2> <p>In order to strengthen the naval force of the shōgunate, the Japanese government ordered a steam-driven warship from the Netherlands in 1863. When the <em>Kaiyō Maru</em> was launched in Dordrecht in 1865, she was the largest wooden warship ever built in the Netherlands. The <em>Kaiyō Maru</em> was one of seven steamships that played a major role in the naval battles of the Boshin War (1868-1869, the conflict between the shōgunate and the imperial government that wanted to take over power from the Shōgun). The remainder of the shōgunate fleet, with the <em>Kaiyō Maru</em> as its flagship, fled up north to Hokkaido. The intent was to launch a counter-attack on the somewhat inferior Imperial Japanese Navy, but before the attack could commence, the&nbsp;<em>Kaiyō Maru</em> was wrecked in a typhoon on 15 November 1868. Demoralised by the loss of the <em>Kaiyō Maru</em>, the fleet lost the battle to the Imperial Japanese Navy.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003867.jpg\" alt=\"Anonymous Dutch print.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">Launch of the Kaiyō Maru in Dordrecht, 1865. Anonymous Dutch print.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Shipwright: Cornelis Gips and Sons, Dordrecht, Netherlands.</p> <p>Owner: Tokugawa Shōgunate Navy.</p> <p>Propulsion: coal-fired steam engine, sails (three masts).</p> <p>Armament: 18 cannon with 16 cm guns, 8 30-pound cannon, later 5 additional cannon.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003868.png\" alt=\"Kaiyo Maru in Dordrecht in August 1866\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">A photograph of the Kaiyō Maru&nbsp;taken in Dordrecht in August 1866.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>237 feet (72.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>42 &frac34; feet (13 m)</td></tr><tr><th scope=\"row\">Draft</th><td>21 feet (6.4 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2632 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><h2>Partial excavations</h2> <p>The shipwreck was rediscovered in 1968. Due to lack of funding however, only a few items were initially recovered (see Araki, 1985). Full-scale excavation began in 1975, though it took until 1985 to end the work on the site. To this day, a remainder of the wreck still lies within the confines of Esashi harbour.</p> <h2>Replica</h2> <p>A replica of the <em>Kaiyō Maru</em> was constructed in 1990 and remains on display at the Esashi docks where it is used as a tourist attraction, showing excavated remains of the actual ship.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>S. Araki (1985)<br /><a href=\"http://archive.rubicon-foundation.org/xmlui/handle/123456789/9825\">Ruins on the Ocean Floor (Salvaging the Kaiyo Maru).</a><br />American Academy of  Underwater Sciences, 1985 (17).</li><li>J. de Vries (2000)<br /><em>De Geboorte van de Japanse Marine. In L. Blussé, R. Remmelink &amp; I. Smits  (Eds.), Bewogen betrekkingen: 400 jaar Nederland-Japan.</em><br />Teleac/N.o.t.</li><li><a href=\"http://www.kaiyou-maru.com/\">Kaiyou Maru Youth Center</a></li></ul></div>\n",
+ "code": "kaiyo-maru",
+ "country": "Japan",
+ "countrycode": "JP",
+ "created_on": "2015-06-07 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1865",
+ "firstyearend": null,
+ "id": "537",
+ "lastdate": "1868-11-15",
+ "lastyear": "1868",
+ "lastyearend": null,
+ "lat": "41.8690000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Esashi, Hokkaido, Japan",
+ "lon": "140.1020000",
+ "modified_on": "2025-06-06 15:54:54",
+ "name": "Kaiyo Maru",
+ "type": "wreck"
+}

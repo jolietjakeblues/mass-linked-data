@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Armament: 20</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Claes Claesz Jes</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>139</td></tr><tr><th scope=\"row\">Tonnage</th><td>280 ton (140 last)</td></tr></tbody></table></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Arca No&euml; was een schip van de WIC. Het is volgens de bronnen een paar keer van Nederland naar Brazili&euml; gevaren, onder andere in 1633. Verder is er weinig over het schip bekend.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001613.jpg?modifiedon=1705654379\" alt=\"Schilderij van een grote zeeslag.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">De slag bij Abrolhos in 1631, door Juan de la Corte, ca.1632.</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>WIC kamer: Amsterdam</p> <p>Bewapening: 20 kanonnen</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Claes Claesz Jes</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>139</td></tr><tr><th scope=\"row\">Tonnage</th><td>280 ton (140 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/194/mode/2up?q=arca\">Historie ofte Iaerlijck verhael...</a><br />pp 195, 320, 333</li></ul></div>\n",
  "code": "arca-noe",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Recife, Brazilië",
  "lon": "-34.8277474",
- "modified_on": "2022-10-29 10:32:08",
+ "modified_on": "2026-10-19 15:43:48",
  "name": "Arca Noë",
  "type": "wreck"
 }

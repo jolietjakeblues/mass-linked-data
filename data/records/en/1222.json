@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p><br>Built: VOC-werf in Amsterdam, 1704</p> <p>Length: 130<br>Tonnage: 305</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/97133\">DAS 4246A</a></li></ul></div>\n",
+ "code": "sloten-17",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-18 11:54:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1704",
+ "firstyearend": null,
+ "id": "1222",
+ "lastdate": null,
+ "lastyear": "1711",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indian Ocean",
+ "lon": null,
+ "modified_on": "2025-01-09 15:48:06",
+ "name": "Sloten",
+ "type": "wreck"
+}

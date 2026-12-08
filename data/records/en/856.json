@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Armament: 20</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Petersen J.de</td></tr><tr><th scope=\"row\">People on board</th><td>75</td></tr><tr><th scope=\"row\">Length</th><td>105 feet (32 m)</td></tr><tr><th scope=\"row\">Width</th><td>35 feet (10.7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/2141/file/NL-HaNA_1.01.46_2141_0001?eadID=1.01.46&amp;unitID=2141&amp;query=Unie\">NL-HaNA_1.01.46_2141_0001</a></li><li><em>NIMH scheepsdocumentatie</em></li><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/425.1.40/start/570/limit/10/highlight/9\">ref. no. 16403, pp 578-584</a></li></ul></div>\n",
+ "code": "ajax",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-21 11:18:08",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1779",
+ "firstyearend": null,
+ "id": "856",
+ "lastdate": "1784-10-29",
+ "lastyear": "1784",
+ "lastyearend": null,
+ "lat": "50.5403157",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Isle of Wight, United Kingdom",
+ "lon": "-1.1554871",
+ "modified_on": "2026-04-21 17:02:27",
+ "name": "Ajax",
+ "type": "wreck"
+}

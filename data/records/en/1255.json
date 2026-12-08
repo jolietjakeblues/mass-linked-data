@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><strong><em>The Walenburg</em></strong> made two return trips for the VOC chamber Rotterdam. She made her third voyage for the VOC chamber Amsterdam, starting on December 29, 1769.</p> <p>Mainly loaded with masts, the Walenburg' ran aground and sank near Portsal (Brittany, France) during the night of January 12 to 13, 1770.</p> <p>Some of the wreckage and cargo washed up on shore. All 196 people on board died.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Rotterdam, 1746<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Andries Brusse</td></tr><tr><th scope=\"row\">Length</th><td>140 Amsterdam&nbsp;feet (39.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>880 ton (440 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>NL-HaNA_1.02.14_248_0001<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.02.14/invnr/248/file/NL-HaNA_1.02.14_248_0001?eadID=1.02.14&amp;unitID=248&amp;query=Walenburg\">Stukken betreffende de schipbreuk op de kust van Bretagne van het schip `Walenburg', eigenaar de VOC,</a></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95123\">DAS 4072.3</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0214?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol. 211</a></li></ul></div>\n",
+ "code": "walenburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-25 14:48:32",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1764",
+ "firstyearend": null,
+ "id": "1255",
+ "lastdate": "1770-01-12",
+ "lastyear": "1770",
+ "lastyearend": null,
+ "lat": "48.5699096",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Portsall, Bretagne, France",
+ "lon": "-4.7146797",
+ "modified_on": "2025-06-20 11:39:13",
+ "name": "Walenburg",
+ "type": "wreck"
+}

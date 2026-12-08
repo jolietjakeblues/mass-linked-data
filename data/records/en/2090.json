@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Na een melding van aangetroffen scheepshout op kavel A88 in Zuidelijk Flevoland is in 1983 een verkennend onderzoek uitgevoerd. De vindplaats is ten zuiden van het Lawsonpad en ten noorden van het Pampushout. De voormalige waterdiepte waar het wrak is gezonken is 2,70 meter. Het fragment bevond zich in een kleilaag. Bij de ontgraving bleek het te gaan om een fragment van een scheepsvlak met een gemiddelde dikte van 5 cm. De grootste lengte is circa 4,80 m, de grootste breedte circa 1,5 meter. De grootste diepte van de fragmenten was 30 cm onder het maaiveld. Het scheepsdeel was in zeer slechte staat. Nadat het geschetst en gefotografeerd was, is het fragment verwijderd. Tijdens de ontgraving zijn twee vondsten gedaan, een scherf van een Westerwalsde kruik en een tegelfragment. Westerwald, een plaats in Duitsland, was vanaf de zestiende eeuw een van de meest belangrijke plaatsten voor de productie van steengoed. Er werden in deze plaats veel uitlopende sierlijke gebruiksobjecten geproduceerd. Op basis van de vondsten is het scheepsfragment in de eerste helft van de zeventiende eeuw gedateerd.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Een scheepsfragment uit de eerste helft van de zeventiende eeuw, Almere</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"nl\"><figure class=\"img-wrapper\"><img src=\"/photos/l/00002016.jpg\" alt=\"Een restant van het vlak.\"> <div class=\"img-source\">Batavialand te Lelystad, Maritiem Archeologisch Depot</div> <figcaption class=\"img-description\">Een restant van het vlak.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-zcc-5kgc\">Opgravingsdocumentatie scheepswrak ZA88</a></li></ul></div>\n",
+ "code": "za88",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2020-09-14 16:35:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2090",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "52.3687600",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Almere, Netherlands",
+ "lon": "5.1497700",
+ "modified_on": "2025-06-11 17:21:07",
+ "name": "ZA88",
+ "type": "wreck"
+}

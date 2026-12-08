@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: ship of the line <br>Built: yard in Amsterdam, 1665<br>Owner: Admiralty van Amsterdam<br>Dimensions: 165 x 41 3/4 x 15 1/4 voet.<br>Complement: 375-440<br>Master: Hendrik Hondius 1665-1675<br>Armament: 10x24 p (pound), 18 x18p, 28x 12 p, 20x6 p, 4x6 p.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>165 Amsterdam&nbsp;feet (46.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>41 &frac34; Amsterdam&nbsp;feet (11.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Jonge,  J.C (1839)<br /><em>Geschiedenis van he Nederlandsche zeewezen III, p. 19</em><br />Haarlem, Kruze</li><li>Bender, J.A. (2014)<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=805\">Dutch Warships in the age of Sail</a></li><li><a href=\"https://babel.hathitrust.org/cgi/pt?id=mdp.39015030981800&amp;seq=804&amp;q1=Vlugh\">Hollandtsche Mercurius, november 1683</a></li></ul></div>\n",
+ "code": "hollandia-1664",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-17 15:14:23",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1665",
+ "firstyearend": null,
+ "id": "1068",
+ "lastdate": "1683-11-17",
+ "lastyear": "1683",
+ "lastyearend": null,
+ "lat": "52.9647529",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noorderhaaks",
+ "lon": "4.6860123",
+ "modified_on": "2025-11-28 14:21:12",
+ "name": "Hollandia",
+ "type": "wreck"
+}

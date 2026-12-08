@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The<em> <strong>Lakenman</strong></em> was outward bound to the East. However, she wrecked near the Castle after she broke loose in a north-westerly gale on the night of 16/17 June. By dawn she had been washed up high and dry on Woodstock beach and one man was found to be missing.</p> <p>The gale of 17 June 1722 saw 10 vessels being wrecked during a severe north-westerly gale in Table Bay, with 8 of these vessels belonging to Dutch authorities. This event saw one of the highest losses of life in the history of the Cape in a single event, with 660 casualties. Over &pound;250,000 of goods were lost, which is a vast amount in today&rsquo;s figures!</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Herman Branus</td></tr><tr><th scope=\"row\">People on board</th><td>150</td></tr><tr><th scope=\"row\">Length</th><td>130 feet (39.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The <em>Lakenman's</em> specie is known to have been salvaged but it is likely that a lot more of the vessel was salvaged since it was grounded on the beach.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/72/file/NL-HaNA_1.11.06.18_72_0093?eadID=1.11.06.18&amp;unitID=72&amp;query=\">NL-HaNA_1.11.06.18_72_0093 Daggregister Zuid Afrika</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=177&amp;accessor=search_in_text&amp;source=8&amp;view=&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%\">Generale missiven Deel 8, 166</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stories and Archives [Unpublished]</em></li><li><em>SAHRA Database</em></li></ul></div>\n",
+ "code": "lakenman",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-09 14:16:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1718",
+ "firstyearend": null,
+ "id": "1193",
+ "lastdate": "1722-06-17",
+ "lastyear": "1722",
+ "lastyearend": null,
+ "lat": "-33.9241000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Woodstock Beach, Cape Town, South Africa",
+ "lon": "18.4343000",
+ "modified_on": "2024-07-10 15:58:57",
+ "name": "Lakenman",
+ "type": "wreck"
+}

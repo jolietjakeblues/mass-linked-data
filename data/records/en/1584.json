@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Wrecked on the return voyage from Batavia to Patria. Between Batavia and Cape of Good Hope. 1770</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: yard in Amsterdam, 1755</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Fierman, Thijs</td></tr><tr><th scope=\"row\">Length</th><td>150 Amsterdam&nbsp;feet (42.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1150 ton (575 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bruijn et al. (eds)<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/98653\">DAS 78-8.5</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0202?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 104</a></li></ul></div>\n",
+ "code": "vrouwe-petronella-maria",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-01 09:41:28",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1755",
+ "firstyearend": null,
+ "id": "1584",
+ "lastdate": "1770-03-18",
+ "lastyear": "1770",
+ "lastyearend": null,
+ "lat": "-34.8471197",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "L'Agulhas, ter hoogte van, South Africa",
+ "lon": "20.0325836",
+ "modified_on": "2025-06-04 11:25:41",
+ "name": "Vrouwe Petronella Maria",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>In Oegstgeest Nieuw-Rhijngeest Zuid an early medieval settlement has been excavated. The excavation already began in the nineties of the last century and continued until 2014 by the University of Leiden.</p> <div>Part of the dug-out bottom of an probably extended log-boat was discovered in 2009. It was found in a well (vnr 684). A wood sample was dendrochronologically dated to 612 +/-7 AD, making this vessel the earliest medieval ship find so far in the Netherlands. The wood sample matches with a calendar&nbsp;from the German Rhine land (EUDLIM01). The fragment of the bottom of the logboat suggests it was the extended part of an extended logboat. The dug out was&nbsp;the basis (bottom part) of the boat. <figure class=\"img-wrapper\"><img src=\"/photos/l/00001237.jpg\" alt=\"Comparable extended log boat The Utrecht 1.\" width=\"1053\" height=\"832\"> <figcaption class=\"img-description\">Comparable extended log boat The Utrecht 1.</figcaption> </figure> </div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Brouwers, Jansma, Manders  (2015)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000086.pdf\">Middeleeuwse scheepsresten in Nederland, de vroege middeleeuwen 500-1050</a><br />Archeo, 2015 (3)</li></ul></div>\n",
+ "code": "oegstgeest-logboat",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-09-09 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "612",
+ "firstyearend": null,
+ "id": "539",
+ "lastdate": null,
+ "lastyear": "620",
+ "lastyearend": null,
+ "lat": "52.1690577",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nieuw-Rhijngeest Zuid. Oegstgeest, Netherlands",
+ "lon": "4.4497037",
+ "modified_on": "2025-12-15 11:23:55",
+ "name": "Oegstgeest logboat",
+ "type": "wreck"
+}

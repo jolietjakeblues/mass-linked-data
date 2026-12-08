@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1983, remains of ships were found during archaeological research in the IJsselstraat in the Dutch city of Deventer.</p> <p>Three medieval quay works that were placed parallel to the river IJssel were found. In these, wooden ship fragments had been reused as revetments. Artefacts found in the vicinity (earthenware) date the embankments between the tenth and the twelfth century. This way of constructing quays with parts of old ships was common in the area in the Middle Ages. The archaeological ship remains were named <em>Deventer <a title=\"Deventer 1\" href=\"https://mass.cultureelerfgoed.nl/deventer-1\">I</a></em>, <a title=\"Deventer 2\" href=\"https://mass.cultureelerfgoed.nl/deventer-2\">I<em>I</em></a><em> </em>and <em>III.</em> The <em>Deventer III</em> fragment measured 5,3 x 1,5 meters.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001461.jpg\" alt=\"Een overzichtsfoto van de gevonden beschoeiing\"> <div class=\"img-source\">K. Vlierman 1996</div> <figcaption class=\"img-description\">An overview of the found quay parts.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The remains consist of a chine, a fragment of bottom planking and a number of wooden inserts. The moss caulking was fixed with wooden pegs. The planking was fastened to the bilge strake with a treenail in a specific way.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001474.jpg\" alt=\"Attachment of planking to the bilge strake .\"> <div class=\"img-source\">RCE</div> <figcaption class=\"img-description\">Attachment of planking to the bilge strake .</figcaption> </figure> <p>The construction has many similarities with the <em>Deventer I</em> and the <em><a title=\"Utrecht 3\" href=\"https://mass.cultureelerfgoed.nl/utrecht-3\">Utrecht 3</a></em>.</p> <p>Dendrochronological analysis has provided a logging date after around 913 AD. The wood was probably from the Ardennes.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Vlierman, K. (1996), Kleine bootjes en middeleeuws scheepshout met constructiedetails, Lelystad (Flevoberichten 404/Scheepsarcheologie II).</em></li><li>W. Brouwers/E. Jansma/M. Manders (2015)<br /><a href=\"https://www.academia.edu/27529112/Middeleeuwse_scheeps-_resten_in_Nederland\">Middeleeuwse scheepsresten in Nederland</a><br />Archeo, 2015 (3)<br />pp 6-24</li><li>E. Mittendorf (2017)<br /><em>Publicaties Archeologische Depot Overijssel 6 - Tussen Wal en schip</em></li></ul></div>\n",
+ "code": "deventer-3",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-10 12:27:59",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "910",
+ "firstyearend": null,
+ "id": "669",
+ "lastdate": null,
+ "lastyear": "1020",
+ "lastyearend": null,
+ "lat": "52.2525568",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "IJsselstraat, Deventer, Netherlands",
+ "lon": "6.1523159",
+ "modified_on": "2025-06-27 21:59:19",
+ "name": "Deventer III",
+ "type": "wreck"
+}

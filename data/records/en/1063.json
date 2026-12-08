@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Dutch East Indiaman<br>Built: yard in Rotterdam,, 1686<br>Owner: DEIC chamber of Rotterdam,<br>Tonnage: 323 last<br>Complement: 112</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Doe van der Gaag</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96774\">Details of voyage 5865.1 from Batavia</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0156?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">NA_1.04.02 4932 0156</a></li><li>Dam, Pieter van<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=39&amp;accessor=searchText&amp;view=&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=2\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.2,30</a></li></ul></div>\n",
+ "code": "kapelle",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-16 13:03:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1686",
+ "firstyearend": null,
+ "id": "1063",
+ "lastdate": "1690-09-14",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "62.8000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan, United Kingdom",
+ "lon": "-0.4699643",
+ "modified_on": "2024-11-22 11:24:12",
+ "name": "Kapelle",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Brouwershaven was a war yacht and left Wielingen on January 16, 1627 for the East. She arrived in Batavia on 20 June 1627. The Brouwershaven was used on a route west of India and Persia. In 1632 the yacht was sent to Taiwan.</p> <p>During a storm, Brouwershaven on the southeastern coast of Taiwan got stuck on 28-6-1633</p> <p>The cargo (pepper alum and deer skins) and the guns were salvaged and taken to Fort Zeelandia. The ship itself remained stuck in 7 feet of sand. It was decided not to demolish the ship but to use it (temporarily) as a lookout post/fort. equipped with 3 cannons and a garrison of 15 soldiers.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001520.jpg\" alt=\"Taioan Atlas Blaeu\"> <div class=\"img-source\">Atlas Blaeu</div> </figure> <p><em>Taion, VOC stronghold on Taiwan, fort Zeelandia.</em></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hendrick Claess Jongh</td></tr><tr><th scope=\"row\">Tonnage</th><td>200 ton (100 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0042\">NA 1.04.02 4932 0042</a></li></ul></div>\n",
+ "code": "brouwershaven",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-24 14:59:45",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1626",
+ "firstyearend": null,
+ "id": "723",
+ "lastdate": null,
+ "lastyear": "1633",
+ "lastyearend": null,
+ "lat": "22.6214020",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Yancheng, Taiwan, R.O.C.",
+ "lon": "120.2624706",
+ "modified_on": "2025-06-30 13:07:42",
+ "name": "Brouwershaven",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>32 ships, including the armada's galleys and the vessels from the treasure fleet, were burned. The city of C&aacute;diz was sacked. The sacking of C&aacute;diz in 1596 was one of the worst Spanish defeats in the course of the war, together with the attack on C&aacute;diz of 1587 and the loss of the Invincible Armada in 1588.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Owner: admirality of Amsterdam<br>Master: Willem Hendrick Schouten<br>Armament: 16-24</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "dolfijn-1596",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-20 11:55:01",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1595",
+ "firstyearend": null,
+ "id": "1071",
+ "lastdate": "1596-06-30",
+ "lastyear": "1596",
+ "lastyearend": null,
+ "lat": "36.5864863",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cadiz, Spain",
+ "lon": "-6.3137741",
+ "modified_on": "2024-06-30 12:24:15",
+ "name": "Dolfijn",
+ "type": "wreck"
+}

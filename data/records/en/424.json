@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The so-called <em>Zorrita La Tabla</em> wreck is a Dutch wreck with 6 cannons <em>in situ</em>. The ship has been dated between 1696 and 1723. The original name is not known. The wreck was named after the two Cuban lighthouses between which it lies.</p> <p>The year 1696 is found on a tobacco box found in the wreck. A found copper coin has the year 1723. Due to the location, the artefacts and the dating, it is possible that it concerns the wreck of a Dutch West India Company ship.</p> <p>At the site, six cannons have also been found, most of which are covered with coral, other concretions or sediments. Asides from this, iron shots and ballast stones were found.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001002.jpg\" alt=\"A photo compilation of an historical tobacco box.\"> <div class=\"img-source\">RCE</div> <figcaption class=\"img-description\">The tobacco box found at Zorrita La Tabla.</figcaption> </figure> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00000998.jpg\" alt=\"A photo compilation of several artefacts.\"> <div class=\"img-source\">RCE</div> <figcaption class=\"img-description\">A number of the found artefacts.</figcaption> </figure> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00000999.jpg\" alt=\"A photo compilation of an historical jug.\"> <div class=\"img-source\">RCE</div> <figcaption class=\"img-description\">One of the jugs found at the site.</figcaption> </figure> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001000.jpg\" alt=\"A photo compilation of several artefacts.\"> <div class=\"img-source\">RCE</div> <figcaption class=\"img-description\">Several of the found artefacts, including a ship's bell.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div> <ul> <li>Maximum extension of the site: axis N - S = 25 m; axis E - W = 33 m</li> <li>Area: 825 m<sup>2</sup></li> </ul> </div> <div>&nbsp;</div> <div>&nbsp;</div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The site was partly damaged by archaeological excavations in 1994 and 1997 (11 x 6 x 0.4 m). There is present erosion of seabed and biological deterioration.</p> <p>In 2014, an exposition was organised in Havana on Dutch ships in Cuban water. This was a co-operation between the Cultural Heritage Agency of the Netherlands and the Cuban government. The artefacts found at Zorrita La Tabla were part of this.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001003.jpg\" alt=\"An underwater photo of a concretised cannon.\"> <div class=\"img-source\">RCE</div> <figcaption class=\"img-description\">One of the cannons.</figcaption> </figure> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001004.jpg?modifiedon=1705654346\" alt=\"An underwater photo of a concretised cannon.\"> <div class=\"img-source\">RCE</div> <figcaption class=\"img-description\">One of the cannons.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>NADL<br /><a href=\"https://www.shiplib.org/index.php/zorrita-la-tabla\">Zorrita-la Tabla</a></li><li>Cuban Cultural Ventures<br /><a href=\"https://www.cubanculturalventures.com/nederlandse-scheepswrakken-voor-de-kust-van-cuba/\">Nederlandse aanwezigheid in Cubaanse wateren</a></li></ul></div>\n",
+ "code": "zorrita-la-tabla",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2013-11-28 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1696",
+ "firstyearend": null,
+ "id": "424",
+ "lastdate": null,
+ "lastyear": "1723",
+ "lastyearend": null,
+ "lat": "22.3060000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Archipiélago de los Colorados, Cuba",
+ "lon": "-84.7000000",
+ "modified_on": "2026-09-16 10:24:31",
+ "name": "Zorrita La Tabla",
+ "type": "wreck"
+}

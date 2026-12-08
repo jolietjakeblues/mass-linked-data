@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Recent research has led to a possible identity for the Normans bay Wreck being proposed. as the Dutch warship Wapen van Utrecht.</p> <p>The Wapen van Utrecht was part of the squadron led by Evertsen the youngest in the battle of Beachy Head (10-7-1690) against the French fleet. The ship sank after the battle. Many Dutch ships were severely damaged.</p> <p><strong>Battle of Beachy Head</strong><br>The naval battle was fought between the British-Dutch fleet and the French fleet, conducted by De Tourville. William III was king of England and governor of the Republic since 1688. The deposed Catholic king James I tried to recapture his throne via Ireland with the support of France.</p> <p>The strong French fleet sailed into the Channel at the end of June. The Allied fleet, commanded by Admiral Torrington and Cornelis Evertsen, was ordered to attack.</p> <p>During the battle, the Dutch squadron in particular was attacked and largely destroyed. of the 22 Dutch ships, only 3 remained deployable. 8 line ships were lost. The French did not lose 1 ship.</p> <p>Torrington was later accused of doing too little to help the Dutch squadron. The French achieved the victory but did not exploit it. The British fleet was able to recover. The State fleet, on the other hand, would no longer become the old one.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: 3e charter fregat<br>Armament: 50</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pieter Claassen Dekker</td></tr><tr><th scope=\"row\">People on board</th><td>250</td></tr><tr><th scope=\"row\">Length</th><td>152 feet (46.3 m)</td></tr><tr><th scope=\"row\">Width</th><td>38 feet (11.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1000 ton (500 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Recent research generously funded by Historic England has led to a possible identity for the Normans bay Wreck being proposed. as a Dutch warship.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>nautical archaeology society<br /><a href=\"https://www.nauticalarchaeologysociety.org/normans-bay-wreck\">normans-bay-wreck</a></li><li>Bender, James (2014)<br /><em>Dutch warships in the age of sail</em><br />Seaforth Publishing</li></ul></div>\n",
+ "code": "provincie-utrecht-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-06-22 12:49:44",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1665",
+ "firstyearend": null,
+ "id": "1357",
+ "lastdate": "1690-07-10",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "50.8190193",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Normans bay, United Kingdom",
+ "lon": "0.3957367",
+ "modified_on": "2026-11-15 11:49:24",
+ "name": "Provincie Utrecht",
+ "type": "wreck"
+}

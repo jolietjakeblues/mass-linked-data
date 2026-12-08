@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Luipaard (the Leopard) perished on a reef south of Sulawesi on March 4 1650 when a convoy of five ships (the Tiger, Leopard, Bergen op Zoom, Aagtekerke and the Juffer) set sail for Ternate on a reef near Pulua Boeton. All 5 ships were lost. The crew (581 men) was saved and also most of the cargo was retained.</p> <p>The remaining cargo was brought to Ternate by the Concordia. The crew members of the ships went to Batavia with a self-built ship from the wreckage, called 't Jagt van Vijven.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>320 ton (160 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.02/invnr/1179B/file/NL-HaNA_1.04.02_1179B_0405?eadID=1.04.02&amp;unitID=1179B&amp;query=1179A\">NL-HaNA_1.04.02_1179B_0405</a></li><li>Coolhaas, J. P.<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=484&amp;accessor=search_in_text&amp;source=2&amp;accessor_href=search_in_text%2Findex_html%3Fsearch_term%253Austring%253Autf-8%3DJuffer%26source_id%3D&amp;view=\">Generale missiven van gouverneurs-generaal en raden aan heren XVII der Verenigde Oostindische Compagnie</a></li><li>R. Bruijn, F.S. Gaastra, I. Schöffer,<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91697\">DAS 0580.1</a></li><li>Liebner, H, et al<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000304.pdf\">Pra-Survey at Sagori Island, Southeast Sulawesi, Indonesia, the Scene of the Loss of a Dutch East India Company Fleet in 1650.</a></li></ul></div>\n",
+ "code": "luipaard",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-10 11:52:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1641",
+ "firstyearend": null,
+ "id": "632",
+ "lastdate": "1650-03-04",
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "-5.3674648",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sagori, A reef near pulau Kabaena, Sulawesi, Indonesia",
+ "lon": "121.7389419",
+ "modified_on": "2025-09-25 11:16:26",
+ "name": "Luipaard",
+ "type": "wreck"
+}

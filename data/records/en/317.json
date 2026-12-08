@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>Vlissingen</strong></em> was an East indiaman that sailed between the Netherlands and the East Indies for the Dutch East India Company (VOC). She left for her fifth journey to the East from Rammekens in 1747. She never made it to the Cape. It is possible that the ship was lost because she was in poor condition due to her previous voyages, and most of her crew was sick, which could also have contributed to her loss. It is likely that these factors combined with bad weather caused the sinking of the Vlissingen.</p> <p>She was later&nbsp;discovered to be in the&nbsp;Meob Bay in Namibia.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000655.jpg\" alt=\"Map of Africa. \"> <figcaption class=\"img-description\">Map of Africa. (Source: atlas of mutual heritage).</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Dutch East Indiaman (spiegelretourschip)<br>Built: 1732<br>Yard: Zeeland<br>Chamber: VOC Zeeland<br>Length: 130 (Amsterdam) ft<br>Master: Adriaan Kakelaar<br>Complement: 214<br>Tonnage: 325 last</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000654.jpg\" alt=\"Model of Ship Gerechtigheid from the same period as Vlissingen.\"> <figcaption class=\"img-description\">Model of Ship Gerechtigheid from the same period as Vlissingen.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck site of Vlissingen was found in the early 1990's after some coins from the wreck were found on the beach of Meob Bay, which instigated a search for the wreck.</p> <p>In 1993, the Meob Bay Shipwreck was initiated, and several surveys have been done since on the wreck site. The first survey yielded 928 items from the wreck, most of which were coins found scattered throughout the bay, however no specific location of the wreck was found. More fieldwork has been planned for the site in the future, which will hopefully provide more insight into the ship and her artifacts.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94462\">DAS 3389.5</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0198?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen</a></li></ul></div>\n",
+ "code": "vlissingen-1720",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-06-26 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1732",
+ "firstyearend": null,
+ "id": "317",
+ "lastdate": null,
+ "lastyear": "1747",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": null,
+ "modified_on": "2025-06-19 20:46:27",
+ "name": "Vlissingen",
+ "type": "wreck"
+}

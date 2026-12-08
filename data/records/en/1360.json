@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Susanna made 4 retour trips before remaining in the region. After a number of round trips, a ship was often technically unable to make the long and dangerous voyage. They were then deployed in the archipelago itself.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>300 ton (150 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97638\">DAS 6807.3</a></li></ul></div>\n",
+ "code": "suzanna",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-06-25 11:52:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1721",
+ "firstyearend": null,
+ "id": "1360",
+ "lastdate": null,
+ "lastyear": "1737",
+ "lastyearend": null,
+ "lat": "-6.5608006",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Rembang, Indonesia",
+ "lon": "111.3680665",
+ "modified_on": "2026-05-20 14:53:00",
+ "name": "Suzanna",
+ "type": "wreck"
+}

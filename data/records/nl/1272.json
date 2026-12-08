@@ -1,12 +1,12 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Valk vertrok voor haar tweede uitreis naar Indie uit Texel 11 oktober 1790..</p> <p>Strandde 27 februari 1791 op de zandbanken bij Yarmouth</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: in Amsterdam, 1785 gekocht<br>Tonnage: 300 last<br>Complement: 75<br>Kapitein/Master: George Gottlieb Hebner</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Huygens ING.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95720\">DAS 4682.2.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Valk vertrok voor haar tweede uitreis naar Indi&euml; uit Texel 11 oktober 1790..</p> <p>Strandde 27 februari 1791 op de zandbanken bij Yarmouth.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4935/file/NL-HaNA_1.04.02_4935_0249?eadID=1.04.02&amp;unitID=4935&amp;query=\">&sup1;</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: in Amsterdam, 1785 gekocht<br><br><br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Hebner, George Gottlieb</td></tr><tr><th scope=\"row\">Lengte</th><td>136 Amsterdamse&nbsp;voet (38,5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>300 ton (150 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Huygens ING<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95720\">DAS 4682.2</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4935/file/NL-HaNA_1.04.02_4935_0248?eadID=1.04.02&amp;unitID=4935&amp;query=\">NL-HaNA_1.04.02_4935_0248</a></li></ul></div>\n",
  "code": "valk-1785",
  "country": "Nederland",
  "countrycode": "NL",
  "created_on": "2020-03-31 14:54:12",
  "deleted_on": null,
- "feet": "feet",
+ "feet": "adam_feet",
  "firstdate": null,
  "firstyear": "1785",
  "firstyearend": null,
@@ -21,7 +21,7 @@
  },
  "location": "Yarmouth, Verenigd Koninkrijk",
  "lon": "-1.5135727",
- "modified_on": "2024-12-17 10:34:54",
+ "modified_on": "2025-12-03 10:35:32",
  "name": "Valk",
  "type": "wreck"
 }

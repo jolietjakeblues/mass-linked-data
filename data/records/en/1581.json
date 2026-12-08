@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Lady Everhardina was imposed 2 years after her first return trip due to the Fourth English War (1780-1784).</p> <p>On her second voyage, the ship arrived in Batavia on April 24, 1784. On her follow-up trip to Japan, the Lady Everhardina, who had left Batavia together with the Ouwerkerk, was caught in a violent storm (July 25). The next day the Ouwerkerk lost sight of the Lady Everhardina. The badly damaged Lady Everhardina was believed to have gone to the Chinese coast to seek a safe haven. The Lady Everhardina was never heard from again.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>140 Amsterdam&nbsp;feet (39.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95473\">DAS 4422.2</a></li><li><a href=\"https://dekok.xyz/htrsearch/transcriptie?scan=111808&amp;query=Everhardina&amp;varianten=2&amp;archief=VOC\">VOC-archief, inventarisnummer 7644 (scan 118)</a></li></ul></div>\n",
+ "code": "vrouwe-everhardina",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-31 15:50:16",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1776",
+ "firstyearend": null,
+ "id": "1581",
+ "lastdate": "1784-07-25",
+ "lastyear": "1784",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Chinese Zee",
+ "lon": null,
+ "modified_on": "2025-04-11 17:13:00",
+ "name": "Vrouwe Everhardina",
+ "type": "wreck"
+}

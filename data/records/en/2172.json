@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type : fregat&nbsp;<br>Owner: gehuurd van Venetische marine<br>Dimensions: 120 x 35,5 x 6,5 Amst. ft<br>Armament&nbsp;: 28<br>Complement 100 crew, 25 soldiers</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Sonne, Herman</td></tr><tr><th scope=\"row\">People on board</th><td>125</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://archive.org/details/letterspapersrel0004gard/page/308/mode/2up\">Letters and papers relating to the First Dutch War, 1652-1654</a></li><li><em>NIMH scheepsdocumentatie nr 577</em></li><li>Warnsinck, J.C.M. (1940)<br /><a href=\"https://www.delpher.nl/nl/boeken/view?query=Van+vlootvoogden+en+zeeslagen&amp;coll=boeken&amp;identifier=MMKB18B:058246000:00249\">Van vlootvoogden en zeeslagen</a><br />pp 221,223</li></ul></div>\n",
+ "code": "madonna-della-vignia",
+ "country": "Italy",
+ "countrycode": "IT",
+ "created_on": "2020-09-24 11:14:40",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1648",
+ "firstyearend": null,
+ "id": "2172",
+ "lastdate": "1653-03-14",
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "43.5477394",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Livorno, Italy",
+ "lon": "10.2862501",
+ "modified_on": "2025-06-07 14:02:24",
+ "name": "Madonna della Vignia",
+ "type": "wreck"
+}

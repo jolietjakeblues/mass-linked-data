@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In the night of 4 to 5 May 1943, the RAF carried out a massive bombing raid on Dortmund in the Ruhr area. The largest number of bombers ever sent to a single target in a single night. A total of 596 aircraft take off from the various bases in England.</p> <p><strong>German abwehr</strong><br>The German interception service on the Channel has noticed the busy radio traffic over East England and has drawn its conclusion. The crews of Nachtjagdgeschwader 1 and 2 prepare themselves at their bases in Leeuwarden, Bergen, Twente, Deelen, Venlo and Gilze-Rijen to intercept the enemy bombers.</p> <p>At 10:05 pm the Avro Lancaster Mk. I W4784 of No. 101 Squadron up from RAF Holme-on-Spalding Moor in Yorkshire.</p> <p>The aircraft has only flown for 12 hours and then it goes wrong. Around midnight Ofw. Fritz Kruse from 3./NJG1 radar contact. Cautiously, he creeps up and fires on the Stirling W4784. The aircraft crashed into the IJsselmeer at 00.10, 1 km north of Spakenburg. All crew members are killed.</p> <p>Thirty-one aircraft do not return to their base after the mission. <br>(Source: <a href=\"https://www.flevolanderfgoed.nl/home/erfgoed/zuidelijk-flevoland-2/vliegtuigwrakken/avro-lancaster-i-w4784.html\">Flevoland Heritage</a>)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Avro Lancaster Mk. I serienummer W4784, rompcode SR-E&nbsp;<br>Gebouwd: Metropolitan Vickers</p> <p>Complement: <br>piloot Sgt. William Nicholson, die deze nacht zijn eerste missie vliegt als Captain.<br>Boordwerktuigkundige Sgt. Bernard William Squires,<br>navigator F/O Norman Ainsworth, <br>bommenrichter F/O Harold Keith Wainer, <br>radiotelegrafist/boordschutter Sgt. Geoffrey Eastwood, <br>boordschutter Sgt. Dennis William Rowley, Sgt. George Brick.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Flevoland Erfgoed<br /><a href=\"https://www.flevolanderfgoed.nl/home/erfgoed/zuidelijk-flevoland-2/vliegtuigwrakken/avro-lancaster-i-w4784.html\">Avro Lancaster Mk. I W4784</a></li></ul></div>\n",
+ "code": "avro-lancaster-mk-i-w4784",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2020-10-16 13:39:16",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1942",
+ "firstyearend": null,
+ "id": "2245",
+ "lastdate": "1943-05-05",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "52.2502277",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Spakenburg, Netherlands",
+ "lon": "5.3768517",
+ "modified_on": "2025-06-11 19:31:11",
+ "name": "Avro Lancaster Mk. I W4784",
+ "type": "plane"
+}

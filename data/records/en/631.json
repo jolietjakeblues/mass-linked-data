@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Aagtekerke was deployed in the inter regional; between Batavia and Japan (Deshima) and in the Indonesian archipelago.</p> <p>The Aagtekerke (Aechtekercke) was the fastest ship in a fleet of&nbsp;five VOC ships&nbsp;(De Tijger, Juffer, Luipaard&nbsp;&amp; Bergen op Zoom) going from Batavia to Ternate with provisions and soldiers.</p> <p>After having passed the Straits of Selayar, South Sulawesi. The Aagtekerke, the fastest in the fleet, went ahead to inspect an unidentified vessel sighted in the course of the fleet. In doing so the Aagtekerke ran far ahead. When the main body of the fleet had caught up, course was changed more to the South.</p> <p>Aan hour before daybreak of March 4, 1650, the ships ran &lsquo;gezamenlijck opt Riff vant eylandt Comboina&rsquo;. (Coolhaas, 471)</p> <p>All ships perished but crew and part of the cargo could be saved. The Aagtekerke was stuck but sound seated on the reef.</p> <p>The remaining cargo was brought to Ternate by the Concordia yacht and the crew of the ships went to Batavia with a self-built ship from the wreckage, called 't Jagt van Vijven.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>120 ton (60 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Coolhaas, W. Ph. (1964)<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=484&amp;accessor=search_in_text&amp;source=2&amp;view=&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D\">Generale missiven van gouverneurs-generaal en raden aan heren XVII der Verenigde Oostindische Compagnie</a><br />Martinus Nijhoff, 's-Gravenhage</li><li><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.02/invnr/1179B/file/NL-HaNA_1.04.02_1179B_0405?eadID=1.04.02&amp;unitID=1179B&amp;query=1179A\">NL-HaNA_1.04.02_1179B_0405</a></li><li>Liebner, H, et al (2016)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000304.pdf\">Pra-Survey at Sagori Island, Southeast Sulawesi, Indonesia, the Scene of the Loss of a Dutch East India Company Fleet in 1650</a></li></ul></div>\n",
+ "code": "aagtekerke-1643",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-10 11:06:06",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1643",
+ "firstyearend": null,
+ "id": "631",
+ "lastdate": "1650-03-04",
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "-5.3660805",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sagori, reef near pulau Kabaena, Sulawesi, Indonesia",
+ "lon": "121.7366848",
+ "modified_on": "2025-09-25 11:13:32",
+ "name": "Aagtekerke",
+ "type": "wreck"
+}

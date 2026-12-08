@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 10.00 hours on 1 June 1943, U-178 fired a spread of two torpedoes at convoy CD-20 and heard one detonation but could not observe the results. The Salabangka (Master H.A. Broere) in station #51 was struck by one torpedo on the starboard side in the engine room. The explosion killed ten men and destroyed the starboard lifeboats. The ship lost all electrical power and developed a heavy list to port, so the crew was forced to abandon ship after ten minutes.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Broere H.A.</td></tr><tr><th scope=\"row\">People on board</th><td>85</td></tr><tr><th scope=\"row\">Tonnage</th><td>6586 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=5664\">Salabangka ID 5664</a></li><li>Uboat.net<br /><a href=\"https://uboat.net/allies/merchants/crews/ship2942.html\">Crew list Slabangka</a></li><li>Haersolte, J.W.J. van (ed) (1947)<br /><em>Scheepsrampen in  oorlogstijd, nr. 270</em></li></ul></div>\n",
+ "code": "salabangka",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-12-03 20:22:08",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1920",
+ "firstyearend": null,
+ "id": "2737",
+ "lastdate": "1943-06-01",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "-31.1860189",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Glenmore Beach, South Africa",
+ "lon": "30.3991699",
+ "modified_on": "2025-06-14 21:07:20",
+ "name": "Salabangka",
+ "type": "wreck"
+}

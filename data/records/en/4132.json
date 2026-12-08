@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>In 1948 werd een scheepswrak aangetroffen op kavel R43 in de Noordoostpolder. Nog datzelfde jaar werd het opgegraven middels de kwadrantenmethode, hoewel bleek dat het wrak reeds door arbeiders verstoord was en er een drainagesleuf doorheen was aangelegd.</p> <p>Het bleek te gaan om een praamachtig vrachtschip van 16,4 m lang, 3,54 m breed en een 1,1 m hol/diep.&nbsp;In het wrak bevond zich een lading blokken van Bentheimer zandsteen.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p><strong>Leeuwen monument<br></strong>Na de opgraving werden deze hergebruikt in de sokkel voor het Leeuwenmonument dat in Emmeloord werd geplaatst ter ere van het 10 jarig bestaan van de Noordoostpolder in 1952.</p> <p>In 1964 werden deze echter weer weggehaald, waarna de heer Togtema, pachter van kavel R43, verzocht de blokken terug te krijgen.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004593.webp\" alt=\"\"> <div class=\"img-source\">emmeloord.info</div> </figure> <p>Zo geschiedde, en de boerderij die de naam 'De 14 blokken' had gekregen (adres: Oosterringweg 4, Marknesse) werd van platen met inscripties voorzien die verhaalden van de herkomst van de blokken uit het scheepswrak gevonden op kavel R43.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004594.png\" alt=\"\"> <div class=\"img-source\">emmeloord.info</div> </figure> <p><em>4 van de 14 stenen zijn nog behouden gebleven en ingemetseld in de stal van de boerderij.</em></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"nl\"><p>Een praam is een platbodem vaartuig voor ondiepe binnenwateren. De functie van een praam is het vervoer van landbouwproducten, turf, bagger, vee, riet, stro, bomen en planten. Ze komen al in de Romeinse tijd voor op onze rivieren en blijven tot in de 20e eeuw bestaan.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004595.jpg\" alt=\"\"> <div class=\"img-source\">Wikimedia Commons</div> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-xzf-wkka\">Opgravingsdocumentatie scheepswrak NR43</a></li><li>Flevoland Erfgoed<br /><a href=\"https://www.flevolanderfgoed.nl/home/erfgoed/noordoostpolder-2/scheepswrakken/scheepswrak-nr43.html\">Praam NR43</a></li></ul></div>\n",
+ "code": "nr43",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4132",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": "1700",
+ "lat": "52.7168810",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Oosteringweg, Netherlands",
+ "lon": "5.8684220",
+ "modified_on": "2025-11-29 17:31:48",
+ "name": "NR43",
+ "type": "wreck"
+}

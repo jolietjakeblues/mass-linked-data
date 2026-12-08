@@ -1,0 +1,27 @@
+{
+ "author": "Charlotte de Hoogd",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The fluyt ship&nbsp;<em>Jonker</em>&nbsp;sailed for the Dutch East India Company (VOC). She was sent to the East to serve as a ship sailing for the inter-Asiatic trade.</p> <p>On 21 October 1647, the ship <em>Jonker</em> was lost during her voyage coming from Japan. She wrecked at Wankang near Guangzhou in China. During this event 55 of the 90 people on board drowned and the ship was lost with an enormous load of silver and copper. This voyage was only her first return during her inter-Asiatic travels.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000744.jpg\" alt=\"Jonker\"><figcaption class=\"img-description\">A fluyt ship.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The fluyt ship&nbsp;<em>Jonker</em> was built in Amsterdam for the Amsterdam Chamber of the VOC.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>90</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Some copper from the wreck was salvaged a few years after it had sunk. This attempt to salvage some of the cargo of the shipwreck happened in 1652 and was done by Chinese divers. Archaeologically nothing is known about the salvage of the ship, research done on the ship or the finds that were done during the excavation.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000743.jpg\" alt=\"Fluytship ca.1650, J.Th. Blankenhoff\"><figcaption class=\"img-description\">&nbsp;Fluyt ship ca. 1650, J.Th. Blankenhoff.</figcaption></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91759\">Details of voyage 0642.1 from Texel to Batavia</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=2&amp;page=334&amp;accessor=search_in_text&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D334%26source%3D2%2\">Generale missiven Deel 2, 321</a></li></ul></div>\n",
+ "code": "jonker",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-10-09 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1645",
+ "firstyearend": null,
+ "id": "336",
+ "lastdate": "1647-10-21",
+ "lastyear": "1647",
+ "lastyearend": null,
+ "lat": "22.6000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wankang, Guangzhou, China",
+ "lon": "114.4000000",
+ "modified_on": "2025-03-31 15:21:24",
+ "name": "Jonker",
+ "type": "wreck"
+}

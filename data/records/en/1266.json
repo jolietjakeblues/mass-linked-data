@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong> The Trompetter</strong> </em>was taken by the French near the shetlands and was burned.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Frigatte<br>Built: yard Oosterburg, Amsterdam, 1691<br>Owner: VOC Chamber Amsterdam</p> <p>Length: 93,7 vt<br>Tonnage: 158<br>Complement: 80<br>Master: Sieuwer Karstensz.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Sieuwer Karstensz.</td></tr><tr><th scope=\"row\">Length</th><td>95 Amsterdam&nbsp;feet (26.9 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92692\">DAS 1632.1</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000248.jpg\">NA 1.04.11.01.01. 551-184, Lijst van alle zoodanige Schepen</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=Trompetter&amp;coll=ddd&amp;sortfield=date&amp;page=3&amp;facets%5Bperiode%5D%5B%5D=2%7C17e_eeuw%7C1690-1699%7C1691%7C&amp;identifier=MMSAA06:165522253:mpeg21:a00004&amp;resultsidentifier=MMSAA06:165522253:mpeg21:a00004&amp;rowid=10\">Amsterdamse Courant (28-8-1691)</a></li></ul></div>\n",
+ "code": "trompetter",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-30 13:28:46",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1691",
+ "firstyearend": null,
+ "id": "1266",
+ "lastdate": null,
+ "lastyear": "1691",
+ "lastyearend": null,
+ "lat": "56.0545938",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Berwick, United Kingdom",
+ "lon": "-1.9348834",
+ "modified_on": "2024-12-23 10:50:57",
+ "name": "Trompetter",
+ "type": "wreck"
+}

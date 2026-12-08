@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>16 March 1941: Scharnhorst and Gneisenau capture or sink the British merchantmen Simnia (6,197 GRT), San Casimiro (8,046 GRT), British Strength (7,139 GRT), Athelfoam (6,554 GRT), and the Norwegian Bianca (5,684 GRT) and Polykarb (6,405 GRT), all from a dispersed convoy. Approximate position 40&deg; 30' North, 43&deg; 45' West. The search continues, and later in the day, they sink the Norwegian Granli (1,577 GRT), the British Demeterton (5,200 GRT), Sardinian Prince (3,200 GRT), Silverfir (4,347 GRT), Royal Crown (4,364 GRT), Empire Industry (3,648 GRT), and Rio Dorado (4,500 tons), the French Myson (4,564 GRT), the Dutch Mangkai (8,290 GRT), and the Danish Chilean Reefer (1,739 GRT).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Name: Kronenfels (1915) Stg. Lawrence (1919-1922) Scheer (1922-1940) Mangkai (1940-41)<br>Type: Steam Freighter<br>Built: 1915, Flensburger Schiffsbau-Gesellschaft A.G., Flensburg, (D)<br>Owner 1: Deutsche Dampfschifffahrts-Gesellschaft 'Hansa' A.G., Bremen.<br>Owner 2: N.V. Rotterdamsche Lloyd te Rotterdam (v.a. 1940)<br>Dimensions: 77.90 x 62.30 x 32.70 Feet (British)<br>Tonnage: 8298<br>Propulsion: Steam, Quadruple Expansion. Power: 3800<br>Speed: 11<br>Complement:<br>Master: K. Brunner</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Brunner, K.</td></tr><tr><th scope=\"row\">Length</th><td>478 feet (145.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>62 &frac14; feet (19 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>8298 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip?id=3951\">marhisdata id 3951</a></li></ul></div>\n",
+ "code": "mangkai",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-03 14:23:59",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1915",
+ "firstyearend": null,
+ "id": "1110",
+ "lastdate": "1941-04-07",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "50.6872938",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Atlantic Ocean",
+ "lon": "-43.7607411",
+ "modified_on": "2025-02-06 12:11:52",
+ "name": "Mangkai",
+ "type": "wreck"
+}

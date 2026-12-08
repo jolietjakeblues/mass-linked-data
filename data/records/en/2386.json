@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On 1 March 1942 at 11:35pm Rooseboom was steaming in the Indian Ocean west of Sumatra when she was spotted by the Imperial Japanese Navy submarine I-59 (which later was renumbered I-159) under the command of Lieutenant Commander Yoshimatsu Tamori and torpedoed.[3] Rooseboom capsized and sank rapidly at 00&deg;15&prime;N 086&deg;50&prime;E,[3] leaving one lifeboat and 135 people in the water. Eighty people were in the lifeboat, which designed to hold 28; the rest clung to flotsam or floated in the sea. The Dutch freighter Palopo picked up two of the survivors nine days later. Until the end of the World War II they were assumed to be the only survivors.[2]</p> <p>The lifeboat<br>The story of the survivors on the lifeboat was told by Walter Gardiner Gibson (a corporal from the British Army&prime;s Argyll and Sutherland Highlanders) in a book in 1952; he is the only known surviving witness of the events that occurred on the lifeboat over the 26 days after Roosebaum sank. His tale was told to the British authorities after the war but was first heard publicly in court in Edinburgh, Scotland, in 1949 in order to confirm that Major Angus Macdonald was dead so that his estate could be settled.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Boon, M.C.A.</td></tr><tr><th scope=\"row\">Power</th><td>775 hp</td></tr><tr><th scope=\"row\">Length</th><td>230 feet (70.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>38 feet (11.6 m)</td></tr><tr><th scope=\"row\">Draft</th><td>10 &frac12; feet (3.2 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1030 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritieme Historische Data<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=5579\">ROOSEBOOM - ID 5579</a></li><li>Sensuikan<br /><a href=\"http://www.combinedfleet.com/I-159.htm\">IJN Submarine I-159: Tabular Record of Movement</a></li><li><a href=\"https://www.oorlogsbronnen.nl/thema/Scheepsramp%20Rooseboom\">oorlogsbronnen</a></li><li>wikipedia.org<br /><a href=\"https://en.wikipedia.org/wiki/SS_Rooseboom\">Rooseboom</a></li></ul></div>\n",
+ "code": "rooseboom",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-24 16:38:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1926",
+ "firstyearend": null,
+ "id": "2386",
+ "lastdate": null,
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "0.1500000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan",
+ "lon": "86.5000000",
+ "modified_on": "2025-12-22 12:02:15",
+ "name": "Rooseboom",
+ "type": "wreck"
+}

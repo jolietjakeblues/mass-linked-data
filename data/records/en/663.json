@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Utrecht 2 was a expanded logboat of oak (dimensions 12.8 by 3 meters) that was found in 1974 in Waterstraat in the City of Utrecht. The remains of the ship are very similar to the Utrecht 1.</p> <p>The Utrecht 1 boat is the first and best known example of several expanded log boat finds with similar features, labelled the 'Utrecht type'.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001117.jpg\" alt=\"Utrecht 1\"></figure> <p><em>Draswing&nbsp;of a extended logboat of the Utrecht type.</em></p> <p>No iron was used in the construction of the boat. Due to the archaeological context, the ship is dated at the beginning of the eleventh century.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Moortel, A. van de, 2009: The Utrecht Ship Type. An Expanded Logboat Tradition in its Historical Context, in: R. Bockius (ed.), Between the Seas. Trans-fer and Exchange in Nautical Technology. Eleventh International Symposium on Boat and Ship Ar</em></li><li>Brouwers,  W. , Jansma, E. Manders, M. (2015)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000086.pdf\">Middeleeuwse scheepsresten in Nederland, de vroege middeleeuwen 500-1050</a><br />Archeobrief, 2015 (3)</li></ul></div>\n",
+ "code": "utrecht-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-09 11:14:51",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1000",
+ "firstyearend": null,
+ "id": "663",
+ "lastdate": null,
+ "lastyear": "1030",
+ "lastyearend": null,
+ "lat": "52.0952804",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Waterstraat, Utrecht, Netherlands",
+ "lon": "5.1151507",
+ "modified_on": "2025-12-15 11:32:34",
+ "name": "Utrecht 2",
+ "type": "wreck"
+}

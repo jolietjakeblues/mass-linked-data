@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Gekroonde Burch was part of the State squadron in the fleet of William III in the naval battle near the South English Beachy Head that was fought on July 10, 1690 as part of the Nine Years' War. The naval battle was fought between the British-Dutch fleet under Admiral Arthur Torrington and the French fleet under De Tourville. (see: Battle of Beachy Head).</p> <p>The Gekroonde Burch was badly dammaged. To avoid capture the ship was burnt by her own crew.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: ship of the line 2e charter<br>Owner: admiraliteit Zeeland<br>Vice admiral: Karel van der Putte<br>Armament: 62</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>350</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender, J.<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=893\">Dutch Warships in the Age of Sail 1600 - 1714</a></li></ul></div>\n",
+ "code": "gekroonde-burg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-06-30 11:36:45",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1682",
+ "firstyearend": null,
+ "id": "1368",
+ "lastdate": "1690-07-10",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "50.7381850",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Beachy Head, Eastbourne, United Kingdom",
+ "lon": "0.2494669",
+ "modified_on": "2025-06-10 15:53:13",
+ "name": "Gekroonde Burg",
+ "type": "wreck"
+}

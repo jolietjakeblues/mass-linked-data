@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Lost on a voyage to Japan in 1724.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Amsterdam, 1721. For the VOC Chamber Amsterdam<br>Length: 145 ft<br>Tonnage: 800 (400 last)<br>Master: Gerbrand Mamus</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93547\">DAS number 2499.1</a></p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93547\">Details of voyage 2499.1 from Texel to Batavia</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000198.jpg\">Lijst van alle zoodanige Schepen in soorten als bij de Generale Oostindische Compagnie zijn gemaekt oft gekocht als gehuurt alsmede waer oft de zelfde zijn agter gebleven ofte verongelukt als genoomen en verbrand, vermist</a></li></ul></div>\n",
+ "code": "apolonia-3",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-09 18:28:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1721",
+ "firstyearend": null,
+ "id": "814",
+ "lastdate": null,
+ "lastyear": "1724",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": null,
+ "modified_on": "2024-06-04 14:53:20",
+ "name": "Apolonia",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Rotterdam, 1703&nbsp;<br>Owner: Admiraliteit Rotterdam (Maze)</p> <p>Dimensions: 145 x 38 x 16 ft<br>Armament: 54</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Albert van Hoogeveen</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Glavimans<br /><a href=\"http://rjb.x-cago.com/GARJB/1900/12/19001231/GARJB-19001231-0129/story.pdf\">Schepen op de admiraliteitswerf gebouwd</a></li><li>HTR Hub [htrhub.dekok.xyz]<br /><a href=\"https://htrhub.dekok.xyz/document/admiraliteiten/U1D6VUn-?query=starrenburg&amp;page=10&amp;position=8&amp;spelling=2&amp;sensitivities=2&amp;invFrom=1&amp;invTo=630\">Verbalen van de Haagsche Besognes.</a></li><li>delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Lepelaar&amp;coll=ddd&amp;sortfield=date&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=1%7C18e_eeuw%7C1730-1739%7C&amp;identifier=ddd:010725848:mpeg21:a0005&amp;resultsidentifier=ddd:010725848:mpeg21:a0005&amp;rowid=1\">'s Gravenhaegse courant 16-10-1730</a></li></ul></div>\n",
+ "code": "lepelaar",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-11-07 11:17:28",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1703",
+ "firstyearend": null,
+ "id": "881",
+ "lastdate": null,
+ "lastyear": "1730",
+ "lastyearend": null,
+ "lat": "51.8325952",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Hellevoetsluis, Netherlands",
+ "lon": "4.0696449",
+ "modified_on": "2025-10-28 15:44:10",
+ "name": "Lepelaar",
+ "type": "wreck"
+}

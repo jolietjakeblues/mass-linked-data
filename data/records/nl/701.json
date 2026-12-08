@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Type: small ship, maybe even a chaloupe or smal yacht.<br>Tonnage: 15 last<br>Complement: 18<br>Armament: 4 bronze 4 iron cannons</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li><em>De Laet III. 135.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Canari Voghel</em> was een klein jacht van de WIC. In 1633 werd het naar Guyana gestuurd om landingen van Portugese troepen te voorkomen. Later werd het schip ingezet in Brazili&euml;. Het is waarschijnlijk rond&nbsp;1638 in Cubaanse wateren vergaan.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: klein jacht</p> <p>WIC kamer: Amsterdam</p> <p>Tonnage: 15 last</p> <p>Bemanning: 18 (later 19)</p> <p>Bewapening: 4 bronzen en 4 ijzeren kanonnen (later&nbsp;5 en 2)</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001189.jpg?modifiedon=1705654357\" alt=\"Een schilderij in kleur van een klein zeilschip.\"> <div class=\"img-source\">Maritiem Museum Rotterdam</div> <figcaption class=\"img-description\">Een klein jacht, detail van een schilderij door Jacob van Strij, 18e eeuw.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Laet, J. de<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/320/mode/2up?q=canari\">Histori ofte Iaerlijck Verhael, deel III</a><br />pp 4, 135, 320, 338, 339, 341, 347, 361, 363,</li></ul></div>\n",
  "code": "canarie-vogel",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Near Organos Cuba, Gulf of Mexico, Cuba",
  "lon": "-85.1791988",
- "modified_on": "2025-06-07 13:57:32",
+ "modified_on": "2026-09-16 12:25:52",
  "name": "Canari voghel",
  "type": "wreck"
 }

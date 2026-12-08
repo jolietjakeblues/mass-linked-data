@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Westwoud vertrok 11 mei 1663 van Enkhuizen via de Kaap naar Batavia. aankomst 21-12-1663. Daarna werd de fluit ingezet in de Intra-Aziatische handel.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: werf te Enkuizen, 1663<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>47</td></tr><tr><th scope=\"row\">Tonnage</th><td>212 ton (106 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92115\">DAS 0998.1</a></li></ul></div>\n",
+ "code": "westwoud",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-10 12:21:04",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1662",
+ "firstyearend": null,
+ "id": "2225",
+ "lastdate": "1673-04-16",
+ "lastyear": "1673",
+ "lastyearend": null,
+ "lat": "22.3670558",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Houghli, India",
+ "lon": "90.6299565",
+ "modified_on": "2025-01-10 16:04:09",
+ "name": "Westwoud",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De <em><strong>Kidoel</strong></em> werd in 1928 in dienst genomen voor de Koninklijke Pakketvaart Maatschappij in Nederlands Indi&euml;.</p> <p>Op 07 maart 1942 werd het schip in de haven van Tjilatjap bij een Japans bombardement geraakt en gezonken.</p> <p>Het schip werd door de Japanners augustus 1943 geborgen en hersteld.</p> <p>Ze kwam in dienst bij de Japanners als m.s. <em>Haruno Maru</em>.</p> <p>Na de oorlog werd het wrak van de Kidoel aangetroffen in de haven van het eilandje Sabang. Aldaar gezonken tijdens de operatie Cockpit na een Amerikaanse luchtaanval op 19-04-1944.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004210.jpg\" alt=\"View of the attack on Sabang, Netherlands East Indies, on 19 April 1944 by aircraft from the aircraft carriers USS Saratoga (CV-3) and HMS Illustrious (87) during \"> <div class=\"img-source\">wiki</div> </figure> <p>De aanval op Sabang 19 april 1944.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004209.png\" alt=\"Kidoel in de tropen\"> <div class=\"img-source\">Marhisdata</div> </figure> <p>De Kidoel aangepast voor dienst in de tropen.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: Nederlandsche Dok- en Scheepsbouw Maatschappij V.o.F., Amsterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>189 feet (57.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>33 &frac12; feet (10.2 m)</td></tr><tr><th scope=\"row\">Draft</th><td>12 &frac34; feet (3.9 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>775 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>marhisdata<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=3437\">Kidoel ID 3437</a></li></ul></div>\n",
+ "code": "kidoel",
+ "country": "Japan",
+ "countrycode": "JP",
+ "created_on": "2024-06-24 13:08:01",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1927",
+ "firstyearend": null,
+ "id": "4199",
+ "lastdate": "1944-04-19",
+ "lastyear": "1944",
+ "lastyearend": null,
+ "lat": "5.8825461",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sabang, Indonesia",
+ "lon": "95.3207483",
+ "modified_on": "2025-06-16 22:15:04",
+ "name": "Kidoel",
+ "type": "wreck"
+}

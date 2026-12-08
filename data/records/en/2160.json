@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Stayed in the Indies and lost north of Formosa, 1630.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>250 ton (125 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91322\">DAS 284.1</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/taiwan/#page=46&amp;accessor=search_in_text&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Ftaiwan%2Fsearch_in_text%2Findex_html%3Fpage%3D0%26source%3D1%26id%3Dsearch_in_t\">De dagregisters van het kasteel Zeelandia, Taiwan 1629-1662</a></li></ul></div>\n",
+ "code": "woerden-1621",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-18 10:12:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1621",
+ "firstyearend": null,
+ "id": "2160",
+ "lastdate": null,
+ "lastyear": "1628",
+ "lastyearend": null,
+ "lat": "25.2981895",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": " Taiwan, Taiwan, R.O.C.",
+ "lon": "121.5012505",
+ "modified_on": "2025-07-05 11:16:53",
+ "name": "Woerden",
+ "type": "wreck"
+}

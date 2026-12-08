@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>The <em>Hogergeest</em> was wrecked in a north-westerly gale on the same day as the <em>Goede Hoop</em> and the <em>Oranje</em>, breaking up quickly when it reached the shore. In a heroic act, the quartermaster from another vessel, Joachim Willems, swam with a line from the shore to the wreck, enabling most of the crew to be rescued.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jacob Ter Huisen</td></tr><tr><th scope=\"row\">People on board</th><td>106</td></tr><tr><th scope=\"row\">Tonnage</th><td>222 ton (111 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of the <em>Hogergeest</em> lies beneath reclaimed land and has not yet been found.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96813\">Details of voyage 5904.2 from Batavia</a></li><li>Dam van, Pieter<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/vandam/#page=521&amp;accessor=searchText&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=1\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.1  483</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/42/file/NL-HaNA_1.11.06.18_42_0202?eadID=1.11.06.18&amp;unitID=42&amp;query=\">Dagregister Kaap 5-6-1692</a></li></ul></div>\n",
+ "code": "hogergeest",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-16 10:44:54",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1682",
+ "firstyearend": null,
+ "id": "683",
+ "lastdate": "1692-06-05",
+ "lastyear": "1692",
+ "lastyearend": null,
+ "lat": "-33.9073075",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Zout rivier, monding, South Africa",
+ "lon": "18.4714828",
+ "modified_on": "2025-02-21 18:53:04",
+ "name": "Hogergeest",
+ "type": "wreck"
+}

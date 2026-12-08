@@ -1,0 +1,27 @@
+{
+ "author": "Vincent de Bruyn",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>The Oostvoornse Meer</h2> <p>The Oostvoornse Meer (Oostvoornse Lake) was created in the 1960s by the construction of the Brielse Maasdam in the 1950s and the Brielse Gatdam in the 1960s, both part of the extensive water management projects undertaken around Rotterdam. After the area was closed off, forming the lake, sand excavation in the lake was undertaken to provide sand for the construction of the Maasvlakte 1.</p> <p>This revealed a high concentration of wrecks underneath the lake bed. The sand at the bottom of the waterway would have quickly swallowed any wrecked vessel, and worked throughout the centuries to highly preserve any remains. Unfortunately, the changes introduced to the waterway presented a danger to the remains in the lake. The sand mining exposed and disturbed many of the wrecks, ranging from partial disturbances to total degradation, and many wrecks that were previously buried are now exposed. This has led to a high rate of sports diving on and illegal excavation of the wrecks. Another threat to the shipwrecks is the timber-eating worm <em>Teredo navalis</em>, also known as the naval shipworm. Although the closure of the lake led to a freshening of the water, efforts since 2007 to re-salinate the lake have led to a recurrence of the worm. The timber wrecks lying in the Oostvoornse Meer are at a high risk of destruction due to this organism.</p> <p>The area was a very busy waterway for shipping since the late Middle Ages, and the lake presently contains the remains of more than a dozen wrecks spanning from the 16<sup>th</sup>-20<sup>th</sup> centuries, although most date from the early 17<sup>th</sup> century. This is most likely due to the presence of an infamous sandbank during that time, which was referenced on a map from 1645 as de Hondenplaat.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001204.jpg\" alt=\"Oostvoornse Meer.\" width=\"621\" height=\"302\"><figcaption class=\"img-description\">Oostvoornse Meer.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The Oostvoornse Meer 10 (OVM 10) is a 17<sup>th</sup>-century wooden shipwreck found in the Oostvoornse Meer, the Netherlands. The site possibly contains two shipwrecks, although that is not clear yet.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>In 2014 an inspection dive&nbsp;was made to several wrecks in the Oostvoornse Meer, including a dive to the Oostvoornse Meer 10 (OVM 10). The wreck site contains two locations on both sides of a small hill, an eastern location and a western location, with 20 m in between. It is possible the wreck site contains two shipwrecks.</p><p>During the inspection a lot of loose ship parts, some still connected, were found on both locations. Among these parts are thin shell plankings and heavy beams. The outer layers of the beams have been affected by shipworm. The insides of the beams have not yet been affected by shipworm activity</p><p>A wood sample taken by sport divers had been dated&nbsp;to 1596. In combination with the inspection dives in 2014, the ship has, for now, been dated to the early 17<sup>th</sup> century.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>RCE<br /><a href=\"https://sketchfab.com/3d-models/oostvoornse-meer-10-west-ovm-10w-netherlands-077a3ca74c5a427ab92f66744562abcb\">3D model Scheepswrak Oostvoornse Meer 10 West (OVM 10 west)</a></li><li>RCE<br /><a href=\"https://sketchfab.com/3d-models/oostvoornse-meer-10-east-ovm-10e-netherlands-04aa40af8d4843e5862b1c853944ff90\">3D model Scheepswrak Oostvoornse Meer 10 Oost (OVM 10 oost)</a></li></ul></div>\n",
+ "code": "oostvoornse-meer-10-ovm-10",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-05-18 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1650",
+ "firstyearend": "1700",
+ "id": "517",
+ "lastdate": null,
+ "lastyear": "1700",
+ "lastyearend": null,
+ "lat": "51.9240000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Oostvoornse Meer, Netherlands",
+ "lon": "4.0530000",
+ "modified_on": "2024-01-23 09:58:48",
+ "name": "Oostvoornse Meer 10 (OVM 10)",
+ "type": "wreck"
+}

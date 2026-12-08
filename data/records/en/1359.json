@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The West India Company (WIC) has brought many slaves from Africa to Cura&ccedil;ao. Before the slaves came ashore on Cura&ccedil;ao, the sick were taken out and quarantined on Klein Cura&ccedil;ao.</p> <p>The remains of this first quarantine building of Cura&ccedil;ao can still be found in the northwest of the island. Those enslaved who did not survive the sea voyage were buried in Klein Cura&ccedil;ao. Graves have been found in the southern part of the island.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001813.jpg\" alt=\"photo of an old lighthouse\"></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://curacaomonuments.org/sites/vuurtoren-klein-curacao/\">archeologisch monument klein Curacao</a></li></ul></div>\n",
+ "code": "klein-curacao",
+ "country": "Curaçao",
+ "countrycode": "CW",
+ "created_on": "2020-06-24 10:10:21",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1637",
+ "firstyearend": null,
+ "id": "1359",
+ "lastdate": null,
+ "lastyear": "1863",
+ "lastyearend": null,
+ "lat": "11.9910435",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "klein Curacao, Curaçao",
+ "lon": "-68.6444664",
+ "modified_on": "2026-05-08 17:59:07",
+ "name": "Klein Curacao",
+ "type": "site"
+}

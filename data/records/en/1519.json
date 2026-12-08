@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Heijink",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>MV Callisto</em> was on her way from Pepel in Sierra Leone to IJmuiden, loaded with 9600 tonnes of iron ore. On 24 February 1959, she passed the light ship Noord-Hinder around 23:00. Shortly after, the vessel sailed through thick fog. At 23:24, the engines were stopped, as another ship was seen on the radar. At 23:29, a blast on the other vessel's foghorn was heard. When this vessel, the Liberian ship <em>Andros Stream</em>, was seen, the <em>Callisto</em> made full speed reverse. It was too late to avoid a collision. After the collision, the <em>Andros Stream</em> continued without providing assistance. At 23:55, the 34 people on the <em>Callisto</em> embarked one of the sloops. The vessel sank exactly at midnight. The crew was rescued by the German coaster <em>Julia</em> at 3:30.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>J. van der Zwan</td></tr><tr><th scope=\"row\">People on board</th><td>34</td></tr><tr><th scope=\"row\">Power</th><td>3300 hp</td></tr><tr><th scope=\"row\">Speed</th><td>12 knots ~ 14 mph (22 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>441 feet (134.4 m)</td></tr><tr><th scope=\"row\">Draft</th><td>26 feet (7.9 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>5824 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck is upright, at a maximum depth of 34 meters, the visible remains are spread over an area of 110 by 16 meters. The midship and rear parts of the wreck are upright, the front is broken of and heeling 45 degrees to port side. The part between bow and midship is sanded.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Agentschap Onroerend Erfgoed<br /><a href=\"http://www.maritieme-archeologie.be/WK_Ship_GenView.aspx?ObjCId=1791&amp;type=1&amp;utype=guest\">Callisto MV</a></li><li>Stichting Maritiem-Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip?id=1211\">Callisto - ID 1211</a></li><li>Dirk Termote en Tomas Termote (2009)<br /><em>Schatten en scheepswrakken: boeiende onderwaterarcheologie in de Noordzee</em><br />z.p., Schuyt</li></ul></div>\n",
+ "code": "mv-callisto",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-31 15:46:44",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1951",
+ "firstyearend": null,
+ "id": "1519",
+ "lastdate": "1959-02-24",
+ "lastyear": "1959",
+ "lastyearend": null,
+ "lat": "51.6989830",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Belgium",
+ "lon": "2.6217500",
+ "modified_on": "2025-06-10 16:49:31",
+ "name": "MV Callisto",
+ "type": "wreck"
+}

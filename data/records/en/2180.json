@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: ship-of-the-line&nbsp;<br>Build: Enkhuizen, 1639<br>Complement: 205 crew, 35 soldiers (2 -4-1666)<br>Armament: 44</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gijsbert Malcontent</td></tr><tr><th scope=\"row\">Length</th><td>130 feet (39.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>32 &frac14; feet (9.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nederlands Instituut Militaire Historie<br /><em>De Nieuwe Eendragt</em></li></ul></div>\n",
+ "code": "eendracht-nieuwe",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-02 11:45:56",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1639",
+ "firstyearend": null,
+ "id": "2180",
+ "lastdate": null,
+ "lastyear": "1676",
+ "lastyearend": null,
+ "lat": "56.7412335",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee",
+ "lon": "2.8911717",
+ "modified_on": "2025-06-11 18:45:10",
+ "name": "Eendracht (Nieuwe)",
+ "type": "wreck"
+}

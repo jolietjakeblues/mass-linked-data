@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Yacht in the service of the WIC</h2> <p>The <em>Kat</em> was a yacht in the service of the Dutch West India Company (WIC) and it is mentioned several times in the 17th-century standard work on the WIC, <em>Historie ofte Iaerlijck Verhael</em> by J. de Laet. This type of yacht was often used for reconnaissance, the deployment of news and for military operations. It is not clear what became of the ship after the last reference in 1633.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001515.jpg?modifiedon=1705654374\" alt=\"Illustration of three ships, designated by the letters A, D and B.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">Part of a print of the capturing of Spanish ships by the WIC under admiral Ita, 1628. By Hessel Gerritsz, 1628. The small ship on the left under H is a yacht.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Amsterdam<br>Owner: WIC chamber Amsterdam<br>Tonnage: 90 <em>last</em><br>Crew: 52 sailors, 21 soldiers (1629); 40 sailors, 48 soldiers (1633)</p> <p>Armament: 14 iron cannon in 1629, 16 in 1633</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Barendsz, Jacob</td></tr><tr><th scope=\"row\">Tonnage</th><td>180 ton (90 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><h2>Possible slave trade</h2> <p>According to Slavevoyages.org, a WIC vessel named the <em>Kat</em> made a voyage with enslaved people from Accra to Pernambuco in 1643. Of the 231 people taken on board, 197 survived the voyage.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/320/mode/2up?q=kat\">Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie, zedert haer begin, tot het eynde van 't jaer sesthien-hondert ses-en-dertich; begrepen in derthien boecken</a><br />pp 320</li><li>Slavevoyages.org<br /><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">Slave Voyages</a></li></ul></div>\n",
+ "code": "kat-1623",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-09 12:21:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1621",
+ "firstyearend": null,
+ "id": "2215",
+ "lastdate": null,
+ "lastyear": "1633",
+ "lastyearend": null,
+ "lat": "53.3758055",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": "5.1175117",
+ "modified_on": "2026-08-10 09:02:00",
+ "name": "Kat",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het Wapen van Zierikzee was een schip van de WIC kamer Zeeland. Het schip werd in 1683 gekocht.</p> <p>Het schip kwam met het De Samaritaan en vijf particuliere schepen op de terugweg 16 mei 1689 in het Kanaal per ongeluk in een Franse vloot terecht en werden allen geconfisqueerd en opgebracht naar Brest.&sup1;</p> <p>Wat er verder van Het Wapen van Zierikzee is geworden is onbekend.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000330.jpg\">RAZ lijst verongelukte schepen WIC zeeland 1674-1740</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/338/file/NL-HaNA_1.05.01.02_338_0095\">NA_1.05.01.02_338_0095</a></li></ul></div>\n",
+ "code": "wapen-van-zierikzee",
+ "country": "Frankrijk",
+ "countrycode": "FR",
+ "created_on": "2026-09-21 13:14:04",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1683",
+ "firstyearend": null,
+ "id": "4444",
+ "lastdate": "1689-05-16",
+ "lastyear": "1689",
+ "lastyearend": null,
+ "lat": "49.3153854",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kanaal",
+ "lon": "-5.4696361",
+ "modified_on": "2026-09-21 13:33:07",
+ "name": "Wapen van Zierikzee",
+ "type": "wreck"
+}

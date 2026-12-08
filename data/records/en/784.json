@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: East indiaman<br>Built in Amsterdam, 1776<br>VOC chamber Amsterdam</p> <p>Length: 150 voet<br>Tonnage: 1150, 575 last&nbsp;<br>Master:&nbsp;Raatjes, Jan Frederik</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Jonge,  J.C.<br /><em>Geschiedenis van Het Nederlandsche Zeewezen, IV</em><br />pp 688 e.v.</li><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/98850\">Details of voyage 8030.1 from China to Texel</a></li><li>Archive of the Governor-General and Councillors of the Indies<br /><a href=\"https://sejarah-nusantara.anri.go.id/pagebrowser/icaatom-dasa-anri-go-id_339-ead-xml-1-2609/#source=1&amp;page=150&amp;accessor=thumbnails&amp;view=imagePane\">tijding van het springen van de Dolphijn</a></li></ul></div>\n",
+ "code": "dolfijn-1776",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-02 12:04:31",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1776",
+ "firstyearend": null,
+ "id": "784",
+ "lastdate": "1784-06-27",
+ "lastyear": "1784",
+ "lastyearend": null,
+ "lat": "2.1489710",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Malacca, rede van , Malaysia",
+ "lon": "102.2433014",
+ "modified_on": "2024-06-13 13:00:03",
+ "name": "Dolfijn",
+ "type": "wreck"
+}

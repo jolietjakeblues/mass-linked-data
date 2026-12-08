@@ -1,7 +1,7 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In brand geschoten en gezonken in een gevecht met de Portugezen.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Pieter Adriaensz</td></tr></tbody></table></div>\n",
- "code": "amazone",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In 1616 was Pieter Adriaansz (Ita) schipper op de <em><strong>Gouden Haan</strong></em> uit Vlissingen. Er werden honderdvijftig kolonisten afgezet in de Amazone Delta bij het huidige Gurupa werd een fort gebouwd door de Portugezen Maricay genoemd. In 1623 na de oprichting van de WIC besloot de Portugese overheid in Brazilie alle Nederlandse en Engelse kolonies in de regio te vernietigen.</p> <p>De kolonie bij Maricay werd in 1623 door de Portugese generaal Bento Maciel Parente aangevallen en verwoest. Tijdens deze gevechten is het schip van Pietr Adriaansz Ita de Gouden Haan in brand geraakt en vergaan.</p> <p>Pieter Adriaansz overleefde en werd later een gerenommeerde WIC admiraal die de op een na grootste kapersbuit ooit in de Cariben binnen sleepte in 1628</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Rawlinson MSS., A 175, ff. 355 seqq.&nbsp;Dit specifieke gedeelte bevat het handgeschreven verslag van de Engelse avonturier, cartograaf Colonel John Scott. relevante deel:</p> <p><em>' In the yeare 1616 one peeter Adriansen in the Golden Cock of Vlusing sayled for the Amazones and haveing been as high as the entrance of the strait [near the Tapajos confluence], they feard they might be in a wrong Chanel, returnd back again, and between the River Coropatube the River Ginipape on a peninsula by a little river on one side, and an Arme of the Amazones on the other side they built a fort ; many of these people were English, that then inhabited in Vlusing and at Ramakins, Towns then in the hands of the English; they were one hundred and thirtie men, and fourteen of them carryed their fameUes to plant with them ; they had bread, pease, beefe, porke, bakon, otmeal, vinegar, and twentie Hogsheads of Brandy, a store for one whole yeare, besides their ship provisions; they had a fair corispondance with a nation of Indians thier Nieghbours, called Supanes; the ship haveing stayed thier four months, till thier ffort was finished, and some Huts built, without as well as within the ffort, the Indians assisted them in planting Tobacco, and Annotta, a red Dye, a bastard scarlet. Things in this Condition, the ship leaves them sayling for Zeeland but returns the yeare ffollowing, with recruits of all things necessary, but bread and meat was not at aU now wanting; they loaded the ship with Tobacco, Anotta, and specklewood ; the loading was sold for sixtie thousand pounds sterhng mony. These were the two ffirst voyages of the Admiral de Ruyter, the first in the tenth, and the second in the twelfth yeare of his Age, a. d. 1618. as I have had it from his own mouth, as also that the losse of that Hopeful Colony was thier engageing themselves in the Quarels of the Indians, assisting the Supanes against another nation caled the Percotes, who were in Aliance with the portogueze&nbsp;soe that though they could not&nbsp;</em></p> <p><em>make themselves masters of thier ffort and plantation (the Supanes thier Nieghbours in great Bodies assisting them) yet several of the English and Dutch being kild and wounded, two ships comeing in the yeare 1623 they all imbarked with what they had, back for Zeeland, bringing with them very considerable Riches, having by Trade with the Indians acquier'd great store of Amber Greace and other things of value, besides thier Tobacco which was also at a high price, at least twentie shilhngs per pound, and thier Anotta at twelve shillings per pound. Thus ended this hopeful Colonic, who parted with thier nieghbours the Supane Indians, with great troble; have[ing] in six years togeather lived in perfect friendship; and had alalong from thier first landing in joyed thier health.</em></p> <p><em>'This ship is no sooner arived at Vlushing, but nine of the English, with thier effects, take shipping for London, where by thier report and the demonstration they brought with them of the grouth trade and produce of the Country of the Amazones, and how few they had buryed in six years, put divers people upon the wing from London : and a ship was provided of two hundred tuns, and in her ninetie six men, and fortie women, and children, but they were never heard of, so that its supposed they founder'd in the sea.'&nbsp;<br>(<a href=\"https://archive.org/details/englishcoloniesi00will/page/68/mode/2up\">J. A. Williamson, 68-69</a>)</em></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Pieter Adriaensz Ita</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://en.wikipedia.org/wiki/Portuguese_Conquest_of_Maricay\">Portuguese Conquest of Maricay</a></li><li>Williamson, J.A.<br /><a href=\"https://archive.org/details/englishcoloniesi00will/page/68/mode/2up\">English colonies in Guiana and on the Amazon, 1604-1668</a></li></ul></div>\n",
+ "code": "gouden-haan",
  "country": "Nederland",
  "countrycode": "NL",
  "created_on": "2020-08-17 15:54:07",
@@ -14,14 +14,14 @@
  "lastdate": null,
  "lastyear": "1623",
  "lastyearend": null,
- "lat": "-0.8239462",
+ "lat": "-1.4063250",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "Tapajos, Brazilië",
- "lon": "-48.3178711",
- "modified_on": "2020-09-16 19:31:34",
- "name": "Amazone",
+ "location": "Gurupa, Brazilië",
+ "lon": "-51.6427456",
+ "modified_on": "2026-10-30 16:39:23",
+ "name": "Gouden Haan",
  "type": "wreck"
 }

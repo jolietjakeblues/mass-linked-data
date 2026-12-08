@@ -1,0 +1,27 @@
+{
+ "author": "Johan Opdebeeck",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Africaanse Galei was a frigate in the service of the Dutch East India Company (WIC). During research in the notarial archives in Amsterdam, an attestation (an official declaration in writing) about the final voyage and the loss of the Africaanse Galei was found. This ship made voyages from Europe via Africa to the West Indies and then back to Europe, so-called '<a title=\"triangular trade\" href=\"https://mass.cultureelerfgoed.nl/routes/driehoekshandel?language=en\">triangular trade</a>'.</p> <h2>Triangular trade</h2> <p>The triangular trade had three stages. Trade goods from Europe and Asia were traded for enslaved people from Africa. These trade goods are called the trade cargo. The Africans were sold in South America. They were, rather disrespectfully, called the 'intermediate cargo'. Then trade goods from Africa and South America (gold, ivory, sugar, skins, tobacco, coffee, indigo and cotton) came to Europe to be sold there. This was the so-called return cargo. A triangular voyage took an average of 18 months. During the voyage, the ships crossed the Atlantic several times.</p> <h2>Voyage</h2> <p>The attestation also contains a copy of the ship's journal in which captain Thomas Zeeraad recorded the positions and events of the journey every few days. Based on this data, a map has been made that depicts the final voyage:</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004540.png\" alt=\"A modern map in colour depicting the route along the African coast.\"> <div class=\"img-source\">RCE</div> <figcaption class=\"img-description\">Route from the journal of the Africaanse Galei.</figcaption> </figure> <p><a title=\"route Africaanse Galei\" href=\"https://cultureelerfgoed.info/mass/?file=00000305.png\">Have a detailed look at the map.</a></p> <p>The ship was close to the coast of the Western Sahara on January 26th, 1713, when a hard wind (called <em>travaat </em>in old Dutch) began to blow. The topsails were taken down but it was already too late for the ship had hit shallow grounds. The strong waves pushed the ship ever more to the coast. An anchor was cast out, but to no avail. The bottom of the ship was struck to pieces and the bow of the ship came loose. The boat and the sloop were put overboard. A part of the crew made it to the beach. According to the archive piece, the wreck was 'the shot of a two pounder from the shore' (an old way to measure distances at sea, the distance that a two-pound cannon could shoot). The coast was uninhabited without trees or water. They went out with the sloop to look for help and encountered an English barquentine. They were helped by them in exchange for a part of the salvaged goods. When they left the scene of the accident, the ship had already been smashed to pieces.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Thomas Zeeraad</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck was smashed to pieces soon after the accident.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/274.1.18/start/300/limit/10/highlight/5\">ref. no. 7362, pp 305</a></li><li><a href=\"https://www.zeeuwseankers.nl/verhaal/driehoeksreizen\">driehoeksreizen</a></li><li>Slave Voyages<br /><a href=\"http://www.slavevoyages.org\">Slave Voyages</a></li></ul></div>\n",
+ "code": "dafricaanse-galeij",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-09-30 14:45:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1704",
+ "firstyearend": null,
+ "id": "4312",
+ "lastdate": null,
+ "lastyear": "1713",
+ "lastyearend": null,
+ "lat": "22.4118769",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bir Gandus, t.n.v., Western Sahara",
+ "lon": "-16.4734549",
+ "modified_on": "2026-11-04 15:39:40",
+ "name": "Africaanse galeij",
+ "type": "wreck"
+}

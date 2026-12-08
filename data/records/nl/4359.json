@@ -1,0 +1,27 @@
+{
+ "author": "Thomas Dresscher",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De<em> San Francisco de Paulo</em> was een Nederlands Koopvaardijschip. De naam, handelsroute en achtergrond wijzen erop dat er mogelijk connecties waren met de Habsburgse Nederlanden/Belgi&euml; en Antwerpen.</p> <h2>Gezonken in de Hollandse Oorlog</h2> <p>De Hollandse Oorlog (1672-1679) was een oorlog tussen Frankrijk en de Republiek der Nederlanden. In de slotfase van deze oorlog was de <em>San Franciso de Paulo </em>in een konvooi beschermd door schepen van de Admiraliteit Amsterdam onderweg van Sevilla naar Amsterdam. De admiraliteitsschepen stonden onder bevel van de kapiteins Tobias en Kint.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004631.jpg\" alt=\"Een historische kaart van het Kanaal in zwartwit.\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">Kaart van het Kanaal, uitgegeven door Johannes Loots, eerste kwart 18e eeuw.</figcaption> </figure> <p>Bij het binnenvaren van het Engelse Kanaal werd het konvooi op 11 juli 1677 onderschept door een eskader van zeven Franse oorlogsschepen. De Nederlandse schepen wisten nog tot de volgende ochtend uit handen van de Fransen te blijven, maar toen brak er een zware strijd uit. Twee schepen die zout vervoerden, het <em>Zoutvat</em> en de <em>Sparreboom</em>, en de <em>San Francisco de Paulo</em>, werden genomen door de Fransen. Maar kort daarna zonk de <em>San Francisco</em>, waarschijnlijk door schade opgelopen tijdens het gevecht.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Bewapening: 12 kanonnen</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001400.jpg?modifiedon=1705654367\" alt=\"Een schilderij van een driemaster onder zeil.\"> <div class=\"img-source\">Het Scheepvaartmuseum</div> <figcaption class=\"img-description\">Een fluitschip op onbekende rede, toegeschreven aan Jan Theunisz Blanckerhoff, 1649-1669.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Portogius, Theunis</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Delpher, Oprechte Haerlemsche Courant<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2221-07-1677%22%29&amp;cql%5B%5D=%28date+_lte_+%2230-07-1677%22%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtitel&amp;identifier=MMNHA02:164945088:mpeg21&amp;rowid=5\">ref. no. 24-07-1677</a></li><li>Nationaal Archief, Den Haag, Levantse Handel<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.03.01\">ref. no. 1.03.01, nr. 173</a></li><li>Delpher, Amsterdamse Courant<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2221-07-1677%22%29&amp;cql%5B%5D=%28date+_lte_+%2230-07-1677%22%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtitel&amp;identifier=ddd:010899209:mpeg21&amp;rowid=7\">ref. no. 24-07-1677</a></li><li>Nationaal Archief, Den Haag, Admiraliteitsarchief<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/1423/file?eadID=1.01.46&amp;unitID=1423&amp;query=\">ref. no. 1.01.46, nr1423.</a></li></ul></div>\n",
+ "code": "san-francisco-de-paulo",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2026-01-14 09:38:26",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4359",
+ "lastdate": "1677-07-12",
+ "lastyear": "1677",
+ "lastyearend": null,
+ "lat": "49.2272583",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": "-5.6866831",
+ "modified_on": "2026-01-16 19:43:34",
+ "name": "San Francisco de Paulo",
+ "type": "wreck"
+}

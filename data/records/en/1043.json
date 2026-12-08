@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Amsterdam vertrok in 1689 onder Philips van Almonde naar de Middellandse Zee en nam in 1692 deel aan de slag bij La Hougue onder leiding van kapitein Graaf Lodewijk van Nassau.</p> <p>Het schip is afgevoerd in 1712.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: Amsterdam, 1688.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/13/file/NL-HaNA_1.01.46_13_010\">&sup1;</a><br>Bewapening: 64</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/13/file/NL-HaNA_1.01.46_13_010\">Lijst schepen gebouwd 1688-1700</a></li></ul></div>\n",
+ "code": "amsterdam-1688",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-10 12:34:22",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1688",
+ "firstyearend": null,
+ "id": "1043",
+ "lastdate": null,
+ "lastyear": "1712",
+ "lastyearend": null,
+ "lat": "52.3730960",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kattenburg, Amsterdam, Netherlands",
+ "lon": "4.9160664",
+ "modified_on": "2026-01-22 13:57:37",
+ "name": "Amsterdam",
+ "type": "wreck"
+}

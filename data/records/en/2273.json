@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Stoom trawler<br>Owner: Fr. Vrolijk , 1938<br>Tonnage: 147,20 ton<br>Length: 31, 39 meter<br>Beam: 6,15 meter<br>Holte:n 3,41 meter<br>Engine: Steel Comp.Ltd North Shield 3cil. Schotse ketel Bj 1902<br>Power: 300 Pk</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Groen, A.</td></tr><tr><th scope=\"row\">People on board</th><td>10</td></tr><tr><th scope=\"row\">Tonnage</th><td>147 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bspatial%5D%5B%5D=Landelijk&amp;cql%5B%5D=%28date+_gte_+%2222-04-1940%22%29&amp;cql%5B%5D=%28date+_lte_+%2207-05-1940%22%29&amp;query=Willy&amp;coll=ddd&amp;redirect=true&amp;page=6&amp;sortfield=date\">Courant 3-5-1940</a></li><li><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40019173\">Centraal Visserij register</a></li><li>Delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=Willie&amp;cql%5B%5D=%28date+_gte_+%2225-03-1940%22%29&amp;cql%5B%5D=%28date+_lte_+%2212-05-1940%22%29&amp;facets%5Btype%5D%5B%5D=artikel&amp;redirect=true&amp;sortfield=datedesc&amp;identifier=ddd:010318563:mpeg21:a0123\">Delftsche courant (9-5-1940)</a></li><li>Delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Willy&amp;coll=ddd&amp;sortfield=datedesc&amp;facets%5Btype%5D%5B%5D=artikel&amp;cql%5B%5D=%28date+_gte_+%2222-04-1940%22%29&amp;cql%5B%5D=%28date+_lte_+%2207-05-1940%22%29&amp;page=22&amp;redirect=true&amp;identifier=MMGARO01:000179396:\">De Grondwet (30-4-1940)</a></li></ul></div>\n",
+ "code": "willy-sch-61",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-02 12:52:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1902",
+ "firstyearend": null,
+ "id": "2273",
+ "lastdate": "1940-04-26",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "54.1666670",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Netherlands",
+ "lon": "4.2500000",
+ "modified_on": "2025-07-06 19:09:37",
+ "name": "Willy (SCH 61)",
+ "type": "wreck"
+}

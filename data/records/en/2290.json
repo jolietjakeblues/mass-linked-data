@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Oudkarspel</em> was a frigate in the service of the Amsterdam Admiralty. it was active from the Second Anglo-Dutch war.</p> <h2>Convoy service</h2> <p>During the Nine Years' War, Dutch merchant ships needed to be protected from attacks by French ships. The <em>Oudkarspel</em> left from Torbay on January 23rd, 1691 to the Iberian Peninsula to make such a convoy voyage, together with the <a title=\"Zwolle\" href=\"https://mass.cultureelerfgoed.nl/zwolle-1688\"><em>Zwolle</em></a>.<a title=\"Admiralty archive\" href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/475/file/NL-HaNA_1.01.46_475_002?eadID=1.01.46&amp;unitID=475&amp;query=\">&sup1;</a></p> <p>They had a convoy with them of Dutch and English merchant ships with several destinations in Spain. In the Gulf of Biscay, at the height of Castro Urdiales in Northern Spain, they were attacked in the night of 29 to 30 January by three French warships and two privateers. The French had used the cover of darkness to get close to them unseen. Even though the Dutch ships were heavily outnumbered, they positioned themselves between the French ships and the merchant vessels, to give these the opportunity to escape. A heavy fight followed at one and a half miles from shore (here, probably the so-called 'German mile' of 7.4 km is used) in which both Dutch ships sunk yet most of the merchants managed to escape to several ports in Northern Spain.</p> <p>The <em>Zwolle</em> sank first after her captain (Frederik Bontemantel) had fallen, and half an hour later the <em>Oudkarspel </em>sank. Captain Broeder managed to hold on to wreckage with a small part of his crew and was later saved. The French captain Augers, the leader of the squadron, sailed off without saving the drowning crew, something which caused some diplomatic unrest. Of the Zwolle, only a few men were saved, and thus only 32 or 33 of the total of over 400 men on board of the ships survived the fight.</p> <p>Even thought the Dutch ships sank, the action was not very successful for the French. Only two small merchant ships were taken. The largest French ship was so badly damaged that it sank shortly after the battle and two others hardly made it to port.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001830.jpg?modifiedon=1705654392\" alt=\"Sketch of the hull of a wooden sailing ship, without masts.\"> <div class=\"img-source\">National Maritime Museum, Greenwich, London</div> <figcaption class=\"img-description\">A drawing of the Prins te Paard, a ship comparable to the Oudkarspel,by William van de Velde the Younger, 1666?</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>During the Third Anglo-Dutch War in 1673, the ship sailed in a squadron of lieutenant admiral Tromp. Then it had 34 cannon, 114 sailors and 14 soldiers on board.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Broeder, Jacob Willemsz.</td></tr><tr><th scope=\"row\">Length</th><td>121 Amsterdam&nbsp;feet (34.3 m)</td></tr><tr><th scope=\"row\">Width</th><td>36 Amsterdam&nbsp;feet (10.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Schependocumentatie NIMH</em></li><li><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=24340\">Dutch Fifth Rate frigate 'Oudkarspel' (1667)</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/13/file/NL-HaNA_1.01.46_13_014?eadID=1.01.46&amp;unitID=13&amp;query=\">NA_1.01.46 13 014</a></li><li>J. C. de Jonge<br /><a href=\"https://www.dbnl.org/arch/jong102gesc07_01/pag/jong102gesc07_01.pdf\">Geschiedenis van het Nederlandse Zeewezen, V.</a><br />pp 334-336</li><li>Koninklijke Bibliotheek, Europische Mercurius, februari 1692</li></ul></div>\n",
+ "code": "oudkarspel",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-07 10:34:13",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1667",
+ "firstyearend": null,
+ "id": "2290",
+ "lastdate": null,
+ "lastyear": "1692",
+ "lastyearend": null,
+ "lat": "43.4599462",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Golf van Biscaje",
+ "lon": "-3.2399223",
+ "modified_on": "2026-01-01 13:46:16",
+ "name": "Oudkarspel",
+ "type": "wreck"
+}

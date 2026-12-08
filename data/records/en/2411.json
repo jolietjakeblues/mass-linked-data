@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Er waren twee schepen met de naam <em><strong>Zeelandia</strong></em> in dienst bij de VOC in de eerste decennia van de 17e eeuw. De (Oude) Zeelandia werd in 1603 van de voorcompagnie overgenomen door de VOC. Deze Zeelandia had voor de VOC drie uitreizen gemaakt en werd in 1616 in de Banda archipel gesloopt.</p> <p>Er stond in een resolutie van 15 november 1611 dat er een nieuw te bouwen schip op stapel stond in Middelburg met vermelding van afmetingen, helaas zonder naam en lastmaat.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7343/file/NL-HaNA_1.04.02_7343_0313\"><strong>&sup1; </strong></a>De <em><strong>Nieuw Zeelandia</strong></em> is het enige schip dat daarvoor in aanmerking komt.<br>Op 4 april 1613 vertrok het schip Zeelandia (400 last) voor haar eerste uitreis naar Indi&euml; vanuit Wielingen. Ze was terug op 30 juni 1617.<strong><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0020?eadID=1.04.02&amp;unitID=4932&amp;query=\">&sup2;</a></strong><br>De tweede uitreis begon 28 december 1618 onder de naam Nieuw Zeelandia (350 last). Ze kwam aan bij Jacatra 16 september 1619.</p> <p><strong>Banda expeditie<br></strong>De Nieuw Zeelandia nam in 1621 deel aan J.P. Coen&rsquo;s beruchte expeditie naar Banda Bemand met 72 blanken en 49 Lascaers of Javaanse gevangenen.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1076/file/NL-HaNA_1.04.02_1076_0245?eadID=1.04.02&amp;unitID=1076&amp;query=1076\"><strong>&sup3;</strong> </a><br>Banda was toen nog het enige eiland waar nootmuskaat werd geteeld. Coen wilde het monopolie daarvan voor de VOC zeker stellen ten koste van alles.</p> <p><strong>Laatste reis</strong><br>In maart 1623 werd de Nieuw Zeelandia van Batavia via straat Malakka naar Atjeh gestuurd om daar peper in te kopen. Daarna zou via de westkust van Sumatra terug gevaren worden. Mocht er nog ruimte zijn voor extra peper zou dat aldaar aan gevuld kunnen worden. Dit alles onder commando van opperkoopman, Jaques Colijn Jansz.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003863.png\" alt=\"Op deze kaart staat Nieuw Zeeland als een klip of drooghte afgebeeld ingetekend tussen de eilanden Mintano en Goede Fortuyn.\"> <div class=\"img-source\">NL-HaNA_4.VEL_354</div> <figcaption class=\"img-description\">Op deze kaart staat Nieuw Zeeland als een klip of drooghte afgebeeld ingetekend tussen de eilanden Mintano en Goede Fortuyn.</figcaption> </figure> <p>Komende van Atjeh tussen de eilanden Mintano (Pulau Tanahbala) en Goede Fortuyn (Pulau Siberut) liep de Nieuw Zeeland op een klip onderwater en zonk. De lading ging geheel verloren maar alle 91 opvarenden hebben de schipbreuk overleefd. 45 man werden op het Engelse schip <em>Abigael</em> naar Batavia gebracht de overige kwamen daar aan in plaatselijk gekochte jonken (<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1083/file/NL-HaNA_1.04.02_1083_0937?eadID=1.04.02&amp;unitID=1083&amp;query=1083\">Daghregister 6-3-1624</a>).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>142 feet (43.3 m)</td></tr><tr><th scope=\"row\">Width</th><td>38 feet (11.6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0028?eadID=1.04.02&amp;unitID=4932&amp;query=\">NL-HaNA_1.04.02_4932_0028</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1083/file/NL-HaNA_1.04.02_1083_0937?eadID=1.04.02&amp;unitID=1083&amp;query=1083\">NA 1.04.02 (VOC) 1083 dagregister</a></li></ul></div>\n",
+ "code": "zeelandia-1603",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-01-29 15:54:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1611",
+ "firstyearend": null,
+ "id": "2411",
+ "lastdate": "1624-01-28",
+ "lastyear": "1624",
+ "lastyearend": null,
+ "lat": "-0.7774180",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tussen Pulau Tanahbala en Pulau Siberut, Indonesia",
+ "lon": "98.6753995",
+ "modified_on": "2025-07-08 14:22:02",
+ "name": "Zeelandia",
+ "type": "wreck"
+}

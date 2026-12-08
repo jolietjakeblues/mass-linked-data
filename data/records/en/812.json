@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Damiate departed on 31-10-1670 from Batavia. The ship ran ashore east of Madura Island on 31-08-1677. 18 men sailors drowned.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: jacht<br>Yard: VOC-werf in Amsterdam, 1667<br>Owner: VOC Kamer van Amsterdam<br>Length:&nbsp;145 ft<br>Width :&nbsp;34,5 ft<br>Height:&nbsp;15 ft<br>Tonnage: 750, (375 last)<br>Complement: 105<br>Master:&nbsp;Arend Simonsz. Vader</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>145 feet (44.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>34 &frac12; feet (10.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>238 Res K Amst 1666 – 1670</em></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0123?query=\">NL-HaNA 1.04.02 4932 0122</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=202&amp;accessor=search_in_text&amp;source=4&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%\">Generale missiven Deel IV, 187</a></li><li>Speelman missiven<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1329/file/NL-HaNA_1.04.02_1329_1587?eadID=1.04.02&amp;unitID=1329&amp;query=1329\">NL-HaNA_1.04.02_1329_1587</a></li></ul></div>\n",
+ "code": "damiate",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-09 09:13:50",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1667",
+ "firstyearend": null,
+ "id": "812",
+ "lastdate": "1677-08-31",
+ "lastyear": "1677",
+ "lastyearend": null,
+ "lat": "-7.0651624",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Kangean, t.zw.v., Indonesia",
+ "lon": "115.0898337",
+ "modified_on": "2025-06-23 12:27:12",
+ "name": "Damiate",
+ "type": "wreck"
+}

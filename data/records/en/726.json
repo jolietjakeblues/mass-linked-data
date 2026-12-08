@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: yacht, or pinas</p> <p>Yard: Amsterdam,1652</p> <p>VOC chamber Amsterdam</p> <p>Tonnage: 200, 100 last</p> <p>Complement: 58</p> <p>Master: Zomer, Joris Jansz.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1236/file/NL-HaNA_1.04.02_1236_0613?eadID=1.04.02&amp;unitID=1236&amp;query=1236\">NA 1.04.02 (VOC) 1236</a></li></ul></div>\n",
+ "code": "haas-1652",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-24 16:44:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1652",
+ "firstyearend": null,
+ "id": "726",
+ "lastdate": "1661-04-23",
+ "lastyear": "1661",
+ "lastyearend": null,
+ "lat": "-10.5943879",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Rote Island, Indonesia",
+ "lon": "123.1927888",
+ "modified_on": "2025-06-27 22:17:25",
+ "name": "Haas",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Remko van de Peppel",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Discovery</h2> <p>In the 1960's and 1970's divers from the Tyneside 113 British Sub Aqua Club discovered and investigated a large number of cannon in about 6-9 meters of water at Gun Rocks, Farne Islands. The rumor spread, and the first reports of cannon and cannonballs being lifted from the site appeared. The Gun Rocks wreck, as it was named, was first thought to have been an Armada ship, wrecked when the Spanish fleet was driven up the British North Sea coast, but recent research has shown otherwise.</p> <h2>Research</h2> <p>In 2013, the wreck site was revisited by divers of English Heritage and Wessex Archaeology with help from the group who had originally discovered the site. The site was found to be comprised of 19 cannon. Initial investigations suggest the guns are eight and six pounders manufactured in Sweden between 1670 and 1710, probably for Dutch use.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001077.jpg?modifiedon=1609094050\" alt=\"One of the Swedish made cannon at the Gun Rocks Wreck sit. https://www.bbc.com/news/uk-england-tyne-24466229\"><div class=\"img-source\">BBC</div><figcaption class=\"img-description\">One of the Swedish-made cannon at the Gun Rocks Wreck site.</figcaption></figure> <p>Although research of the wreck site is still in a very early stage, it is believed to be what remains of a cargo vessel, probably Dutch, datable to around 1650 to 1715. An identity for the ship has not yet been established with any degree of certainty. However, one candidate may be the Dutch frigate of 40 guns that reportedly foundered after grounding among the Farne Islands opposite Bamburgh Castle in 1704, according to the castle's records.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001078.jpg?modifiedon=1609094051\" alt=\"Bamburgh Castle, as seen from the north east (source: Wikipedia Commons. https://en.wikipedia.org/wiki/Bamburgh_Castle#/media/File:Bamburgh_Castle_-_geograph.org.uk_-_2060766.jpg\"><div class=\"img-source\">Wikimedia Commons</div><figcaption class=\"img-description\">Bamburgh Castle, as seen from the north-east.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Armed merchantman</p><p>Associated with: Dutch Republic</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Condition: (partly) preserved in situ, published archaeological documentation not available.</p><p>Heritage status: protected by law.</p><p>Involved institutions: English Heritage, Wessex Archaeology.</p><p>The 2013 investigations were part of an English Heritage project, aimed at giving the most important wreck sites protected status, and carried out on the 40th anniversary of the Protection of Wrecks Act. The Gun Rocks Wreck is now officially listed as an historic monument.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>BBC News<br /><a href=\"https://www.bbc.com/news/uk-england-tyne-24466229\">Northumberland shipwreck search finds forgotten cannon</a></li></ul></div>\n",
+ "code": "gun-rocks-wreck",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2014-01-13 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1650",
+ "firstyearend": null,
+ "id": "442",
+ "lastdate": null,
+ "lastyear": "1715",
+ "lastyearend": null,
+ "lat": "55.6380000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Farne Islands, United Kingdom",
+ "lon": "-1.6500000",
+ "modified_on": "2024-02-23 10:56:45",
+ "name": "Gun Rocks Wreck",
+ "type": "wreck"
+}

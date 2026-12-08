@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Mined and sunk in the Thames estuary on 20 May 1944.</p> <p>Of the crew, 16 were killed in action and only 1 survived.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: 105 feet class - minesweepers</p> <p>Yard: F. Curtis, Looe, 1942</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>netherlandsnavy.nl<br /><a href=\"http://www.netherlandsnavy.nl/105ft.htm\">105ft-class wooden minesweepers</a></li></ul></div>\n",
+ "code": "marken-hr-ms",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-11 17:51:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1943",
+ "firstyearend": null,
+ "id": "816",
+ "lastdate": "1944-05-20",
+ "lastyear": "1944",
+ "lastyearend": null,
+ "lat": "51.4718031",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Thames estuary, United Kingdom",
+ "lon": "1.2661744",
+ "modified_on": "2025-06-07 17:05:26",
+ "name": "Hr.Ms. Marken",
+ "type": "wreck"
+}

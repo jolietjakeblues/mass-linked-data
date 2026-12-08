@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>After a short stay in Batavia, the<strong> <em>Rodenrijs</em></strong> departed for the Netherlands with a cargo of eastern luxury goods on 6 February 1737 and she arrived in Table Bay on 7 May.</p> <p>The vessel remained at anchor in the bay while her and the rest of the fleet were resupplied for the final leg of the journey back to the Netherlands. On 21 May however, a violent north-westerly storm struck Table Bay and, one after the other, the vessels of the return fleet ran ashore on the Castle side of the Salt River.</p> <p>The <em>Rodenrijs</em> was able to ride out the storm for most of the day because her anchor cables were still in good condition. However, later that night the wind changed direction and the <em>Rodenrijs</em> drifted in a north-easterly direction. She ended up in the surf and was destroyed a little north of the Salt River mouth. All but 6 of the crew managed to get off safely using a makeshift raft built out of wooden parts, the topsails and the yard.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004101.png\" alt=\"The map from 1731 shows the stranded ships around the Soute River. The numbers 1-9 are the (time) order of the wreckage.\"> <div class=\"img-source\">NA.4.VEL_182 bewerking WB</div> </figure> <p class=\"figcaption\">The map from 1731 shows the stranded ships around the Soute River. The numbers 1-9 are the (time) order of the wreckage.<br>1: Iepenrode 2: Goudriaan 3: Flora 4: Paddenburg 5: Westerwijk 6: De Buis 7: Duinbeek 8: Rodenrijs 9: Brigantijn Victoria 10: De Papenburg remained unscathed.<br>A: Good Hope Castle with the 't Hoofd jetty.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan van Heemsteede</td></tr><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>650 ton (325 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>A survey permit was granted in 1989. A further permit to excavate was applied for in 1991, but this application was refused. The wreck was also subject to illegal salvage.</p> <p>There was a lot of controversy surrounding the <em>Rodenrijs</em> regarding the ownership of the cannons and the correct identification of the wreck.</p> <p>The material collection from this wreck is housed in the Iziko Museum.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003795.jpg\" alt=\"A Cannon from the Rodenrijs, shown in situ here.\"> <figcaption class=\"img-description\">A Cannon from the Rodenrijs, shown in situ here.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000166.pdf\">Dagregister kaap 21-5-1737</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li>Dijkman, A.E. (2019)<br /><em>Ramp van 21 mei 1737. Het verhaal van de grootste scheepsramp uit de VOC-geschiedenis. [Unpublished paper]</em><br />Leiden University.</li></ul></div>\n",
+ "code": "rodenrijs",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-05-28 11:26:10",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1735",
+ "firstyearend": null,
+ "id": "1331",
+ "lastdate": "1737-05-21",
+ "lastyear": "1737",
+ "lastyearend": null,
+ "lat": "-33.9000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Salt River Mouth, Cape Town, South Africa",
+ "lon": "18.4764000",
+ "modified_on": "2025-07-02 17:30:53",
+ "name": "Rodenrijs",
+ "type": "wreck"
+}

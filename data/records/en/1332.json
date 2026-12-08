@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>The Raadhuis van Enkhuizen</strong></em> made 4 return voyages to Asia.</p> <p>On 22-12-1721 she left for her fifth trip to Asia. When leaving the Texel roadstead, the town hall ran into difficulties and sank.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Enkhuizen, 1709<br><br>Master: Tijmen Potter</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>150</td></tr><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>R. Bruijn, F.S. Gaastra, I. Schöffer,<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97354\">DAS 6489.4</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4935/file/NL-HaNA_1.04.02_4935_0109\">NL-HaNA_1.04.02_4935_0109</a></li></ul></div>\n",
+ "code": "raadhuis-van-enkhuizen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-06-05 10:27:53",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1709",
+ "firstyearend": null,
+ "id": "1332",
+ "lastdate": "1721-12-22",
+ "lastyear": "1721",
+ "lastyearend": null,
+ "lat": "53.0320195",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Oudeschild, Texel, Netherlands",
+ "lon": "4.8864784",
+ "modified_on": "2025-06-10 13:42:04",
+ "name": "Raadhuis van Enkhuizen",
+ "type": "wreck"
+}

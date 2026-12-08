@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: DEIC yard in Delfshaven, 1714<br>Length: 145 vt<br>Tonnage: 405</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7999/file/NL-HaNA_1.04.02_7999_0019?eadID=1.04.02&amp;unitID=7999&amp;query=7999\">NL-HaNA_1.04.02 7999 scan 0019 en scan 1054</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000124.jpg\">Lijst van alle zoodanige Schepen</a></li></ul></div>\n",
+ "code": "spiering",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-21 12:40:24",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1714",
+ "firstyearend": null,
+ "id": "1235",
+ "lastdate": "1740-03-10",
+ "lastyear": "1740",
+ "lastyearend": null,
+ "lat": "-5.7770462",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Wokam , Indonesia",
+ "lon": "134.7873838",
+ "modified_on": "2024-11-12 17:51:03",
+ "name": "Spiering",
+ "type": "wreck"
+}

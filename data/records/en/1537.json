@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>After the lost naval battle at Beachy Head, the combined British-Dutch fleet fled towards Thames estuary. Seven badly damaged ships were taken in tow. Chased by the French fleet, the seven ships, including the Noorderkwartier, had to be abandoned. The ships were set on fire by their own crew to prevent capture by the French.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: linieschip 2e rate charter</p> <p>Armament: 72</p> <p>Vlaggenofficier Schout bij nacht</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Dik, Jan (sbn)</td></tr><tr><th scope=\"row\">People on board</th><td>320</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Schependocumentatie NIMH</em></li></ul></div>\n",
+ "code": "noorderkwartier",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-17 11:50:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1688",
+ "firstyearend": null,
+ "id": "1537",
+ "lastdate": "1690-07-10",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "50.8149595",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pevensey Bay, United Kingdom",
+ "lon": "0.4126740",
+ "modified_on": "2025-06-10 16:58:54",
+ "name": "Noorderkwartier",
+ "type": "wreck"
+}

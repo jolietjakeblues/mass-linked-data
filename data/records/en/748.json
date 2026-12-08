@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Doffer</em> was a yacht in the service of the Dutch West India Company WIC). It appears a number of times in the sources. In 1636 it is referenced as a galiot, taking supplies from Recife to the area around Itamarac&aacute;, during the hostilities between the Dutch and the Portuguese in Brazil. The last time we encounter it is in a ship's list from Recife from 1639.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001397.jpg\" alt=\"Etching of the side view of a sailing ship, with clouds in the sky.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">The Dubbele Arend , a WIC ship, part of an etching by Reinier Nooms, ca. 1650.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>WIC chamber: Amsterdam</p> <p>Tonnage: 15 <em>last</em></p> <p>Crew : 20 (1634), 13 (1639)</p> <p>Armament: 4 bronze cannon (1634), 2 bronze cannon (1639)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nationaal Archief, Den Haag, OWIC, Lijst van schepen en jachten te Brazilië. [1639]<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000264.pdf\">ref. no. 1.05.01.01/57, p. 185, pp p. 185</a></li><li>Laet, de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/176/mode/2up?q=doffer\">Historie ofte Iaerlijck verhael...</a><br />pp 5, 446, 520</li></ul></div>\n",
+ "code": "doffer",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-03 17:09:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1623",
+ "firstyearend": null,
+ "id": "748",
+ "lastdate": null,
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "-8.1310169",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Recife, Brazil",
+ "lon": "-34.8261107",
+ "modified_on": "2026-10-19 15:27:10",
+ "name": "Doffer",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Elisabeth</em> was een motorlogger uit IJmuiden met registratie nummer <em>IJM 253</em>. Het schip vertrok op 21 oktober 1917 uit IJmuiden, maar keerde niet terug. De <em>IJM 253</em> is met man en muis vergaan. Volgens de Raad voor de Scheepvaart was de mogelijke oorzaak een storm die van 24 tot 26 oktober woedde. Het kan ook zijn dat de oorlogsomstandigheden oorzaak van het vergaan zijn geweest (zie referenties).</p> <p>Omgekomen bemanning<em>:</em></p> <p>A.K. Spaans sr. (schipper, 39 jaar oud)<br>J. Bron&nbsp;<br>A. de Niet<br>J. Korving<br>G, den Heijer<br>J. de Niet<br>A.K. Spaans jr.<br>M. Pronk<em><br></em></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: motorlogger</p> <p>Eigenaar: N.V. Zeevisscherij Mij. Spurn IV, IJmuiden</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004608.jpg?modifiedon=1765187917\" alt=\"Oude, ingekleurde ansichtkaart van de haven van IJmuiden.\"> <div class=\"img-source\">Zuiderzee collectie</div> <figcaption class=\"img-description\">Een ansichtkaart van de visserijhaven van Ijmuiden met loggers.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Spaans, A.K.</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40032127\">Centraal Visserijregister 40032127</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;identifier=MMKB19:000727334:mpeg21:a00024\">Scheepvaart 27-12-1917</a></li><li>Delpher<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22Elisabeth+IJM+253%22&amp;coll=ddd&amp;sortfield=datedesc&amp;page=1&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;identifier=MMSAVL02:000497179:mpeg21:p00006&amp;resultside\">Nieuwe Vlaardingsche Courant</a></li></ul></div>\n",
+ "code": "elisabeth-ijm-253",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2025-12-09 11:30:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1915",
+ "firstyearend": null,
+ "id": "4350",
+ "lastdate": "1917-10-20",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee",
+ "lon": null,
+ "modified_on": "2025-12-15 11:06:51",
+ "name": "Elisabeth (IJM 253)",
+ "type": "wreck"
+}

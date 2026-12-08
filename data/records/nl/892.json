@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Swarte Leeuw vertrok 22 december 1629 vanuit Recife. Aan boord waren de zieke commandeur Dirck Symonz van Uytgeest en Luitenant kolonel van Elst.</p> <p>De Laet vermeldt dat het schip als verloren moest worden beschouwd er werd nooit meer iets van vernomen.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: Fregat?</p> <p>Gebouwd: Amsterdam 162?<br>Eigenaar: WIC kamer Amsterdam</p> <p>Tonnage: 180 last</p> <p>Complement: 92, 65 soldaten</p> <p>Kapitein: Marcus Martensz.</p> <p>Armament: 24 (4/20)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><em>De Laet VII,205, Korte Verhaal.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em><strong>Zwarte Leeuw</strong></em> vertrok 22 december 1629 vanuit Recife in Nederlands Brazili&euml;. Aan boord waren de zieke commandeur Dirck Symonz van Uytgeest en Luitenant kolonel van Elst.<br>Het schip is als vermist gemeld in brief van de heren XIX aan de autoriteiten in Recife.(OWIC 2_145)</p> <p>De Laet vermeldt dat het schip als verloren moest worden beschouwd er werd nooit meer iets van vernomen.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: Fregat?</p> <p>Gebouwd: Amsterdam 162?<br>Eigenaar: WIC kamer Amsterdam</p> <p>Tonnage: 180 last</p> <p>Complement: 92, 65 soldaten</p> <p>Kapitein: Marcus Martensz.</p> <p>Armament: 24 (4/20)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>De Laet, Johannes (1644)<br /><a href=\"https://books.google.nl/books?id=8QJjAAAAcAAJ&amp;printsec=frontcover&amp;hl=nl&amp;source=gbs_ge_summary_r&amp;cad=0#v=onepage&amp;q&amp;f=false\">Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie.</a><br />pp VII, 205</li><li><a href=\"https://www.htrhub.nl/document/owic/14EyxTAdKFY?query=Jager&amp;page=1&amp;position=4&amp;spelling=0&amp;sensitivities=0&amp;semantic=1&amp;invFrom=1&amp;invTo=85&amp;periodFrom=1621&amp;periodTo=1674\">OWIC, 1.05.01.01 2_0151 brieven</a></li></ul></div>\n",
  "code": "zwarte-leeuw",
  "country": "Nederland",
  "countrycode": "NL",
@@ -14,14 +14,14 @@
  "lastdate": null,
  "lastyear": "1629",
  "lastyearend": null,
- "lat": "-8.0333741",
+ "lat": null,
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "Recife, Brazilië",
- "lon": "-34.8216991",
- "modified_on": "2025-05-23 10:57:54",
+ "location": "Atlantische Oceaan",
+ "lon": null,
+ "modified_on": "2026-10-16 17:36:17",
  "name": "Zwarte Leeuw",
  "type": "wreck"
 }

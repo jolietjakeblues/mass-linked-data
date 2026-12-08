@@ -1,0 +1,27 @@
+{
+ "author": "Peter Lunshof",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Discovery by sports divers</h2> <p>In 2002, a wreck was discovered in the Gulf of Gdansk in Polish waters by a group of divers from Gdynia. The wreck was reported to the authorities by Leszek Więckowski and Marek Semir Sydia.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000057.jpg\" alt=\"A sonar image of the wreck.\"><div class=\"img-source\">National Maritime Museum Gd&aacute;nsk</div><figcaption class=\"img-description\">A sonar image of the wrecksite.</figcaption></figure> <p>Archaeological research at the site was conducted in October and November 2003. The wrecksite was measured and and drawings of the wreck were made, and photographic and video documentation was taken. The underwater inventory of the wreck was subsequently done in 2006 and 2015. On the whole, only the bottom of the ship remains. It is the wreck of a so-called 'lighter' or ballast barge. This type of ship was mainly used to transport goods and information to and from larger ships lying in a roadstead (hence the name, goods were 'alighted' from a vessel), and also for coastal trade.</p> <p>Some timbers were dendrochronologically dated and this showed that the ship was constructed in or after 1854. The wood used for the construction of the vessel came from the basin of middle or upper Vistula River.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004392.png?modifiedon=1741119847\" alt=\"A digital image of the remains of the wreck, seen from above\"><div class=\"img-source\">National Maritime Museum Gd&aacute;nsk</div><figcaption class=\"img-description\">A digitally created image of the wreck.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The flat-bottomed, oaken hull of this barge is 25.5 meters long and 6.2 meter wide.</p> <p>The ship's bottom is formed by massive flush-laid planks 25 cm wide and 9 to 11 cm thick. The bottom was reinforced by 30 flat and wide floor timbers fastened to the planks by means of pine wood treenails, 3 cm in diameter. The floor timbers - all made of oak were placed at relatively regular spaces of 50 cm and they were 30-40 cm long. The cuts on the uppermost preserved knee shows that originally the side was formed by two or three flush-laid strakes, fastened by nails and caulked by wooden laths nailed into seams.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000055.jpg\" alt=\"A drawing of the remains of the wreck.\"><div class=\"img-source\">National Maritime Museum Gd&aacute;nsk</div><figcaption class=\"img-description\">An overview drawing of the wreck.</figcaption></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The National Maritime Museum in Gdansk created a website providing information and virtual images of a number of wrecks in the Gulf of Gdansk, the Gulf of Gdańsk Shipwreck Virtual Open-Air Museum, which also has a page on the F53.9</p> <p><iframe src=\"https://sketchfab.com/models/5893c2eb2bab4dbea575cb53bbf7e183/embed\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p> <p class=\"figcaption\">A virtual tour of the wreck.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Gulf of Gdańsk Shipwreck Virtual Open-Air Museum<br /><a href=\"https://wsw.nmm.pl/en/wrak.php?id=19\">Shipwreck: F53.9</a></li></ul></div>\n",
+ "code": "f539",
+ "country": "Poland",
+ "countrycode": "PL",
+ "created_on": "2010-02-01 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1850",
+ "firstyearend": null,
+ "id": "19",
+ "lastdate": null,
+ "lastyear": "1860",
+ "lastyearend": null,
+ "lat": "54.3920000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gdansk bay, Poland",
+ "lon": "19.0000000",
+ "modified_on": "2025-03-08 15:16:54",
+ "name": "F53.9",
+ "type": "wreck"
+}

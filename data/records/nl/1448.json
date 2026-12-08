@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Boomstamboot gevonden bij zand en grindwinning in verlande Maasarm.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001860.jpg\" alt=\"Restanten van een oomstamboot, vooral houten planken.\"> <div class=\"img-source\">RCE beeldbank</div> <figcaption class=\"img-description\">.</figcaption> </figure> <p>Boomstamkano in Osse Meer</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>De boomstamboot was gemaakt van eikenhout.</p> <p>De lengte wordt geschat op ca. 7 m.</p> <p>Delen van bodem en kim bewaard. De voor en achterplecht ontbreken. Delen aan elkaar bevestigd met houten pennen.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Resten zouden bewaard zijn in Oss museum depot.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Heide, G.D. van de (1974).<br /><em>Scheepsarcheologie.</em><br />Strengholt.</li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De zogenaamde <em>Boomstam kano van Oss</em>&nbsp;is een boomstamboot gevonden bij zand en grindwinning in een verlande Maasarm bij Oss.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001860.jpg\" alt=\"Restanten van een boomstamboot\"> <div class=\"img-source\">RCE beeldbank</div> <figcaption class=\"img-description\">Restanten van de boomstamboot van Oss</figcaption> </figure> <p><br>Tijdens werkzaamheden voor de aanleg van een waterleiding werd in 1950 op een diepte van 3.80 m BNP werden delen van een boomstamboot gevonden.</p> <p>Het kwam in delen uit de bodem. Toenmalig conservator E.W. Petrejus van het Maritiem museum Prins Hendrik in Rotterdam deed onderzoek ter plaatse. Hij beschreef de vondst: De boomstamboot was gemaakt van eikenhout. De lengte van de boot was was ca. 7 m. Delen van bodem en kim bewaard. De voor en achterplecht ontbreken. De bodem en de zijwanden waren ca 4,5 cm dik. In enkele losse delen bevinden zich nog geboorde (pen)gaten van 0,5 cm. Hierin waren houten penentjes geslagen om houtdelen (boordplanken?) te verbinden. In de bodem had men een soort dwarsspant laten staan bij het uithakken van de boot. Ter versteviging of als steun voor de voeten van de roeier.</p> <p><strong>Datering&nbsp;</strong></p> <p>Een datering is op grond van Petrejus beschrijving moeilijk. Er is in het zelfde water eerder een Romeinse munt gevonden uit de tijd van Keizer Hadrianus (114-132 na Chr.) Volgens van der Heiden is het hout van de kano terecht gekomen in het Oss museum. Waar de resten zich nu bevinden is onbekend.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Resten zouden bewaard zijn in Oss museum depot.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Heide, G.D. van de (1974)<br /><em>Scheepsarcheologie</em><br />pp 115-116<br />Strengholt</li></ul></div>\n",
  "code": "oss-kano-van",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Oss, Nederland",
  "lon": "5.5303516",
- "modified_on": "2025-07-03 09:58:52",
+ "modified_on": "2026-07-10 10:38:51",
  "name": "Oss, kano van",
  "type": "wreck"
 }

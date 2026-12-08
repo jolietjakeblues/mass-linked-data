@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The s.s. <strong><em>Prince Frederick Henry</em></strong> on his way from Cardiff to Bathurst was attacked by German aircraft on 8 March 1941. A bomb had struck the stern and caused fire. The main machine was stopped immediately. Attempts to extinguish the fire failed. As the fire spread more and more, it was decided to leave the ship. The shipwrecked were picked up by the Norwegian tanker <em><strong>Polartank</strong></em>.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Name: Built as <em><strong>Taborfjell</strong></em> renamed 1937 <strong><em>Prins Frederik Hendrik<br></em></strong>Type: Steamer, Cargo vessel<br>Built: Frederiksstad Mekaniske Verksted A/S, Frederikstad, Norway, 1936<br>Owner: v.a. 1937, Maatschappij Zeetransport, Rotterdam, NL<br>Dimensions: 76.58 (Loa) x 12.86 4.27 m<br>Tonnage: 1288<br>Propulsion: Steam, Double Compound, Power: 1400<br>Speed: 12<br>Complement: 8 crewmembers died<br>Master: P. Ruig</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The following crewmembers are missing/ drowned:<br>E. Bellinga, bootsman<br>G. Guyt matroos<br>G. Watts matroos (UK)<br>T. Piket matroos (UK?)<br>L van Dijk olieman<br>H. Reinhart, stgoker<br>M. Spaans, stoker<br>Ch. Me. Lean, tremmer (UK)</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 77</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=5284\">Maritiem Historische Data ID 5284</a></li></ul></div>\n",
+ "code": "prins-frederik-hendrik",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-22 12:38:42",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1936",
+ "firstyearend": null,
+ "id": "1084",
+ "lastdate": "1941-03-08",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "52.0907014",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Irish Sea",
+ "lon": "-5.5662231",
+ "modified_on": "2025-06-09 16:02:48",
+ "name": "SS Prins Frederik Hendrik",
+ "type": "wreck"
+}

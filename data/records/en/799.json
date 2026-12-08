@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Requisitioned for war service</h2> <p>Coast guard vessel <em>Hr.Ms. BV 34 </em>was built as a tugboat in 1927 and had the name <em>Noordzee</em>. In her working life as a tugboat the ship was probably mostly deployed in and around the port of Rotterdam.</p> <p>On August 24th, 1939, the ship was requisitioned by the Dutch Royal Navy as a coast guard vessel because of the war threat and renamed <em>BV 34</em>.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004409.jpg\" alt=\"The BV 34 in her war colours, photographer unknown.\"><div class=\"img-source\">Marhisdata</div><figcaption class=\"img-description\">The BV 34 in her war colours. Photographer unknown.</figcaption></figure> <h2>Demise</h2> <p>On May 14th, 1940, the ship had picked up a life raft of a Norwegian ship in the sea-lane near Deurlo (the Netherlands) during a patrol. This raft was to be delivered at the junction buoy Deurlo-Oostgat in the Oosterschelde river near Zoutelande. When she arrived there, she struck a magnetic mine and sank. Two victims were fished from the water by a British destroyer and the bodies of two others washed up on the shore of the island of Walcheren. The other 16 crewmen died and were not found again.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: tugboat and coast guard vessel</p> <p>Yard: L Smit &amp; Zn. Kinderdijk</p> <p>Yard number: 829</p> <p>Owner: L. Smit &amp; Co. Sleepdienst, Rotterdam</p> <p>Propulsion: triple-expansion steam engine</p> <p>Armament: 1x 50 mm gun</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004410.jpg\" alt=\"The BV 34 in her former years as a tugboat, photographer unknown.\"><div class=\"img-source\">Marhisdata</div></figure><p class=\"figcaption\">The <em>BV 34</em> in her days as the tugboat the <em>Noordzee</em>. Photographer unknown.</p> <table class=\"metavalues\"><tbody><tr><th scope=\"row\">Power</th><td>550 hp</td></tr><tr><th scope=\"row\">Speed</th><td>10 knots ~ 12 mph (19 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>118 feet (36 m)</td></tr><tr><th scope=\"row\">Width</th><td>22 &frac12; feet (6.9 m)</td></tr><tr><th scope=\"row\">Draft</th><td>13 feet (4 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>260 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck has been designated as a war grave.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=4738\">Noordzee</a></li><li><a href=\"https://www.oorlogsslachtofferszeeland.nl/index.php/nl/?option=com_bmzviewer&amp;view=bmzviewer&amp;id=50&amp;lang=&amp;RecordID=38\">Databank Oorlogsslachtoffers Zeeland</a></li></ul></div>\n",
+ "code": "bv34",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-08 14:40:56",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1927",
+ "firstyearend": null,
+ "id": "799",
+ "lastdate": "1940-05-14",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "51.4825802",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Westerschelde, Netherlands",
+ "lon": "3.4673538",
+ "modified_on": "2025-03-25 18:20:56",
+ "name": "Hr.Ms. BV 34",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Name : The Ajax was called Elbe initially<br>Type: Cargo vessel Steamship<br>Built: Hamburg Elbe Schiffswerft A.G., Hamburg, (D), 1923<br>Owner: Kon. Ned. Stoomboot Mij. N.V. ,Amsterdam, NL, 1927-1940</p> <p>Length 1: 221.10 Feet (British) Registered<br>Beam: 34.50 Feet (British) Registered<br>Depth: 13.40 Feet (British) Registered<br>Gross Tonnage: 942.00 Gross tonnage<br>Propulsion: Steam, Triple Expansion, power: 800</p> <p>&nbsp;3 casualties</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Haersolte, J.W.J. van, Scheepsrampen in oorlogstijd, Amsterdam 1947, no 24.</p></div>\n",
+ "code": "ajax-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-27 15:19:27",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1923",
+ "firstyearend": null,
+ "id": "963",
+ "lastdate": "1940-08-08",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "50.4732972",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Southwest of Isle of Wight, United Kingdom",
+ "lon": "-1.6539916",
+ "modified_on": "2025-06-09 12:06:42",
+ "name": "SS Ajax",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In the spring of 2018, during very low tide and persistent offshore winds, a section of a stern surfaced on the stony beach near the Oranjemolen in Vlissingen.</p> <p>The wreck was known; it had previously surfaced during extremely low water in 2014 and 2007. At that time, the wreck was surveyed by the Walcheren Archaeological Service (WAD). In 2018, it was investigated and described for the second time by archaeologists from ADC-Archeo Projecten.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004745.jpg\" alt=\"\"> <div class=\"img-source\">ADC</div> </figure> <p><strong>2018 Research</strong><br>Three small pits were dug to allow inspection of the wreck. The wreck lay upright in the seabed. Remains of the stern, bottom, bilge timbers, and stringers were still present up to the bilge planks. Wood samples were taken from the wreck, which unfortunately did not yield reliable dating.</p> <p>It concerns a two-masted coastal vessel from the late 18th or early 19th century. The ship is 22.5 meters long and up to seven meters wide. The oak of the frames did not yield enough annual rings for dating. The bow is still hidden in the rather steeply rising beach at the foot of the sixteenth-century Wall of Altena.</p> <p><strong>Walcheren Expedition 1809<br></strong>A cannonball is still stuck in the wall of the historic Oranjemolen. This is one of the many that the English fired at the Oranjebolwerk in 1809 during the so-called 'Walcheren Expedition'.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004746.png\" alt=\"\"> <div class=\"img-source\">Rijksmuseum</div> </figure> <p><em>The bombardment of Vlissingen by the British in 1809</em></p> <p><em>(printmaker: Reinier Vinkeles, after a drawing by Johannes Hermanus Koekkoek.</em></p> <p>On July 30, 1809, a British invasion operation began in Zeeland during the war against Napoleon. An invasion force was transferred to Zeeland. Nearly 40,000 British soldiers landed on Walcheren to occupy the Western Scheldt and destroy the French fleet at Antwerp. During the fighting, Vlissingen was heavily bombarded by the English from land and the Western Scheldt. The wreck at Oranjemolen is believed to be connected to the action or its aftermath.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000324.pdf\">De strijd om Vlissingen in 1809 en het wrak bij de Oranje molen</a></li></ul></div>\n",
+ "code": "wrak-oranjemolen-vlissingen",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2026-08-13 09:36:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1780",
+ "firstyearend": null,
+ "id": "4409",
+ "lastdate": null,
+ "lastyear": "1809",
+ "lastyearend": null,
+ "lat": "51.4405966",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Oranjemolen, Vlissingen, Netherlands",
+ "lon": "3.5794862",
+ "modified_on": "2026-08-13 11:15:11",
+ "name": "Wrak Oranjemolen Vlissingen",
+ "type": "wreck"
+}

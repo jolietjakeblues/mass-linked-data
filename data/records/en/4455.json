@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The frigate *Groot Bentveld* belonged to the Amsterdam chamber of the WIC (West India Company). The vessel served as both a slave ship and a company cruiser.<br>Among other duties, it was deployed as a cruiser off the coast of Guinea to intercept smuggling vessels (1724&ndash;1727). During a battle near Cabo Lopez, a Portuguese ship was sunk, resulting in 160 deaths (Heijer 203).<br>In 1729, the ship was outfitted for a slave-trading voyage to West Africa. It met with disaster during the outbound journey and foundered with the loss of all hands. The *Groot Bentveld*&mdash;ship and entire cargo&mdash;ran aground and sank off Texel.*</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Heijer, Henk J. den, (1997)<br /><em>Goud, ivoor en slaven: scheepvaart en handel van de Tweede Westindische Compagnie op Afrika, 1674-1740</em><br />pp 100,174</li><li>RAZ<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000331.jpg\">NL-MdbZA_105_6_205</a></li></ul></div>\n",
+ "code": "groot-bentveld",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-10-03 19:23:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1722",
+ "firstyearend": null,
+ "id": "4455",
+ "lastdate": null,
+ "lastyear": "1729",
+ "lastyearend": null,
+ "lat": "53.0151374",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Texel, Netherlands",
+ "lon": "4.7034655",
+ "modified_on": "2026-10-04 13:29:45",
+ "name": "Groot Bentveld",
+ "type": "wreck"
+}

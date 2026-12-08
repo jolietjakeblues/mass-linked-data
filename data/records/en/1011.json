@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: MS vrachtschip coaster<br>Built: Firma Gebr. Niestern &amp; Co., Delfzijl, Groningen<br>Owner: Guitje Seiko van Dijk, Groningen<br>Dimensions: 45.00 x 7.50 x 3.75 Meters<br>Tonnage: 1291 tons<br>Propulsion: Benz Diesel motor van 300 PK<br>Speed: 9<br>Complement: <br>Master: G.S. van Dijk</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 47</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li></ul></div>\n",
+ "code": "santa-lucia",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-05 15:27:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1937",
+ "firstyearend": null,
+ "id": "1011",
+ "lastdate": "1940-11-01",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "54.7010058",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Belfast, Bangor bay, United Kingdom",
+ "lon": "-5.5846252",
+ "modified_on": "2025-06-09 12:50:59",
+ "name": "MV Santa Lucia",
+ "type": "wreck"
+}

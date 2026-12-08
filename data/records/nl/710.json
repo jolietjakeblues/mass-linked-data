@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>Named in the list of ships from the WIC archive 1639 in Recife.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Built: ca. 1625<br>Owner: WIC chamber Noorderkwartier<br>Tonnage: 150 last<br>Complement: 43<br>Armament: 2 bronze, 14 cast iron cannons</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li><em>De Laet. II,112.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het <em>Groene Wijf</em> was een schip in dienst van de WIC en het wordt meerdere malen genoemd in het 17e eeuwse standaardwerk over de WIC, Historie ofte Iaerlijck Verhael door J. de Laet. De laatste vermelding van het schip is in een lisjt van schepen aangekomen in Recife in 1639. Het is niet duidelijk wat er daarnavan het schip geworden is.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Eigenaar: WIC kamer Noorderkwartier<br>Tonnage: 150 last<br>Bemanning: 43<br>Bewapening: 2 bronzen kanonnen, 14 gietijzeren kanonnen</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001397.jpg?modifiedon=1705654367\" alt=\"Prent van het zijaanzicht van een zeilschip, met wolken in de lucht.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">De Dubbele Arend, een WIC schip. Deel van een ets van Reinier Nooms, ca. 1650.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/174/mode/2up?q=wijf\">Historie ofte Iaerlijck verhael...</a><br />pp 174-176, 196, 211-215</li></ul></div>\n",
  "code": "groenewijf",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Nederland",
  "lon": "4.7581787",
- "modified_on": "2022-10-28 10:39:16",
+ "modified_on": "2026-08-11 10:43:30",
  "name": "Groene Wijf",
  "type": "wreck"
 }

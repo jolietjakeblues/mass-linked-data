@@ -1,12 +1,12 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Duivenbrug maakte drie retourreizen naar Azi&euml;.</p> <p>Haar laatste reis begon op 9 november 1776 uit Batavia met bestemming Nederland. Ze kwam op 9 januari 1777 bij de Kaap aan. <a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/128/file/NL-HaNA_1.11.06.18_128_0004?eadID=1.11.06.18&amp;unitID=128&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">[1]</a></p> <p>Ze vertrok van daar op 3 februari 1777. Door een grote storm is zij met man en muis bij de Canarische eilanden vergaan rond 15 mei dat jaar.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/98797\">Details of voyage 7977.3 from Batavia.</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000244.jpg\">NA 1.04.11.01.01. 551-41, Lijst van alle zoodanige Schepen.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em><strong>Duivenbrug</strong></em> maakte drie retourreizen naar Azi&euml;.</p> <p>Haar laatste reis begon op 9 november 1776 uit Batavia met bestemming Nederland. Ze kwam op 9 januari 1777 bij de Kaap aan. Er waren toen 7 doden en 11 zieken aan boord.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/128/file/NL-HaNA_1.11.06.18_128_0004?eadID=1.11.06.18&amp;unitID=128&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">[1]</a></p> <p>Ze vertrok van daar op 3 februari 1777. Door een grote storm is zij met man en muis bij de Canarische eilanden vergaan rond 15 mei dat jaar.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Het schip wordt genoemd in de navale macht in Indie van 1776.[<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/3447/file/NL-HaNA_1.04.02_3447_0963\">2</a>]</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Lengte</th><td>140 Amsterdamse&nbsp;voet (39,6 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>39 Amsterdamse&nbsp;voet (11 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/98797\">Details of voyage 7977.3 from Batavia</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/3447/file/NL-HaNA_1.04.02_3447_0963\">NA_1.04.02 3447 0963</a></li></ul></div>\n",
  "code": "duivenbrug",
  "country": "Nederland",
  "countrycode": "NL",
  "created_on": "2019-06-18 16:58:20",
  "deleted_on": null,
- "feet": "feet",
+ "feet": "adam_feet",
  "firstdate": null,
  "firstyear": "1766",
  "firstyearend": null,
@@ -14,14 +14,14 @@
  "lastdate": "1777-05-15",
  "lastyear": "1777",
  "lastyearend": null,
- "lat": "29.0878568",
+ "lat": "30.2651238",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "Lanzarote, Spanje",
- "lon": "-14.1105651",
- "modified_on": "2024-06-17 15:47:23",
+ "location": "Spanje",
+ "lon": "-16.9136876",
+ "modified_on": "2026-10-21 12:02:25",
  "name": "Duivenbrug",
  "type": "wreck"
 }

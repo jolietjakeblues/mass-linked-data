@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The coaster struck a mine at the entrance to Poole Harbour, Dorset and sank with the loss of all on board</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Coaster</p> <p>Built: N.V. Scheepswerf 'Delfzijl' v/h Gebr. Sander, 1937<br>Owner: Jannes Bonninga, Groningen<br>Tonnage: 314.00 Gross tonnage</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=26\">Maritiem Historische Data ID 26</a></li></ul></div>\n",
+ "code": "abel-tasman",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-09 17:54:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1937",
+ "firstyearend": null,
+ "id": "899",
+ "lastdate": "1940-06-13",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "50.6709269",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Swash Chanel, Poole, United Kingdom",
+ "lon": "-1.9366836",
+ "modified_on": "2025-06-08 21:18:00",
+ "name": "Abel Tasman",
+ "type": "wreck"
+}

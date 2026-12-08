@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>A new era in naval warfare</h2> <p>The battle that is called the Battle of Hampton Roads (but is often referred to as the Battle of the <em>Monitor</em> and <em>Merrimack</em>) turned out to be a turning point in naval warfare. It was the most noted and arguably most important naval battle of the American Civil War from the viewpoint of the development of navies. It was fought over two days, on March 8 and 9, 1862, in Hampton Roads, a roadstead in Virginia where the Elizabeth and Nansemond Rivers meet the James River just before it enters Chesapeake Bay. The battle was a part of the effort of the Confederacy to break the Union blockade, which had cut off Virginia's largest cities, Norfolk and Richmond, from international trade.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000410.jpg?modifiedon=1705654284\" alt=\"Monitor versus Merimack\"><div class=\"img-source\">Encyclopedia Brittanica, courtesy of American Antiquarian Society</div></figure><p class=\"figcaption\"><em>USS Monitor</em> versus <em>Merimack</em>.</p> <p>The <em>Merrimack</em> was a Northern-built conventional steam frigate which had been taken from the Norfolk navy yard by the Confederates who renamed her <em>Virginia</em>. They cut away her upper hull and armoured her with iron. She was commanded by commodore Franklin Buchanan and together with several other Confederate vessels they decimated a Union fleet of wooden warships near Newport News in Virginia on March 8, 1862.</p> <p>The <em>Monitor</em>, an ironclad ship of the Union commanded by Lieutenant John Worden, arrived the same night. This ship represented an entirely new concept in naval design and was completely re&iuml;nforced with iron and had an armoured revolving gun turret. On March 9, the battle between the two began. The crews lacked training so many fired shots missed. The&nbsp;<em>Monitor</em> could fire only once in seven or eight minutes but was faster and more maneuverable than her larger opponent.&nbsp;After a period of firing back and forth, the <em>Monitor</em>&rsquo;s pilothouse was hit, driving iron splinters into Worden&rsquo;s eyes. The ship sheered into shallow water, and the <em>Virginia</em>, concluding that the enemy was disabled, turned again to attack the <em>Minnesota,</em> another ship that was near. But due to low ammunition, a leak in the bow, and difficulty in keeping up steam, they decided to retreat to the navy yard.</p> <p>The spectacular success of the <em>Virginia</em> on March 8 heralded a new era in naval warfare, the days of wooden navies were over. Later, on May 9, 1862, following the Confederate evacuation of Norfolk, the <em>Virginia</em> was destroyed by its crew.&nbsp;The <em>Monitor</em> was lost with 16 crewmen during a gale off Cape Hatteras, North Carolina, on December 31, 1862.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The Monitor with its turret was the prototype for today's modern, all-metal warship, even though it was still an iron clad wooden ship.</p> <p>Propulsion: a vibrating side-lever steam engine with 1 propeller.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000409.jpg\" alt=\"model of the Monitor\"><div class=\"img-source\">US Government/Wikimedia Commons</div><figcaption class=\"img-description\">Model of the USS Monitor.</figcaption></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>16</td></tr><tr><th scope=\"row\">Power</th><td>400 hp</td></tr><tr><th scope=\"row\">Length</th><td>172 feet (52.4 m)</td></tr><tr><th scope=\"row\">Draft</th><td>9 &frac34; feet (3 m)</td></tr><tr><th scope=\"row\">Beam</th><td>41 &frac34; feet (12.7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of the <em>Monitor </em>was located in 1973 by scientists aboard the Duke University vessel <em>Eastward. </em>It was lying upside down on the seabed. In 2001 and 2002 marine salvagers raised the ship&rsquo;s steam engine, gun turret and other artefacts from the wreckage.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Encyclopaedia Brittanica<br /><a href=\"https://www.britannica.com/event/Battle-of-the-Monitor-and-Merrimack\">Battle of the Monitor and Merrimack</a></li><li><a href=\"https://modelengineeringwebsite.com/USS_Monitor_engine.html\">The steam engine of the USS Monitor</a></li></ul></div>\n",
+ "code": "uss-monitor",
+ "country": "United States of America",
+ "countrycode": "US",
+ "created_on": "2011-01-05 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1861",
+ "firstyearend": null,
+ "id": "242",
+ "lastdate": "1863-01-01",
+ "lastyear": "1863",
+ "lastyearend": null,
+ "lat": "35.0750000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cape Hatteras, NC, United States of America",
+ "lon": "-75.3170000",
+ "modified_on": "2024-04-02 11:26:52",
+ "name": "USS Monitor",
+ "type": "wreck"
+}

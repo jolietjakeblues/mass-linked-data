@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Steam merchant<br>Built: A. Vuijk &amp; Zonen, Capelle an der Ijssel ,1920<br>Owner: NV Houtvaart (Vinke &amp; Co), Rotterdam <br>Tonnage: 1,966 tons</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>H. Kuyper</td></tr><tr><th scope=\"row\">People on board</th><td>22</td></tr><tr><th scope=\"row\">Tonnage</th><td>1966 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>uboat.net<br /><a href=\"https://www.uboat.net/allies/merchants/ship/519.html\">Maas</a></li></ul></div>\n",
+ "code": "maas",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-31 16:09:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1920",
+ "firstyearend": null,
+ "id": "991",
+ "lastdate": "1940-09-11",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "55.2219214",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan ",
+ "lon": "-14.9194331",
+ "modified_on": "2024-06-24 14:21:20",
+ "name": "Maas",
+ "type": "wreck"
+}

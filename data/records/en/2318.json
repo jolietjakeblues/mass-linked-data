@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Gekroonde Liefde was captured by the British during the battle of Portland. The ship weas renamed Little Charity.</p> <p>&nbsp;a 36 gun 453 ton ship captured from the Dutch in 1653. Recaptured by the Dutch on 13 June 1665 in the battle of Lowstoft.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Owner: She was hired from the VOC chamber Zeeland<br>Armament: 38</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>threedecks.org<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=12023\">Groote Liefde</a></li></ul></div>\n",
+ "code": "grote-liefde",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-19 12:44:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1652",
+ "firstyearend": null,
+ "id": "2318",
+ "lastdate": null,
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "53.0586071",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Texel?, Netherlands",
+ "lon": "4.9526871",
+ "modified_on": "2026-11-12 12:53:29",
+ "name": "Grote Liefde",
+ "type": "wreck"
+}

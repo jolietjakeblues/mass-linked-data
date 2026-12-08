@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De '<em>Windhond</em>' was een veelvoorkomende naam voor schepen in de 17e en 18e eeuw. Het gaat dan meestal over snelle fregat achtige schepen. Bij de admiraliteiten waren er tussen 1650 en 1700 verschillende in dienst.</p> <p>In 1649 wordt een '<em>Windhond'</em> gebouwd voor de admiraliteit van Amsterdam. Deze werd gebruikt voor konvooi dienst o.a. in de Baltische zee. Kapitein was Dirk Pietersz. Heertjens van 1649- tot ca. 1653.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/446/file/NL-HaNA_1.01.46_446_032?eadID=1.01.46&amp;unitID=446&amp;query=\">&sup1;</a></p> <p>Deze Windhond was ook aanwezig in de hulpvloot onder admiraal van Wassenaar Obdam die in 1656 gestuurd werd om de Zweedse blokkade van Danzig te breken. kapitein was toen Jacob Andries Swart. In 1658 is er een Windhond actief onder commando van Gilles Jansz. in de vloot van Witte de With naar de Sont.</p> <p><strong>Vergaan<br></strong>In het voorjaar van 1665 is de '<em>Windhond'</em> gestrand en vergaan door storm voor de Noorse kust. Het schip was toen onder commando van kapitein Van Bergen. Dat weten we omdat kapitein Hendrik Losecat* commandant van de 15 soldaten aan boord dit verklaarde op 30 januari 1666 in een verzoek aan de admiraliteit: <br><em>by desen hoe sulcx is, dat int voorlede voorjaerhet jagt de Winthont onder Capn. van Bergen geresorteert hebbende onder t' Collegie ter Admt. tot Amsterdam door hart weder is komen te verongelucken en te stranden opde noortse Cust, daerop syn geweest&nbsp;viftien Soldaten at de Compe. vande Supplt. Die wel nevens het ander volck ter nauwer noot syn gebercht geworden.</em></p> <p>Hij verzocht om nieuwe wapens en andere uitrusting stukken voor zijn mannen . Die waren immers ten gevolge van de stranding verloren gegaan.</p> <p><strong>Meer Windhond<br></strong>In de 's Lands vloot onder Michiel de Ruiter die in juni 1667 de beroemde aanval op de Medway uitvoert is een andere Amsterdamse '<em>Windhond'</em> actief. Het is een (klein) advies jacht met 18 stukken onder kapitein Jan Janszoon Verboekholt. (Brandt 569).&nbsp;In dezelfde vloot is dan ook nog een fregat '<em>Windhond'</em> van de Friese admiraliteit actief. (<a href=\"https://resources.huygens.knaw.nl/retroboeken/aitzema/#page=136&amp;accessor=toc&amp;source=6\">Aitzema, 102</a>)</p> <p>Deze beide Windhonden zijn nog in dienst tijdens de Derde Engels-Nederlandse oorlog in 1672 en 1673.&nbsp;We hebben daarvan geen berichten dat ze verloren zijn gegaan tijdens gevechten of storm.</p> <p class=\"note\"><em>*) Hendrick Loscaet komen we tegen als commandant en kolonel bij de <a href=\"https://www.frieseregimenten.nl/officier/hendrik-losecaat/\">Friese regimenten</a>. .</em></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Bewapening: 22 stukken</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>115 Amsterdam&nbsp;feet (32.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>23 Amsterdam&nbsp;feet (6.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/8/file/NL-HaNA_1.01.46_8_141?eadID=1.01.46&amp;unitID=8&amp;query=\">petitie kapt. Losecat</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/446/file/NL-HaNA_1.01.46_446_032?eadID=1.01.46&amp;unitID=446&amp;query=\">1.01.46_446_032</a></li><li>Aitzema, L.<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/aitzema/#page=136&amp;accessor=toc&amp;source=6\">Zaken van staat en oorlog, XLVII</a></li><li>Brandt, Geeraardt<br /><a href=\"https://www.dbnl.org/tekst/bran002leve01_01/bran002leve01_01_0013.php\">Het leven en het bedrijf van den Heere Michiel de Ruyter</a></li></ul></div>\n",
+ "code": "windhond-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-07-15 10:55:24",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1649",
+ "firstyearend": null,
+ "id": "4302",
+ "lastdate": null,
+ "lastyear": "1665",
+ "lastyearend": null,
+ "lat": "58.1095803",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noorse kust",
+ "lon": "6.3702221",
+ "modified_on": "2026-01-11 12:01:25",
+ "name": "Windhond",
+ "type": "wreck"
+}

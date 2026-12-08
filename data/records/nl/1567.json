@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In 1695 verbrand bij de aanval op St. Malo, stak houten fort in brand.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><em>Herder NIMH.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><strong><em>De Herder</em></strong> was een als brander uitgerust schip in de&nbsp;gecombineerde Engels- Nederlandse vloot die op 14 en 15 juli 1695 Saint&nbsp;Malo bombardeerde. <br>Dit was een actie in het kader van de Negenjarige Oorlog tegen Frankrijk.&nbsp;Daarbij speelde koning-stadhouder&nbsp;Willem III van Oranje&nbsp;een leidende rol.</p> <p>De vloot kwam bij de havenstad in Bretagne aan op 14 juli. Op een klein rotseilandje voor de haven lag het in aanbouw zijnde fort Conchee.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004784.jpg\" alt=\"\"> <div class=\"img-source\">Rijksmuseum RP-P-OB-77.234</div> <figcaption class=\"img-description\">bombardement van St Malo 14-15 juli 1695</figcaption> </figure> <p>Luitenant- Admiraal Van Almonde stuurde kapitein Speelman met de Herder naar het fort om een rookgordijn te cre&euml;ren. Dan zouden bombardeer schepen langs het fort kunnen glippen. Eenmaal voorbij het fort kwam de haven en stad Saint Malo binnen bereik van de vloot. Het plan lukte.&nbsp;Kapitein Speelman zette De Herder op de klippen vlak bij het fort zodat dit ook nog gedeeltelijk vlam vatte. Vanuit het fort werd geen schot gelost. St Malo werd vervolgens zwaar gebombardeerd</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>De Jonge,  J.C,<br /><em>Geschiedenis van Het Nederlandsche Zeewezen, III, 446</em><br />pp 446</li></ul></div>\n",
  "code": "herder-1693",
  "country": "Nederland",
  "countrycode": "NL",
@@ -11,17 +11,17 @@
  "firstyear": "1693",
  "firstyearend": null,
  "id": "1567",
- "lastdate": null,
+ "lastdate": "1695-07-14",
  "lastyear": "1695",
  "lastyearend": null,
- "lat": "48.6569538",
+ "lat": "48.6832734",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "Saint Malo, Frankrijk",
- "lon": "-2.0444870",
- "modified_on": "2020-08-25 18:15:45",
+ "location": "Fort de la Conchee, Frankrijk",
+ "lon": "-2.0440183",
+ "modified_on": "2026-09-07 18:46:16",
  "name": "Herder",
  "type": "wreck"
 }

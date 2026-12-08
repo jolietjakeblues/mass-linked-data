@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Named after a famous captain from Rotterdam</h2> <p>The <em>Hr. Ms. Eland Dubois </em>was a Dutch minesweeper, built in Schiedam in 1936. The ship was named after captain Eland Dubois (1642-1676) of the Maze (Rotterdam) Admiralty and belonged to the<em> Jan van Amstel</em> class. This was a class of steel minesweepers and the ships of this class could also be employed as minelayers.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004480.jpg\" alt=\"A black and white photo of four minesweepers sailing in one line.\"> <div class=\"img-source\">Netherlands Navy</div> <figcaption class=\"img-description\">Four van Amstel class minesweepers sailing in line before the war.</figcaption> </figure> <h2>World War II</h2> <p>When the second world war broke out, the <em>Eland Dubois</em> was stationed in the former Dutch East Indies and it belonged to the 2nd division mine sweepers in Surabaya.</p> <p>The navy command in the former Dutch East Indies was preparing the evacuation of a number of ships in view of the threat of the Japanese invasion, with specific orders that the ship were not to fall into enemy hands under any circumstances. Because of this, the <em>Eland Dubois</em>, together with her sister ship the <em>Jan van Amstel</em>, left the port of Surabaya on the evening of March 6th, 1942, to attempt the crossing to Australia.</p> <p>On March 7th, the ships dropped anchor near the island of Gili Radja to supplement the supplies on board. That day, the ships were spotted by a Japanese reconnaissance plane.</p> <p>One of the boilers on the <em>Eland Dubois</em> was not funtioning and because of the desertion on Indonesian crew members at Surabaya, there were not enough men left to man both ships. Because of this, the commanders decided to destroy the <em>Eland Dubois</em>. This was done by placing a depth charge in the ship and subsequently letting it sink. The depth charge detonated at the designated depth.</p> <p>Unfortunately, things also did not go well for the <em>Jan van Amstel</em>. After the scuttling and destroying of the <em>Eland Dubois</em>, the <em>Jan van Amstel </em>continued the crossing to Australia, yet on the night of the departure, the ship was spotted by the Japanese destroyer <em>Arashio</em>, that opened fire and kept on firing after the ship had turned over and started sinking. No help was given to the crewmen who ended up in the water. 23 of them died during this attack, amongst whom the commander of the Eland Dubois. A part of the crew was picked up by a different Japanese destroyer after having drifted around for 43 hours and they were taken as prisoners of war.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Gusto, Schiedam (the Netherlands, yard number 713)</p> <p>Class: Jan van Amstel class</p> <p>Propulsion: 2x Stork triple expansion engine, 2x Yarrow boilers, 2 shafts</p> <p>Armament:</p> <p>1 x 7,6 cm cannon<br>4 x 12,7 mm machine gun<br>40 naval mines.</p> <p>The ship was laid down on March 31st 1936, it was launched on October 25th 1936 and commissioned on June 21st 1937.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004467.jpg\" alt=\"A black and white photo of the ship sailing.\"> <div class=\"img-source\">Public Domain</div> <figcaption class=\"img-description\">The Dutch minesweeper Hr. Ms. Eland Dubois, photographer unknown, 1930.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jong, M.C. de</td></tr><tr><th scope=\"row\">People on board</th><td>45</td></tr><tr><th scope=\"row\">Power</th><td>1600 hp</td></tr><tr><th scope=\"row\">Speed</th><td>15 knots ~ 17 mph (28 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>183 &frac34; feet (56 m)</td></tr><tr><th scope=\"row\">Width</th><td>25 &frac12; feet (7.8 m)</td></tr><tr><th scope=\"row\">Draft</th><td>7 &frac14; feet (2.2 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>525 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>tracesofwar.nl<br /><a href=\"https://www.tracesofwar.nl/articles/1887/Stalen-mijnenvegers-van-de-Jan-van-Amstel-klasse.htm\">Mijnenvegers van de Jan van Amstelklasse</a></li><li>Marinemuseum<br /><a href=\"https://www.marinemuseum.nl/nl/stories/jan-van-amstel/\">Jan van Amstel</a></li></ul></div>\n",
+ "code": "eland-dubois",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-09 11:12:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1936",
+ "firstyearend": "1936",
+ "id": "803",
+ "lastdate": "1942-03-07",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-7.2141472",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Giligenting, Indonesia",
+ "lon": "113.8853285",
+ "modified_on": "2025-06-09 17:29:01",
+ "name": "Hr.Ms. Eland Dubois",
+ "type": "wreck"
+}

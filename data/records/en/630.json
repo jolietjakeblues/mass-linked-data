@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Buis</em></strong> went ashore in the area around the Salt River mouth in a north-westerly gale a mere 10 days after her arrival in the Cape. The vessel broke up rapidly, with only 5 survivors from a crew of 81. The vessel&rsquo;s cables parted and she was driven ashore at 4pm close to the wreck of the <em>Westerwyk</em>.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hendrik Orsel</td></tr><tr><th scope=\"row\">People on board</th><td>80</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97829\">DAS 6998.3</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=29&amp;accessor=search_in_text&amp;source=10&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%\">Generale missiven Deel X, 18</a></li><li><em>SAHRA Database</em></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li></ul></div>\n",
+ "code": "buis",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-09 21:15:44",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1727",
+ "firstyearend": null,
+ "id": "630",
+ "lastdate": "1737-05-21",
+ "lastyear": "1737",
+ "lastyearend": null,
+ "lat": "-33.9094406",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Slat river, Cape town, South Africa",
+ "lon": "18.4705304",
+ "modified_on": "2025-06-22 14:20:55",
+ "name": "Buis",
+ "type": "wreck"
+}

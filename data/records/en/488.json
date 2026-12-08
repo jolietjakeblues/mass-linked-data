@@ -1,0 +1,27 @@
+{
+ "author": "Leon Derksen",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>From Rotterdam...</h2> <p>The <em>Cadsandria</em> was launched on the 5th of September in the year 1857. It was a clipper frigate built by shipwright W.C. Hoogendijk junior and was meant for trans-oceanic shipping (<em>Nieuwe Rotterdamsche Courant</em>, 1857). Captained by J.A.C. Gerlach, the <em>Cadsandria </em>was a merchant vessel, yet also fit to take on a number passengers besides the crew and the captain's wife. Thus when the <em>Cadsandria</em> left Rotterdam on the 4th of January in 1858, she additionally carried on board as passengers three civilians, three officers and 133 petty officers. The military men were to be stationed in Batavia (present-day Jakarta) where the <em>Cadsandria </em>called in somewhere between the 10th and the 13th of April that same year.</p> <h2>...to Japan</h2> <p>After the passengers left the vessel, the captain and his crew continued their journey first to Samarang and then back to Batavia, before heading on towards Nagasaki in Japan on the 12th of July (De Tijd, 1858. When the&nbsp;<em>Cadsandria</em> was waiting to enter the port of Nagasaki, the ship got into a hurricane. According to the captain, the ship was waiting for vessels to tow her in, which were not forthcoming. In the night of August 7th, she was caught in a typhoon. Despite all efforts of the crew to keep her from drifting from their anchorage, the ship was driven towards the cliffs behind the Takabokojima (called <em>Papenberg </em>or 'papist mountain' by the Dutch), an islet in front of the entrance towards Nagasaki Bay.</p> <h2>Shipwrecked</h2> <p>Finally, in the morning of of the 8th August, the <em>Cadsandria</em> was shipwrecked. According to contemporary reports, the ship sunk until the top of its mizzen mast. The ship and cargo were deemed lost, and a sailor died saving the life of Anna Maria Fischer, captain Gerlach's wife. Anna and the surviving crew were then put up on Dejima. This is artificial island in the Bay of Nagasaki used as a trading post. It was originaly inhabited by the Dutch, and operated by the Dutch East India Company (VOC), yet since Japan's reopening to foreigners it had been inhabited by a variety of Europeans.</p> <p>Despite Anna Maria Fischer's initial survival, she was in a bad shape (De Oostpost, 1858). She would later die in a local hospital and was afterwards buried on the Dutch cemetery of Nagasaki where her grave can still be visited today.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004327.jpg\" alt=\"schilder: atelier van Kawahara Keiga, Japa. Schilderi. Datering ca. 1833 - ca. 183. inventarisnr NG-1190\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">The Bay of Nagasaki with Dejima and several ships, workshop of Kawahara Keiga, ca. 1833-1836.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: clipper frigate</p> <p>Yard: W.C. Hoogendijk jr., Capelle aan de IJssel</p> <p>Owner: N.A. Koning &amp; A.H. Liebert</p> <p>Materials: Wood, the hull was coppered</p> <p>Tonnage: 798 tonnes/399 <em>last</em></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004325.jpg\" alt=\"Het Clipperschip \"> <div class=\"img-source\">Rijksmuseum</div> </figure> <p class=\"figcaption\">The clipper ship <em>Metalen Kruis</em>, of a similar period as the<em> Cadsandria</em>, Charles Binger, print, 1856.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gerlach, J.A.C</td></tr><tr><th scope=\"row\">Length</th><td>147 &frac34; feet (45 m)</td></tr><tr><th scope=\"row\">Width</th><td>23 &frac12; feet (7.2 m)</td></tr><tr><th scope=\"row\">Draft</th><td>16 &frac34; feet (5.1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck has not been found.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=Cadsandria&amp;coll=ddd&amp;sortfield=datedesc&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C19e_eeuw%7C1850-1859%7C1857%7C&amp;identifier=ddd:010112345:mpeg21:a0011&amp;resultsidentifier=ddd:010112345:mpeg21:a0011&amp;rowid=1\">Nieuwe Rotterdamsche courant :</a></li><li><em>Algemeen Handelsblad</em></li><li><em>De Tijd,</em></li><li><em>Nieuwe Rotterdamsche Courant</em></li><li>marhisdata.nl<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=15335\">Cadsandria</a></li></ul></div>\n",
+ "code": "cadsandria",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-01-26 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1855",
+ "firstyearend": "1857",
+ "id": "488",
+ "lastdate": "1858-08-08",
+ "lastyear": "1858",
+ "lastyearend": null,
+ "lat": "32.6570000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Takabokojima, Nagasaki, Japan",
+ "lon": "129.7790000",
+ "modified_on": "2025-12-23 12:12:32",
+ "name": "Cadsandria",
+ "type": "wreck"
+}

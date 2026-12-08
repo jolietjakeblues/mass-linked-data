@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Riace Bronzes are termed \"A\" and \"B\". where Riace Warrior A is thought to be a depiction of a younger man than that of Riace Warrior B. They were found by a tourist on a scuba diving vacation, on August 16, 1972, perhaps at the site of a shipwreck, off the coast of Riace, near Reggio Calabria. The bronzes are on display in the Museo Nazionale della Magna Grecia in Reggio Calabria, Italy.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div><strong>Type</strong> <p>The Bronzi di Riace are two more than life size Greek&nbsp;bronzes of nude bearded hoplites (Greek warriors), cast about 460-430 BC.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000518.jpg\" alt=\"Bronzi di Riaci.\" height=\"475\" /><figcaption class=\"img-description\">Bronzi di Riaci.</figcaption></figure> </div></div>\n",
+ "code": "riace-bronzes",
+ "country": "Italy",
+ "countrycode": "IT",
+ "created_on": "2011-06-05 00:00:00",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "-500",
+ "firstyearend": null,
+ "id": "274",
+ "lastdate": null,
+ "lastyear": "-400",
+ "lastyearend": null,
+ "lat": "38.0670000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Riaci, Italy",
+ "lon": "16.2330000",
+ "modified_on": "2018-03-28 16:35:11",
+ "name": "Riace bronzes",
+ "type": "other"
+}

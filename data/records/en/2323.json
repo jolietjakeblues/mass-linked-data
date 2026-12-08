@@ -1,0 +1,26 @@
+{
+ "author": "Ryan Espersen",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Tent Bay is located along the southwest coast of Saba and served as one of Saba&rsquo;s few reliable anchorage zones. Tent Bay is located at the lee of the prevailing easterly current, creating an area of slack water and a sloping seafloor that makes for good anchorage, though the rocky bottom often snagged anchors to the point that they were not recoverable. As a result, there are many anchors in the area, though to date they have not been properly surveyed by archaeologists.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>During periods of heavy swells combined with occasional collapses of nearby cliffsides from coastal erosion and gas releases from the volcano, sediment collects along the coast of Tent Bay to produce a coarse sand beach. This may have been present during the time of initial Dutch colonization; Menno Hoogland (personal communication 2015) has pointed out that the word &ldquo;tent&rdquo; is an older Dutch word to describe a small house made of canvas or wood (http://gtb.inl.nl, last accessed 19/01/2016). This correlates to archaeological evidence of 17th century homesteads on the hills that border Tent Bay, being Paris Hill and Bunker Hill.</p></div>\n",
+ "code": "tent-bay-2",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2020-11-20 22:48:32",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1640",
+ "firstyearend": null,
+ "id": "2323",
+ "lastdate": null,
+ "lastyear": "1970",
+ "lastyearend": null,
+ "lat": "17.6173515",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tent Bay, Saba, Caribbean Netherlands",
+ "lon": "-63.2548445",
+ "modified_on": "2026-04-24 16:21:39",
+ "name": "Tent Bay",
+ "type": "site"
+}

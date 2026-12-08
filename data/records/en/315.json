@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>She was lost on the 6th of June 1753 off the coast of Mozambique when she became caught in currents and struck a reef. She was making her third voyage to the east, and was bound for Ceylon and Bengalen to trade her cargo of silver for spices. Bredenhof had just begun her journey to the east from the Cape of Good Hope when she ran into treacherous waters and struck a reef.</h2> <h2>By order of the captain, Jan Nielson, the ship's silver bars were thrown overboard to prevent the crew from plundering the ship. The gold carried on board was saved, however. At the time, Bredenhof carried between 230-251 men, who formed separate groups in an attempt to reach land in rafts. Only half of the crew made it alive. Most of the remaining men eventually made it back to the Netherlands on other Dutch ships.</h2> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000649.jpg\" alt=\"Collection of copper coins from Bredenhof. \"> <figcaption class=\"img-description\">Collection of copper coins from Bredenhof. Source: nederlandsemunten.nl</figcaption> </figure> <h2>Archaeological description</h2> <p>Although efforts were made to recover the lost silver as early as the 1750's, the wreck site wasn't discovered until 1986. The site was discovered in the Mozambique channel and excavated by an international dive team led by Ernst Klaar and Gavin Clackworthy.</p> <p>The team collected the silver from the site as well as 14 barrels of copper coins, 5,000 golden ducates, 15 cannons, and 5 anchors. Items found during the excavation were sold at auction in Christie's in Amsterdam.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000650.jpg\" alt=\"Picture from the Auction at Christie.\"> <figcaption class=\"img-description\">Picture from the Auction at Christie.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: 1746 yard: Hoorn</p> <p>Complement: 221-250</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000651.jpg\" alt=\"Silver bar from the Bredenhof. \"> <figcaption class=\"img-description\">Silver bar from the Bredenhof. Source: nederlandsemunten.nl</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan Nielson</td></tr><tr><th scope=\"row\">Length</th><td>136 Amsterdam&nbsp;feet (38.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/94644\">DAS 3582.3</a></li><li>PZC  4-12-1986<br /><a href=\"https://krantenbankzeeland.nl/issue/pzc/1986-12-04/edition/0/page/11\">Bredenhof</a></li></ul></div>\n",
+ "code": "bredenhof-moz",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-06-25 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1746",
+ "firstyearend": null,
+ "id": "315",
+ "lastdate": "1753-06-16",
+ "lastyear": "1753",
+ "lastyearend": null,
+ "lat": "-17.2413891",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lacerda Shoals, Mozambique",
+ "lon": "38.8595016",
+ "modified_on": "2025-06-19 20:45:38",
+ "name": "Bredenhof",
+ "type": "wreck"
+}

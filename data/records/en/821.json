@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On 8 September 1939, Dutch minesweeper Willem van Ewijck is lost off Terschelling to a (wrongly placed) mine. 33 of her crew were lost, including the Commander.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: minesweeper mijnenveger, Jan van Amstel class <br>Built: yard&nbsp;P. Smit, Rotterdam.1937<br>Dimensions: 56 x 7,8 x -- m<br>Tonnage: 525 verp (boven)<br>Propulsion: 2 &times; Stork triple expansion engines, 2 &times; Yarrow 3-drum boilers,dual shaft, 2 screws<br>Speed: 15 knt<br>Armament: 1 x 3 inch gun, 4 x 0,50 inch A.A. (2x2), 40 mines</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.oorlogsslachtofferszeeland.nl/index.php?option=com_bmzviewer&amp;view=bmzviewer&amp;id=50&amp;lang=nl&amp;RecordID=75\">databank oorlogsslachtoffers zeeland</a></li><li>delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=%28Willem+van+Ewijck%29&amp;cql%5B%5D=%28date+_gte_+%2207-09-1939%22%29&amp;cql%5B%5D=%28date+_lte_+%2220-09-1939%22%29&amp;redirect=true&amp;sortfield=date&amp;identifier=MMKB04:000194053:mpeg21:a0004&amp;resultsidentif\">De Maasbode 09-09-1939</a></li></ul></div>\n",
+ "code": "willem-van-ewijck-hrms",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-16 10:13:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1937",
+ "firstyearend": null,
+ "id": "821",
+ "lastdate": "1939-09-08",
+ "lastyear": "1939",
+ "lastyearend": null,
+ "lat": "53.4038012",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Terschelling, Netherlands",
+ "lon": "5.1955719",
+ "modified_on": "2025-03-11 11:12:57",
+ "name": "Hr.Ms. Willem van Ewijck",
+ "type": "wreck"
+}

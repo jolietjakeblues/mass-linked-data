@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Vernieler</em> was a gunboat in the service of the Batavian navy.</p> <p>In September 1799, remnants of the Batavian navy were stationed in Frisian waters to guard the Frisian coast. The gunboats <em>Schrik</em> and <em>Vernieler</em>, the launch <em>De Ruijter</em> and the galley <em>Zeeduivel </em>were stationed here.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004601.jpg\" alt=\"A colored drawing of ships attacking the town.\"> <div class=\"img-source\">Fries Museum</div> <figcaption class=\"img-description\">A drawing of the attack on Lemmer, D.P. Sietma, 1799-1800.tma, 1799-180. https://www.zuiderzeecollectie.nl/object/collect/Fries_museum-6286</figcaption> </figure> <p>Two weeks after the surrender of the squadron of rear admiral Samuel Story in the Vlieter (see the <a title=\"Vlieter Incident\" href=\"https://mass.cultureelerfgoed.nl/vlieter-incident\">Vlieter Incident)</a>, an English squadron of eleven vessels sailed into the Zuiderzee. Their intent was to conquer the Batavian Holland and Friesland.</p> <p>On September 25th, the Schrik, the Vernieler and the Zeeduivel were near Lemmer. The crew was rebellious and several rabble-rousers were arrested. The unrest mainly seems to have been caused by unpaid wages.</p> <p>On September 27th, British frigates came into view of the port. Captain Bolton demanded the surrender of the town and when an answer was not forthcoming, Lemmer was bombarded on September 29th 1799.</p> <p>The gunboats, under the command of Lieutenant Scheler, tried to escape. In the end, Scheler decided to burn the <em>Schrik</em> and sink the <em>Vernieler</em>, to keep them out of enemy hands (see de <a title=\"Zeewezen V\" href=\"https://www.dbnl.org/arch/jong102gesc12_01/pag/jong102gesc12_01.pdf\">Jonge V, p. 496</a>). The crews caused much trouble in the villages later. Lemmer was shortly occupied by the English.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004602.png\" alt=\"An etching of a two-masted vessel under sail.\"> <div class=\"img-source\">scheepsvaart museum, Amsterdam</div> <figcaption class=\"img-description\">Etching of a gunboat, Gerrit Groenewegen, 1801.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gerrit Scheler</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Frieslan<br /><a href=\"https://koninklijkfriesgenootschap.nl/wp-content/uploads/2021/05/V11_Fryslan_mei_jun_2021.pdf\">De beschieting door de Engelsen op Lemmer op  29 september 1799.</a></li><li>De Jonge,  J.C,<br /><a href=\"https://www.dbnl.org/arch/jong102gesc12_01/pag/jong102gesc12_01.pdf\">Geschiedenis van Het Nederlandsche Zeewezen, V, 497</a></li></ul></div>\n",
+ "code": "vernieler",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-12-02 13:13:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4341",
+ "lastdate": "1799-09-29",
+ "lastyear": "1799",
+ "lastyearend": null,
+ "lat": "52.8422284",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lemmer, Netherlands",
+ "lon": "5.6681708",
+ "modified_on": "2025-12-19 13:37:30",
+ "name": "Vernieler",
+ "type": "wreck"
+}

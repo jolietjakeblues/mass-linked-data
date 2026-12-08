@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: East Indiaman<br>Built: Middelburg, 1718<br>Owner: VOC chamber Zeeland<br>Length: 145<br>Tonnage: 425<br>Complement: 90 crew, 16 soldiers, (1736)<br>Master: Simon Muller</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2533/file/NL-HaNA_1.04.02_2533_0962?eadID=1.04.02&amp;unitID=2533&amp;query=2533\">NA_1.04.02_2533_0962</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2533/file/NL-HaNA_1.04.02_2533_0970?eadID=1.04.02&amp;unitID=2533&amp;query=2533\">NL-HaNA_1.04.02_2533_0970</a></li></ul></div>\n",
+ "code": "steenhoven",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-06-05 14:56:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1718",
+ "firstyearend": null,
+ "id": "1336",
+ "lastdate": "1741-01-13",
+ "lastyear": "1741",
+ "lastyearend": null,
+ "lat": "-5.9360952",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Battemate Salayar, Indonesia",
+ "lon": "120.4453844",
+ "modified_on": "2025-06-24 23:46:06",
+ "name": "Steenhoven",
+ "type": "wreck"
+}

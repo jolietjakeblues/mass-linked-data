@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Lost near Amboina (Novo Tello) on 13-07-1654.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Yacht<br>Built: Amsterdam, 1651<br>VOC Chamber Amsterdam</p> <p>Captain: Simon Turver</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>60 ton (30 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Journaal van Riebeeck<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/3988/file/NL-HaNA_1.04.02_3988_0015?eadID=1.04.02&amp;unitID=3988&amp;query=1205\">NL-HaNA_1.04.02_3988_0015</a></li></ul></div>\n",
+ "code": "goede-hoop-1654",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-02 10:27:46",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1651",
+ "firstyearend": null,
+ "id": "836",
+ "lastdate": null,
+ "lastyear": "1661",
+ "lastyearend": null,
+ "lat": "16.1252696",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Machilipatnam, India",
+ "lon": "81.3491467",
+ "modified_on": "2025-06-30 13:10:07",
+ "name": "Goede Hoop",
+ "type": "wreck"
+}

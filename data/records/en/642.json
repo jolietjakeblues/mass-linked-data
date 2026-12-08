@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Duif was active in inter Asiatic trade for the VOC. First voyage from Texel to Batavia on 2-5-1636.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/96771\">DAS 5862.2</a></li><li>Gerhard de Kok, HTR Hub<br /><a href=\"https://www.htrhub.nl/document/voc/DKb6SXS7?query=Zuijt+bevelant&amp;page=4&amp;position=7&amp;spelling=2&amp;sensitivities=1%2C2&amp;semantic=1&amp;near=1&amp;invFrom=1053&amp;invTo=11024&amp;periodFrom=1689&amp;periodTo=1691\">Inv. nr. 1467 (scan 79)</a></li></ul></div>\n",
+ "code": "zuid-beveland",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-16 10:42:21",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1681",
+ "firstyearend": null,
+ "id": "642",
+ "lastdate": null,
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "52.3761512",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Amsterdam, haven, Netherlands",
+ "lon": "4.9038185",
+ "modified_on": "2026-11-01 15:02:20",
+ "name": "Zuid beveland",
+ "type": "wreck"
+}

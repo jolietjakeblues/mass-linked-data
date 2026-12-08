@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Steamship, general Cargo<br>Built: N.V. Werf v/h Rijkee &amp; Co., Rotterdam/Katendrecht, 1911<br>Owner: Koninklijke Nederlandsche Stoomboot-Maatschappij N.V., Amsterdam</p> <p>Length 1: 95.40 Meters Registered<br>Beam: 12.89 Meters Registered<br>Depth: 5.84 Meters Registered</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Speed</th><td>10 knots ~ 12 mph (19 km/h)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2325 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=349\">Amor</a></li></ul></div>\n",
+ "code": "amor",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2020-10-23 15:11:25",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1911",
+ "firstyearend": null,
+ "id": "2268",
+ "lastdate": "1940-03-11",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "51.2243516",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Westhinder, Belgium",
+ "lon": "2.6457215",
+ "modified_on": "2025-06-11 19:59:02",
+ "name": "Amor",
+ "type": "wreck"
+}

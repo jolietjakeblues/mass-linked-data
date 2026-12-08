@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Zwarte Leeuw departed 22 December 1629 from Recife. The ship went missing.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Frigate?<br>Built: Amsterdam 162?<br>Owner: WIC Chamber Amsterdam</p> <p>Tonnage: 180 last</p> <p>Complement: 92, 65 soldiers<br>Master: Marcus Martensz.</p> <p>Armament: 24 (4/20)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Missing.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Laet, Johannes (1644)<br /><a href=\"https://books.google.nl/books?id=8QJjAAAAcAAJ&amp;printsec=frontcover&amp;hl=nl&amp;source=gbs_ge_summary_r&amp;cad=0#v=onepage&amp;q&amp;f=false\">Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie.</a><br />pp VII, 205</li><li><a href=\"https://www.htrhub.nl/document/owic/14EyxTAdKFY?query=Jager&amp;page=1&amp;position=4&amp;spelling=0&amp;sensitivities=0&amp;semantic=1&amp;invFrom=1&amp;invTo=85&amp;periodFrom=1621&amp;periodTo=1674\">OWIC, 1.05.01.01 2_0151 brieven</a></li></ul></div>\n",
+ "code": "zwarte-leeuw",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-01 15:37:52",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1620",
+ "firstyearend": null,
+ "id": "892",
+ "lastdate": null,
+ "lastyear": "1629",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": null,
+ "modified_on": "2026-10-16 17:36:17",
+ "name": "Zwarte Leeuw",
+ "type": "wreck"
+}

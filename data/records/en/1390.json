@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In August 1683, a naval squadron under the command of Lt. Admiral Willem Bastiaensz Schepers was sent to Gothenburg to assist Sweden against Denmark that was supported by France. It was not until October that the squadron dared to enter Oresund. When they arrived in Sweden at Gothenburg the Swedish king and his army had already left. The Dutch fleet had to go back.</p> <p>&nbsp;On the homeward journey, the squadron on the North Sea was hit by a heavy storm that lasted for days (11-15 November). Many ships ran into difficulties. 9 of the 24 ships were lost: Woerden, Hollandia, Tijdverdrijf, Prins te Paard, Leeuwen, Gouda, Wapen van Monnickendam, WestfrieslandIn total, this disaster takes the lives of approximately 1,200 people, making it one of the largest disasters in Dutch history.</p> <p>The Wapen van Monniken dam was smashed to pieces on the beach. Crew perished.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Carsenboom, Pieter</td></tr><tr><th scope=\"row\">Length</th><td>140 Amsterdam&nbsp;feet (39.6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Jonge,  J.C.  (1860)<br /><em>Geschiedenis van he Nederlandsche zeewezen III, p. 19</em><br />Haarlem,Kruze</li></ul></div>\n",
+ "code": "wapen-van-monnikendam",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-16 15:29:14",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1664",
+ "firstyearend": null,
+ "id": "1390",
+ "lastdate": "1683-11-15",
+ "lastyear": "1683",
+ "lastyearend": null,
+ "lat": "52.9993859",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Texel, Netherlands",
+ "lon": "4.6532135",
+ "modified_on": "2025-07-09 09:13:21",
+ "name": "Wapen van Monnikendam",
+ "type": "wreck"
+}

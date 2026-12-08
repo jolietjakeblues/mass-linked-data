@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Lost on a return voyage from Siam or Japan, 1627</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Amsterdam, 1619<br>Tonnage: 300<br>Complement: 110<br>Master: Adriaansz., Tobias</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91285\">DAS 0247.1</a></li><li><a href=\"https://archive.org/details/daghregistergeh01kologoog/page/n263/mode/2up?q=Groeningen\">Dagregister 1626, 247, 297</a></li></ul></div>\n",
+ "code": "groningen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-21 16:54:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1619",
+ "firstyearend": null,
+ "id": "1079",
+ "lastdate": null,
+ "lastyear": "1626",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Zuid Chinese zee",
+ "lon": null,
+ "modified_on": "2026-11-12 12:51:19",
+ "name": "Groningen",
+ "type": "wreck"
+}

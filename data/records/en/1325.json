@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The&nbsp;<strong><em>Rotterdam</em></strong> was an outward-bound vessel anchored in Table Bay with nine others. This vessel reportedly had 200 000 guilders worth of cargo onboard, probably consisting mostly of precious metals and currencies. The <em>Rotterdam</em> also carried a contingency of 90 soldiers.</p> <p>The vessel broke adrift on the night of 16-17 June in the violent north-westerly gale. Subsequently, the <em>Rotterdam</em>, <em>Standvastigheid</em> and <em>Schotsche Lorrendraaier</em> all smashed into each other. By morning, only the shattered remains of the three vessels were visible on the beach between the castle and the Salt River.</p> <p>Tragically, there were only 45 survivors from the combined crews of the three vessels of 505. Only 13 of these survivors were from the <em>Rotterdam</em>.</p> <p>The gale of 17 June 1722 saw 10 vessels being wrecked during a severe north-westerly gale in Table Bay, with 8 of these vessels belonging to Dutch authorities. This event saw one of the highest losses of life in the history of the Cape in a single event, with 660 casualties. Over &pound;250,000 of goods were lost, which is a vast amount in today&rsquo;s figures!</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gerrit Fiers</td></tr><tr><th scope=\"row\">People on board</th><td>225</td></tr><tr><th scope=\"row\">Tonnage</th><td>800 ton (400 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Great measures were taken to salvage as much of the goods as possible. The surviving sailors were instructed to dive and retrieve as much of the cargo as could be managed. The remains of the ship that had washed up on the beach were burnt later that year.</p> <p>Later, an English salvor by the name of John Lethbridge was engaged in 1727 to try and recoup some of the losses experienced by the VOC. He was a former wool merchant who had invented a &lsquo;diving machine&rsquo; which was essentially an airtight wooden barrel with a glass window and armholes which enabled a brave person to be sealed inside and lowered underwater for up to 30 minutes at a time. He had some limited success in the Cape and managed to recover some coins and ingot from the <em>Rotterdam</em>, as well as the <em>Dageraad</em> and <em>Merestein</em>, though it was noted that most of the success came from the wrecks in the calmer waters of the bay.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93542\">DAS 2494.3</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=644&amp;accessor=search_in_text&amp;source=7&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26\">Generale missiven, Deel 7, 632.</a></li><li>Leon Derksen, John Gribble, Lesa la Grange, Martijn Manders and Briege Williams (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li><em>SAHRA Database</em></li></ul></div>\n",
+ "code": "rotterdam-1716",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-05-25 18:52:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1716",
+ "firstyearend": null,
+ "id": "1325",
+ "lastdate": "1722-06-17",
+ "lastyear": "1722",
+ "lastyearend": null,
+ "lat": "-33.9257600",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Woodstock Beach, Cape Town, South Africa",
+ "lon": "18.4410620",
+ "modified_on": "2024-10-02 10:37:08",
+ "name": "Rotterdam",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Gunboat rebuilt to floating gun platform</h2> <p>The <em>Hr. Ms. Hefring</em> was built in 1880 in Rotterdam as a river gunboat. The name Hefring is derived from Norse mythology, she was one of the nine daughters of Aegir. The ship served in the defense of inland and coastal waters.</p> <p>At the outbreak of World War II, the ship was part of the IJsselmeer Flotilla. On May 10th, 1940, the <em>Hefring</em> was deployed as a floating battery on the IJ under commander Lieutenant second class J. den Hartog where it was scuttled by her crew on May 14th to avoid being taken by the Germans.</p> <p>On September 23rd 1940 the <em>Hefring</em> was refloated on order of the Germans and was put to use by them. It was first deployed as a patrol vessel together with the <em>Tyr</em> from the same class under the name <em>HV12</em>. The ship was already 60 years old when it was rebuilt to a FLAK platform (FLAK was a German type of anti aircraft gun) and became part of the German coastal defense as MFLA 810 in Flushing. On June 17th, 1943 the <em>Hefring</em> was bombed by the RAF and sunk.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The keel was laid on April 15th, 1879, the ship was launched on September 19th, 1879 and commissioned on April 20th, 1880.</p> <p>Yasrd: Feijenoord Shipyard, Rotterdam</p> <p>Class: <em>Thor</em> class river gunboats</p> <p>Propulsion: VCE steam engine, 2 cylindrical boilers, 2 shafts (101 -171 hp)</p> <p>Armament&nbsp;(1880):</p> <p>1 x 28 cm cannon<br>2 x 3.7 cm cannon</p> <p>Armament (WWII)</p> <p>1 x 120mm cannon<br>2 x 37mm Hotchkiss cannon<br>12.7 mm machine gun</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001553.jpg?modifiedon=1705654375\" alt=\"A black and white photo of the ship under steam.\"> <div class=\"img-source\">Public Domain</div> <figcaption class=\"img-description\">The Hr. Ms. Hefring steaming, probably ca. 1914.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>34</td></tr><tr><th scope=\"row\">Power</th><td>171 hp</td></tr><tr><th scope=\"row\">Length</th><td>91 &frac34; feet (28 m)</td></tr><tr><th scope=\"row\">Width</th><td>28 feet (8.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>7 &frac12; feet (2.3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>270 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Mark, Chris (1997)<br /><em>Schepen van de Koninklijke Marine in W.O. II</em><br />pp 43-62<br />De Alk, Alkmaar</li><li>Traces of War<br /><a href=\"https://www.tracesofwar.nl/articles/2120/Nederlandse-kanonneerboten.htm?r=2124\">Nederlandse kanonneerboten</a></li><li>Traces of War<br /><a href=\"https://www.tracesofwar.nl/articles/7424/Nederlandse-Kanonneerboten-van-de-Thor-klasse-1878.htm\">Nederlandse kanonneerboten van de Thor Klasse</a></li></ul></div>\n",
+ "code": "hefring",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-11 17:20:46",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1879-09-16",
+ "firstyear": "1879",
+ "firstyearend": null,
+ "id": "815",
+ "lastdate": null,
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "51.4479306",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vlissingen, Netherlands",
+ "lon": "3.5477943",
+ "modified_on": "2025-05-29 14:23:50",
+ "name": "Hr.Ms. Hefring",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Jacht<br>Built: yard in Amsterdam, 1626<br>Owner: DEIC chamber Amsterdam<br>Tonnage: 50 last, 100 tns<br>Complement: 75</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Huygens KNAW<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/taiwan/#page=21&amp;accessor=toc&amp;source=1&amp;size=898&amp;view=imagePane\">De dagregisters van het kasteel Zeelandia, Taiwan 1629-1662</a></li></ul></div>\n",
+ "code": "sloten-1626",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-16 12:51:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1626",
+ "firstyearend": null,
+ "id": "1217",
+ "lastdate": "1630-02-09",
+ "lastyear": "1630",
+ "lastyearend": null,
+ "lat": "24.4164855",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Xiamen, Amoy, China",
+ "lon": "118.0271530",
+ "modified_on": "2025-06-24 18:57:48",
+ "name": "Sloten",
+ "type": "wreck"
+}

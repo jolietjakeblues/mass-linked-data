@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Neemt deel aan de tocht van Tromp naar Hitland (Shetland eilanden) in de nazomer van 1652 tijdens de Eerste Engelse oorlog. Door een storm vergaan.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Bewapening: 30</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Dordrecht, Pieter Barendsz.</td></tr></tbody></table></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De 'Amsterdam' was onderdeel van de vloot van admiraal Tromp in de zomer van 1652 tijdens de Eerste Engelse oorlog. Tromp was op zoek naar de Engelse vloot onder Blake. Deze voer langs de Engelse kust naar het noorden op zoek naar de Nederlandse haringvloot.</p> <p>4 augsuts was Tromp in de buurt van Blake bij de Shetland eilanden. In de nacht van 4 op 5 augustus 1652 teisterde een hevige storm de vloot van Tromp.<em> <br>\"De storm huilde met sulck een gekrijt, dat het ysselijck om te horen was. Maar nog veel schrickelijker om te sien was het huysenhoogh barnen en storten der opbruysende zee tegen de steene klippen van hitland.\"&nbsp;</em></p> <p><br>De Amsterdam ging verloren. Alle opvarenden kwamen om.</p> <p>&nbsp;De Nederlandse vloot was compleet uit elkaar geslagen. Uiteindelijk gingen 11 schepen verloren. De Staten Generaal was zo teleurgesteld dat ze admiraal Tromp ontsloegen. (<a href=\"https://archive.org/details/gri_33125011133994/page/58/mode/1up\">Tromp, 58</a>)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Bewapening: 30</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Dorreveld, Barend Pietersz.</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Aitzema, L.<br /><a href=\"https://resources.huygens.knaw.nl/retroapp/service_aitzema/aitzema_3/images/Boek_3_0721.jpg?size=1200x\">Zaken van staat en oorlog, XXXII, 721</a></li><li><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=24067\">Dutch Warships in the Age of Sail 1600 - 1714 p. 156</a></li></ul></div>\n",
  "code": "amsterdam-1652",
  "country": "Nederland",
  "countrycode": "NL",
@@ -11,17 +11,17 @@
  "firstyear": "1652",
  "firstyearend": null,
  "id": "1541",
- "lastdate": "1652-08-10",
+ "lastdate": "1652-08-05",
  "lastyear": "1652",
  "lastyearend": null,
- "lat": "59.7768630",
+ "lat": "59.8797964",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "Shetland, Verenigd Koninkrijk",
- "lon": "-1.3128662",
- "modified_on": "2025-06-10 17:02:13",
+ "location": "Shetland, ZW van, Verenigd Koninkrijk",
+ "lon": "-1.4098501",
+ "modified_on": "2026-01-22 14:36:47",
  "name": "Amsterdam",
  "type": "wreck"
 }

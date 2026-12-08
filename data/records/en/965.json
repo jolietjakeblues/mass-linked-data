@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Name: Luigi Accame, later Oostplein</p> <p>Type: Cargo vessel<br>Gebouwd: Cantiere Federale per Construzioni Navale, Pitra Ligure, Italy, 1921<br>Eigenaar: N.V. Scheepvaart Maatschappij \"Millingen\" te Rotterdam, v.a. 1937</p> <p>Voorstuwing: Steamship<br>Tonnage: 5059.00 Gross tonnage<br>Length 1: 378.7 Feet (British) Registered<br>Beam: 51.8 Feet (British) Registered<br>Depth: 27.5 Feet (British) Registered</p> <p>Complement: 34</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=4908\">Maritiem Historische Data ID 4908</a></li></ul></div>\n",
+ "code": "oostplein",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-27 16:25:04",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1929",
+ "firstyearend": null,
+ "id": "965",
+ "lastdate": "1940-08-08",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "37.2577796",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Azores, Portugal",
+ "lon": "-28.0309920",
+ "modified_on": "2025-06-09 12:08:48",
+ "name": "Oostplein",
+ "type": "wreck"
+}

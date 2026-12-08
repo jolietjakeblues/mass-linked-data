@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Bij de invasie van Japan probeerden veel Nederlandse schepen weg te komen. Op 5 maart was Tjilatjap (Cilacap) nog de enige haven in handen van het Nederlands Indische gezag. De haven werd toen aangevallen door Japanse vliegtuigen.</p> <p>De Alfoer werd twee dagen later door de eigen bemanning tot zinken gebracht toen de Japanse grondtroepen naderden.</p> <p>Door de Japanners gelicht op 16 januari 1944, gerepareerd en weer in de vaart gebracht onder de zelfde naam. Waarschijnlijk tijdens de oorlog verloren gegaan. De Alfoer komt voor op een lijst van de US navy intelligence over Japanse merchantships.<a href=\"http://www.mystiwot.nl/myst/upload/archive/4992211104135817.pdf\">*</a></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: N.V. Droogdok Maatschappij 'Soerabaja',</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>155 &frac34; feet (47.5 m)</td></tr><tr><th scope=\"row\">Width</th><td>28 feet (8.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>11 &frac14; feet (3.4 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>473 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=222\">marhisdata id 222</a></li></ul></div>\n",
+ "code": "alfoer",
+ "country": "Japan",
+ "countrycode": "JP",
+ "created_on": "2023-07-24 18:52:56",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1934",
+ "firstyearend": null,
+ "id": "3112",
+ "lastdate": null,
+ "lastyear": "1945",
+ "lastyearend": null,
+ "lat": "-12.1764353",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": "101.1268256",
+ "modified_on": "2025-06-16 18:34:50",
+ "name": "Alfoer",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Yard in Middelburg<br>Tonnage: 400 last<br>Complement: 200- 250<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91207\">DAS 0169.2</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1066/file/NL-HaNA_1.04.02_1066_0241?eadID=1.04.02&amp;unitID=1066&amp;query=1066\">NA 1.04.02 (VOC) 1066, 125 [scan 241]</a></li><li>Coolhaas, W. P.  (1962)<br /><em>Pieter van den Broecke in Azië</em><br />Linschoten-Vereeniging LXIII en LXIV.</li></ul></div>\n",
+ "code": "middelburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-11 09:30:58",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1607",
+ "firstyearend": null,
+ "id": "1202",
+ "lastdate": "1617-07-19",
+ "lastyear": "1617",
+ "lastyearend": null,
+ "lat": "20.8186723",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bilmora, India",
+ "lon": "72.8210679",
+ "modified_on": "2025-06-24 18:53:27",
+ "name": "Middelburg",
+ "type": "wreck"
+}

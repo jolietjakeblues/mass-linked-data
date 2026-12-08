@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Terschelling was a yacht sailing for the Dutch East India Company (VOC). She left the port of Batavia on the 3rd of September 1661 with the ships <strong><em>Weesp</em></strong>, <em><strong>Brouwershaven</strong></em> and <em><strong>Nieuwenhoven</strong></em> destined for Hougly, Bengalen. <br>She got stuck on several sandbanks and finally sank northeast of the island Sundiva/Sunda. Survivors of the wreck had quite a challenging journey with starvation, becoming slaves or served in the army of a local king before getting the opportunity to return to Holland.</p> <p>The unfortunate loss of the yacht Terschelling was written about in the book \"<em>Vervarelyke schip-breuk van 't Oost-Indisch jacht ter Schelling</em>\" written by Franz Janssen van der Heiden. This book describes the loss of the ship and the events that followed with the crew on their journey back to Holland after the loss of the ship.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001356.jpg\" alt=\"Terschelling plaat\"> <figcaption class=\"img-description\">Picture from the book.</figcaption> </figure> <h2>Archaeological description</h2> <p>The ship has not yet been located and therefore, no archaeological information is available regarding the Terschelling.&nbsp;Below&nbsp;is a map from the Bay and Kingdom of Bengale published around 1662. This map mentioned the approximate location of the wrecks Schiedam and Terschelling.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003413.jpg\" alt=\"Map of Bengal, with the island of Sondiep/Sundiva. Along the coast is written: \\'This coast is very dirty, yet its location is unknown to us; on it hunting at Schelling has been a disaster and therefore from time to time many inland\"> <div class=\"img-source\">Fran&ccedil;ois-Valentyn</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Master: Jacob Janszoon Stroom.</p> <p>Built: 1654<br>Guns: 28<br>Complement: 85.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jacob Janszoon Stroom</td></tr><tr><th scope=\"row\">People on board</th><td>85</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Frans Jansz. van de Heiden (1675)<br /><em>Vervaarlijke schipbreuk van 't Oostindische jacht Terschelling</em><br />Amsterdam</li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91961\">DAS 0844.2</a></li><li>Wikipedia<br /><a href=\"https://nl.wikipedia.org/wiki/Schipbreuk_van_het_jacht_Terschelling\">Schipbreuk van het jacht Terschelling</a></li></ul></div>\n",
+ "code": "terschelling-1654",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-12-18 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1650",
+ "firstyearend": null,
+ "id": "357",
+ "lastdate": "1661-10-08",
+ "lastyear": "1661",
+ "lastyearend": null,
+ "lat": "21.7647064",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bagerhat District, Bangladesh",
+ "lon": "90.1036995",
+ "modified_on": "2025-06-06 14:38:26",
+ "name": "Terschelling",
+ "type": "wreck"
+}

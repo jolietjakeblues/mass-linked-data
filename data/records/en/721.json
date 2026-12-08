@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Batavier has perished near an otherwise unknown island 'Hen with the Three Chicks', which must be somewhere southeast of Sulawesi.</p> <p>The survivors, after many hardships,reached Rotterdam castle (Ujung Padang ) in Makassar with three money chests. The load of cloves has been lost.</p> <p>Skipper Lindholm and his officers have been questioned for breach of contract.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Batavia, 1735</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Lindholm</td></tr><tr><th scope=\"row\">Tonnage</th><td>525 ton (263 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bruijn et al. (ed.)<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94120\">DAS 3082.2</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=14_1&amp;page=347&amp;view=imagePane\">Generale Missiven, Deel 14, band 3 p. 334</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=9&amp;page=814&amp;view=imagePane\">Generale missiven Deel 9, 801</a></li></ul></div>\n",
+ "code": "batavier",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-24 13:45:30",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1734",
+ "firstyearend": null,
+ "id": "721",
+ "lastdate": "1763-02-12",
+ "lastyear": "1763",
+ "lastyearend": null,
+ "lat": "-5.4139530",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Doangdoang besar, Hen met de kuikens, Indonesia",
+ "lon": "117.9564285",
+ "modified_on": "2025-06-27 22:16:07",
+ "name": "Batavier",
+ "type": "wreck"
+}

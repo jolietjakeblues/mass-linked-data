@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Captured by the English in June 1667 during the second English Dutch war.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: fluyt , explicitly named a East indiaman</p> <p>Built: VOC yard Amsterdam<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>142 Amsterdam&nbsp;feet (40.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>33 Amsterdam&nbsp;feet (9.3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>703 ton (352 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91560\">Details of voyage 1067.3 from Texel</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0123?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">NA_1.04.02_4932 uitreisboek</a></li><li>Dam, Pieter van<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=519&amp;accessor=searchText&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=1&amp;view=\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.1  480</a></li></ul></div>\n",
+ "code": "venenburg-1656",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-20 13:23:20",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1656",
+ "firstyearend": null,
+ "id": "706",
+ "lastdate": null,
+ "lastyear": "1667",
+ "lastyearend": null,
+ "lat": "54.5364802",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": "-11.9428552",
+ "modified_on": "2025-08-17 16:33:42",
+ "name": "Venenburg",
+ "type": "wreck"
+}

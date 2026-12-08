@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><strong>Invasion or (Glorious) Revolution?</strong></p> <p>The forces that the prince of Orange amassed for his invasion were vast, the flotilla consisting of 43 men-of-war, four light frigates and 10 fireships protecting over 400 flyboats capable of carrying 21,000 soldiers. All in all, it was an armada four times the size of that launched by the Spanish in 1588.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Decker</td></tr><tr><th scope=\"row\">People on board</th><td>290</td></tr><tr><th scope=\"row\">Length</th><td>145 Amsterdam&nbsp;feet (41.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>38 Amsterdam&nbsp;feet (10.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000291.png\">NIMH 1114</a></li><li><a href=\"https://historiek.net/linieschip-250-jaar-ruggengraat-elke-vloot/37466/\">Historiek, artikel linieschepen</a></li><li><a href=\"http://www.bbc.co.uk/history/british/civil_war_revolution/glorious_revolution_01.shtml\">BBC history glorious revolution</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/13/file/NL-HaNA_1.01.46_13_010?eadID=1.01.46&amp;unitID=13&amp;query=\">NL-HaNA_1.01.46_13_010</a></li></ul></div>\n",
+ "code": "zeeland-1685",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-09 13:26:29",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1683",
+ "firstyearend": null,
+ "id": "1037",
+ "lastdate": "1690-10-30",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "50.9319786",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "The Downs, United Kingdom",
+ "lon": "1.0450745",
+ "modified_on": "2025-11-06 16:14:16",
+ "name": "Zeeland",
+ "type": "wreck"
+}

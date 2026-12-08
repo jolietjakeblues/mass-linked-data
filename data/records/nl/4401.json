@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De '&nbsp;<strong><em>Jager'&nbsp;</em></strong> was een schip in dienst van de WIC kamer Maze (Rotterdam)</p> <p>In een brief van de WIC leiding Heren XIX aan de Johannes Maurits Gouverneur in Brazili&euml; (resoluties 19-6-1642 word vermeld dat 2 schepen van de Maze zijn verongelukt: '&nbsp;<em>Het schip Jager en het Wapen van Delft, die alle beijde op de reijse gebleven sijn.</em>' (<a href=\"https://www.htrhub.nl/document/owic/NgS-L0_0mPg?query=Jaeger&amp;page=1&amp;position=6&amp;spelling=1&amp;sensitivities=1&amp;semantic=1&amp;invFrom=1&amp;invTo=85&amp;periodFrom=1621&amp;periodTo=1643\">OWIC, inv,9_45</a>)</p> <p>Waar wat en hoe blijft onvermeld.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.htrhub.nl/document/owic/NgS-L0_0mPg?query=Jaeger&amp;page=1&amp;position=6&amp;spelling=1&amp;sensitivities=1&amp;semantic=1&amp;invFrom=1&amp;invTo=85&amp;periodFrom=1621&amp;periodTo=1643\">OWIC,inv. 9 scan 45</a></li></ul></div>\n",
+ "code": "jager-3",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2026-07-31 12:39:55",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1621",
+ "firstyearend": null,
+ "id": "4401",
+ "lastdate": null,
+ "lastyear": "1642",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": null,
+ "modified_on": "2026-08-03 09:59:56",
+ "name": "Jager",
+ "type": "wreck"
+}

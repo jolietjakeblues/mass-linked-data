@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship the <em>Witte Leeuw</em> was bought by the Dutch East India Company (VOC) in 1665. It left for Asia on October 28 of that year and arrived in Batavia on June 26th, 1666.</p> <p>The General Missives of the VOC (see references) report that the Witte Leeuw departed from Bengal together with the Caneelboom on November 6, 1670 with destination Batavia with a cargo consisting mainly of silk worth 376458 guilders. They never arrived and at the height of Pulicat, wreckage washed ashore so that it was assumed that the two flutes had perished there. On the other hand, the&nbsp;<em>Uitloopboeken</em> (ship lists, via DAS, see references) report that the ship perished on 3 November 1670 on the coast of Orissa, so a lot more north in India.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001750.jpg?modifiedon=1720430559\" alt=\"Kaart van de Golf van Bengalen, Zeekaart van de baai van Bengalen; uit het vijfde deel van de Franse editie van de Grote Atlas van Janssonius, collectie atlas van Loon.\"><div class=\"img-source\">Maritiem Museum Rotterdam</div><figcaption class=\"img-description\">Detail of a map of the Gulf of Bengal by Johannes Jansonius.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>47</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck has not been found yet.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004231.jpg\" alt=\"archiefnummer 4.VEL/109. Plan van het fort Geldria in Pulicat, 1708, anoniem\"><div class=\"img-source\">Nationaal Archief</div><figcaption class=\"img-description\">Floor plan of Fort Geldria near Pulicat, anonymous, 1708.</figcaption></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92157\">DAS 1040.1</a></li><li>Coolhaas<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=757&amp;accessor=toc&amp;source=3&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Ftoc%2Findex_html%3Fpage%3D756%26source%3D3%26id%3Dtoc&amp;view=\">Generale missiven III. 743</a></li></ul></div>\n",
+ "code": "witte-leeuw-1665",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-13 10:34:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1665",
+ "firstyearend": null,
+ "id": "2231",
+ "lastdate": "1670-11-03",
+ "lastyear": "1670",
+ "lastyearend": null,
+ "lat": "13.4281590",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulicat, India",
+ "lon": "80.3358078",
+ "modified_on": "2024-11-26 12:12:21",
+ "name": "Witte Leeuw",
+ "type": "wreck"
+}

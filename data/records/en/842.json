@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: ocean liner</p> <p>Built: Rotterdamsche Droogdok Mij. N. V., 1927</p> <p>Dimensions: 134 x 18.03 x 8.46 m</p> <p>Tonnage: 7906 grt</p> <p>Propulsion: 1 x 4 cyl. Quadruple expansion steam engine, 4 single boilers, 12 corrugated furnaces, cruiser stern power: 856 n.h.p.</p> <p>Speed: 14 knots</p> <p>Owner: Koninklijke Nederlandsche Stoomboot Maatschappij (KNSM), Amsterdam</p> <p>Captain: Hendrik Voorspuiy</p> <p>passengers: 397</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://wrecksite.eu/wreck.aspx?1865\">Wrecksite</a></li><li>Droog, B. (2018)<br /><em>Oorlogsslachtoffers Nederlandse koopvaardij en visserij1 september 1939 – 9 mei 1940.</em></li><li><a href=\"https://oorlogsgravenstichting.nl/persoon/1926/alfred-johan-hendrik-van-aksel#bijdrage-18920\">De ondergang van de Simon Bolivar</a></li><li><em>K.W.L. Bezemer. Geschiedenis van de Nederlandse Koopvaardij in de Tweede Wereldoorlog. Elsevier, Amsterdam/Brussel, 1992 (3de druk, 1ste druk 1986). Blz. 135-136.</em></li><li><a href=\"https://www.rdm-archief.nl/RDM-NB/RDM-138.html\">Archief RDM</a></li><li><em>Annejet van der Zijl, 2016 over de vergeten scheepsramp  van 1939 Het schoentje van Albert in Historisch nieuwsblad.</em></li></ul></div>\n",
+ "code": "simon-bolivar",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-07 12:02:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "842",
+ "lastdate": "1939-11-19",
+ "lastyear": "1939",
+ "lastyearend": null,
+ "lat": "51.9158970",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Near Harwich, United Kingdom",
+ "lon": "1.2926102",
+ "modified_on": "2025-06-07 20:49:36",
+ "name": "SS Simon Bolivar",
+ "type": "wreck"
+}

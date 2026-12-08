@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In the late evening on 16 November 1939 U-28 stopped the unescorted and neutral Sliedrecht about 120 miles southeast of Rockall and examined the documents of the ship. They showed that the tanker was ordered by the British authorities in Gibraltar to proceed to Kirkwall for a closer inspection of the cargo. The commander of U 28, Kuhnke, therefore ordered the crew to abandon ship and sank her with a torpedo at 00.20 hours on 17 November. Five crew members in one lifeboat were picked up by the British trawler Meresia and landed at Castlebay, Isle of Barra on 23 November.</p> <p>The other lifeboat with 26 occupants was never seen again.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "sliedrecht-ms",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-07 11:08:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1924",
+ "firstyearend": null,
+ "id": "841",
+ "lastdate": "1939-11-16",
+ "lastyear": "1939",
+ "lastyearend": null,
+ "lat": "56.4479195",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "120 miles SW of Rockall bank",
+ "lon": "-11.1049805",
+ "modified_on": "2025-06-07 20:48:31",
+ "name": "MV Sliedrecht",
+ "type": "wreck"
+}

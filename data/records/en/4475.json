@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Aldebaran was een scdhroefstoomboot</p> <p>Na haar in dienst stelling werd de Aldebaran als stationschip en schip voor algemene doeleinden gestationeerd in Soerabaja op Java en vanaf 1925 in Makassar, Zuid-Celebes.</p> <p>Op het moment dat de schepen van de Gouvernements Marine gemilitariseerd werden, was de Aldebaran, met al haar stabiliteitsproblemen, als logement- en wachtschip toegewezen aan station Soerabaja.</p> <p>&nbsp;Op 2 maart 1942 werd de Aldebaran op haar ligplaats aan de Genuakade te Soerabaja door haar eigen bemanning tot zinken gebracht. Het schip werd in 1943 op last van de Japanners gelicht, overgebracht naar Tandjong Priok, maar niet gerepareerd.</p> <p>Na de oorlog werd het casco in Tandjong Priok teruggevonden maar was in zo slechte staat dat het afgeschreven moest worden. Het werd geslkoopt</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: Marine Etablissement te Soerabaja, 1913</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>J.H. Verkerk</td></tr><tr><th scope=\"row\">People on board</th><td>44</td></tr><tr><th scope=\"row\">Power</th><td>829 hp</td></tr><tr><th scope=\"row\">Speed</th><td>12 knots ~ 14 mph (22 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>181 &frac34; feet (55.4 m)</td></tr><tr><th scope=\"row\">Width</th><td>27 feet (8.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Peter Kimenai<br /><a href=\"https://www.tracesofwar.nl/articles/2506/gemilitariseerde-schepen-van-de-gouvernements-marine\">Gemilitariseerde schepen van de Gouvernements Marine</a></li></ul></div>\n",
+ "code": "aldebaran",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-12-03 14:14:21",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1913",
+ "firstyearend": null,
+ "id": "4475",
+ "lastdate": "1942-03-02",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-6.1053677",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tanjung priok, Indonesia",
+ "lon": "106.8441092",
+ "modified_on": "2026-12-03 14:38:59",
+ "name": "Aldebaran",
+ "type": "wreck"
+}

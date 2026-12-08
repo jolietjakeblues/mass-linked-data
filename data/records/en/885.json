@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Cargo vessel<br>Built:&nbsp;J. &amp; K. Smit's Scheepswerven, Kinderdijk, Nederland 1904</p> <p>Owner: N.V. Overzeesche Vrachtvaart Maatschappij, Rotterdam, Zuid-Holland, Netherlands</p> <p>Dimensions: 226.70 x 33.10 x 15.20 Feet (British)&nbsp;<br>Displacement: 1107,47 tons<br><br>Propulsion: 2 &times; triple-expansion engines, 2 &times; screws<br>Speed: 9 kn</p> <p>Complement: 121</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "automaat",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-11-18 13:43:08",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1904",
+ "firstyearend": null,
+ "id": "885",
+ "lastdate": "1914-09-25",
+ "lastyear": "1914",
+ "lastyearend": null,
+ "lat": "53.0068511",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Grimsby, United Kingdom",
+ "lon": "2.5510254",
+ "modified_on": "2025-06-07 21:27:13",
+ "name": "Automaat",
+ "type": "wreck"
+}

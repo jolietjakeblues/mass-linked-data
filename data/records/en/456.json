@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Anna Catharina</em> was beginning her third voyage to the Dutch East Indies with her sister ship, <em>'t Vliegent Hert</em>, when she struck a sandbar on February 3, 1735, and promptly sunk 18 km off the coast of Flushing. Both ships, along with both crews, were lost that day.</p> <h2>Archaeology</h2> <p>The wreck site of <em>'t Vliegent Hert&nbsp;</em>was discovered in September 1981, after almost three years of searching. Along with other objects recovered from the wreck site, 2,000 gold and 5,000 silver coins were found. The two ships sunk within around 6 km of each other.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001125.jpg?modifiedon=1697110980\" alt=\"Some of the coins recovered from the wreck site of 't Vliegend Hart\"> <div class=\"img-source\">Muzeeum</div> <figcaption class=\"img-description\">Some of the coins recovered from the wreck site of 't Vliegent Hert.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001822.jpg\" alt=\"A depiction of the loss of another VOC vessel near Flushing: The cutting of the masts of the Woestduin\"> <div class=\"img-source\">Rijksmuseum Amsterdam</div> <figcaption class=\"img-description\">A depiction of the loss of another VOC vessel near Flushing: The cutting of the masts of the Woestduin, 1779, Arend Fokke Willems.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: VOC yard in Middelburg.</p> <p>There are discrepancies in the data of the ship in the sources.</p> <p>Das: 850 tons, 256 crew.</p> <p>VOC site: 600 tons (300 <em>last</em>), 100-150 crew.</p> <p><em>Uitloopboeken: </em>100 <em>last</em> and 175 crew.</p> <p><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4936/file/NL-HaNA_1.04.02_4936_0116?eadID=1.04.02&amp;unitID=4936&amp;query=uitloopboek\">https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4936/file/NL-HaNA_1.04.02_4936_0116?eadID=1.04.02&amp;unitID=4936&amp;query=uitloopboek</a></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jacob de Prinse</td></tr><tr><th scope=\"row\">People on board</th><td>175</td></tr><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/94016\">DAS 2978.2</a></li><li>NA_1.04.02_4936_0116<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4936/file/NL-HaNA_1.04.02_4936_0116?eadID=1.04.02&amp;unitID=4936&amp;query=uitloopboek\">Uitloopboek</a></li></ul></div>\n",
+ "code": "anna-catharina",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-03-13 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1728",
+ "firstyearend": null,
+ "id": "456",
+ "lastdate": "1735-02-03",
+ "lastyear": "1735",
+ "lastyearend": null,
+ "lat": "51.4346627",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "18 km off the coast of Flushing/Vlissingen, Belgium",
+ "lon": "3.2052612",
+ "modified_on": "2025-06-22 11:57:21",
+ "name": "Anna Catharina",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Wrecked on the sands between Grevelingen and Dunkirk.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: East indiaman<br>Built: yard in Amsterdam, 1706<br>VOC chamber of Amsterdam<br>Tonnage: 1000 tons, 500 last<br>Complement: 275 (1724)<br>Master: Gideon Kuiper</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gideon Kuiper</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93604\">Details of voyage 2566.8 from Texel</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000105.jpg\">NA 1.01.11.01.o1 551</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/9132/file/NL-HaNA_1.04.02_9132_0692?eadID=1.04.02&amp;unitID=9132&amp;query=\">NA_1.04.02_9132_0692</a></li></ul></div>\n",
+ "code": "barneveld",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 17:21:45",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1706",
+ "firstyearend": null,
+ "id": "762",
+ "lastdate": null,
+ "lastyear": "1724",
+ "lastyearend": null,
+ "lat": "51.0246396",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gravelines, Grevelingen, Belgium",
+ "lon": "2.0951615",
+ "modified_on": "2024-06-10 11:42:01",
+ "name": "Barneveld",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: ship-of-the-line<br>Built: 1659<br>Owner: Admiralty Amsterdam<br>Dimensions: 125 x 32 x ?<br>Complement: 180 (1665), 85 (1677) <br>Master: Jan Swart<br>Armament: 38</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>One of the sites (TRB-5) discovered during the Rockley Bay Research project is believed to be Huis te Kruiningen. Artifacts (clay pipes) and 8 heavy canons (caliber 18-24 p0unds) identify the site as a Dutch men-of-war. There are two possible candidates, Middelburg or Huis te Kruiningen.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Goslinga C. C. (1971). The Dutch in The Caribbean and on the Wild Coast: 1580 - 1680. Gainesville, Florida: University of Florida Press.</em></li><li><em>Jason Paterniti, Douglas Inglis, 2014, The Explorerers Club Flag, 117 Report, In Search of the Dutch Fleet of 1677 Tobago, West Indies (pdf)</em></li><li><em>Bender, J., 2014, Dutch warships in the age of sail. p. 205</em></li></ul></div>\n",
+ "code": "middelburg-1659",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-10 13:29:03",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1659",
+ "firstyearend": null,
+ "id": "1125",
+ "lastdate": "1677-03-03",
+ "lastyear": "1677",
+ "lastyearend": null,
+ "lat": "11.1814633",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Scarborough, Trinidad and Tobago",
+ "lon": "-60.7387433",
+ "modified_on": "2025-06-09 22:37:27",
+ "name": "Middelburg",
+ "type": "wreck"
+}

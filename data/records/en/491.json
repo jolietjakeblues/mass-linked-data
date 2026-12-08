@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>She was one of the largest VOC ships of the time, and made nine successful voyages to the Dutch holdings in Asia for trading purposes. In 1665, during the Second Anglo-Dutch War, <em>Oranje</em> was hired by the Zeeland Admiralty to serve as a warship. This was a common practice at the time, as the Dutch navy had only a small number of purpose-built warships, and would augment their fleet with converted merchantmen.</p> <h2>Battle of Lowestoft</h2> <p>Under command of Bastiaan Senten, <strong><em>Oranje</em> </strong>was sent to what would become the Battle of Lowestoft on 13 June, 1665. After a damaging English blockade at the start of the Second Anglo-Dutch War, the Dutch were anxious to prevent a second, and the Dutch Lieutenant-Admiral Jacob van Wassenaer Obdam, in command of a Dutch fleet of 103 ships, was order to attack the English fleet of 109 ships near the English coast town of Lowestoft. Van Wassenaer was instructed to attack the English fleet aggressively while the Dutch fleet held the weather gage, meaning that the Dutch fleet was upwind of the English ships. This position is a strong position for attack in naval battles. For unknown reasons, however, van Wassenaer postponed the battle until the wind had shifted, and the Dutch fleet held the more defensible leeward position.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001177.jpg\" alt=\"Oranje\"> <figcaption class=\"img-description\">A painting of the Battle of Lowestoft depicting HMS Royal Charles and Eendracht.</figcaption> </figure> <p>While both fleets were made up of almost the same number of ships, the Dutch fleet was more vulnerable in terms of ship construction,ship size, and firepower. Dutch ships were on average much smaller and more lightly constructed than English vessels, and carried a much lighter firing weight, as the largest guns carried by the Dutch were on average 24 pounders, while English vessels commonly carried 42 pounders. The English fleet was also made up of more purpose-built warships, while the Dutch fleet contained a greater number of converted merchantmen. The English fleet was also much more organized, and it is possible that van Wassenaer felt that his fleet was inferior to the English fleet to strongly attack with the weather gage, and so chose to wait to attack until the Dutch fleet held the leeward position, which would make it possible for the fleet to retreat if needed.</p> <p>After a series of passes, the Dutch fleet failed to maintain a line of battle, and the fleet descended into chaos. There are differing accounts of the remainder of the battle, as the actual manoeuvres of both fleets remain disputed. At this point, however, the Dutch flagship <em>Eendracht</em> was duelling the English first rate ship-of-the-line&nbsp;<em>Royal Charles</em>, when <em>Eendracht&nbsp;</em>exploded, killing most of her crew as well as Lieutenant-Admiral van Wassenaer. As the Dutch second in command was also fatally wounded at this time, the Dutch fleet was left without effective command. Dutch ships began to flee from the battle one by one, and <em>Oranje</em>, which had been set on fire by a fireship, attempted to block any pursuers of the Dutch fleet. Oranje kept burning, and eventually sank.</p> <p>The Battle of Lowestoft was a clear English victory, as the English lost only one ship, and had between 300-500 casualties, while the Dutch fleet lost 17 ships, with many more captured by the English, and between 2000-2500 were killed, while around a further 2000 were captured.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Dutch East Indiaman<br>Built: VOC Wharf: Middelburg, 1643<br>Owner: VOC Chamber: Zeeland<br>Dimensions: 170 x 38 x 14 ft<br>Tonnage: 1200 (carrying capacity including orlop deck; without orlop deck: 700 tons)<br>Complement: 176<br>Master: on final merchant voyage: Reinier Reiniersz.<br>Captain: during Battle of Lowestoft: Bastiaan Senten</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001176.jpg\" alt=\"A replica of the VOC ship Batavia, the original built in 1627.\"> <figcaption class=\"img-description\">A replica of the VOC ship Batavia, the original built in 1627.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Centen, Sebastiaen</td></tr><tr><th scope=\"row\">People on board</th><td>450</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96427\">Details of voyage 5517.9 from Batavia to Wielingen</a></li><li><a href=\"https://archive.org/details/gri_33125011133994/page/244/mode/1up?view=theater\">Leven en bedrijf van den vermaarde zeeheld Cornelis Tromp, 244</a></li></ul></div>\n",
+ "code": "oranje",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-01-29 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1643",
+ "firstyearend": null,
+ "id": "491",
+ "lastdate": "1665-06-13",
+ "lastyear": "1665",
+ "lastyearend": null,
+ "lat": "52.4330000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lowestoft, United Kingdom",
+ "lon": "1.9500000",
+ "modified_on": "2025-06-22 12:07:21",
+ "name": "Oranje",
+ "type": "wreck"
+}

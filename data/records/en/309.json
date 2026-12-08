@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship <strong><em>Middelburg</em></strong> was lost on the 18th of August 1606 during the Battle of Cape Rachado near the city of Malacca.</p> <p>It caught fire after being shot by the Portuguese and subsequently sank.</p> <p>The Battle of Cape Rachado was fought over control and use of the strait of Malacca. This route to the east was important for both the trade of spices between Europe and Asia, but also for the intra-asiatic shipping. The Dutch and Portuguese fought over its control.</p> <p>In the Battle of Cape Rachado, a Portuguese fleet of 9 and a Dutch fleet of 11 ships.<a href=\"https://en.wikipedia.org/wiki/Battle_of_Cape_Rachado\">&sup1;</a></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000630.jpg\" alt=\"The image shows &quot;Three Portuguese ships on fire at Melaka\"> <figcaption class=\"img-description\">VOC ship Middelburg during battle of Rachado.</figcaption> </figure> <p>Source: Atlas of Mutual Heritage.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Yard Amsterdam 1605<br>Tonnage: 600, 300 last<br>Complement: 124<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Simon Lambrechtsz. Mau</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck site of Middelburg was salvaged by S.H. Ong under contract with the National Museum and under supervision of M. Bound during the period of 1995-1997. It was purely a salvage operation, as no archaeological research was performed at the time. The Dutch claim on the ship has not been seen as valid by the Malay government since it is in Malay territorial waters.</p> <p>All four ships lost at Cape Rachado were found by Gerald Caba of CABACO Marine Pte Ltd, Singapore. They were recovered in 1995 under the supervision of Mensun Bound from Oxford University. The wreckage of Middelburg, S&atilde;o Salvador and Dom Duarte de Guerra's galleon.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91153\">DAS 0099.1</a></li><li><a href=\"http://www.maleisie.be/voc_scheepswrakken.html#a\">Malaysia shipwrecks VOC</a></li><li><a href=\"https://www.atlasofmutualheritage.nl/en/page/3852/melaka\">atlas of mutual heritage</a></li></ul></div>\n",
+ "code": "middelburg-1605",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-06-13 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1605",
+ "firstyearend": null,
+ "id": "309",
+ "lastdate": "1606-08-18",
+ "lastyear": "1606",
+ "lastyearend": null,
+ "lat": "2.3732743",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bambek Shoal, Malaysia",
+ "lon": "101.9237129",
+ "modified_on": "2025-06-19 20:40:40",
+ "name": "Middelburg",
+ "type": "wreck"
+}

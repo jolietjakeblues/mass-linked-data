@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em><strong>Samaritaan</strong></em>&nbsp;was een schip dat gehuurd werd door de WIC kamer Zeeland van de particuliere reder Va Hoorn uit Vlissingen.</p> <p>Het schip vertrok 29-11-1687 uit Vlissingen naar Congo. Er werden daar 481 totslaafgemaakten aan boord genomen. 20-7-1688 begon de oversteek naar Suriname daar werden de 414 overlevenden verkocht.<br>Het schip kwam met het Wapen van Zierikzee en vijf particuliere schepen op de terugweg 16 mei 1689 in het Kanaal per ongeluk in een Franse vloot terecht en werden allen geconfisqueerd en opgebracht naar Brest.<a href=\"https://www.htrhub.nl/document/wic/v88opglS?query=Samaritaan&amp;page=1&amp;position=2&amp;spelling=2&amp;sensitivities=2&amp;semantic=1&amp;invFrom=1&amp;invTo=1382\">&sup1;</a></p> <p>Wat er verder van de Samaritaan is geworden is onbekend.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Willems Marinus,</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000330.jpg\">RAZ lijst verongelukte schepen WIC zeeland 1674-1740</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/68/file/NL-HaNA_1.05.01.02_68_0012\">NA_1.05.01.02_68_0012</a></li><li>slavevoyages.org<br /><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">Voyage ID  10281</a></li></ul></div>\n",
+ "code": "samaritaan-2",
+ "country": "Frankrijk",
+ "countrycode": "FR",
+ "created_on": "2026-09-21 12:45:28",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4443",
+ "lastdate": "1689-05-16",
+ "lastyear": "1689",
+ "lastyearend": null,
+ "lat": "49.3069405",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kanaal",
+ "lon": "-5.6139472",
+ "modified_on": "2026-09-21 13:11:55",
+ "name": "Samaritaan",
+ "type": "wreck"
+}

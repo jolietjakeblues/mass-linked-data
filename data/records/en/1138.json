@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>De Mauritius Eiland was built in Amsterdam recorded in the equipage list for 350 last (14-9-1643).<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7347/file/NL-HaNA_1.04.02_7347_0013?eadID=1.04.02&amp;unitID=7347&amp;query=7346\">&sup1;</a></p> <p>The <em><strong>Mauritius Eiland</strong></em> arrived at the Cape on the morning of 7th February 1644 in fine weather. However, when she was attempting to sail around the southern end of Robben Island in the dark, she ran aground at Mouille Point. The vessel was largely undamaged, and she was eventually dragged off the rocks to be repaired. At this point the vessel was caught by worsening weather and started to take on water, so the crew ran the vessel aground at the mouth of the Salt River.</p> <p>A fort of casks, armed with a gun, was constructed near the wreck site. The purpose of the fort was to accommodate the approximately 340 men who made it ashore. The total crew size and number of casualties is not known.<br>The fort was eventually reduced in size to be defensible by only 100 men with 12 heavy cannons. Part of the crew, presumably 100 men, was left behind at the Cape for about 4 months before being rescued by the Tijger, which was dispatched from Batavia. This proved to the Dutch East India Company that survival at the Cape was possible.</p> <p>Another account has it that the wreck could also have taken place on a reef near the foot of Lions Head on the 7th of February.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pieter Theunissen</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The crew managed to salvage the cannon, cargo and all the specie onboard.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://babel.hathitrust.org/cgi/pt?id=pst.000053235183&amp;seq=97\">Dagregister 17-5-1644</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/91729\">DAS 0612.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1150/file/NL-HaNA_1.04.02_1150_0675?eadID=1.04.02&amp;unitID=1150&amp;query=1150\">NL-HaNA_1.04.02 1150 0673 e.v.</a></li><li>M. Leenstra<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000280.pdf\">Mauritius Eiland bronnen</a></li></ul></div>\n",
+ "code": "mauritius-eiland",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-18 12:48:48",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1642",
+ "firstyearend": null,
+ "id": "1138",
+ "lastdate": "1644-02-23",
+ "lastyear": "1644",
+ "lastyearend": null,
+ "lat": "-33.9076063",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Salt River, South Africa",
+ "lon": "18.4718470",
+ "modified_on": "2024-09-26 15:12:16",
+ "name": "Mauritius Eiland",
+ "type": "wreck"
+}

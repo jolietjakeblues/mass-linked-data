@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Grote Joris</strong></em>, in the service of the NWIC&rsquo;s Zeeland Chamber, was urgently dispatched to the Arguin outpost alongside the yacht <em>Zeeschildpad</em>&nbsp;(early spring 1678). The Republic was at war with France, a conflict that caused significant difficulties for the WIC. Admiral Jean-Baptiste du Casse was operating in West Africa; in 1677, he had captured the WIC slave depot at Gor&eacute;e.</p> <p><strong>Instructions</strong><br>The <em>Grote Joris</em> was ordered to sail in convoy through the English Channel and then proceed urgently&mdash;alongside the yacht <em>Zeeschildpad&nbsp;</em>to the WIC outpost at Arguin in Africa. A French attack was anticipated there as well. The <em>Grote Joris</em>&nbsp;was to deliver supplies, take on as much gum and salt as the ship could carry, and then sail back to the Netherlands via the 'back route' (sailing north around the British Isles). All of this is detailed in the surviving instructions for the skipper&mdash;which also stipulate, for instance, that daily prayer times must be observed (<a href=\"https://www.htrhub.nl/document/wic/n5iDJHK5?query=Groote%20Joris&amp;page=4&amp;position=5&amp;spelling=1&amp;sensitivities=1,1&amp;semantic=1&amp;near=1&amp;invFrom=1&amp;invTo=1382\">instructie voor schipper Johan Kien</a>).</p> <p><strong>Too Late</strong><br>By the time the Zeeschildpad arrived at Arguin, it was too late. A French squadron led by Jean-Baptiste du Casse was blockading the roadstead, and the Zeeschildpad was intercepted on August 27, 1678. Fort Arguin surrendered on September 1.</p> <p><strong>Grote Joris</strong><br>The Grote Joris is not mentioned in these accounts. Had the two ships become separated earlier? Did the Grote Joris never actually reach Arguin? In any case, the ship was not confiscated by the French. However, it did not fare much better. On the return voyage to the Netherlands, the Grote Joris was wrecked off Hitland (Mainland, the largest of the Shetland Islands). The ship had indeed taken the \"back route,\" in accordance with its instructions.</p> <p class=\"note\">*) Arguin (or Argijn) is a small island off the coast of Mauritania. It was captured from the Portuguese in 1633. It was important for the trade in gum and gold.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan Kien</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Zeeuws Archief<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000330.jpg\">Lijst verongelukte schepen WIC 1674-1740</a></li></ul></div>\n",
+ "code": "grote-joris",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-09-14 10:28:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1674",
+ "firstyearend": null,
+ "id": "4437",
+ "lastdate": null,
+ "lastyear": "1678",
+ "lastyearend": null,
+ "lat": "59.8069972",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Shetland eilanden, United Kingdom",
+ "lon": "-1.8316632",
+ "modified_on": "2026-09-17 09:25:46",
+ "name": "Grote Joris",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De SS <em><strong>Van Heemskerk</strong></em> werd in 1909 gebouwd in Nederland. Aan het eind van de Eerste wereldoorlog werd ze door Britse regering in beslag genomen. Ze werd in 1919 weer vrij gegeven.<br><br>De Van Heemskerk is vast komen te zitten op 15 mei 1924 ten noorden van het eiland Buton (Celebes Ned. Indi&euml;) op een rif. Ze is lek geraakt. De passagiers zijn van het schip gehaald. Daarna is het schip vlot gekomen (21 mei 1924) en gerepareerd in Surabaja. (<a href=\"https://www.delpher.nl/nl/kranten/results?coll=ddd&amp;query=Heemskerk&amp;cql%5B%5D=%28date+_gte_+%2202-01-1924%22%29&amp;cql%5B%5D=%28date+_lte_+%2230-05-1924%22%29&amp;cql%5B%5D=ppn+any+%28424436493%29&amp;redirect=true&amp;sortfield=date&amp;rowid=8\">Delpher</a> kranten berichten 1924)</p> <p>Op reis met troepen en voorraden van Milne Bay naar Wakka is de&nbsp;<em>Van Heemskerk</em> op 14 april 1943 in de Milne Bay, gezonken en verloren gegaan door een Japanse luchtaanval. Hierbij kwamen vier opvarenden van de <em>Van Heemskerk</em> om het leven.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Nederlandsche Scheepsbouw Maatschappij, Amsterdam, NL<br>Eigenaar: Koninklijke Paketvaart-Maatschappij, Batavia.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Vermogen</th><td>1300 pk</td></tr><tr><th scope=\"row\">Snelheid</th><td>10 knopen ~ 19 km/u (12 mijl per uur)</td></tr><tr><th scope=\"row\">Breedte</th><td>325 &frac12; voet (99,2 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>22 &frac34; voet (6,9 m)</td></tr><tr><th scope=\"row\">Grootste wijdte</th><td>44 voet (13,4 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2996 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Oorlogsgraf, 4 slachtoffers.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=6883\">Maritiem Historische Data ID 6883</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/results?coll=ddd&amp;query=Heemskerk&amp;cql%5B%5D=%28date+_gte_+%2202-01-1924%22%29&amp;cql%5B%5D=%28date+_lte_+%2230-05-1924%22%29&amp;cql%5B%5D=ppn+any+%28424436493%29&amp;redirect=true&amp;sortfield=date&amp;rowid=8\">Delpher.nl</a></li></ul></div>\n",
+ "code": "heemskerk-van",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2020-01-14 11:32:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1909",
+ "firstyearend": null,
+ "id": "1051",
+ "lastdate": "1943-04-14",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "-10.1551358",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Milne bay, Papoea-Nieuw-Guinea",
+ "lon": "151.3091165",
+ "modified_on": "2026-06-08 07:46:08",
+ "name": "SS Van Heemskerk",
+ "type": "wreck"
+}

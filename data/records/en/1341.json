@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Bewapende koopvaarder, gekocht<br>Built: Rotterdam, 1598<br>Propulsion: sail<br>Rigging:3 mast<br>Tonnage: 250<br>Complement: 86<br>Master: Jeuriaan van B0ckholt (+1599), Balthasar de Cordes<br>Armament: 16</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Barreveld, Dirk J. (2002)<br /><em>De route om de West Deel 2</em></li></ul></div>\n",
+ "code": "trouw-1598",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-06-08 13:17:02",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1598",
+ "firstyearend": null,
+ "id": "1341",
+ "lastdate": null,
+ "lastyear": "1601",
+ "lastyearend": null,
+ "lat": "0.6841573",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tidore, Indonesia",
+ "lon": "127.4630356",
+ "modified_on": "2025-06-24 23:53:23",
+ "name": "Trouw",
+ "type": "wreck"
+}

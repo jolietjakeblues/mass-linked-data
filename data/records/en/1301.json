@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Noord</em> was a galliot in the service of the VOC colony at the Cape of Good Hope. She arrived in Table Bay with 13 crew members on board. She was used, among other things, for reconnaissance trips.</p> <p>On 4 January 1689, the&nbsp;<em>Noord</em> reached the Bay of Natal after it was sent to search for additional shipwreck survivors from the&nbsp;<em>Stavenisse</em>. The following day it managed to sail over the sand bar (Annabella bank) at its entrance, thereby becoming the first ship to moor in the Bay of Natal.</p> <p>The <em>Noord</em> rescued 3 survivors of the wreck of the <em>Stavenisse</em>, between Port Natal and the Buffalo River during the search for the wreck.</p> <p>Towards the end of 1689 the galliot was deployed for a second voyage along the African east coast. Survivors from the&nbsp;<em>Stavenisse</em> that were stranded in Terra Natal had reported in Cape Town that there would be favourable trading conditions for the company in Natal. In October of the same year, she again left Cape Town to search for <em>Stavenisse</em> survivors and found three more at Port Natal. At the same time the captain purchased Port Natal from one of the local chiefs for 1650 pounds.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Upon their return down the coast, the <em>Noord</em> stopped at Algoa Bay on the 15th of January. The ship was not anchored in the bay, as the crew believed they were far away from land. However, at 9.30pm on the 16th of January, the <em>Noord</em> struck Klippen Point, 16 miles west of Cape St Francis. As a result of the impact with the reef, the <em>Noord</em> sprung a leak. This forced the crew to leave the ship at low tide by walking over the reef to shore.</p> <p>During the trip to shore, the survivors managed to carry all the food and ammunition. The 18 men then camped briefly on the beach and eventually decided to walk overland to the Cape Colony.</p> <p>Once on their journey back to the Cape, the group quickly fell apart. On 27 March 1690 the mate and 3 companions arrived in Cape Town. Later more of the crew members were guided back by friendly locals. The sick skipper was left behind with his son, though they eventually reached the Cape together. Most of the crew, however, seem to have died or been killed by local groups along the way.</p> <p>An unfortunate passenger, Jan Claasz Ruyver, who had been stranded with the loss of the <em>Stavenisse</em> was stranded again when the <em>Noord</em> wrecked.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pieter Jansz Timmerman</td></tr><tr><th scope=\"row\">People on board</th><td>15</td></tr><tr><th scope=\"row\">Length</th><td>64 Amsterdam&nbsp;feet (18.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>16 &frac12; Amsterdam&nbsp;feet (4.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>90 ton (45 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4027/file/NL-HaNA_1.04.02_4027_0063?eadID=1.04.02&amp;unitID=4027&amp;query=4027\">NL-HaNA_1.04.02_4027_0063 e.v</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J. (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</a></li><li>Dam, Pieter van<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=522&amp;accessor=searchText&amp;source=1&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.1  483</a></li><li>Stadarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/163.1.219/start/440/limit/10/highlight/3\">ref. no. 3860B, pp 443</a></li></ul></div>\n",
+ "code": "noord",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-04-22 11:29:18",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1685",
+ "firstyearend": null,
+ "id": "1301",
+ "lastdate": "1690-01-16",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "-34.1920000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Klippen Point, Eastern Cape, South Africa",
+ "lon": "24.6056000",
+ "modified_on": "2026-05-04 15:16:28",
+ "name": "Noord",
+ "type": "wreck"
+}

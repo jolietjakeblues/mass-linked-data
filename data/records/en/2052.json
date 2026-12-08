@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Bij funderingswerkzaamheden voor een lagere school in Nagele, direct ten oosten van de Nagelerweg op kavel J130 in de Noordoostpolder, werden in 1956 de resten van een bootje aangetroffen. Het ging om een klein vaartuig met een lengte van 4,75 meter lang en een breedte van 1,60 meter. Het had een mastspoor, bestaand uit een wat zwaarder uitgevoerd spant waarin een gat voor de mastvoet was gemaakt. Hieruit kan worden opgemaakt dat met het scheepje gezeild kon worden. In de zeilsloep is verder geen inventaris aangetroffen. Mogelijk gaat het om een vaartuig dat als bijbootje diende bij een groter schip en is het bij zwaar weer losgeslagen. Het is onbekend hoe oud de sloep is.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Een kleine zeilsloep, Nagele</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-zaa-fsjw\">Opgravingsdocumentatie scheepswrak NJ130</a></li></ul></div>\n",
+ "code": "nj130",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-14 16:35:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2052",
+ "lastdate": null,
+ "lastyear": "1700",
+ "lastyearend": null,
+ "lat": "52.6465200",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nagele, Netherlands",
+ "lon": "5.7264000",
+ "modified_on": "2024-01-30 12:39:39",
+ "name": "NJ130",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The '<em><strong>Grote Sint Joris'</strong></em> was a private merchant ship hired by the Admiralty at the beginning of the Second Anglo-Dutch War. Its purpose was to undermine the English enemy in the Mediterranean and the Strait, as it was called.</p> <p>On May 4, 1665, De <em>Drie Koningen </em>and the <em>Grote Sint Joris</em> were in the harbor of Puerto de Santa Maria (near Cadiz). They saw an English frigate, The Crown, looming ahead, coming from Tangier. Both hired ships set sail and pursued the Crown.</p> <p>De <em>Grote Sint Joris </em>attempted to cut off the Brit but ran aground on a reef. The ship was firmly stuck and was lost.</p> <p>De Drie Koningen continued the chase, but the Englishman managed to escape. Honor was saved, but one ship was lost in the process. (De Jonge, II, 54)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Twisk, Jacob Pieterse</td></tr><tr><th scope=\"row\">Tonnage</th><td>1200 ton (600 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>NIMH</em></li><li>De Jonge,  J.C.<br /><a href=\"https://archive.org/details/geschiedenisvan02jonggoog/page/54/mode/2up\">Geschiedenis van Het Nederlandsche Zeewezen, II, 54</a></li></ul></div>\n",
+ "code": "grote-sint-joris",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-25 17:54:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1665",
+ "firstyearend": null,
+ "id": "1566",
+ "lastdate": "1665-05-04",
+ "lastyear": "1665",
+ "lastyearend": null,
+ "lat": "36.5703209",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cadiz, Spain",
+ "lon": "-6.3198853",
+ "modified_on": "2026-08-06 13:25:16",
+ "name": "Grote Sint Joris",
+ "type": "wreck"
+}

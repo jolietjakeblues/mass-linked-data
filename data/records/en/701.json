@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The<em> Canari Voghel</em> was a small yacht of the Dutch West India Company (WIC). In 1633 it was sent to Guyana to prevent landings by the Portuguese forces. It was later deployed in Brazil. It was probably lost in Cuban water around 1638.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: small yacht.</p> <p>WIC chamber: Amsterdam</p> <p>Tonnage: 15 <em>last</em></p> <p>Crew: 18 (later 19)</p> <p>Armament: 4 bronze and 4 iron cannons (later&nbsp;5 en 2)</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001189.jpg?modifiedon=1705654357\" alt=\"A painting in colour of a small sailing ship.\"> <div class=\"img-source\">Maritiem Museum Rotterdam</div> <figcaption class=\"img-description\">A small yacht, detail of a painting by Jacob van Strij, 18th century.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Laet, J. de<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/320/mode/2up?q=canari\">Histori ofte Iaerlijck Verhael, deel III</a><br />pp 4, 135, 320, 338, 339, 341, 347, 361, 363,</li></ul></div>\n",
+ "code": "canarie-vogel",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-17 13:44:01",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1621",
+ "firstyearend": null,
+ "id": "701",
+ "lastdate": null,
+ "lastyear": "1638",
+ "lastyearend": null,
+ "lat": "22.5003774",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Near Organos Cuba, Gulf of Mexico, Cuba",
+ "lon": "-85.1791988",
+ "modified_on": "2026-09-16 12:25:52",
+ "name": "Canari voghel",
+ "type": "wreck"
+}

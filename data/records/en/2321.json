@@ -1,0 +1,26 @@
+{
+ "author": "Ryan Espersen",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>During a maritime survey of the area offshore of Black Rocks, a pair of ship cannons were found, crossed over each other. The cannon both measure 242 cm long, and approximately 100 cm in diameter near the base ring. There is no evidence for a shipwreck in the surrounding area, and the area was not a historic anchorage due to the prevailing easterly currents. It appears that these cannon were intentionally discarded.</p></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The cannons and an anchor that was found next to the 2 cannons have been relocated by the Saba Conservation Foundation to Big Rock Market Dive site just before they started constructing the new harbor.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Saba National Foundation<br /><a href=\"https://sabapark.org/saba-national-marine-park/\">saba-national-marine-park</a></li></ul></div>\n",
+ "code": "giles-quarter-cannons",
+ "country": "Caribbean Netherlands",
+ "countrycode": "BQ",
+ "created_on": "2020-11-20 22:26:52",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1650",
+ "firstyearend": null,
+ "id": "2321",
+ "lastdate": null,
+ "lastyear": "1850",
+ "lastyearend": null,
+ "lat": "17.6140000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Giles Quarter, Caribbean Netherlands",
+ "lon": "-63.2385000",
+ "modified_on": "2026-08-11 12:36:37",
+ "name": "Giles Quarter cannons",
+ "type": "other"
+}

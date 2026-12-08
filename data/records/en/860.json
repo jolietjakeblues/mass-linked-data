@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: frigate<br>Built: Hellevoetsluis, 1657<br>Owner:&nbsp;admiralty&nbsp;Maze, Rotterdam<br>Armament: 32&nbsp;cannons</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02/invnr/12273/file/NL-HaNA_1.01.02_12273_0354?eadID=1.01.02&amp;unitID=12273&amp;query=\">NL-HaNA_1.01.02_12273_0354</a></li></ul></div>\n",
+ "code": "delft-1657",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-22 12:55:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1656",
+ "firstyearend": null,
+ "id": "860",
+ "lastdate": null,
+ "lastyear": "1658",
+ "lastyearend": null,
+ "lat": "51.8204368",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Hellevoetsluis, Netherlands",
+ "lon": "4.1240101",
+ "modified_on": "2024-09-22 12:39:49",
+ "name": "Delft",
+ "type": "wreck"
+}

@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Genoemd in de Courante Uyt Italien ende Duytslandt &amp;c. 4-1-1631. Als behouden aangekomen in Zeeland.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: West-Indi&euml; vaarder</p> <p>Eigenaar: WIC kamer van Zeeland</p> <p>Tonnage: 120</p> <p>Bemanning: 36</p> <p>Bewapening: 2 / 16</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Leeuw</em> was een schip van de WIC kamer Zeeland. We komen het schip tegen in het boek <em>Historisch ofte Iaerlijck Verhael</em> van Johannes de Laet, een bewindhebber van de WIC die dit werk als een geschiedenisboek over de eerste periode van de WIC geschreven heeft. Het is in deze periode lastig om schepen met de naam <em>Leeuw</em> van de WIC uit elkaar te houden omdat er meerdere schepen met een vergelijkbare naam actief waren (de <a title=\"Witte Leeuw\" href=\"https://mass.cultureelerfgoed.nl/witte-leeuw-1624\"><em>Witte Leeuw</em></a>, <a title=\"https://mass.cultureelerfgoed.nl/blauwe-leeuw\" href=\"https://mass.cultureelerfgoed.nl/blauwe-leeuw\"><em>Blauwe Leeuw</em></a>, <a title=\"Rode Leeuw\" href=\"https://mass.cultureelerfgoed.nl/rode-leeuw\"><em>Rode Leeuw</em></a>, <a title=\"Zwarte Leeuw\" href=\"https://mass.cultureelerfgoed.nl/zwarte-leeuw\"><em>Zwarte Leeuw</em></a>, <em>Gouden Leeuw</em> en dus de <em>Leeuw</em> - de kleuren hebben waarschijnlijk betrekking op de beschildering van de spiegels van de schepen).</p> <p>In 1626 was het schip actief in Brazili&euml; in de vloot van Piet Hein en in 1629 maakte het weer deel uit van een grote vloot onder Henrik Lonck die uit Europa vertrok. In 1630 kwam het wederom in Brazili&euml; aan in een eskader onder Dirck Simonsz. In 1633 was het nog steeds in Recife actief, dit is de laatste vermelding van het schip in de Laet. Maar het schip is tussendoor nog in Nederland geweest, zoals blijkt uit een krantenartikel uit 1631 (zie referenties).</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>WIC kamer: Zeeland</p> <p>Tonnage: 120 ton</p> <p>Bemanning: 36</p> <p>Bewapening: 2 bronzen, 16 ijzeren kanonnen</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001397.jpg\" alt=\"Ets van het zijaanzicht van een zeilschip, met wolken in de lucht.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">De Dubbele Arend, een WIC schip, deel van een ets van Reinier Nooms, ca. 1650.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Bartsz, Jacob</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/92/mode/2up?q=leeuw\">Historie ofte Iaerlijck verhael..., III, VI, VII, X</a><br />pp 93, 176, 195, 206, 350</li><li>Koninklijke Bibliotheek, Courante Uyt Italien ende Duytslandt &amp;c.<br />ref. no. 4-1-1631, pp 1</li></ul></div>\n",
  "code": "de-leeuw",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Atlantic Ocean",
  "lon": "-40.4824197",
- "modified_on": "2025-05-23 10:52:59",
+ "modified_on": "2026-09-24 10:10:03",
  "name": "De Leeuw",
  "type": "wreck"
 }

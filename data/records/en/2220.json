@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Arca No&euml; was a ship of the Dutch West India Company (WIC). According to the sources, it sailed from the Netherlands to Brazil a few times, also in 1633. For the rest, not a lot is known about the ship.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001613.jpg?modifiedon=1705654379\" alt=\"Painting of a major naval battle.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">The Battle of Abrolhos in 1631, by Juan de la Corte, c. 1632.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>WIC chamber: Amsterdam</p> <p>Armament: 20 cannon</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Claes Claesz Jes</td></tr><tr><th scope=\"row\">People on board</th><td>139</td></tr><tr><th scope=\"row\">Tonnage</th><td>280 ton (140 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/194/mode/2up?q=arca\">Historie ofte Iaerlijck verhael...</a><br />pp 195, 320, 333</li></ul></div>\n",
+ "code": "arca-noe",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-10 10:21:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1629",
+ "firstyearend": null,
+ "id": "2220",
+ "lastdate": null,
+ "lastyear": "1629",
+ "lastyearend": null,
+ "lat": "-8.0670140",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Recife, Brazil",
+ "lon": "-34.8277474",
+ "modified_on": "2026-10-19 15:43:48",
+ "name": "Arca Noë",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>A&nbsp;flat bottom vessel&nbsp;was found in 1973 in a branche of the Oude Waal near the Roman villa of Druten.&nbsp;Sixteen meters have been preserved. The cross connections consisted of paired frames&nbsp;with side branches that served as knee patches. The frames were fastened with iron nails on the bottom and wooden pens on the chine. The chine is not strictly L-shaped, but round and the edges were slightly slanted on it flat.</p> <p>With this Druten deviates from the other ships of the Zwammerdam type in the Netherlands. The shelves were placed in pairs. Remains of one deck or cabin were found.</p> <p>The Druten ship is dated around 200 AD. Traces Charred wood scraps and fire&nbsp;<br>suggest that the ship&nbsp;perished accidently. There is dust found in the ship of&nbsp;roof tile material that gives an indication of the last load of the ship.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Length was approximately 27 meters, the width&nbsp;less than 4 meters.&nbsp;The ship was rather slim.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Lehmann Th.<br /><em>International Journal of Nautical Archaeology</em><br />International Journal of Nautical Archaeology, 34 (2), 179-210</li><li>Brouwers,W.  Jansma, E.  Manders, M.<br /><em>Romeinse scheepsresten in Nederland</em><br />Archeobrief 4 2013,</li></ul></div>\n",
+ "code": "druten",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-10 18:34:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "200",
+ "firstyearend": null,
+ "id": "678",
+ "lastdate": null,
+ "lastyear": "230",
+ "lastyearend": null,
+ "lat": "51.8847361",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Druten, Netherlands",
+ "lon": "5.6004266",
+ "modified_on": "2025-06-27 22:05:08",
+ "name": "Druten",
+ "type": "wreck"
+}

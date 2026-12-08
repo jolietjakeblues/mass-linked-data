@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Eendracht was captured on 15 -4-1665 by the English when his force of two ships was defeated by three English vessels. His crew had to bodily restrain him to prevent him from blowing up his ship, the Eendragt of 32 cannon.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Evertsen, Cornelis</td></tr><tr><th scope=\"row\">Length</th><td>95 &frac14; feet (29 m)</td></tr><tr><th scope=\"row\">Width</th><td>24 &frac12; feet (7.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>606 ton (303 last)</td></tr></tbody></table></div>\n",
+ "code": "eendracht-1665",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-22 17:30:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1665",
+ "firstyearend": null,
+ "id": "2383",
+ "lastdate": null,
+ "lastyear": "1667",
+ "lastyearend": null,
+ "lat": "51.5321561",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee?, Netherlands",
+ "lon": "3.2107544",
+ "modified_on": "2025-06-12 12:32:09",
+ "name": "Eendracht",
+ "type": "wreck"
+}

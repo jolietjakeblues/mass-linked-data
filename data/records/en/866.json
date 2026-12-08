@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Owner: Frank van der Schoor, Dordrecht</p> <p>Tonnage: 760, 380 last<br>Master: Dirk Huizing</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>35 Amsterdam&nbsp;feet (9.9 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Dillo, I.G., 1992. De nadagen van de Verenigde Oostindische Compagnie 1783 - 1795 : schepen en zeevarenden. Amsterdam, De Bataafsche Leeuw. p.304, [nl] - 90-6707-296-6.</em></li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/98998\">DAS 8178.3</a></li><li><a href=\"https://www.dordtenazoeker.nl/hulpbronnendordrecht/dordrecht_maritiem_17e_18e_eeuw/21\">Rederij Frank v/d Schoor &amp; ZN</a></li><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/98998\">Details of voyage 8178.3 from Batavia</a></li><li><em>VOC site</em></li></ul></div>\n",
+ "code": "vrede-en-vrijheid",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-25 13:57:58",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1783",
+ "firstyearend": null,
+ "id": "866",
+ "lastdate": null,
+ "lastyear": "1786",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vermist tussen Batavia en de Kaapkolonie",
+ "lon": null,
+ "modified_on": "2025-06-07 21:12:30",
+ "name": "Vrede en vrijheid",
+ "type": "wreck"
+}

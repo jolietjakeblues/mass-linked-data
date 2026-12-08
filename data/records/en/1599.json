@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Flagship of the WIC</h2> <p>The Hollandia was the flag ship of the first big fleet of the Dutch West India Company (WIC) under admiral Jacob Willekens and vice admiral Piet Hein that was sent out in December 1623. The goal was to take San Salvador in the Bahia de Todos os Santos (Bay of All Saints) in Brazil from the Portuguese. This succeeded on May 10th, 1624.</p> <p>Yet the <em>Hollandia </em>was not part of it because it already got separated from the rest of the fleet before crossing from Cape Verde. The <em>Hollandia</em> ended up in Sierra Leone and sailed to Brazil from there. Like spilt milk it sailed into the Bay of All Saints on May 11th. Yet on board was Jan van Dort, destined to become the governor of the recently conquered San Salvador.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001608.jpg\" alt=\"Birds' eye view of San Salvador with the bay full of ships and a legend.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">View of the battle for the city of San Salvador in 1624, published by B. and I. Elsevier, ca. 1644.</figcaption> </figure> <p>But van Dort already died on June 12th in an attack against the Portuguese. He ran into an ambush, got shot from his horse and was beheaded (see de Laet, p. 19 under references). The next year, San Salvador was already reconquered by the Spanish and the Portuguese.</p> <p>It is not clear what became of the ship in the end. The last reference by de Laet of a ship named <em>Hollandia</em> is in 1632, but due to the amount of time between it, it is not certain it concerns the same ship.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001915.jpg?modifiedon=1783426939\" alt=\"A painting of a WIC ship with the Dutch flag on a roadstead.\"> <div class=\"img-source\">Het Scheepvaartmuseum</div> <figcaption class=\"img-description\">Part of a painting 'Dutch ships on the roadstead of Recife, Brazil', by Abraham Willaerts, 1640.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Thomas</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><h2>Possible slave trade</h2> <p>According to Slavevoyages.org, the <em>Hollandia</em> transported enslaved people in 1644 from Luanda to Pernambuco. Of the 455 people taken on board, 393 survived the voyage. Yet due to the fact that this voyage is a lot later in time, it is not sure it concerns the same ship.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Laet, J. (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/306/mode/2up?q=hollandia\">Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie, zedert haer begin, tot het eynde van 't jaer sesthien-hondert ses-en-dertich</a><br />pp o.a. 19, 20, 105, 111, 307</li><li>Slavevoyages.org<br /><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">Slavevoyages</a></li></ul></div>\n",
+ "code": "hollandia-1623",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-06 15:24:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1622",
+ "firstyearend": null,
+ "id": "1599",
+ "lastdate": null,
+ "lastyear": "1645",
+ "lastyearend": null,
+ "lat": "46.3165842",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": "-15.0732422",
+ "modified_on": "2026-08-12 14:19:35",
+ "name": "Hollandia",
+ "type": "wreck"
+}

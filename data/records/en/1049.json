@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Frigate<br>Built: Middelburg ,1665<br>Owner: Admiralty of Zeeland<br>Dimensions: 136 x 34 x 13.75 ft <br>Complement: 256-373<br>Master: Simon Jansz. Blok<br>Armament: 58 2-36pr, 4-24pr, 18-18pr, 8-16pr, 14-12pr, 6-6pr, 6-5pr</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Simon Blok</td></tr><tr><th scope=\"row\">People on board</th><td>256</td></tr><tr><th scope=\"row\">Length</th><td>136 Amsterdam&nbsp;feet (38.5 m)</td></tr><tr><th scope=\"row\">Width</th><td>34 Amsterdam&nbsp;feet (9.6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Tromp, C.<br /><a href=\"https://archive.org/details/gri_33125011133994/page/320/mode/1up?view=theater\">Leven en bedrijf van den vermaarde zeeheld Cornelis Tromp, 319</a></li><li>Brandt, Geeraardt<br /><a href=\"https://www.dbnl.org/tekst/bran002leve01_01/bran002leve01_01_0012.php?q=Landtman#4619T\">Het leven en het bedrijf van den Heere Michiel de Ruyter 9, 482</a></li></ul></div>\n",
+ "code": "hof-van-zeeland",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-11 15:12:56",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1653",
+ "firstyearend": null,
+ "id": "1049",
+ "lastdate": "1666-06-11",
+ "lastyear": "1666",
+ "lastyearend": null,
+ "lat": "51.3667943",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vlaamse banken, Belgium",
+ "lon": "2.5134563",
+ "modified_on": "2025-11-15 11:07:48",
+ "name": "Hof van Zeeland",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Het gaat hier vermoedelijk om een aak-achtig vaartuig dat in situ bewaard kon blijven. De waarnemingen in het veld waren beperkt vanwege de hoge waterstand. Er zou sprake zijn van een vlakplank met opstaande rand. In de directe omgeving zijn vroegmiddeleeuwse en laatmiddeleeuwse scherven aardewerk gevonden.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>W.B. Waldus<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000168.pdf\">Expeditie Over de Maas, waardering van de scheeps archeologische vindplaatsen</a></li></ul></div>\n",
+ "code": "odm-x",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-23 11:56:10",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "500",
+ "firstyearend": null,
+ "id": "1557",
+ "lastdate": null,
+ "lastyear": "1000",
+ "lastyearend": null,
+ "lat": "51.8124620",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dreumel, Netherlands",
+ "lon": "5.4495835",
+ "modified_on": "2026-03-23 10:54:07",
+ "name": "ODM X",
+ "type": "wreck"
+}

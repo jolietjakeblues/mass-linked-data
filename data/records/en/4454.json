@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Akerendam</strong></em>&nbsp;was a fluytship (a type of Dutch merchant vessel) equipped for the transatlantic triangular trade.</p> <p>It was a slave ship that had already completed several voyages when it departed from Texel in January 1728, bound for Elmina in West Africa.</p> <p>On January 15, 1728, the ship ran aground on a sandbank approximately 19 miles off the coast of southwest England.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004800.jpg\" alt=\"\"> <div class=\"img-source\">NL-HaNA_4.VEL_57</div> <figcaption class=\"img-description\">Detail van een zeekaart met daarop de Galloper zandbank</figcaption> </figure> <p><em>Detail of a nautical chart showing the Galloper sandbank.</em></p> <p><em>At the top center of the chart lies the elongated \"new\" sandbank known as the Galloper, where the *Akerendam* ran aground and was lost.</em></p> <p>The crew stated that everything possible had been done to save the ship and that neither the captain nor the chief mate was to blame. The sandbank was known as the \"new bank\" and did not appear (or was not accurately marked) on Dutch nautical charts.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Name: Akerendan was a country estate near Beverwijk owned by the Bicker family (including a mayor of Amsterdam), who were closely linked to the WIC. In 1724, they sold the estate to the Amsterdam banker and VOC director Jan Lucas Pels (who had the house extensively renovated and after whom the VOC ship *Akerendam*, built in 1724/1725, was named).</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Juriaan Lindenberg</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>attestatie bemanning ackredam<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/108/file/NL-HaNA_1.05.01.02_108_0437\">NA_1.05.01.02_108_0437</a></li><li>NL-MdbZA_105_6_205<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000331.jpg\">Lijst van WIC schepen uitgerust tussen 1720-1729</a></li></ul></div>\n",
+ "code": "ackredam",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-10-03 18:27:42",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1714",
+ "firstyearend": null,
+ "id": "4454",
+ "lastdate": "1728-01-15",
+ "lastyear": "1728",
+ "lastyearend": null,
+ "lat": "51.5562045",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Galloper, United Kingdom",
+ "lon": "1.6238474",
+ "modified_on": "2026-10-04 13:32:04",
+ "name": "Akerendam",
+ "type": "wreck"
+}

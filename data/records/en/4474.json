@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><strong><em>The Rose</em></strong> was an armed galliot that the VOC (Dutch East India Company) leased to the Admiralty of Amsterdam in 1652 to strengthen and supplement the national fleet.<br>The ship had just been completed in Amsterdam and was intended to serve as an escort vessel, tasked with helping to meet the returning VOC fleet as it entered European waters.</p> <p>On April 24, 1653, <em>The Rose</em> was seized by two English frigates and taken to England. On May 15, 1654, the VOC appealed to the States General, requesting the recovery of the ship from England.&nbsp;(<a href=\"https://www.htrhub.nl/document/statengeneraal/KvJmRY1X87A?query=schip%20Roos&amp;page=1&amp;position=3&amp;spelling=1&amp;sensitivities=1,0&amp;semantic=1&amp;sort=relevance&amp;kind=brieven&amp;invFrom=1&amp;invTo=12547&amp;periodFrom=1652&amp;periodTo=1654\">SG inv. nr. 8485</a>)</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004833.jpg\" alt=\"\"> <div class=\"img-source\">scheepsvaartmuseum Amsterdam</div> </figure> <p>Print by Reinier Nooms, showing fluyts and a galliot running before the wind</p> <p>Skipper Jacob Reijersz. and Teunis Derksen were repatriated from England as early as November 8, 1653 (SG inv. 1190_218).<br>The ship did not return. What became of the *Roos* after 1654 is not (yet) known.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nationaal Archief, Staten-Generaal·<br /><a href=\"https://www.htrhub.nl/document/statengeneraal/KvJmRY1X87A?query=schip%20Roos&amp;page=1&amp;position=3&amp;spelling=1&amp;sensitivities=1,0&amp;semantic=1&amp;sort=relevance&amp;kind=brieven&amp;invFrom=1&amp;invTo=12547&amp;periodFrom=1652&amp;periodTo=1654\">ref. no. 8485, pp 509</a></li></ul></div>\n",
+ "code": "roos",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-12-02 12:04:51",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1653",
+ "firstyearend": null,
+ "id": "4474",
+ "lastdate": "1653-04-24",
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "55.0120786",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Doggersbank",
+ "lon": "2.4036382",
+ "modified_on": "2026-12-03 12:17:31",
+ "name": "Roos",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1983, remains of ships were found during archaeological research in the IJsselstraat in the Dutch city of Deventer.</p> <p>Three medieval quay works that were placed parallel to the river IJssel were found. In these, wooden ship fragments had been reused as revetments. Artefacts found in the vicinity (earthenware) date the embankments between the tenth and the twelfth century. This way of constructing quays with parts of old ships was common in the area in the Middle Ages. The archaeological ship remains were named Deventer <a title=\"Deventer 1\" href=\"https://mass.cultureelerfgoed.nl/deventer-1\">I</a>, II and <a title=\"Deventer 3\" href=\"https://mass.cultureelerfgoed.nl/deventer-3\">III</a>.</p> <p>A second barge fragment was found close to the <em>Deventer I</em> fragment, measuring 4.5 by 2.4 meters.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001461.jpg\" alt=\"Een overzichtsfoto van de gevonden beschoeiing\"><div class=\"img-source\">K. Vlierman 1996</div><figcaption class=\"img-description\">An overview of the found quay parts.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The fragment consists of a wide bilge board (70 to 75 cm) with a beveled thickening. There is a remainder of planking attached at the chine. Seven fasteners and two pinewood trusses remain from the attachment. One of the frames is extra robust with a recess for a mast base. The bottom was probably carvel built. A repair piece has been applied in the buttock area with iron nails.</p> <p>The cross-section of the chine shows that half of a 1.5 meter thick tree has been used. The oak wood frames consists of a broad (trunk) surface with an upright side branch as a truss. The seams are caulked with moss and secured with iron (sintel) nails.</p> <p>The <em>Deventer II </em>fragment shows traces of long-term use. The overall finish and the moderate quality of the used wood (a lot of sapwood) indicates that the ship was made quickly. The ship probably burned out.&nbsp;The remains were used for quay protection.</p> <p>Dendrochronological analysis provides a logging date for the wood around 1035. The wood came from the Ardennes.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001473.jpg\" alt=\"Het schoongemaaktde deel van Deventer 2\"><div class=\"img-source\">K. Vierman 1996</div><figcaption class=\"img-description\">The Deventer II fragment after cleaning.</figcaption></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00001472.jpg?modifiedon=1705654371\" alt=\"Het deel van Deventer 2 in situ\"><div class=\"img-source\">K. Vierman 1996</div><figcaption class=\"img-description\">Work being done on the Deventer II fragment.</figcaption></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Vlierman, K. (1996), Kleine bootjes en middeleeuws scheepshout met constructiedetails, Lelystad (Flevoberichten 404/Scheepsarcheologie II).</em></li><li>E. Mittendorff (2017)<br /><em>Publicaties Archeologische Depot Overijssel 6 - Tussen Wal en schip</em></li><li>W. Brouwers/E. Jansma/M. Manders (2015)<br /><a href=\"https://www.academia.edu/27529112/Middeleeuwse_scheeps-_resten_in_Nederland\">Middeleeuwse scheepsresten in Nederland</a><br />Archeo, 2015 (3)<br />pp 6-24</li></ul></div>\n",
+ "code": "deventer-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-10 12:14:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1035",
+ "firstyearend": null,
+ "id": "668",
+ "lastdate": null,
+ "lastyear": "1050",
+ "lastyearend": null,
+ "lat": "52.2526570",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "IJsselstraat, Deventer, Netherlands",
+ "lon": "6.1525680",
+ "modified_on": "2025-01-07 11:00:47",
+ "name": "Deventer II",
+ "type": "wreck"
+}

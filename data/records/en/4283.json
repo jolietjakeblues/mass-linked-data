@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De '<em>Sterrenburg</em>' was een fregat van de admiraliteit van de Maze.</p> <p>Het fregat wordt genoemd op een lijst van kruisers en konvooiers in 1695:</p> <p><em>De fregatten Rosendael, Sterrenburg,&nbsp;Brander, Bombardeer, ende Behoefte</em><br><em>schepen, sullen met complete manschap&nbsp;int' kanaal worden gesonden.</em><br><em>Dese 325. koppen nemen die van Maze&nbsp;aen te presteren op fregatten en</em><br><em>mindere vaertuijgen tot bescherminge&nbsp;der kusten in Zee te brengen..&nbsp;</em><a href=\"https://htrhub.dekok.xyz/document/admiraliteiten/yZ9Cpylc?query=Sterrenberg&amp;page=5&amp;position=0&amp;spelling=1&amp;sensitivities=1&amp;invFrom=1&amp;invTo=630\">&sup1;</a></p> <p>Ook in 1696 in dienst tot bescherming van den handel en de zeevaart. onder commando van kapitein P. de Mey met 90 koppen en 22 stukken..<a href=\"https://www.dbnl.org/arch/jong102gesc08_01/pag/jong102gesc08_01.pdf\">&sup1;</a></p> <p>Commandant ion 1705 is Isaac Handoes.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/296/file/NL-HaNA_1.01.46_296_019\">&sup2;</a></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: adm. werf Rotterdam, 1691. door Van Leeuwen (<a href=\"https://cultureelerfgoed.info/mass/?file=00000007.pdf\">Glavimans 104</a>)<br>Dimensies: 95 x 25 1/2 (Rotterdamse voet)<br>Bewapening: voerende 40 stukken in 1705.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Mey, P de</td></tr><tr><th scope=\"row\">People on board</th><td>90</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Glavimans<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000007.pdf\">Beschrijving van Rotterdam, Bijlage: II Schepen op de admiraliteitswerf gebouwd p 108</a></li><li>De Jonge,  J.C<br /><a href=\"https://www.dbnl.org/arch/jong102gesc08_01/pag/jong102gesc08_01.pdf\">Geschiedenis van Het Nederlandsche Zeewezen, III, 748, bijlage XIX</a></li><li>Vreugdenhil, A.<br /><a href=\"https://nla.gov.au/nla.obj-33239056/view?partId=nla.obj-82159807#page/n47/mode/1up\">Starrenberg 926</a></li><li>HTR Hub [htrhub.dekok.xyz]<br /><a href=\"https://htrhub.dekok.xyz/document/admiraliteiten/yZ9Cpylc?query=Sterrenberg&amp;page=5&amp;position=0&amp;spelling=1&amp;sensitivities=1&amp;invFrom=1&amp;invTo=630\">Verbalen van de Haagsche Besognes.</a></li><li>threedecks.org<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=1589\">ship id 1589</a></li></ul></div>\n",
+ "code": "starrenberg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-06-05 11:32:22",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1691",
+ "firstyearend": null,
+ "id": "4283",
+ "lastdate": null,
+ "lastyear": "1707",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee?",
+ "lon": null,
+ "modified_on": "2026-01-17 11:36:01",
+ "name": "Starrenberg",
+ "type": "wreck"
+}

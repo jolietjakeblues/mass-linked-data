@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Attack on San Salvador</h2> <p>The <em>Amsterdam</em> was the flagship of a WIC fleet of 12 ships, whose objective was to relieve and aid general Boudewijn Hendriksz. who had already been in the Caribbean with a fleet since 1625.</p> <p>The new fleet left the Netherlands in May 1626 and was under the command of admiral Piet Hein. When they arrived in the Caribbean in late July, Boudewijn Hendriksz. had died and his fleet was already on the way back to the Netherlands. Piet Hein wanted to attack the silver fleet near Cuba in August 1626 but he considered his force to weak and decided to go to Brazil and attack the city of San Salvador instead. To get there, however, they needed to take a huge detour due to adverse winds: past the Azores and Sierra Leone.</p> <p>On 3 March 1627 they arrived at San Salvador and attacked the city. With his nine ships Hein attacked the fleet of 26 ships there in the Bay of All Saints and managed to capture them all. The <em>Amsterdam</em> however ran aground at night and was shot to pieces by artillery from the city. It was then set on fire by the crew to avoid it being used by the enemy. Piet Hein got wounded in this battle by a musket shot to his left arm. Among the captured ships were also two slave ships. Hein took the ships but released the enslaved people on board.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004277.jpg\" alt=\"Portugese suikeropbrengsten buitgemaakt in de Bay de Tode los Santos, 1627, anoniem, 1649 - 1651. Inventory nr: RP-P-OB-79.380\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">The Portuguese sugar fleet captured by Piet Hein, anonymous, 1647-1651.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: a yard in Amsterdam<br>Chamber: WIC chamber of Amsterdam<br>Tonnage: 600 tons/300 <em>last</em>.<br>Crew division: 240 sailors, 64 soldiers<br>Armament: 8 bronze cannons, 32 iron canons</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004278.jpg\" alt=\"Overwinningen van Piet Hein op de Portugese oorlogs- en koopvaardijvloot in de baai bij San Salvador, 3 maart en 11 juni 1627, Hessel Gerritsz (attributed to), 1627. RP-P-OB-78.196\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">The victory of Piet Hein at San Salvador, attributed to Hessel Gerritsz, 1627. The Amsterdam is visible in the middle.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Cornelis Dirksz.</td></tr><tr><th scope=\"row\">People on board</th><td>204</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of the <em>Amsterdam </em>was found in May 1979 by Robert Marx, a well known wreck diver. In 1980 a Brazilian salvage company, SALVANAV redt Ltda., got approval of the maritime department to collect objects. In January 1981 they returned with Robert Marx to the site of the <em>Amsterdam</em> wreck. The objects suggested the presence of a Dutch ship from the 17th century. All kinds of artefacts were found: iron cannons, weaponry, ceramics and personal items, as well as gold and silver. A part of this was auctioned at Christie's in 1983.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000852.jpg\" alt=\"Auction booklet cover of Christie's\"> <div class=\"img-source\">Christie's Amsterdam BV</div> <figcaption class=\"img-description\">The cover of the auction booklet of Christie's.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Laet, Johannes (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/n7/mode/2up\">Historie ofte Iaerlijck verhael..., III &amp; IV</a><br />pp 83, 103</li></ul></div>\n",
+ "code": "amsterdam-1627",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-04 18:27:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1622",
+ "firstyearend": null,
+ "id": "752",
+ "lastdate": "1627-03-03",
+ "lastyear": "1627",
+ "lastyearend": null,
+ "lat": "-12.8830314",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Baia Todos os Santos, Brazil",
+ "lon": "-38.5537720",
+ "modified_on": "2026-08-07 15:24:31",
+ "name": "Amsterdam",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Tholen</em> was a ship of the line of the Dutch Zeeland Admiralty. It was burned at the Battle of Beachy Head.</p> <p>In this period, two ships with the name Tholen were built and used by the Zeeland Admiralty relatively close to one another. The other <a title=\"Tholen\" href=\"https://mass.cultureelerfgoed.nl/tholen-3\"><em>Tholen</em></a> was built in 1682 and was lost on the Atlantic Ocean during a convoy voyage.</p> <h2>Battle of Beachy Head</h2> <p>The Tholen formed part of the Dutch squadron that was deployed in the naval battle near the South English Beachy Head that took place on July 10th, 1690 as part of the Nine Years' War. The battle was fought between the British-Dutch fleet under command of admiral Arthur Torrington and admiral Cornelis Evertsen against the French fleet under De Tourville. The French fleet won a decisive victory (see <a title=\"Battle of Beachy Head\" href=\"https://mass.cultureelerfgoed.nl/slag-bij-beachy-head\">Battle of Beachy Head</a>).</p> <p>The <em>Tholen </em>was badly damaged during the battle. To avoid capture by the French, the ship was burnt by the own crew.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004620.jpg\" alt=\"Engraving of the Battle of Beachy Head.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">Engraving of the Battle of Beachy Head, Th&eacute;odore Gudin, ca. 1690.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: 3rd rate ship of the line</p> <p>Yard: Middelburg (?)</p> <p>Armament: 60 cannon</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004516.jpg?modifiedon=1755018812\" alt=\"A drawing of the Tholen.\"> <div class=\"img-source\">Metropolitan Museum</div> <figcaption class=\"img-description\">A drawing of a ship of the line that probably depicts one of the two late 17th-century Tholens. Willem van de Velde de Oudere, 1625-1693</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Cornelis Calis</td></tr><tr><th scope=\"row\">People on board</th><td>330</td></tr><tr><th scope=\"row\">Length</th><td>145 Amsterdam&nbsp;feet (41.1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender, J.<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=1033\">Dutch Warships in the Age of Sail 1600 - 1714</a></li><li><a href=\"https://mass.cultureelerfgoed.nl/slag-bij-beachy-head\">MASS</a></li><li>Evertsz Cornelis (1690)<br /><em>brief van admiraal Evertsz. van het schip Hollandia 17-7-1690</em></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/13/file/NL-HaNA_1.01.46_13_010?eadID=1.01.46&amp;unitID=13&amp;query=\">NL-HaNA_1.01.46_13_010 lijst schepen 1700</a></li></ul></div>\n",
+ "code": "tholen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-06-29 13:15:34",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1688",
+ "firstyearend": null,
+ "id": "1367",
+ "lastdate": "1690-07-10",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "50.9294614",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Rye harbour, United Kingdom",
+ "lon": "0.7752657",
+ "modified_on": "2025-12-23 13:43:48",
+ "name": "Tholen",
+ "type": "wreck"
+}

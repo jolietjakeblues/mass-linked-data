@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Donkervliet was a fluyt built for the VOC (Vereenigde Oostindische Compangie) in 1696. It had made serveral successful voyages before sinking probably near the coast of Selayar in 1718. The Donkervliet left on the 10th of April from Massakar to Batavia via Bima. Presumably the Donkervliet lost course and was trapped in a storm that was reported near Selayar on April the 29th, 1718. The Dutch authorities believed that any crew members who did not drown that day were probably killed by the local population.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Name: Donkervliet.</p> <p>Type: East Indiaman (Spiegelretourschip).</p> <p>Complement: 200-225.</p> <p>Yard: Middelbrug.</p> <p>Chamber: Zeeland.</p> <p>Length: 44 metres (145 foot).</p> <p>Width: 11 metres (36.5 foot).</p> <p>Draught: 4.5 metres (15 foot).</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93192\">DAS 2132.7</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000103.jpg\">NA 1.04.01.01. 551-37, Lijst van alle zoodanige Schepen</a></li></ul></div>\n",
+ "code": "donkervliet",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2018-01-04 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1696-12-10",
+ "firstyear": "1696",
+ "firstyearend": null,
+ "id": "588",
+ "lastdate": null,
+ "lastyear": "1718",
+ "lastyearend": null,
+ "lat": "-6.5777490",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Selayar, Indonesia",
+ "lon": "120.4137546",
+ "modified_on": "2024-06-13 13:04:26",
+ "name": "Donkervliet",
+ "type": "wreck"
+}

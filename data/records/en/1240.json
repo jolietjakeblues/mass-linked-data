@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Spare or Spaarne. The ship was forced by mutiny to cast anchor from 04-05 till 20-05-1694 off the island of Tercera (the Canaries). Here 4 seafarers and 1 soldier were left behind. 2 soldiers and 2 seafarers proved to be absent at departure. Lost on the 4th of November 1698 coming from Japan.<br><br></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: pinas<br>Built: DEIC yard in Amsterdam, 1692<br>Owner: DEIC chamber van Amsterdam<br>Length: 130 voet 5,5 duim<br>Width: 33 ft<br>Draft: 14 ft<br>Tonnage: 300 last, 603 ton<br>Complement: 120</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>32 &frac34; Amsterdam&nbsp;feet (9.3 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.vocsite.nl/schepen/detail.html?id=11873\">VOC Site Spare</a></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92741\">DAS 1681.1</a></li><li>Pieter van Dam<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/vandam/#page=564&amp;accessor=searchText&amp;view=imagePane&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=3&amp;\">Beschrijvinge van de Oostindische Compagnie 1639-1701</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/index/nt00444/dcc6700e-c864-11e6-9d8b-00505693001d?searchTerm=spare\">NL-HaNA_1.04.02_5408_0015</a></li></ul></div>\n",
+ "code": "spare",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-22 11:45:40",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1692",
+ "firstyearend": null,
+ "id": "1240",
+ "lastdate": null,
+ "lastyear": "1698",
+ "lastyearend": null,
+ "lat": "27.3275292",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Route Japan Batavia",
+ "lon": "124.6816385",
+ "modified_on": "2024-10-15 10:05:12",
+ "name": "Spare",
+ "type": "wreck"
+}

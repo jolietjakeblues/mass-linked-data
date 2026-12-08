@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Leeuw</em> was a ship of the Dutch West India Company (WIC) chamber of Zeeland. We encounter it in the book Historisch ofte Iaerlijck Verhael by Johannes de Laet, a director of the WIC who wrote this book as a kind of history book on the first period of the WIC. It is complicated to keep apart the various WIC ships with the name <em>Leeuw</em> in this period, because several ships with similar names were active (the <a title=\"Witte Leeuw\" href=\"/(de%20Witte%20Leeuw,%20Blauwe%20Leeuw,%20Rode%20Leeuw%20en%20dus%20de%20Leeuw)\"><em>Witte Leeuw</em></a>, <a title=\"Blauwe Leeuw\" href=\"https://mass.cultureelerfgoed.nl/blauwe-leeuw\"><em>Blauwe Leeuw</em></a>, <a title=\"Rode Leeuw\" href=\"https://mass.cultureelerfgoed.nl/rode-leeuw\"><em>Rode Leeuw</em></a>, <a title=\"Zwarte Leeuw\" href=\"https://mass.cultureelerfgoed.nl/zwarte-leeuw\"><em>Zwarte Leeuw</em></a>, <em>Gouden Leeuw</em> and the <em>Leeuw</em> - all of these names being variations on the Dutch word Lion with the colors white, blue, red, black and golden added, with these colours probably referring to the painting on the sterns of the ships).</p> <p>In 1626, the ship was active in Brazil in the fleet of Piet Hein and in 1629 it formed part of another big fleet under Hendrik Lonck that left Europe. In 1630 it arrived in Brazil again in a squadron under Dirck Simonsz. In 1633 it was still active in Recife, and this is the last reference to the ship by de Laet. But the ship had been in the Netherlands in the mean time, as is shown by a newspaper article from 1631 see references).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>WIC chamber: Zeeland</p> <p>Tonnage: 120 tons</p> <p>Crew: 36</p> <p>Armament: 2 bronze, 16 iron cannon</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001397.jpg\" alt=\"Etching of the side view of a sailing ship, with clouds in the sky.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">The Dubbele Arend , a WIC ship, part of an etching by Reinier Nooms, ca. 1650.</figcaption> </figure> <table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Bartsz, Jacob</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/92/mode/2up?q=leeuw\">Historie ofte Iaerlijck verhael..., III, VI, VII, X</a><br />pp 93, 176, 195, 206, 350</li><li>Koninklijke Bibliotheek, Courante Uyt Italien ende Duytslandt &amp;c.<br />ref. no. 4-1-1631, pp 1</li></ul></div>\n",
+ "code": "de-leeuw",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-11-29 12:59:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1620",
+ "firstyearend": null,
+ "id": "891",
+ "lastdate": null,
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "2.1293917",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantic Ocean",
+ "lon": "-40.4824197",
+ "modified_on": "2026-09-24 10:10:03",
+ "name": "De Leeuw",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Astrea</strong></em> left Texel for Asia on its third voyage on September 30, 1725. Together with five other ships Heesburg, Linschoten, Susanna, Velserbeek and Westerdijkshorn.</p> <p>On board were 31 chests of silver and gold. The weather deteriorated in the English Channel. A south-westerly storm arose. The ships started looking for shelter. They found shelter in Plymouth Sound. The Astrea anchored just outside the Cattewater. The force of the waves broke the anchor cables. The Astrea was pushed onto a cliff by the wind and waves. The crew couldn't get off. After hours the ship broke in half and sank (October 9, 1725). Only the skipper and a few men survived the disaster.</p> <p>Contemporary newspapers report that 28 of the 31 cash boxes were rescued from the wreckage. The five remaining ships were retained</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type:&nbsp;Dutch East Indiaman<br>Yard: Delfshaven, 1720<br>VOC chamber Delft<br><br>Length: 145 ft<br>Tonnage: 800, 400 last<br>Complement: 200</p> <p>Master: Jacob Thoorn</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Thoorn, Jacob</td></tr><tr><th scope=\"row\">Length</th><td>140 feet (42.7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>1725 wreck of Dutch East Indiaman which stranded off Cattewater while outward bound from the Texel to Jakarta with gold coins; a wooden sailing vessel built in 1720. The site of the discovery of cannons, cannon balls and other objects at Ramscliff Point has been suggested as the remains of the Astrea, although no coherent wreck structure was discovered at this site.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93712\">Details of voyage 2630.2 from Texel</a></li><li>The ships project<br /><a href=\"https://shipsproject.org/Wrecks/Wk_Astrea.html\">Astrea</a></li><li><em>Astrea Grootboek NL-HaNA_1.04.02_13921_0005</em></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4935/file/NL-HaNA_1.04.02_4935_0107?eadID=1.04.02&amp;unitID=4935&amp;query=\">NL-HaNA_1.04.02_4935_0107</a></li></ul></div>\n",
+ "code": "astrea",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-03 10:32:48",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1720",
+ "firstyearend": null,
+ "id": "788",
+ "lastdate": "1725-10-09",
+ "lastyear": "1725",
+ "lastyearend": null,
+ "lat": "50.3600902",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cattewater, Plymouth sound, United Kingdom",
+ "lon": "-4.1381419",
+ "modified_on": "2024-06-10 10:02:11",
+ "name": "Astrea",
+ "type": "wreck"
+}

@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ATP have been excavating a range of sites in Swordle Bay since 2006 as research project ranging from Mesolithic through to the 19th century, including Neolithic monument Cladh Aindreis Chambered Cairn (SAM 7778). Initial survey of a potential site revealed a low mound. A test trench in 2006 revealed stones of anthropogenic origin and a small metal rove.</p> <p>Site is a trench with a boat covered with stones, which are partly robbed from nearby Neolithic monument. The body has not survived. Finds suggest a male warrior of high rank.</p> <p>Some of the finds:</p> <ul> <li>Spearhead</li> <li>Sword (Peterson type K)</li> <li>Battle axe (Francisca)</li> <li>Shield boss (umbo)</li> <li>A&nbsp;large iron pan</li> <li>Copper-alloy top of a drinking horn</li> <li>Whetstone</li> <li>A&nbsp;sickle</li> <li>Flint strike-a-lights</li> <li>Several rivets</li> </ul> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001278.jpg\" alt=\"Viking sword in situ with a women next to it\"> <figcaption class=\"img-description\">Viking sword in situ.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001280.jpg\" alt=\"Ardnamurchan ship burial\"> <figcaption class=\"img-description\">Viking sword ex situ.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The boat was a small craft clinker built and&nbsp;survived in the form of over 200 rivets and roves, more or less in situ. It is an intact boat burial of a high ranking Viking warrior. Weapons and finds suggest a date&nbsp;at the end of the 9th century.</p> <div> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001277.jpg\" alt=\"The burial site.\"> <figcaption class=\"img-description\">The burial site.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001279.jpg\" alt=\"Impression of ship burial\"> <figcaption class=\"img-description\">Impression of ship burial (Image: Geoff Robinson).</figcaption> </figure> </div></div>\n",
+ "code": "ardnamurchan-ship-burial",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2016-03-08 00:00:00",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "900",
+ "firstyearend": null,
+ "id": "560",
+ "lastdate": null,
+ "lastyear": "1000",
+ "lastyearend": null,
+ "lat": "57.7000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Swordle bay, Ardnamurchan, United Kingdom",
+ "lon": "-6.2330000",
+ "modified_on": "2025-06-22 13:56:07",
+ "name": "Ardnamurchan ship burial",
+ "type": "site"
+}

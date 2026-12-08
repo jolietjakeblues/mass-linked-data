@@ -1,12 +1,12 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Asperen kende een lange staat van dienst. Kleinere fregatten werden ingezet voor konvooi diensten. In zeeslagen om branders af te houden en beschadigde linieschepen uit de vuurlinie te halen.</p> <p>De Asperen nam deel aande overtocht van Willem III naar Engeland (glorious revolution 1688)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Amsterdam, 1656<br>Dimensies: 120 x 29 x 11 vt<br>Armament: 36</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>140</td></tr><tr><th scope=\"row\">Lengte</th><td>120 voet (36,6 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>28 &frac34; voet (8,8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Bender, J.A. (2014).<br /><em>Dutch warships in the age of sail p. 204.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het fregat '<em>Asperen</em>' kende een lange staat van dienst.</p> <p>Kleinere fregatten werden ingezet voor konvooi diensten. In zeeslagen om branders af te houden en beschadigde linieschepen uit de vuurlinie te halen.</p> <p>De Asperen heeft primair gevochten in de &ldquo;Engelse Oorlog. 01/06/1666 &ldquo;The Four Days Battle&rdquo;, 25/07/1666 &ldquo;The St. James Day Battle&rdquo; en op 28/05/1672 &ldquo;The Battle of Solebay&rdquo;. Oftewel: alle belangrijke (zee)slagen die er in haar tijd waren.</p> <p>De Asperen nam deel aan de overtocht van Willem III naar Engeland (glorious revolution 31-10-1688).</p> <p>Het schip was januari 1689 weer in Goeree. Ze is vergaan in een storm 3-12-1689.</p> <p>Op 3 december 1689 is de Asperen vergaan, vooralsnog is onduidelijk waar en waarom.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Amsterdam, 1656<br>Bewapening: 36</p> <p>De grotere kanonnen werden (voor de stabiliteit) laag in het schip geplaatst. De lichtere stukken werden hoger geplaatst tot op het &ldquo;poep&rdquo;dek (het hoogste deel van het schip). <br>In 1666 werd de bewapening gewijzigd en kreeg ze 6 12 ponders, 12 8 ponders, 12 6 ponders en 4 2 ponders.</p> <p>Complement: 120 zeelieden en 20 mariniers.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Dirk van Nieuwborg</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>140</td></tr><tr><th scope=\"row\">Lengte</th><td>120 Amsterdamse&nbsp;voet (34 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>29 Amsterdamse&nbsp;voet (8,2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Bender, J.A. (2014)<br /><em>Dutch warships in the age of sail p. 204</em></li></ul></div>\n",
  "code": "asperen",
  "country": "Nederland",
  "countrycode": "NL",
  "created_on": "2020-07-21 13:30:42",
  "deleted_on": null,
- "feet": "feet",
+ "feet": "adam_feet",
  "firstdate": null,
  "firstyear": "1656",
  "firstyearend": null,
@@ -14,14 +14,14 @@
  "lastdate": "1689-12-03",
  "lastyear": "1689",
  "lastyearend": null,
- "lat": "51.3760095",
+ "lat": "51.8500947",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
  "location": "Noordzee",
- "lon": "1.5677487",
- "modified_on": "2025-06-10 16:15:39",
+ "lon": "3.7233865",
+ "modified_on": "2025-10-23 14:28:50",
  "name": "Asperen",
  "type": "wreck"
 }

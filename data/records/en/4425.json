@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Margaretha Catharina</strong></em> was a ship in the service of the West India Company (WIC, Northern Quarter Chamber) intended for the slave trade. Along with the Grote Tijger, Zon, and Duynenburg, the ship was sent from Texel to Africa on October 13, 1704, to replace a number of ships lost to French privateers in June 1704 (Tijger, Rachel <a href=\"https://www.htrhub.nl/document/wic/LywsRyTK?query=Schip+Catharina&amp;page=1&amp;position=2&amp;spelling=0&amp;sensitivities=0%2C0&amp;semantic=1&amp;invFrom=1&amp;invTo=1382\">*</a>).</p> <p>The Margaretha Christina also met this fate. The ship was likely captured by French privateers somewhere off the coast of West Africa.</p> <p>In fact, 47 crew members were taken in at the WIC post in Accra. The men were sent on to Elmina, where they were to be provided with provisions by the governor.&nbsp;(<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/1/file/NL-HaNA_1.05.01.02_1_0464\">vergadering Tien 3-12-1707</a>)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Knoppeldoeck, Jacob Pietersz</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nationaal Archief, NL-HaNA_1.05.01.02<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/1/file/NL-HaNA_1.05.01.02_1_0464\">ref. no. 1, pp 464</a></li><li><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">voyage ID 11554</a></li><li>Nationaal Archief, 1.05.01.02<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/917/file/NL-HaNA_1.05.01.02_917_0237\">ref. no. 917, pp 237</a></li></ul></div>\n",
+ "code": "margaretha-catharina",
+ "country": "France",
+ "countrycode": "FR",
+ "created_on": "2026-08-30 14:42:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1697",
+ "firstyearend": null,
+ "id": "4425",
+ "lastdate": "1705-01-15",
+ "lastyear": "1705",
+ "lastyearend": null,
+ "lat": "5.4317243",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cestos city, Liberia",
+ "lon": "-9.6784591",
+ "modified_on": "2026-09-04 10:34:55",
+ "name": "Margaretha Catharina",
+ "type": "wreck"
+}

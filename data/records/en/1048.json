@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Frigate<br>Built: yard in Amsterdam, 1655<br>Owner: Admiralty Amsterdam<br>Dimensions: 140 x 32 x 13.5 ft<br>Complement: 205<br>Master: Otto van Treslong<br>Armament: 46</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Otto van Treslong</td></tr><tr><th scope=\"row\">People on board</th><td>230</td></tr><tr><th scope=\"row\">Length</th><td>140 Amsterdam&nbsp;feet (39.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>32 Amsterdam&nbsp;feet (9.1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Tromp, C.<br /><a href=\"https://archive.org/details/gri_33125011133994/page/327/mode/1up?view=theater&amp;q=Landman\">Leven en bedrijf van den vermaarde zeeheld Cornelis Tromp, 319</a></li><li>Brandt, Geeraardt<br /><a href=\"https://www.dbnl.org/tekst/bran002leve01_01/bran002leve01_01_0012.php?q=Landtman#hl1\">Het leven en het bedrijf van den Heere Michiel de Ruyter IX, 469,490</a></li></ul></div>\n",
+ "code": "duivenvoorde",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-11 14:26:06",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1655",
+ "firstyearend": null,
+ "id": "1048",
+ "lastdate": "1666-06-11",
+ "lastyear": "1666",
+ "lastyearend": null,
+ "lat": "51.2853753",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vlaamse  banken, Belgium",
+ "lon": "2.5916293",
+ "modified_on": "2025-09-24 15:08:26",
+ "name": "Duivenvoorde",
+ "type": "wreck"
+}

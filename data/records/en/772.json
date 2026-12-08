@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1778 the Beemster Welvaren sank off Indramayu, Java.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: werf te Enkhuizen, 1770<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Peter Decker</td></tr><tr><th scope=\"row\">Length</th><td>140 Amsterdam&nbsp;feet (39.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><ul> <li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95317\">DAS Entry</a></li> </ul></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/808/file/NL-HaNA_1.04.02_808_0748?eadID=1.04.02&amp;unitID=808&amp;query=Dagelijks%20Journaal\">NL-HaNA_1.04.02_808_0748</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0027?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol. 24</a></li></ul></div>\n",
+ "code": "beemster-welvaren",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-18 17:10:21",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1770",
+ "firstyearend": null,
+ "id": "772",
+ "lastdate": "1778-05-09",
+ "lastyear": "1778",
+ "lastyearend": null,
+ "lat": "-6.3204510",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indramayu, Java, Indonesia",
+ "lon": "108.3812698",
+ "modified_on": "2024-06-11 10:13:53",
+ "name": "Beemster Welvaren",
+ "type": "wreck"
+}

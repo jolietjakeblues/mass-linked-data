@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Akerboom took&nbsp;part in the revolution of 1688.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: ship of the line, 3th rate<br>Built: Amsterdam, 1664<br>Owner: Admiraliteit van Amsterdam<br>Dimensions: 140 x 37 x 13,5 ft<br>Complement: ca 230sailors, 50 soldiers<br>Master: Jacob Berkhout (1672), Danbiel Elsevier (1676) Jan Brouwers (1688/89)<br>Armament: 60 cannons in 1672</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>140 Amsterdam&nbsp;feet (39.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>37 Amsterdam&nbsp;feet (10.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>13 &frac12; Amsterdam&nbsp;feet (3.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>List Dutch navy</em></li><li><a href=\"https://books.google.co.uk/books?id=lnOknvHjqu8C&amp;pg=PA454&amp;lpg=PA454&amp;dq=Akerboom+1689&amp;source=bl&amp;ots=zirrQ4XsQG&amp;sig=ACfU3U2i8cvZ4FfNEPc06xmLaUWFJSyYdA&amp;hl=nl&amp;sa=X&amp;ved=2ahUKEwjO1KyA07TlAhVIUlAKHSpKCJgQ6AEwBnoECAgQAQ#v=onepage&amp;q=Akerboom%201689&amp;f=false\">Resolutien van de Heeren Staten van Hollandt ende Westvrieslandt, Volume 73</a></li><li><a href=\"http://www.spanishsuccession.nl/naval/dutch_navy.html\">Lijst Dutch Navy</a></li><li><a href=\"https://books.google.co.uk/books?id=lnOknvHjqu8C&amp;pg=PA454&amp;lpg=PA454&amp;dq=Akerboom+1689&amp;source=bl&amp;ots=zirrQ4XsQG&amp;sig=ACfU3U2i8cvZ4FfNEPc06xmLaUWFJSyYdA&amp;hl=nl&amp;sa=X&amp;ved=2ahUKEwjO1KyA07TlAhVIUlAKHSpKCJgQ6AEwBnoECAgQAQ#v=onepage&amp;q=Akerboom%201689&amp;f=false\">Resolutiën van de Heeren Staten van Hollandt ende Westvrieslandt, Volume 73</a></li></ul></div>\n",
+ "code": "akerboom",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-21 12:33:20",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1664",
+ "firstyearend": null,
+ "id": "857",
+ "lastdate": "1689-02-22",
+ "lastyear": "1689",
+ "lastyearend": null,
+ "lat": "51.5180580",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vlissingen?, Netherlands",
+ "lon": "3.3909988",
+ "modified_on": "2026-10-30 13:27:22",
+ "name": "Akerboom",
+ "type": "wreck"
+}

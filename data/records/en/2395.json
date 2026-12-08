@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Floating bomb</h2> <p>The Fortuin was a small vessel that was used as a floating bomb to blow up the ship bridge made by the Spaniards in the River Scheldt near Antwerp. To do so, the ship was fitted with a brick container filled with over 1500 pounds of gunpowder. It was a common practice in the past to use simple or older ships in this way.</p> <h2>The Siege of Antwerp(1584-1585)</h2> <p>The Siege of Antwerp started on July 3rd, 1584 and lasted for fourteen months. The conquest of Antwerp on August 17th, 1785, put an end to the golden age of this city. Many from the Southern Netherlands fled to the North. In this way, Amsterdam took over from Antwerp as the main trading city of the Netherlands, heralding the so-called Golden Age of the Republic.</p> <p>The Spanish commander in chief Parma enclosed Antwerp to force it to surrender. On the side of the land, fortresses were constructed. He closed off the Scheldt with a 700 meter long ship bridge (a kind of chain of ships closing of the fairway). This completed the enclosure in February 1585.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002341.jpg?modifiedon=1705654421\" alt=\"De illustratie toont de Farnese-brug, een strategische brug \"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">The ship bridge of Parma.</figcaption> </figure> <h2>Attack on the ship bridge</h2> <p>The Scheldt was the lifeline of Antwerp. Many attempts were undertaken to destroy the ship bridge, but they were all in vain. On April 4th two ships - the <em>Hoop</em> and the <em>Fortuin</em> - were fitted out as floating mines and sent towards the bridge under the command of Jacob jacobsz. They hit the dike near Kallo, causing them to explode with much violence much too early. 1300 people (both Dutch and Spanish) died in the enormous explosion.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002339.jpg\" alt=\"drawing of the explosion near the ship bridge of Parma.\"> <div class=\"img-source\">Rijksmuseum Amsterdam</div> <figcaption class=\"img-description\">The explosion near the ship bridge of Parma.</figcaption> </figure> <p>An eye witness account relates: 'The Scheldt wondrously opened up and at first seemed to uncover the depths of her bottom, and then rushed over the dikes; the movement of the jumping earth stretched out over 9000 paces.'</p> <p>Large stones moved by the explosion were found at a distance of ten kilometers, deeply embedded in the ground. Yet the bridge remained unscathed and the siege continued.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>80 ton (40 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Wikiwand<br /><a href=\"https://www.wikiwand.com/nl/Beleg_van_Antwerpen_(1584-1585)\">Beleg van Antwerpen (1584-1585)</a></li></ul></div>\n",
+ "code": "fortuin-1585",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-29 11:45:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1584",
+ "firstyearend": null,
+ "id": "2395",
+ "lastdate": "1585-04-04",
+ "lastyear": "1585",
+ "lastyearend": null,
+ "lat": "51.2589930",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kallo, Belgium",
+ "lon": "4.2973709",
+ "modified_on": "2025-07-08 14:19:38",
+ "name": "Fortuin",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Rode Leeuw met pijlen vertrekt 1607 onder admiraal Verhoeven. Ze is 21 juli 1610 terug in Texel.</p> <p>Vertrok 29-12-1611 uit Texel voor de tweede keer naar Azi&euml;.</p> <p>De vloot bestaande uit de Grote Aeolus, Ceylon, Duifje, Gelderland, Groene Leeuw, Rode Leeuw, Grote Maan, Patani, Ster, Zon, Oranje, Rotterdam en Zeelandia stond onder commando van Adriaan Martensz. Blok aan boord van de Gelderland.</p> <p>Ze kwam aan op 28-11-1612 in Bantam.<br>De Rode Leeuw ging door naar Japan via de Manila.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Thijsen, Volckaert</td></tr><tr><th scope=\"row\">Tonnage</th><td>400 ton (200 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Volckaert Thijsen wordt in de Gen. Missiven ook kapitein van de Hollandsche Leeuw genoemd. (GM I, p. 265)</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91192\">DAS 0154.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0018?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">NL-HaNA_1.04.02_4932 uitloopboek</a></li></ul></div>\n",
+ "code": "rode-leeuw-2",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2021-01-04 11:12:10",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1611",
+ "firstyearend": null,
+ "id": "2403",
+ "lastdate": "1613-01-31",
+ "lastyear": "1613",
+ "lastyearend": null,
+ "lat": "30.7475020",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "near Japan, Japan",
+ "lon": "129.7485352",
+ "modified_on": "2025-10-27 10:42:57",
+ "name": "Rode Leeuw",
+ "type": "wreck"
+}

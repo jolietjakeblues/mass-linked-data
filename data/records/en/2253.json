@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The&nbsp;Action of 30 September 1639&nbsp;was a naval battle near&nbsp;Mormug&atilde;o, just south of&nbsp;Goa, India, when a squadron of 9&nbsp;Dutch&nbsp;ships captured and destroyed 3&nbsp;Portuguese&nbsp;galleons.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002228.jpg\" alt=\"Painting of a sailing ship on a coast\"> <div class=\"img-source\">Rijksmuseum Amsterdam</div> <figcaption class=\"img-description\">.</figcaption> </figure> <p>The Portuguese galleons&nbsp;Bom Jesus&nbsp;74 and&nbsp;S&atilde;o Sebasti&atilde;o&nbsp;50 were being careened and had their guns removed and were captured without fighting.&nbsp;Bom Jesus&nbsp;was set alight and allowed to drift toward the new galleon&nbsp;S&atilde;o Boaventura, which was refusing to surrender, causing&nbsp;S&atilde;o Boaventura&nbsp;to catch fire and blow up. <br><br>Some of the unarmed \"frigates\" approached toward the end but were frightened off by the Dutch boats.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/91639\">DAS 0522.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0065?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">NA_1.04.02_4932 uitreisboek</a></li><li>McLeod (1927)<br /><em>De Oost-Indische compagnie  Deel 2</em><br />pp 125</li></ul></div>\n",
+ "code": "zierikzee-1638",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-20 09:25:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1638",
+ "firstyearend": null,
+ "id": "2253",
+ "lastdate": "1639-09-30",
+ "lastyear": "1639",
+ "lastyearend": null,
+ "lat": "15.4158327",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Mormugao, India",
+ "lon": "73.7965063",
+ "modified_on": "2025-07-06 19:03:28",
+ "name": "Zierikzee",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Dutch Warships in the Age of Sail 1600 - 1714</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Ootshoorn, J. van,</td></tr><tr><th scope=\"row\">People on board</th><td>230</td></tr><tr><th scope=\"row\">Length</th><td>140 feet (42.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>40 feet (12.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Glavimans,<br /><a href=\"https://rjb.x-cago.com//GARJB/1900/12/19001231/GARJB-19001231-0129/story.pdf\">appendix schepen op de admiraliteitswerf gebouwd.</a></li></ul></div>\n",
+ "code": "overijssel-1703",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-07 10:14:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1703",
+ "firstyearend": null,
+ "id": "2289",
+ "lastdate": null,
+ "lastyear": "1709",
+ "lastyearend": null,
+ "lat": "51.7501595",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Netherlands",
+ "lon": "2.7465820",
+ "modified_on": "2025-06-11 23:42:48",
+ "name": "Overijssel",
+ "type": "wreck"
+}

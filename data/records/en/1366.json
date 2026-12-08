@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The North Holland was part of the Dutch squadron in the naval battle near the South English Beachy Head that was fought on July 10, 1690 as part of the Nine Years' War. The naval battle was fought between the British-Dutch fleet under Admiral Arthur Torrington and the French fleet under De Tourville. The French fleet achieved a resounding victory. (see Battle of Beachy Head).</p> <p>The North Holland crew sank their own ship so that it would not fall into the hands of the enemy.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Owner: Admiraliteit van Amsterdam, 1670<br>Armament: 44</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Rudolf Swaan</td></tr><tr><th scope=\"row\">People on board</th><td>190</td></tr><tr><th scope=\"row\">Length</th><td>133 &frac34; feet (40.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>35 feet (10.7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Evertsen, C.<br /><em>Brief van l.uit. Admiraal Cornelis Evertsen 17 -7 -1690</em></li></ul></div>\n",
+ "code": "noord-holland-1670",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-06-28 13:29:22",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1670",
+ "firstyearend": null,
+ "id": "1366",
+ "lastdate": "1690-07-10",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "50.7644331",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Beachy Head, Eastbourne, United Kingdom",
+ "lon": "0.3127670",
+ "modified_on": "2025-07-02 17:32:21",
+ "name": "Noord Holland",
+ "type": "wreck"
+}

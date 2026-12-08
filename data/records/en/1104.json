@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Fluyt<br>Built: yard Amsterdam, 1647<br>Owner: DEIC chamber Amsterdam<br><br>Tonnage: 180, 360<br>Complement: 81</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=775&amp;accessor=search_in_text&amp;source=2&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%\">Generale missiven Deel 2, 763</a></li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/91737\">DAS 0620.1</a></li></ul></div>\n",
+ "code": "overschie-1653",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-28 18:03:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1643",
+ "firstyearend": null,
+ "id": "1104",
+ "lastdate": "1653-12-21",
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "17.8897772",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bheemunipatnam, Coromandel, India",
+ "lon": "83.4568391",
+ "modified_on": "2025-06-30 18:00:11",
+ "name": "Overschie",
+ "type": "wreck"
+}

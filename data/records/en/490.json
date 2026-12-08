@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>Maria Adriana</em> was built in 1730 by the VOC in a VOC yard in Rotterdam, and sailed for the VOC chamber of Zeeland. She made one successful journey to the Dutch holdings in Asia and back to the Netherlands, and was lost on her second journey. In January, 1743, <em>Maria Adriana</em> departed Batavia to make her second journey home to Patria.</h2> <h2>The last definitive record of the ship is from nine months later, in September 1743, when <em>Maria Adriana</em> was recorded leaving the Dutch victualing station at the Cape of Good Hope. <em>Maria Adriana</em> was lost somewhere between the Cape of Good Hope and Patria, taking with her all on board.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000696.jpg\" alt=\"Brederode (1770)\"></figure><p>It is unknown where exactly the&nbsp;<em>Maria Adriana</em> went down, but it is likely that she sunk near the Isles of Scilly or close to Cornwall in early 1744. Two sources from English archives mention a Dutch ship sinking near the Isles of Scilly around the correct time, and the dead that washed up on shore from this wreck were buried at the parish church.</p> <p>Several diving expeditions in the 1990s recovered items that may be from the wreck of <em>Maria Adriana</em>, and although the Dutch have granted salvage contracts for the wreck, it has to date not been definitively identified.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Rotterdam</p> <p>Tonnage: 650</p> <p>Length: 130 ft</p> <p>Captain on final voyage: Jan Elswout</p> <p>complement: 77</p> <p>Craftsmen on board: 2</p> <p>VOC officials on board: 9</p> <p>Passengers on board: 1</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001175.jpg\" alt=\"A replica of the VOC ship Amsterdam, the original built in 1748.\" width=\"2560\" height=\"2304\"><figcaption class=\"img-description\">A replica of the VOC ship Amsterdam, the original built in 1748.</figcaption></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>According to Pickford '95, the wreck would lie near the Isles of Scilly (the ship is said to have been located, but nothing has been recovered yet).</p> <p>According to Marx, the Maria Adriana perished on the south coast of the island of Ascension (in the middle of the Atlantic Ocean) and a few months later 97 survivors were brought to the Netherlands by an English ship for which the English were richly rewarded by the VOC (Marx, 2009) .</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://bgb.resources.huygens.knaw.nl/voyage/7601\">Boekhouder-Generaal Batavia 7601</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0119?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 116</a></li></ul></div>\n",
+ "code": "maria-adriana",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-01-29 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1730",
+ "firstyearend": null,
+ "id": "490",
+ "lastdate": null,
+ "lastyear": "1744",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vermist",
+ "lon": null,
+ "modified_on": "2025-03-26 15:26:11",
+ "name": "Maria Adriana",
+ "type": "wreck"
+}

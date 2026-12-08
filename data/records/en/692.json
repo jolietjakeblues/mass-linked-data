@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In use by VOC from 1629. Amboina crossed&nbsp;three times from Holland to the East Indies.</p> <p>On 19&nbsp;January 1640 she went to Batavia and stayed in the East.</p> <p>On 9 November 1647 she was deliberately sunk near the Philippines.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: fluyt<br>Yard: Amsterdam<br>VOC chamber Amsterdam<br>Tonnage: 550, 275 last<br>Complement: ca. 130</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=341&amp;accessor=search_in_text&amp;source=2&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5&amp;vie\">Generale missiven Deel II, 328</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/taiwan/#page=614&amp;accessor=search_in_text&amp;source=2&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Ftaiwan%2Fsearch_in_text%2Findex_html%3Fpage%3D7%26source%3D2%26id%3Dsearch_in_text&amp;s\">Daghregister fort Zeelandia II, 591</a></li></ul></div>\n",
+ "code": "amboina",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-16 16:09:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1629",
+ "firstyearend": null,
+ "id": "692",
+ "lastdate": "1647-11-09",
+ "lastyear": "1647",
+ "lastyearend": null,
+ "lat": "14.3525659",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bay Manila, Philippines",
+ "lon": "120.6002821",
+ "modified_on": "2025-06-30 13:06:45",
+ "name": "Amboina",
+ "type": "wreck"
+}

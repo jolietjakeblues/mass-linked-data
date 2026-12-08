@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: DEIC yard in Hoorn, 1668<br>Owner: VOC Kamer van Amsterdam<br>Length: 138 ft<br>Width: 33 ft<br>Tonnage: 318 last (636 ton)<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92225\">DAS 1142.1</a></li><li><a href=\"https://archive.org/details/daghregistergeh00kologoog/page/n361/mode/2up?q=schermer\">Dagregister Batavia 15-6-1671</a></li></ul></div>\n",
+ "code": "schermer",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-19 10:37:06",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1668",
+ "firstyearend": null,
+ "id": "1226",
+ "lastdate": "1671-06-04",
+ "lastyear": "1671",
+ "lastyearend": null,
+ "lat": "-2.4196819",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bangka, Indonesia",
+ "lon": "105.7572079",
+ "modified_on": "2025-02-22 15:18:52",
+ "name": "Schermer",
+ "type": "wreck"
+}

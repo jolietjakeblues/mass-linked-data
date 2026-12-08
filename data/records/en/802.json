@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Endeh was a Dutch auxiliary minesweeper (Hulpmijnenveger 18) On March 2nd, 1942, while trying to escape the Japanese and make it for the Australian coast, the Endeh was sunk with gunfire by the Japanese destroyer Matsukaze and Shiozake.</p> <p>With a crew of 24 volunteers ( mainly officers) she tried to escape to safer waters but was intercepted on the Java sea north of Jakarta.</p> <p>Seven men were killed the others 17 managed to reach one of the small islands in the Thousand Islands-archipelago.</p> <p>They were advised by local fishermen to go for the island Poelau Klappa (sic. Pulau Kelapa) for food. 4 of them went with the fishermen and were murdered by the locals the same day on Poelau Klappa.</p> <p>On March 23rd, the surviving 13 reached Krawang, northeast of Batavia and were captured by the Japanese the next day.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: mine sweeper <a href=\"https://web.archive.org/web/20081121001244/http://www.netherlandsnavy.nl/Defgclass.html\">DEFG-class</a></p> <p>Built: Droogdok Maatschappij in Tandjong Priok. 1940<br>Commissioned: 1941<br>Complement: 10-14<br>Propulsion: Enterprise diesel<br>Speed: 12,5&nbsp;<br>Armament: 2 x .30 Lewis MG.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Power</th><td>360 hp</td></tr><tr><th scope=\"row\">Length</th><td>113 &frac34; feet (34.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>18 &frac34; feet (5.7 m)</td></tr><tr><th scope=\"row\">Draft</th><td>6 &frac14; feet (1.9 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>175 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Lou de Jong<br /><a href=\"http://loe.niod.knaw.nl/grijswaarden/De-Jong_Koninkrijk_deel-11a_eerste-helft_zw.pdf\">Het Koninkrijk der Nederlanden in de Tweede Wereldoorlog. Deel 11a. Nederlands-Indië</a></li><li><a href=\"https://www.tracesofwar.nl/articles/2882/Ontsnappingspoging-met-Hr-Ms-Endeh.htm\">Ontsnappingspoging met Hr. Ms. Endeh</a></li></ul></div>\n",
+ "code": "endeh-hrms",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-09 10:43:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1940",
+ "firstyearend": null,
+ "id": "802",
+ "lastdate": "1942-03-02",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-4.4105283",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Javazee, Indonesia",
+ "lon": "108.8380970",
+ "modified_on": "2025-06-07 16:50:17",
+ "name": "Endeh Hr.Ms.",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 01.01 hours on 23 Nov 1940 the Ootmarsum (Master J. de Vries) in convoy SC-11 was hit by one torpedo from U-100 from a distance of 600 metres and sank by the bow immediately. She sank so fast convoy commodore was not even aware that the ship had been sunk.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Steam merchant<br>Built: 1920 - A. Vuijk &amp; Zonen, Capelle an der Ijssel <br>Owner: Stoomvaart Mij Oostzee NV (Vinke &amp; Co), Amsterdam</p> <p>Tonnage: 3,628 tons</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 5</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li><li><a href=\"https://uboat.net/allies/merchants/ship/667.html\">Uboat.net</a></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=4923\">Maritiem Historische Data ID 4923</a></li></ul></div>\n",
+ "code": "ootmarsum",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-06 12:23:01",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "1017",
+ "lastdate": "1940-11-24",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "56.2539298",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Atlantic Ocean",
+ "lon": "-16.7958974",
+ "modified_on": "2025-06-09 12:56:34",
+ "name": "SS Ootmarsum",
+ "type": "wreck"
+}

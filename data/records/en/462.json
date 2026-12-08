@@ -1,0 +1,27 @@
+{
+ "author": "Leon Derksen",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Expeditie</strong></em> or rather Expedition as it was first called, was originally an English ship sailing under the flag of the East India Company. Built in London before 1613, she was part of the Company's twelfth voyage to the East. With Christopher Newport as captain, the Expedition started her voyage at Gravesend (Kerr 1813, p.138).</p> <p>The ship was captured by the Dutch at Ticcu, Sumatra together with the Dragon, Bear and Rose. (11-10-1619). In 1620 the Dutch had brought her to the Dutch trading post in Hirado. The English, who neighbored the Dutch in Hirado, could do nothing but watch the Dutch taunt them with their prize.</p> <p>During the night 14-09-1620, a typhoon hit the vicinity. In the midst of the storm. The Expeditie suffered severe damage and she sank in the harbor.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001133.jpg\" alt=\"The Dutch trading post at Hirado as depicted in Montanus\\' Gedenkwaerdige Gesandschappen (1666).\" height=\"532\"><figcaption class=\"img-description\">The Dutch trading post at Hirado as depicted in Montanus' Gedenkwaerdige Gesandschappen (1666).</figcaption></figure> <p>A year later, the wreck still was not salvaged, even though it hampered harbor traffic. Local feudal lord Matsuura therefore demanded the Dutch and English to clear the wreck from the harbor floor, threatening to expel all further trade if they refused. The English then reminded all involved that it was a Dutch ship that sank, while in an attempt to escape full payment, the Dutch in turn reminded the English that the James Royall had caused the wreckage. After much haggling and delaying, the English finally offered the Dutch part of the payment. Eventually, the Expeditie together with nine of her cannon were salvaged in 1620.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: English East Indiaman<br>Built: London, prior to 1613<br>Tonnage: 240 tons<br>Armament: at least 9 cannon</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The Expeditie was partly salvaged in 1621. More cannon, anchors and shipwreck material may have been preserved in the muddy harbor floor.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://archive.org/details/janpieterszcoenb01coen\">Bescheiden Coen dl I 635</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.21/invnr/3/file/NL-HaNA_1.04.21_3_0001?eadID=1.04.21&amp;unitID=3&amp;query=3\">NA 1.04.21 [Factory Japan] 3</a></li></ul></div>\n",
+ "code": "expeditie",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-05-28 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1610",
+ "firstyearend": null,
+ "id": "462",
+ "lastdate": "1620-09-14",
+ "lastyear": "1620",
+ "lastyearend": null,
+ "lat": "33.3279587",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kawachi, Japan",
+ "lon": "129.5163184",
+ "modified_on": "2024-07-27 10:40:30",
+ "name": "Expeditie",
+ "type": "wreck"
+}

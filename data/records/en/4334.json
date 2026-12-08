@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Tholen</em> was a ship of the line of the Dutch Zeeland Admiralty and she exploded due to an accident in 1687. It was under the command of captain Barend Maertense and had about 200 men on board.</p> <p>In this period, two ships with the name <em>Tholen</em> were built and used by the Zeeland Admiralty relatively close to one another. The other <a title=\"Tholen\" href=\"https://mass.cultureelerfgoed.nl/tholen\"><em>Tholen </em></a>was built in 1688 and was burnt at the Battle of Beachy Head.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004591.jpg\" alt=\"A 17th century text on the ship.\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">This list contains two ships named Tholen, that had been built only years apart and were both lost. The arrow shos this Tholen, built in 1682.</figcaption> </figure> <h2>Lost by its own gunpowder</h2> <p>On the way back during a convoy voyage to C&aacute;diz in Spain, an explosion took place in the powder room due to unknown causes before they entered the British Channel, causing the ship to be lost.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004590.png\" alt=\"A 17th century text on the ship.\"> <div class=\"img-source\">Zeeuws Archief</div> <figcaption class=\"img-description\">The muster roll of the Tholen, reporting that this ship was \"lost and remained at sea because of its powder\".</figcaption> </figure> <p>On October 13th, Maertense wrote a letter from the C&aacute;diz roadstead to the Admiralty Council of Zeeland. The Tholen had received 80 rifles, 80 pistols and 80 sabres on board and at departure there were 15.400 pounds of gunpowder on board.</p> <p>On January 3rd, 1687, the convoy left C&aacute;diz with destination the Netherlands. The following ships were part of it:</p> <p>Ship; captain/skipper</p> <p>Vogel Phenix; Daniel Witboom</p> <p>Concordia; Adriaen van de Vyver</p> <p>Postilion; Jost de Clerck</p> <p>Vrede; Huybert Petit</p> <p>Jonge Leendert; Pieter Meyster</p> <p>Rosendael; Cornelis van Beveren</p> <p>Wapen van Portugael; Pieter Jansz.</p> <p>Salamander; Luytje Symons</p> <p>Wakende Leeu; Hendrik Opmeer</p> <p>Santa Maria; Albert van der Laen</p> <h2>Explosion in the Atlantic Ocean</h2> <p>On January 28th, 1687 the <em>Tholen</em> exploded 70 miles outside of the English Channel in the Spanish Sea (the name of that part of the Atlantic in the past), maybe on account of its own gunpowder. The designation '70 miles' is problematic since various miles were in use in that period. The most likely used mile is the <em>Duytsche Mijl</em> ('German mile') of roughly 7400 meters which was the usual Dutch distance measuring unit at sea at the time. The news spread in the Netherlands from the other ships in the convoy. The <em>Tholen</em> was lost with all hands.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Middelburg (?)<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/13/file/NL-HaNA_1.01.46_13_010?eadID=1.01.46&amp;unitID=13&amp;query=\">&sup1;</a></p> <p>Armament: 48 cannon (4 bronze cannon and 44 cast iron cannon) with the following calibers:</p> <p>&nbsp;- 4x 12-pounder (bronze cannon)<br>&nbsp;- 2x 24-pounder<br>&nbsp;- 8x 18-pounder<br>&nbsp;- 8x 12 pounder<br>&nbsp;- 16x 8-pounder<br>&nbsp;- 4x 6-pounder<br>&nbsp;- 4x 4-pounder<br>&nbsp;- 2x 3-pounder</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004516.jpg?modifiedon=1755018812\" alt=\"A drawing of the Tholen.\"> <div class=\"img-source\">Metropolitan Museum</div> <figcaption class=\"img-description\">A drawing of a ship of the line that probably depicts one of the two late 17th-century Tholens. Willem van de Velde de Oudere, 1625-1693</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Barend Maertense</td></tr><tr><th scope=\"row\">Length</th><td>135 Amsterdam&nbsp;feet (38.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/13/file/NL-HaNA_1.01.46_13_010?eadID=1.01.46&amp;unitID=13&amp;query=\">NL-HaNA_1.01.46_13_010 lijst schepen 1700</a></li><li>Poortvliet, P.F.<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000311.pdf\">Monsterol Tholen</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000311.pdf\">Bemanningslijsten Admiraliteit</a></li></ul></div>\n",
+ "code": "tholen-3",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-11-12 13:57:32",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1682",
+ "firstyearend": null,
+ "id": "4334",
+ "lastdate": "1687-01-28",
+ "lastyear": "1687",
+ "lastyearend": null,
+ "lat": "47.8687789",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": "-7.9901420",
+ "modified_on": "2026-10-21 10:30:41",
+ "name": "Tholen",
+ "type": "wreck"
+}

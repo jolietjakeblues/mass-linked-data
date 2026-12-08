@@ -1,0 +1,27 @@
+{
+ "author": "Leon Derksen",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Maen may have been the same as the Nieuwe Maen, first mentioned by Jan Pietersz. Coen in 1618, in order to make a distinction between another, older vessel with the same name.</p> <p>Gesleten = gesloopt at Firando, the one called the Moone, a ship of 7 or 800 tonns, and the other, the Hownd, an English shipp in tymes past\" Hirado 14 november 1622 (Diary of Richard Cocks, II, bl. 336)</p> <p>The Maen was sent on several voyages in the East. In 1622, when it was supposed to sail in the company of the Hondt from the Moluccas to Cabo Spirito Sancto and from there to the coasts of China. However, both the Hondt and the Maen never managed to get that far as the ships were leaking to such an extent that both had to make a stop at Hirado, Japan. While at their anchors in Kawachi bay, a few km south of the Dutch trading post at Hirado, the vessels met with a great storm, somewhere between the 9th and the 19th of September that same year. The Maen yet again sprung a leak while the Hondt seemed to have burst entirely (Cocks 1883, p.336; Savenije, n.d.). Both ships were dismantled at Kawachi (Mulder 1985, p.276).</p> <p>Hirado</p> <p>Hirado is a small fishing village situated in the south west of Japan, in the north western part of Kyushu. In the year 1609 the Dutch had established a trading post in Hirado. The port of Hirado was the centre for foreign trade in Japan until Japan closed most of its borders for the outside world in 1641. All Portuguese merchants, Jesuits and their Japanese following were banned from the country, while only the Dutch and Chinese merchants were allowed to continue their trade with Japan through the port of Nagasaki, until Japan reopened its doors to the the outside world in 1853.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00001515.jpg\" alt=\"painting of four sailing ships, with the letters H, A, D and B\"><div class=\"img-source\">Rijksmuseum</div></figure> <p>Hollandse schepen vallen een Spaans galjoen bij Havanna aan. B en D zijn 'grote' Hollandse schepen (ca. 350 last ). H is een oorlogsjacht (ca 90 last) vergelijkbaar met de Maan. Wat opvalt is dat de Spaanse galjoenen kolossaal zijn vergeleken met de Hollandse schepen.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Lambrechtsz., Reinier</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Mulder W.Z. (1985)<br /><em>Hollanders in Hirado, 1597-1641</em><br />Haarlem, Fibula-Van Dishoeck</li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91223\">DAS 0185.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0024?query=4932&amp;start=0&amp;search-type=item_code\">NL-HaNA_1.04.02_4932_0024</a></li></ul></div>\n",
+ "code": "maan-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-05-18 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1614",
+ "firstyearend": null,
+ "id": "515",
+ "lastdate": "1622-10-20",
+ "lastyear": "1622",
+ "lastyearend": null,
+ "lat": "33.3270615",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kawachi, Hirado, Nagasaki pref., Japan",
+ "lon": "129.5161280",
+ "modified_on": "2025-06-22 13:43:30",
+ "name": "Maan",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On the 18th it was paid to Frederick Laan, Captain of the Dutch urca La Groenemberg five hundred and eighty-five reals of fine silver, so that he might accomplish his deal contracted with the crew of the sloop La Perfecta for helping to collect the goods from La Groenemberg, which was stranded at the bay because of a hurricane.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Archivo Nacional de Cuba. Gobierno Superior Civil. Legajo: 452, exp.: 18575. Fecha: 14 d marzo de 1766.</em></li></ul></div>\n",
+ "code": "groenenberg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-03 12:13:01",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1760",
+ "firstyearend": null,
+ "id": "621",
+ "lastdate": "1768-10-15",
+ "lastyear": "1768",
+ "lastyearend": null,
+ "lat": "23.1792486",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Near Havana, Cuba",
+ "lon": "-82.3489837",
+ "modified_on": "2020-05-14 12:06:25",
+ "name": "Groenenberg",
+ "type": "wreck"
+}

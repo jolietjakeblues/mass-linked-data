@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Grounded near the small island Alkmaar east of Onrust island in the bay of Djakarta.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001521.jpg\" alt=\"De Baai van Batavia\"> <figcaption class=\"img-description\">'t Hoecker de Croonvogel aan het eyland Alkmaar verongelukt.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Amsterdam, 1680<br>Tonnage 180, 90 last</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92395\">DAS 1312.2</a></li><li>Nationaal archief<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1419/file/NL-HaNA_1.04.02_1419_0180?query=1419&amp;start=0&amp;search-type=item_code\">NL-HaNA_1.04.02_1419_0180</a></li></ul></div>\n",
+ "code": "kroonvogel",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-28 18:27:38",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1673",
+ "firstyearend": null,
+ "id": "729",
+ "lastdate": "1687-02-11",
+ "lastyear": "1687",
+ "lastyearend": null,
+ "lat": "-5.9853327",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Damar  Kecil, Indonesia",
+ "lon": "106.8466745",
+ "modified_on": "2025-06-07 14:18:13",
+ "name": "Kroonvogel",
+ "type": "wreck"
+}

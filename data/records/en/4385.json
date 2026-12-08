@@ -1,0 +1,27 @@
+{
+ "author": "Johan Opdebeeck",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Fort Cormantijn</em> was a slave ship of the Dutch West India Company (WIC). It made at least two voyages with enslaved people. For her last voyage, the clerk of the ship, Eustache Trevache, received instructions that are in the archives of the WIC. In this it states how they were to buy the enslaved people and that they were obliged to remodel the parts of the ship where they would be staying before they would arrive in Angola, completely sealing them off from the rest of the ship.</p> <p>On January 30th, 1688, it left Texel fort the 'Coast of Africa' (Western Africa), where it arrived in Elmina on March 23rd to buy enslaved people. They left again on March 30th and sailed on towards the coast of Angola, where they arrived on the roads of Luanda on 8 May.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004689.png?modifiedon=1778589455\" alt=\"A drawing of Luanda seen from the sea.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">View of Luanda, Guilherme Paes de Menezes, 1775.</figcaption> </figure> <p>There it apparently took a long time to get their cargo of enslaved people on board, because they stayed there quite a while. The eventually arrive in Paramaribo in Suriname on 20 April 1689. According to <a title=\"Slavevoyages\" href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">slavevoyages.org,</a> 503 of the 539 enslaved people taken on board were still alive.</p> <p>On the way back to the Netherlands, the <em>Fort Cormantijn </em>was lost. We doe encounter the skipper, Schepmoes, again as skipper on the <em>Croonvogel</em> in 1691.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Abraham Schepmoes</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck has not been found.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/163.1.174/start/660/limit/10/highlight/4\">ref. no. 3838, pp 664-667</a></li><li><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">Slave Voyages</a></li><li>HTR hub<br /><a href=\"https://htrhub.dekok.xyz/document/wic/rFlDIrYX?query=Schepmaes&amp;collection=wic&amp;page=1&amp;position=1&amp;spelling=1&amp;semantic=1&amp;sensitivities=1&amp;invFrom=1&amp;invTo=1382\">vergadering Heren Tien WIC</a></li></ul></div>\n",
+ "code": "fort-cormantijn",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-05-04 14:51:29",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4385",
+ "lastdate": null,
+ "lastyear": "1689",
+ "lastyearend": "1690",
+ "lat": "25.0495682",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": "-59.9174833",
+ "modified_on": "2026-06-05 19:09:15",
+ "name": "Fort Cormantijn",
+ "type": "wreck"
+}

@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In August 2020, the Mandal diving club found a cannon on the sea bed at 20 meters depth near Skjern&oslash;y, off the coast of Mandal in Southern Norway. The rare find is unique to Norway. It seems most likkely that it was a Dutch cannon</p> <p>According to written sources a Dutch ship called Zwarte Raven (Black Ravens) sank in the region in 1653.</p> <p>On board of <a href=\"/batavia\">The Batavia</a> that foundered near West Australia in 1629 were found cannons (BAT 3641/BAT3642) that had identical features to the cannon found in southern Norway.</p> <p><strong>De achterom route</strong></p> <p>The usual route of Dutch ships going to the Dutch East Indies or the Caribbean <br>went directly south through The English Channel. Except in times of war with the English. Then to avoid the enemy one chopse the Atlantic route west of Ireland and by the Shetland islands to Texel in Holland.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The cannon is just under 120 cm long and weighs 90 kg. The bore diameter is between 75 and 76 mm. A \"V\" and an \"o\" are inscribed on the upper side of the cannon's rear end.</p> <p><a href=\"https://sketchfab.com/models/c46b5155bfaa4c1f907f32a80d295690/embed?autostart=1&amp;ui_controls=1&amp;ui_infos=1&amp;ui_inspector=1&amp;ui_stop=1&amp;ui_watermark=1&amp;ui_watermark_link=1\">https://sketchfab.com/models/c46b5155bfaa4c1f907f32a80d295690/embed?autostart=1&amp;ui_controls=1&amp;ui_infos=1&amp;ui_inspector=1&amp;ui_stop=1&amp;ui_watermark=1&amp;ui_watermark_link=1</a></p></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Due to concerns of looting the Maritime Museum decided it was best to remove the cannon. The cannon was scanned, photographed and measured before starting the conservation process.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Frode Kvalø, Norsk Maritimt Museum<br /><a href=\"https://marmuseum.no/en/rare-cannon-find-off-mandal\">Rare cannon find off Mandal</a></li></ul></div>\n",
+ "code": "zwarte-raven",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-05 16:02:19",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1640",
+ "firstyearend": null,
+ "id": "2277",
+ "lastdate": null,
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "57.9872469",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Skjernøya Mandal, Norway",
+ "lon": "7.4830627",
+ "modified_on": "2025-07-06 19:10:59",
+ "name": "Zwarte Raven cannon",
+ "type": "other"
+}

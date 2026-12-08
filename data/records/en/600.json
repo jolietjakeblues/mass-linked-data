@@ -1,0 +1,27 @@
+{
+ "author": "Leon Derksen",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Detmar </em>was a German brigantine. On the 26th of February 1894, she stranded on a sandbank near the Dutch island of Terschelling due to bad weather. The ship was heading for Hamburg from Mozambique with a cargo of sesame seeds, ebony and logwood. The whole crew was saved by fishermen from the area and most of the ship&rsquo;s cargo was salvaged by divers. More parts of the ship were salvaged after the removal of the cargo, probably severely damaging the wreck. The <em>Detmar</em> had copper sheathing below the waterline. After salvaging, the copper was sold for 75,50 guilders.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001373.jpg?modifiedon=1705654366\" alt=\"Rudder of the Detmar on the salvage vessel\"> <div class=\"img-source\">Wrakkenmuseum.nl</div> </figure> <p class=\"figcaption\">The rudder of the <em>Detmar</em> on the salvage vessel <em>Ursus</em>.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Owner: W. Philippi &amp; Co.</p> <p>The ship was a brigantine, a ship type with two masts that was also called schooner brig.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Schacht, H.</td></tr><tr><th scope=\"row\">Length</th><td>105 feet (32 m)</td></tr><tr><th scope=\"row\">Width</th><td>23 feet (7 m)</td></tr><tr><th scope=\"row\">Draft</th><td>32 &frac34; feet (10 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>273 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck was re-discovered in 2004. It was in pieces. Parts of it were salvaged by local dive team 'Ecuador' in 2004. Some rigging was also found as well as pieces of ebony. The rudder and the anchor winch was also recovered.</p> <p>The rudder was still sheathed in copper up to the waterline and has a long and thin shape, which is typical for rudders of seaworthy ships. The rudder pintles, brackets and all the nails are made of copper or brass. The stamp of the factory 'Krusauer Kupfer und Messing Fabrik' is found on a couple of sheaths. This factory was located in Denmark until 1864, in which year the region it was in became part of Germany.</p> <p>Due to a gully that moved due to tidal movements, the wreck is now completely covered in a thick layer of sand.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001374.jpg\" alt=\"Stoomankerlier van de Detmar\"> <div class=\"img-source\">Wrakkenmuseum.nl</div> <figcaption class=\"img-description\">The anchor winch of the Detmar.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Akker van den, J., M. Manders, W. van der Wens, A. Zandstra (2007)<br /><em>Bundel Maritieme Vindplaatsen 1, p. 25/26</em></li><li>Wrakkenmuseum Terschelling<br /><a href=\"https://wrakkenmuseum.nl/wrakken/detmar\">Detmar</a></li><li>Wikipedia<br /><a href=\"https://en.wikipedia.org/wiki/Detmar\">Detmar</a></li></ul></div>\n",
+ "code": "detmar",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2019-02-11 10:22:57",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1869",
+ "firstyearend": null,
+ "id": "600",
+ "lastdate": "1894-02-26",
+ "lastyear": "1894",
+ "lastyearend": null,
+ "lat": "53.3590471",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Terschelling, Netherlands",
+ "lon": "5.1137924",
+ "modified_on": "2025-06-06 22:21:59",
+ "name": "Detmar",
+ "type": "wreck"
+}

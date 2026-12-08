@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><a title=\"Middeleeuwse scheepsresten in Nederland\" href=\"https://cultureelerfgoed.info/mass/?file=00000086.pdf\" target=\"_blank\" rel=\"noopener\">ll</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Brouwers, Jansma, Manders  (2015).<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000086.pdf\">Middeleeuwse scheepsresten in Nederland, de vroege middeleeuwen 500-1050.</a><br />Archeo, 2015 (3).</li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><a title=\"Middeleeuwse scheepsresten in Nederland\" href=\"https://cultureelerfgoed.info/mass/?file=00000086.pdf\" target=\"_blank\" rel=\"noopener\">ll</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Brouwers, Jansma, Manders  (2015)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000086.pdf\">Middeleeuwse scheepsresten in Nederland, de vroege middeleeuwen 500-1050</a><br />Archeo, 2015 (3)</li></ul></div>\n",
  "code": "oegstgeest-logboat",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Nieuw-Rhijngeest Zuid. Oegstgeest, Nederland",
  "lon": "4.4497037",
- "modified_on": "2025-10-16 10:23:32",
+ "modified_on": "2025-12-15 11:23:55",
  "name": "Oegstgeest logboat",
  "type": "wreck"
 }

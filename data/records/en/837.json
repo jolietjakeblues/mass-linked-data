@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Goede Hoop</em> was deployed during the Dutch Republic&rsquo;s Nine Years&rsquo; War with France (1688-1697) and regularly carried soldiers and weapons in the early 1690s.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>On her final journey, the <em>Goede Hoop</em> was on a return journey from Ceylon (Sri Lanka) to Patria with a cargo worth 858,260 guilders &ndash; a high sum even compared to the cargo of most of her contemporaries.</p> <p>Among the most precious cargo listed were Persian pearls, tea, pepper, cinnamon and textiles as well as copper, tin and spelter. On this return voyage, the <em>Goede Hoop</em> was accompanied by the <em>Spierdijk</em>, <em>Mijdrecht</em> and <em>&lsquo;s Lands Welvaren</em>. The fleet's combined cargo was valued at a jaw-dropping 2,890,566 guilders.</p> <p>In the night of 4 to 5 June, the <em>Goede Hoop</em> and another VOC vessel named the <em>Hogergeest</em> encountered stormy weather. Both vessels were pushed to shore near the Cape of Good Hope, where the <em>Goede Hoop</em> was wrecked. Of the 142 people on board, only 10 survived.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Anthonie Pronk</td></tr><tr><th scope=\"row\">People on board</th><td>142</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The cargo was eventually saved the following year, on 3 April 1693. A group of men, under orders of Cape Governor Simon van der Stel, set sail on the <em>Zwarte Leeuw</em> to find both wrecks and file a damage report. Among them was Anthonie Pronk, captain of the <em>Goede Hoop</em>, who managed to survive the shipwreck.</p> <p>When the salvage team arrived, the wrecks were likely still above water level. Of the <em>Goede Hoop</em>, the main mast, the foremast, as well as the bowsprit were broken off, planking on both sides had come loose and vital support beams were shattered.</p> <p>The cargo hold was inaccessible as it was below the water level which meant that the goods could not easily be salvaged. The cargo was salvaged later that year and considering the men&rsquo;s recommendations to reuse the ship&rsquo;s remains for scrap, it is likely that the upper decks would have been broken up to reach the cargo holds.</p> <p>Because most of the cargo was salvaged and the vessel was most likely stripped for parts, this vessel probably has limited archaeological potential.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dam van, Pieter<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/vandam/#page=521&amp;accessor=searchText&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=1\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.1  483</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/42/file/NL-HaNA_1.11.06.18_42_0202?eadID=1.11.06.18&amp;unitID=42&amp;query=\">NL-HaNA_1.11.06.18_42_0202 e.v.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1491/file/NL-HaNA_1.04.02_1491_0690?eadID=1.04.02&amp;unitID=1491&amp;query=1491\">NL-HaNA_1.04.02_1491 690: ladinglijst</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=523&amp;accessor=toc&amp;source=5&amp;view=\">Generale missiven Deel 5, 508</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J. (2024). (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</a><br />Cape Town: South African Heritage Resources Agency</li></ul></div>\n",
+ "code": "goede-hoop-1692",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-02 11:04:55",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1688",
+ "firstyearend": null,
+ "id": "837",
+ "lastdate": "1692-06-05",
+ "lastyear": "1692",
+ "lastyearend": null,
+ "lat": "-33.8809677",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Salt River, Cape Town, South Africa",
+ "lon": "18.4837977",
+ "modified_on": "2024-09-02 14:07:50",
+ "name": "Goede Hoop",
+ "type": "wreck"
+}

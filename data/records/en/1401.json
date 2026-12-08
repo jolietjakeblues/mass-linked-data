@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Owner: admiraliteit van Amsterdam<br>Complement: 175 crew, 25 soldiers<br>Armament: 46 (1667)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>200</td></tr><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>30 Amsterdam&nbsp;feet (8.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender, J.A. (2014)<br /><em>Dutch warships in the age of sail. p. 241</em></li></ul></div>\n",
+ "code": "wakende-boei",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-22 10:45:07",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1661",
+ "firstyearend": null,
+ "id": "1401",
+ "lastdate": null,
+ "lastyear": "1676",
+ "lastyearend": null,
+ "lat": "54.1512830",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": "3.0014623",
+ "modified_on": "2025-07-09 10:18:07",
+ "name": "Wakende Boei",
+ "type": "wreck"
+}

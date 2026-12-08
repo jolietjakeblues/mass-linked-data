@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>While traveling from Surabaya to Makassar, the Van Lansberge was bombed by a Japanese air raid near the Bril sandbank, 30 miles south of Makassar. The ship caught fire but did not sink.</p> <p>The same day she was torpedoed by the Japanese submarine I-55. 20 crew members lost their lives in that attack. The other crew members left the still floating wreck, which was subsequently transported by the escort ship H.M.S. minesweeper Pieter de Bitter was sunk with gunfire.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Passenger-/cargo vessel</p> <p>Built: Maatschappij voor Scheeps- en Werktuigbouw Fijenoord N.V., Rotterdam, NL</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Wonder, J.</td></tr><tr><th scope=\"row\">Power</th><td>1100 hp</td></tr><tr><th scope=\"row\">Speed</th><td>10 knots ~ 12 mph (19 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>278 &frac12; feet (84.9 m)</td></tr><tr><th scope=\"row\">Width</th><td>41 &frac14; feet (12.6 m)</td></tr><tr><th scope=\"row\">Draft</th><td>16 &frac34; feet (5.1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1937 ton</td></tr></tbody></table></div>\n",
+ "code": "van-lansberge",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-24 15:48:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1913",
+ "firstyearend": null,
+ "id": "2385",
+ "lastdate": "1942-02-04",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-5.9100240",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Java zee,, 30 miles south of Sulawesi, Indonesia",
+ "lon": "119.2181396",
+ "modified_on": "2024-09-24 12:15:04",
+ "name": "Van Lansberge",
+ "type": "wreck"
+}

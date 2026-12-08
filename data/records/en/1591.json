@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Zeelandia was the admiral ship in Admiral Jacob Willekens' fleet. Broadcast by the WIC to capture the Portuguese city of Bahia San Salvador in Brazil. The vice-admiral was Piet Hein. The first Dutch governor of Bahia Johanes van Dorth was on the Zeelandia.</p> <p>Admiral Jacob Willekens left for the Republic at the end of July 1624 with a large part of the fleet and a cargo of textiles, tobacco and sugar. Vice Admiral Piet Hein sailed on to Angola.</p> <p>Bahia did not stay long in the possession of the WIC. Because the ship <em><strong>the Vos</strong></em> had left as late as it did, the Spaniards were aware of the capture of Bahia a whole month earlier than the Dutch. A relief force was put together and sent as quickly as possible. The WIC was well aware of the Spanish relieve force, but due to bad weather a Dutch fleet could not be sent there to aid Bahia.</p> <p>It was also believed that Van Dorth would be able to hold out until help could be sent. They were wrong. The Spanish Armada, a fleet of 52 ships under the command of Don Fadrique de Toledo, arrived on March 30th of 1625 in the area of Bahia. After a siege of a month the Dutch were forced to surrender the city on the 30th of April. The Dutch occupation force and their ships were allowed to leave Bahia.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Van Dorth</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Laet, J. (1644)<br /><em>Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie, zedert haer begin, tot het eynde van 't jaer sesthien-hondert ses-en-dertich</em></li></ul></div>\n",
+ "code": "zeelandia-3",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-03 14:23:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1621",
+ "firstyearend": null,
+ "id": "1591",
+ "lastdate": null,
+ "lastyear": "1623",
+ "lastyearend": null,
+ "lat": "-12.8640287",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bahia todos os santos, Brazil",
+ "lon": "-38.6313115",
+ "modified_on": "2025-12-09 14:03:09",
+ "name": "Zeelandia",
+ "type": "wreck"
+}

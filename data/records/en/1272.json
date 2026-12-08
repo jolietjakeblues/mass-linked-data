@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: <br>Built: Yard in Amsterdam, 1785 bought<br>Owner: VOC kamer Amsterdam<br>Tonnage: 300 last<br>Complement: 75<br>Master: George Gottlieb Hebner</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hebner, George Gottlieb</td></tr><tr><th scope=\"row\">Length</th><td>136 Amsterdam&nbsp;feet (38.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>300 ton (150 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Huygens ING<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95720\">DAS 4682.2</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4935/file/NL-HaNA_1.04.02_4935_0248?eadID=1.04.02&amp;unitID=4935&amp;query=\">NL-HaNA_1.04.02_4935_0248</a></li></ul></div>\n",
+ "code": "valk-1785",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-31 14:54:12",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1785",
+ "firstyearend": null,
+ "id": "1272",
+ "lastdate": null,
+ "lastyear": "1791",
+ "lastyearend": null,
+ "lat": "50.6610038",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Yarmouth, United Kingdom",
+ "lon": "-1.5135727",
+ "modified_on": "2025-12-03 10:35:32",
+ "name": "Valk",
+ "type": "wreck"
+}

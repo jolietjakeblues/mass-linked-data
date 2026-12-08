@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Reprovisioned at Annabon. The ship was destroyed by fire near the coast of China, 1623.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Yacht<br>Built: privat, bought by DEIC Amsterdam ,1620<br>Owner: DEIC chamber of Amsterdam<br>Tonnage: 160 last<br>Master: Jan Hermansz.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Florisz. Doede</td></tr><tr><th scope=\"row\">Tonnage</th><td>320 ton (160 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91286\">Details of voyage 0248.1 from Texel to Jacatra</a></li><li>Bontekoe, W.Y. (1646)<br /><a href=\"https://archive.org/details/iournaeloftegede00bont/page/54/mode/2up?q=muiden\">Journael ofte gedenkwaardige beschrijving van de oostindische reise van Willem Ysbrandtsz. Bontekoe van Hoorn</a></li><li>Stadsarchief Rotterdam, 18<br /><a href=\"https://hdl.handle.net/21.12133/5C5DDA468F2A40ACBC5F7E28EEDD1CFD\">ref. no. 141, pp 255</a></li></ul></div>\n",
+ "code": "muiden-1619",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-08 17:22:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1619",
+ "firstyearend": null,
+ "id": "1033",
+ "lastdate": "1623-11-17",
+ "lastyear": "1623",
+ "lastyearend": null,
+ "lat": "24.4530565",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "betwee Xiamen and Gulangyu, China",
+ "lon": "118.0693817",
+ "modified_on": "2026-09-17 21:59:36",
+ "name": "Muiden",
+ "type": "wreck"
+}

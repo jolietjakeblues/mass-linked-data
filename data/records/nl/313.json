@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><h2>Historical description</h2> <p>The Zoutelande belonged to the Dutch West Indian Company (WIC). This counterpart of the Dutch East Indian Company had its main focus on the Atlantic and the West Indies. This included the Western parts of Africa and the Americas.</p> <p>The WIC was founded in 1621 and just as the VOC it consisted of five chambers. The WIC imported sugar, cotton and tobacco, but became infamous because of the trade in slaves and \"kaapvaart\", which is the right to conquer other ships and claim their cargo.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000638.jpg\" alt=\"Map of places most visited by the WIC.\"> <figcaption class=\"img-description\">Map of places most visited by the WIC.</figcaption> </figure> <h2>Archaeological description</h2> <p>The Zoutelande sank in 1659 near White sand Bay, Cornwall in Great Britain. It has been salvaged by R. Cowan. But little is known from these excavations and their finds.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Name: Zoutelande.</p> <p>Type: Armed merchantman.</p> <p>The Zoutelande belonged to the Dutch West Indian Company (WIC). The Zoutelande sank in 1659 near White sand Bay, Cornwall (UK).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000640.jpg\" alt=\"painting of several sailing ships, with the Dutch flag\"> <figcaption class=\"img-description\">Merchantman ca. 1650 (Willem van Diest).</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Zoutelande</em> was een schip van de WIC. Deze tegenhanger van de VOC richtte zich voornamelijk op het Atlantische gebied en de West Indische regio. Dit omvatte de westelijke delen van Afrika en Amerika.</p> <h2>Ondergang?</h2> <p>Een onbekend WIC schip zonk in 1659 in Cornwall, voor de kust van Sennen Cove. Het was beladen met een kostbare lading zilverstaven. Het is mogelijk dat dit de <em>Zoutelande </em>is. Bergingswerk op het wrak is waarschijnlijk uitgevoerd door Rex Cowan, maar helaas is er weinig bekend over deze opgravingen.</p> <p>De exacte details van de reis van het schip en de omstandigheden die leidden tot het vergaan, zijn verhuld door de geschiedenis, met dezelfde mysteries die rond vele maritieme rampen hangen.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00000640.jpg?modifiedon=1705654327\" alt=\"Een schilderij van een groot en een klein schip voor de kust.\"> <div class=\"img-source\">Maritiem Museum Rotterdam</div> <figcaption class=\"img-description\">Zicht op de rede van Fort Rammekens bij Vlissingen, Willem van Diest,1657. Het linker schip is een bewapende koopvaarder vergelijkbaar met de Zoutelande.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><h2>Mogelijke slavenreis</h2> <p>Een schip genaamd de <em>Soutelande</em> (een gangbare andere spelling voor <em>Zoutelande</em>) maakte minstens &eacute;&eacute;n reis met tot slaaf gemaakten. Het schip vertrok 31 december 1644 naar Luanda in Angola. De schipper was toen Cornelis Pietersz Hose. In Angola werden 450&nbsp;tot slaaf gemaakten aan boord genomen en verscheept naar Pernambuco. Van die 450 mensen overleefden 406 de reis (zie Slavevoyages onder referenties). Maar het is onzeker of het om hetzelfde schip gaat gezien het tijdsverloop.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>slavevoyages.org<br /><a href=\"https://www.slavevoyages.org/\">Voyage ID 11315</a></li></ul></div>\n",
  "code": "zoutelande",
  "country": "Nederland",
  "countrycode": "NL",
@@ -8,20 +8,20 @@
  "deleted_on": null,
  "feet": "feet",
  "firstdate": null,
- "firstyear": "1600",
+ "firstyear": null,
  "firstyearend": null,
  "id": "313",
  "lastdate": null,
- "lastyear": "1670",
+ "lastyear": "1659",
  "lastyearend": null,
- "lat": "50.3580000",
+ "lat": "50.0789992",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "White sand Bay, Cornwall, Verenigd Koninkrijk",
- "lon": "-4.3630000",
- "modified_on": "2025-06-19 20:42:37",
+ "location": "Sennen Cove?, Verenigd Koninkrijk",
+ "lon": "-5.7099570",
+ "modified_on": "2026-08-18 10:40:10",
  "name": "Zoutelande",
  "type": "wreck"
 }

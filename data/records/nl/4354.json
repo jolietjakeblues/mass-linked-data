@@ -1,0 +1,27 @@
+{
+ "author": "Vossail",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De BU 112 is een van de wrakken in het randmeer voor Spakenburg. Spakenburg had in haar Zuiderzee tijd een vloot van 200 schepen. Nu liggen in de haven nog ongeveer 30 botters en andere authentieke platbodems.</p> <p><strong>Wrakkenkerkhof</strong></p> <p>De rest is weg en is deels naar het wrakkenkerkhof verplaatst. Dit is tussen 1880 en 1973 gedaan. Deze site geeft u een indruk van het kerkhof. Er is lopend onderzoek naar welke schepen en nummers hier zijn terecht gekomen.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p><iframe src=\"https://www.youtube-nocookie.com/embed/9Q6tIIJX6Gc\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Vermogen</th><td>12 pk</td></tr><tr><th scope=\"row\">Lengte</th><td>42 &frac34; voet (13 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>13 voet (4 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>3 voet (0,9 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Pieter de Vis<br /><a href=\"http://wrakkenvanspakenburg.nwevorm.nl\">wrakken van Spakenburg</a></li></ul></div>\n",
+ "code": "bu112",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2025-12-27 22:09:52",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1885",
+ "firstyearend": "1885",
+ "id": "4354",
+ "lastdate": null,
+ "lastyear": "1947",
+ "lastyearend": "1947",
+ "lat": "52.2600776",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wrak 11 BU112, Nederland",
+ "lon": "5.3796074",
+ "modified_on": "2025-12-28 12:08:51",
+ "name": "BU112",
+ "type": "wreck"
+}

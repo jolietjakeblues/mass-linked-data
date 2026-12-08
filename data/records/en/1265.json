@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Homeward Bound<br>Built: Oosterburg, Amsterdam 1778<br>Length: 150<br>Tonnage: 575</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95431\">DAS 4380.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/3914/file/NL-HaNA_1.04.02_3914_0175?eadID=1.04.02&amp;unitID=3914&amp;query=3914\">NL-HaNA_1.04.02_3914_0175</a></li></ul></div>\n",
+ "code": "trompenburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-30 13:21:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1778",
+ "firstyearend": null,
+ "id": "1265",
+ "lastdate": "1788-05-06",
+ "lastyear": "1788",
+ "lastyearend": null,
+ "lat": "-6.8848287",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Java, noordkust , Indonesia",
+ "lon": "109.8353098",
+ "modified_on": "2024-11-11 10:47:21",
+ "name": "Trompenburg",
+ "type": "wreck"
+}

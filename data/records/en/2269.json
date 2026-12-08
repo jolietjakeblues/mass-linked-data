@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On 29 Nov 1943 II./JG 3 got the order to fly from their homebase to Volkel<br>in order to intercept the incoming American Air Force near the German border<br>Unteroffizier Fritz Kostenbader from 5./JG 3 was airborne from Volkel for his third flight. Together with his \"Rottenflieger\" ( Wingman) Lt. Leopold M&uuml;nster, Leader of this \"Staffel\".<br>Around 14.00 uur it came to a dogfight, M&uuml;nster shot down two P-38's<br>Kostenbader stayed the whole time with M&uuml;nster, when the \"Gruppe\" stopped the fight, Kostenbader was out of sight. He didn't return from this flight.</p></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>In 1958 the area became land (polder Northeast Flevoland). In 1962, prospectors reported a spot where nothing would grow, they suspected a buried aircraft. The RNLAF dug-out this fighter, which was deep in the former sea bed, as an arrow in the ground. Pilot and his parachute were found in the cockpit.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Wikipedia<br /><a href=\"https://en.wikipedia.org/wiki/Messerschmitt_Bf_109\">Messerschmitt Bf 109</a></li><li>Flevoland Erfgoed<br /><a href=\"https://www.flevolanderfgoed.nl/home/erfgoed/noordoostpolder-2/vliegtuigwrakken-3/messerschmitt-bf-109g-5-18802.html\">Messerschmitt Bf 109G-6, 18802</a></li></ul></div>\n",
+ "code": "messerschmitt-bf-109-g6",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2020-10-26 09:52:19",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2269",
+ "lastdate": "1943-11-29",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "52.4469607",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Alikruikweg 20, Biddinghuizen, Netherlands",
+ "lon": "5.7381608",
+ "modified_on": "2025-06-11 20:00:03",
+ "name": "Messerschmitt Bf 109 G6, Schwarze 9",
+ "type": "plane"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Remko van de Peppel",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Dutch Royal Navy submarine <em>O 22</em> was laid down 1937 at the Royal Schelde yard in Flushing. Three years later, on the eve of the German attack on the Netherlands, the ship was launched. It was originally intended to be <em>K XXII</em> for service in Dutch East Indies, but was renamed Hr.Ms. O 22.</p> <p>When the attack came, on May 10, 1940, the ship was not yet fully completed and therefore made its escape to the United Kingdom. As there was barely any time for preparations, the crew had to rely on old German fishery maps obtained from a skipper from the city of Groningen to find their way.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004199.jpg?modifiedon=1718213638\" alt=\"Bezoek van Prins Bernhard aan de Onderzeedienst te Dundee in september 1940. V.l.n.r. Prins Bernhard (als kapitein ter zee), luitenant ter zee 1e klasse J.W. Ort, luitenant ter zee 2e klasse W.S.J.A. Prins en luitenant ter zee 2e klasse G.D. Kwast.\"> <div class=\"img-source\">Ort, H</div> <figcaption class=\"img-description\">Prins Bernhard of the Dutch royal family (to the right) visiting the submarine service in Dundee in September 1940.</figcaption> </figure> <p>Nonetheless, <em>O 22</em> reached its destination and operated from the UK for several months. From Dundee, the submarine carried out several patrols of the Norwegian coast, but did not succeed in sinking any enemy ships.</p> <p>On November 5, 1940, <em>O 22</em> departed for her fifth patrol with 42 Dutch&nbsp;and three British sailors on board, and was never seen again.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001070.jpg\" alt=\"Hr.Ms. O-22\"> <div class=\"img-source\">NIMH</div> <figcaption class=\"img-description\">The crew of the&nbsp;O 22.</figcaption> </figure> <h2>Discovery</h2> <p>In August 1993, a survey vessel of the Norwegian Petroleum Directorate located a wreck at 40 nautical miles southwest off the Norwegian coast and at a water depth of about 180 metres. An inspection using a remotely operated vehicle revealed that it was the wreck of the&nbsp;<em>O 22</em>. The ship was found very much intact, suggesting that technical difficulties were responsible for the loss.</p> <p>On November 2, 1996, a ceremony was held at the location of the <em>O 22</em> wreck, in remembrance of the sailors who lost their lives.</p> <p><iframe src=\"https://www.youtube-nocookie.com/embed/CAqxR0bv5nA\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p> <p>News item on the discovery of the O22.</p> <p>On the site of the foundation for descendants of U-boat personnel (<a title=\"Stichting Nabestaanden Onderzeeboten 1940-1945\" href=\"https://onderzeeboot.org/onderzeeboten/onderzeeboot-o-22/\">Stichting Nabestaanden Onderzeeboten 1940-1945</a>) you will find the complete crew list of the O 22 with photos and information.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div> <p>Class: O 21 class. Royal Netherlands Navy.</p> <p>Armament: 8 x 21\" torpedoes</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001068.jpg\" alt=\"O-22 just before her first trials, Vlissingen 2 April 1940 (Photo: Fotoarchief \"> <div class=\"img-source\">Zeeuws Archief/Koninklijke Schelde Groep</div> </figure> <br> <p class=\"figcaption\">The <em>O 22</em> just before her first trials, Flushing, 2 April 1940<em> .<br></em></p> </div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>39</td></tr><tr><th scope=\"row\">Length</th><td>255 feet (77.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>21 &frac14; feet (6.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of the <em>O 22</em> is a designated war grave. Although this is never a guarantee against illegal salvage operations, the great depth at which the wreck lies offers some protection.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001069.jpg?modifiedon=1705654349\" alt=\"The front end of O-22 as seen from a remotely operated vehicle in 1993\"> <div class=\"img-source\">www.onderzeeboot.org</div> <figcaption class=\"img-description\">The front end of the O 22 recorded by a remotely operated vehicle in 1993.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://www.dutchsubmarines.com/boats/boat_o22.htm\">Article on the O 22 at Dutchsubmarines.com</a></li><li><a href=\"https://onderzeeboot.org/onderzeeboten/onderzeeboot-o-22/\">lijst met gevallenen</a></li><li> H.M. Ort (1995)<br /><em>Hr. Ms. O-22.De onderzeeboot die in 1940 verloren ging en in 1993 werd teruggevonden, Van Soeren &amp; Co, Amsterdam.</em></li></ul></div>\n",
+ "code": "hrms-o-22",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-01-13 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1937",
+ "firstyearend": "1940",
+ "id": "439",
+ "lastdate": null,
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "57.6000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Norway",
+ "lon": "6.4670000",
+ "modified_on": "2025-06-06 15:16:13",
+ "name": "Hr.Ms. O 22",
+ "type": "wreck"
+}

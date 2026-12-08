@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Adriana </em>(fishery number <em>SCH 8</em>) was a sailing fishing ship from the Dutch port of Scheveningen.</p> <p>It ran on a mine at the height of Scheveningen on August 30th, 1918. Arie Bal and Philip Baak, 17 and 14 years old respectively, survived the disaster.</p> <p>The were in the foreship together with Klaas Pron (71 years old) when the aft of the schip was blown away by an explosion. The rest of the crew were there and did not survive the blast.</p> <p>Arie Balk jumped into the water. Klaas Pronk and Philip Baak jumped into the sloop but that tipped over. Pronk disappeared in the depths but the young Baak managed to hold on to a piece of driftwood.</p> <p>The two boys were picked up 20 minutes later by the <em>SCH 338</em> of skipper Mos who saw the accident happen. The rest of the crew died.</p> <p>Perished crew members:</p> <p>Krijn Baak, (41)<br>Klaar Pronk (71)<br>Pieter Rog (18)<br>Dirk Vrolijk (30)<br>Teunis Vrolijk (23)</p> <p>(see references)</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004613.jpg\" alt=\"A black and white photo of the ship under sail in or near a port.\"> <div class=\"img-source\">Stichting VissersNamenMonument Scheveningen</div> <figcaption class=\"img-description\">De Adriana.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Owner: J.J. van der Ende jr.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Vrolijk, Dirk</td></tr><tr><th scope=\"row\">People on board</th><td>7</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1918%7C&amp;query=%22Arie+Bal%22&amp;coll=ddd&amp;sortfield=datedesc&amp;page=1&amp;identifier=MMKB08:000189764:mpeg21:p006&amp;resultsidentifier=MMKB08:000189764:mpeg21:a0003&amp;rowid=\">Uitspraken van den Raad voor de Scheepvaart no. 112 (25-9-1918)</a></li><li><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40019324\">Centraal_Visserij register 40019324</a></li><li><a href=\"http://www.vissersnamenmonumentscheveningen.nl/detail/1918-429-adriana-sch-8-door-mijnontploffing-vergaan\">Het Vissers Namen Monument Scheveningen</a></li></ul></div>\n",
+ "code": "adriana-sch-8",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-12-09 12:39:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1911",
+ "firstyearend": null,
+ "id": "4351",
+ "lastdate": "1918-08-30",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "52.1182139",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Scheveningen thv, Netherlands",
+ "lon": "4.2210486",
+ "modified_on": "2025-12-15 11:24:21",
+ "name": "Adriana (SCH 8)",
+ "type": "wreck"
+}

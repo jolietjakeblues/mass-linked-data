@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Schiedam was a frigate in the service of the Admiralty of Rotterdam (Maze). She was commissioned ca. 1662.</p> <p>The Schiedam participated in the naval battles at Schooneveld and Kijkduin during the Third Anglo-Dutch War (1672-74) under Captain Cornelis van der Hoeven.&nbsp;(<a href=\"https://www.dbnl.org/tekst/bran002leve01_01/bran002leve01_01_0018.php\">Brandt 855</a>)</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004780.jpg?modifiedon=1788532293\" alt=\"\"> <div class=\"img-source\">Rijksmuseum RP-P-1905-367_wb</div> <figcaption class=\"img-description\">prent Zeeslag tusschen de Hr Adml. M. de Ruiter, den prins Robbert en graaf De Estr&eacute;e bij Kijkdn. 21 Aug. 1673</figcaption> </figure> <p><em>This print lists all the ships that participated in the Battle of Kijkduin. The Schiedam is depicted on the left in the second row of ships at No. 41.</em></p> <p>When the English made peace after the Battle of Kijkduin, Louis XIV continued fighting until the Peace of Nijmegen was concluded in 1678.</p> <p><strong>French privateers</strong><br>At sea, the French did not dare engage in major confrontations. Privateering became an important instrument for the French. Privateering from places such as Dunkirk was intensified and grew into a formidable weapon.</p> <p>Admiralty ships were dispatched against the French privateers to protect the fishing and merchant fleets. Nevertheless, it could not be prevented that dozens of Dutch fishermen and merchant ships were captured.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004779.jpg\" alt=\"\"> <div class=\"img-source\">Rijksmuseum BI-B-FM-069-8</div> <figcaption class=\"img-description\">Jean Bart veroverd een Fregat bij Texel.. prent van Yves Marie Le Gouaz</figcaption> </figure> <p><strong>Schiedam</strong><br>In 1676, the Schiedam was dispatched to protect the herring fleet (Great Fishery) on the North Sea.</p> <p>In the early spring of 1678, the Schiedam was active again as a convoy ship on the North Sea under a new captain, Willem Rave. On March 10, they sighted a small French ship, Notre Dame de Lombardie, sailing by.<br>De Rave pursued it and boarded the ship, which offered fierce resistance. During this battle, two other ships came into view. The Notre Dame turned out to be the vanguard of a three-ship squadron under the command of Jean Bart. The French attacked immediately, and Le Dauphin and Le Empereur boarded the Schiedam. The Schiedam surrendered after an hour and a half of fighting and 50 dead on board. The ship was sold in Dunkirk and entered French service as Le Schiedam. What happened to it afterwards is unknown.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004782.jpg\" alt=\"\"> <div class=\"img-source\">Oprechte Haarlemsche Courant 15-3-1678</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Willem de Rave</td></tr><tr><th scope=\"row\">People on board</th><td>92</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Schiedam&amp;facets%5Bperiode%5D%5B%5D=2%7C17e_eeuw%7C1670-1679%7C1678%7C&amp;page=1&amp;sortfield=date&amp;coll=ddd&amp;identifier=MMNHA02:164945188:mpeg21:a00005&amp;resultsidentifier=MMNHA02:164945188:mpeg21:a00005&amp;rowid=1\">Oprechte Haerlemsche courant 15-03-1678</a></li><li>Adolphe Badin (1888)<br /><em>Jean Bart : biographies nationales (6e édition)</em></li><li>Brandt, Geeraardt<br /><a href=\"https://www.dbnl.org/tekst/bran002leve01_01/bran002leve01_01_0018.php\">Het leven en het bedrijf van den Heere Michiel de Ruyter , 855</a></li></ul></div>\n",
+ "code": "schiedam-4",
+ "country": "France",
+ "countrycode": "FR",
+ "created_on": "2026-09-04 14:09:58",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1662",
+ "firstyearend": null,
+ "id": "4432",
+ "lastdate": "1678-03-10",
+ "lastyear": "1678",
+ "lastyearend": null,
+ "lat": "53.0725963",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee , Texel, Netherlands",
+ "lon": "4.4677902",
+ "modified_on": "2026-09-04 17:47:08",
+ "name": "Schiedam",
+ "type": "wreck"
+}

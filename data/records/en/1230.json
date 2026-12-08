@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Dejima was een kunstmatig, waaiervormig eilandje van nog geen anderhalve hectare in de haven van Nagasaki in Japan. Dit eilandje was vanaf 1641 tot en met 1859 een Nederlandse handelspost en het enige contact tussen de westerse wereld en het afgesloten Japan. (Wikipedia (NL)</p></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://wiki2.org/en/Deshima\">VOC wiki</a></li></ul></div>\n",
+ "code": "dejima",
+ "country": "Japan",
+ "countrycode": "JP",
+ "created_on": "2020-03-19 11:32:26",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1641",
+ "firstyearend": null,
+ "id": "1230",
+ "lastdate": null,
+ "lastyear": "1859",
+ "lastyearend": null,
+ "lat": "32.7375350",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nagasaki, Japan",
+ "lon": "129.8668785",
+ "modified_on": "2020-03-30 10:43:46",
+ "name": "Dejima",
+ "type": "site"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Amber Krooder",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Bij de archeologische begeleiding van de herinrichting van It Grien en het Halbertsma's Plein is het graf van een vrouw gevonden. Ze was begraven in een boomkist (hergebruikt scheepshout).</p> <p>De boomkist is ongeveer 2 meter lang en herbergt het skelet van een man. Ingenieursbureau MUG begeleide het archeologisch onderzoek. Uit verricht &lsquo;C14-onderzoek&rsquo; van het skelet blijkt dat de vrouw overleden is tussen 663 en 766 AD.</p> <p>De vrouw heeft een dieet zoetwatervis gehad. Mogelijk was dit noodzakelijk vanwege haar slechte gebit. Onderzoek naar de skelet van de vrouw heeft verder uitgewezen dat de vrouw in haar pubertijd vermoedelijk een been heeft overbelast/ een fractuur heeft opgelopen waardoor een been korter was.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004555.png\" alt=\"\"> <div class=\"img-source\">BUREAU MUG</div> </figure> <p><em>De overledene en de boomkist in situ</em></p> <p>In haar graf is een stok aangetroffen. De stok kan mogelijk door haar gebruikt zijn bij het lopen. Deze stok was vermoedelijk oorspronkelijk de steel van een peddel. Op grond van andere skeletkenmerken is duidelijk dat haar linkerarm sterk beperkt was, en ze met name haar rechterarm kon gebruiken. De vrouw had verder een kam bij zich en droeg leren schoenen.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Krol-Karsten, T.N. (MUG Ingenieursbureau)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000309.pdf\">Archeologische opgraving, variant begeleiding, herinrichting It Grien en Halbertsma's Plein te Grou, gemeente Leeuwarden (FR)</a></li><li>Erwin Boers<br /><a href=\"https://historischcentrumleeuwarden.nl/images/Onderzoek/Archeologie/Medianieuws-archeologie/LC-20180119-boomkistgraf-grou.pdf\">skelet in boomkist</a></li></ul></div>\n",
+ "code": "grou",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-05-14 21:18:50",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "3075",
+ "lastdate": null,
+ "lastyear": "663",
+ "lastyearend": "766",
+ "lat": "53.0968509",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Halbersma's plein, Grou, Netherlands",
+ "lon": "5.8396449",
+ "modified_on": "2026-08-24 21:37:30",
+ "name": "Grou",
+ "type": "wreck"
+}

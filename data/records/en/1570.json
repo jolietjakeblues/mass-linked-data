@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Door brand verloren gegaan. tijdens de slag bij Ter Heijde.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Bewapening: 32<br><br>bron NIMH</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Vreugdenhil, A. (1938)<br /><em>Ships of the United Netherlands, 1648-1702</em></li></ul></div>\n",
+ "code": "amsterdam-1652-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-26 17:32:09",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1652",
+ "firstyearend": null,
+ "id": "1570",
+ "lastdate": "1653-08-12",
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "52.0406660",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ter Heijde, Netherlands",
+ "lon": "4.1475105",
+ "modified_on": "2025-06-10 19:18:08",
+ "name": "Amsterdam",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De <em><strong>Elisabeth</strong></em> was een klein jacht gemaakt in Indi&euml;.</p> <p>De Elisabeth vertrok 30 juni uit Makassar (Sulawesi) met een lading rijst (90 last = 180 ton) bestemd voor Batavia. Ze is op 8 augustus 1690 op een rif gelopen ten noorden van Pulau Rachit.</p> <p><em>droeve tijding hoe zij &lsquo;tjagje d&rsquo;Elisabeth geladen met 90 lasten rijst waermede sijlieden den 30en jongstleden van Macassar vertrocken op 8en deser s&rsquo;avonds ontrent halff 8. uren op een riff ofte droogte leggende volgens hare berigtinge anderhalve mijle noord oost van poulo Rakit,</em></p> <p>De bemanning werd gered. De lading en inventaris ging verloren.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>De Elisabeth komt voor in de lijst jachten en jachtjes hier in India gemaakt eind 1689.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>92 &frac12; Amsterdam&nbsp;feet (26.2 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>190 ton (95 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>NL-HaNA_1.04.02_1457B_0094<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1457B/file/NL-HaNA_1.04.02_1457B_0094?eadID=1.04.02&amp;unitID=1457B&amp;query=1457\">Jachten gemaakt in Indie 16</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7731/file/NL-HaNA_1.04.02_7731_0146?eadID=1.04.02&amp;unitID=7731&amp;query=7731\">NL-HaNA_1.04.02_7731_0146</a></li></ul></div>\n",
+ "code": "elisabeth-1690",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-12 09:05:49",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1688",
+ "firstyearend": null,
+ "id": "918",
+ "lastdate": "1690-08-08",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "-5.8687501",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Biawak, , Indonesia",
+ "lon": "108.4285992",
+ "modified_on": "2025-06-20 10:17:19",
+ "name": "Elisabeth",
+ "type": "wreck"
+}

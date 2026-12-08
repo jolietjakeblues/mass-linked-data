@@ -1,0 +1,26 @@
+{
+ "author": "Cor Born",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship was set aground on the beach of Torekov - near the island of Hallands V&auml;der&ouml; (now Sweden, then Denmark) in december 1637. Shipbuilders from Bremerholm were sent to dismantle the vessel. Nowadays, there may be only few items left from the ship on the spot.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><h2>Type</h2> <div>Light frigate, built by the Scottish master shipbuilder David Balfour in the Royal shipyard of Bremerholm, Copenhagen. Contracted in 1623 (original contract is preserved). The ship was also represented on a shipbuilding drawing (also preserved).</div> <div>Length: 35 m. <p>Armament: 22 cannons.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000939.jpg\" alt=\"Original drawing, ca. 1623.\" width=\"1024\" height=\"370\" /><figcaption class=\"img-description\">Original drawing, ca. 1623.</figcaption></figure> </div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "hummeren",
+ "country": "Denmark",
+ "countrycode": "DK",
+ "created_on": "2013-04-19 00:00:00",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1620",
+ "firstyearend": null,
+ "id": "403",
+ "lastdate": null,
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "56.4300000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Torekov, Sweden",
+ "lon": "12.6370000",
+ "modified_on": "2018-03-15 10:25:13",
+ "name": "Hummeren",
+ "type": "wreck"
+}

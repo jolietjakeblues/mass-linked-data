@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1683, a naval squadron under the command of Lt. Admiral Willem Bastiaensz Schepers was sent to the Baltic Sea to assist Denmark against Sweden.</p> <p>On the journey home, the North Sea squadron was hit by a heavy storm. In the night of November 15, 1683 the following ships were wrecked: Woerden. Hollandia, <a href=\"/tijdverdrijf\">Tijdverdrijf</a>,&nbsp;<a href=\"/prins-te-paard-1658\"> Prins te paard,</a> <a href=\"/leeuwen\">Leeuwen</a>, Gouda, Westfriesland, Wapen van Monnickendam.<br>In total, the disaster took the lives of approximately 1,200 people, making it one of the largest disasters in Dutch history. (wikipedia)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: admiraliteit scheepstimmerwerf, 1667<br>Owner: admiraliteit van Amsterdam</p> <p>Armament: 68-70 (24, 18 p, 24 12 p, 22 4 pds)<br>Complement 270 crew, 70 soldiers (1672) 350 (1683)</p> <p>Captain Jan de Witte and his son Michiel Witte de Ruyter perished. Jan de Witte was the son in law of Michiel de Ruyter.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Wit, Jan de,</td></tr><tr><th scope=\"row\">People on board</th><td>340</td></tr><tr><th scope=\"row\">Length</th><td>150 Amsterdam&nbsp;feet (42.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender, J. (2014)<br /><em>Dutch Warships in the Age of Sail 1600 - 1714, p.256</em></li><li>Wikipedia<br /><a href=\"https://nl.wikipedia.org/wiki/Storm_van_15_november_1683\">Storm van 15 november 1683</a></li></ul></div>\n",
+ "code": "woerden-1667",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-13 14:56:54",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1667",
+ "firstyearend": null,
+ "id": "1384",
+ "lastdate": "1683-12-21",
+ "lastyear": "1683",
+ "lastyearend": null,
+ "lat": "52.7289738",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kamperduin, Netherlands",
+ "lon": "4.6211243",
+ "modified_on": "2025-11-28 16:48:04",
+ "name": "Woerden",
+ "type": "wreck"
+}

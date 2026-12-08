@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Dutch Eastindia man</p> <p>Built: VOC yard in Amsterdam, 1668</p> <p>Owner: VOC chamber Amsterdam</p> <p>Length: 140 voet<br>Width: 33 voet<br>Draft: 14 voet<br>Tonnage: 335 last (670 tons)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>140 Amsterdam&nbsp;feet (39.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>33 Amsterdam&nbsp;feet (9.3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>670 ton (335 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/152/file/NL-HaNA_1.04.02_152_0128?eadID=1.04.02&amp;unitID=152&amp;query=152\">NL-HaNA_1.04.02_152_0128</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0126?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">NL-HaNA_1.04.02_4932 uitloopboek</a></li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/92215\">DAS 1132.1</a></li><li><a href=\"https://archive.org/details/daghregistergeh00kologoog/page/n123/mode/2up?q=Polanen&amp;view=theater\">Dagregister Batavia 1670, p. 124</a></li><li>Dam, Pieter van<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=520&amp;accessor=searchText&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=1&amp;view=\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.1  481</a></li></ul></div>\n",
+ "code": "polanen-1670",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-14 09:45:27",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1668",
+ "firstyearend": null,
+ "id": "927",
+ "lastdate": "1670-04-29",
+ "lastyear": "1670",
+ "lastyearend": null,
+ "lat": "8.8038688",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Thoothukudi, India",
+ "lon": "78.1834488",
+ "modified_on": "2025-06-24 11:27:45",
+ "name": "Polanen",
+ "type": "wreck"
+}

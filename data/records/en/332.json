@@ -1,0 +1,27 @@
+{
+ "author": "Charlotte de Hoogd",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The&nbsp;<em>Dageraad</em> was a yacht that was built in Middelburg and owned by the Zeeland Chamber of the VOC. She left the port of Wielingen on 18 January 1693 on her maiden voyage to the East.</p> <p>The&nbsp;<em>Dageraad</em>&nbsp;was involved in a salvage action in St Helena's bay where another VOC vessel, the&nbsp;<em>Gouden Buys,</em> was stranded in October 1693. The <em>Dageraad</em> transported 17 chests of valuables belonging to the <em>Gouden Buys</em>.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000731.jpg\" alt=\"satellite photo of the wreck location of the Gouden Buys and the Dageraad\"></figure> <p class=\"figcaption\">-Wreck location of the <em>Gouden Buys</em> and the <em>Dageraad</em></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>When the <em>Dageraad</em> came near Cape Town, she hit rocks on the West coast of Robben Island and 16 people on board the <em>Dageraad</em> lost their lives. The <em>Dageraad</em> had attempted to signal distress prior to wrecking, but this went unnoticed. The loss of the <em>Dageraad</em>&nbsp;and its contents was a significant loss to the Dutch East India Company.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000732.jpg\" alt=\"Drawing of a yacht from Witsen\"> <figcaption class=\"img-description\">Drawing of a yacht from Witsen 1671.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan Tak</td></tr><tr><th scope=\"row\">People on board</th><td>75</td></tr><tr><th scope=\"row\">Tonnage</th><td>100 ton (50 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>There were numerous contemporary salvage attempts to try and recover the specie, although they were largely unsuccessful. The most famous attempted salvage was undertaken in 1728 by the notable salvor, John Lethbridge, but with little success. However, it is reported that 3 of the 17 chests of specie were indeed recovered.</p> <p>It is unclear whether the wreck itself can still be found, though seeing as the most likely wreck site is characterised by strong currents and a rocky seabed with little sediment, chances for finding substantial shipwreck material are slim. The suspected wreck site lies within the one nautical-mile limit around Robben Island. Until 1996, the island still housed prison facilities and until that time, no salvage or research permits were granted by the South African Government due to perceived security risks. A permit was applied for in 1983 and was initially issued by the National Monuments Council (NMC), but it was then cancelled as the prison service did not approve.</p> <p>There is a lot of secrecy surrounding the wreck and salvers are not willing to share if they have worked on it or at its location. As such, the status of this site is unknown.</p> <p>It should be noted that the wreck of the <em>Dageraad</em> is protected in terms of the National Heritage Resources Act, No. 25 of 1999. This act regards historic shipwrecks as well. The site may not be disturbed without the permission of the South African Resources Agency (SAHRA) and artifacts removed from the wreck may not be traded without SAHRA's permission.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000730.png\" alt=\"SAHRA logo.\"> <figcaption class=\"img-description\">SAHRA logo.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000103.jpg\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 104</a></li><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92718\">Details of voyage 1658.1 from Wielingen</a></li><li><em>Dagh-Register Batavia 1694, [s.a.]. Daghregister van ‘t Casteel Batavia van het jaar 1694 : verkorte inhoud in pdf-bestand. - [s.l.]: Arsip National Republik Indonesia, [s.a.]. [nl]</em></li><li><em>Dam, Pieter van, 1927. Beschrijvinge van de Oostindische Compagnie, Eerste boek, deel I. - 's-Gravenhage: Martinus Nijhoff, 1927. - 772 p., [nl]</em></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/44/file/NL-HaNA_1.11.06.18_44_0029?eadID=1.11.06.18&amp;unitID=44&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap (21-1-1694)</a></li><li><em>SAHRA Database</em></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li></ul></div>\n",
+ "code": "dageraad",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-07-13 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1692",
+ "firstyearend": null,
+ "id": "332",
+ "lastdate": "1694-01-20",
+ "lastyear": "1694",
+ "lastyearend": null,
+ "lat": "-33.7971000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Robben Island, Table Bay, South Africa",
+ "lon": "18.3560000",
+ "modified_on": "2025-07-26 18:14:30",
+ "name": "Dageraad",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Conditions in the Baltic Sea (absence of&nbsp;<em>teredo navalis</em> or shipworm) are very favorable for wooden shipwrecks. The Lion wreck is well preserved. The Lion wreck is lying keel on the sea-bed as if she is still sailing. Even the shape of the vessel is still very much intact. On the top of the ships rudder is a carved wooden lion, giving the wreck its working name. The original name of the ship is unknown. The ship seems to be a sister to The Ghost Wreck, found in 2007 in the middle of the Baltic Sea. The bow and bowsprit of the Lion wreck was damaged suggesting a collision as cause of sinking. The three masts are still standing in situ. Rigging details are still visible.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000620.jpg\" alt=\"Lion wreck\"> <figcaption class=\"img-description\">Drawing of the wreck by Niklas Eriksson.</figcaption> </figure> <p><iframe src=\"https://www.youtube-nocookie.com/embed/hX4OnYldBfw\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div>Fluyt, length: 21.8 m, stem- to sternpost. Carving suggest a Dutch fluyt<br>The shipwreck is probably a Dutch trading ship from early 17th century. Marcus H&aring;rde discovered the wreck together with Anders Backstr&ouml;m and Jonas Rydin in May 2009. The 3 masts are still standing in situ. Rigging details are still visible. <figure class=\"img-wrapper\"><img src=\"/photos/l/00000618.jpg\" alt=\"Wooden lion carving on the ruder (foto: Jonas Rydin, Deap Sea Productions).\" width=\"800\" height=\"618\"> <figcaption class=\"img-description\">Wooden lion carving on the ruder (foto: Jonas Rydin, Deap Sea Productions).</figcaption> </figure> </div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00000619.jpg\" alt=\"Lion wreck\"> <figcaption class=\"img-description\">Lion wreck in the Stockholm archipelago.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Niklas Eriksson (2012)<br /><em>The Lion Wreck: a survey of a 17th-century Dutch merchant ship, an interim report</em><br />The International Journal of Nautical Archaeology 41.1<br />pp 17-25</li></ul></div>\n",
+ "code": "lion-wreck",
+ "country": "Sweden",
+ "countrycode": "SE",
+ "created_on": "2012-05-29 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "307",
+ "lastdate": null,
+ "lastyear": "1700",
+ "lastyearend": null,
+ "lat": "59.7000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Stockholm Archipelago, Sweden",
+ "lon": "18.9670000",
+ "modified_on": "2025-12-13 10:04:27",
+ "name": "Lion wreck",
+ "type": "wreck"
+}

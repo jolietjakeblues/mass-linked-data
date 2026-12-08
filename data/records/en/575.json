@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>The Burgzand Noord (BZN 2) wreck is that of an armed 17<sup>th</sup>-century merchant ship loaded with scrap bronze cannons.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The first multibeam recordings of the site are from 2012. The recordings from 2013, 2014 and 2016 show slight sedimentation of the area.</p> <p>The wreck is protected &ndash; at least partly &ndash; by polypropylene nets. Divers from <em>Duikclub Texel</em> (Diving Club Texel) observed that parts of the protective nets had disappeared or been torn. These were repaired in 2017.</p></div>\n",
+ "code": "burgzand-noord-2-bzn-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2018-01-03 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "575",
+ "lastdate": null,
+ "lastyear": "1700",
+ "lastyearend": null,
+ "lat": "53.0500000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wadden sea, Netherlands",
+ "lon": "4.9390000",
+ "modified_on": "2025-06-06 16:11:03",
+ "name": "Burgzand Noord 2 (BZN 2)",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De sloep Wapen van Friesland verongelukt was op de rede van Palleacatta met een lading van 11441 lb peper.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.vocsite.nl/schepen/12384/\">vocsite.nl</a></li></ul></div>\n",
+ "code": "wapen-van-friesland",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-30 12:26:46",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1702",
+ "firstyearend": null,
+ "id": "2177",
+ "lastdate": null,
+ "lastyear": "1702",
+ "lastyearend": null,
+ "lat": "13.7109448",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulicat, India",
+ "lon": "80.1345636",
+ "modified_on": "2024-11-29 15:04:24",
+ "name": "Wapen van Friesland",
+ "type": "wreck"
+}

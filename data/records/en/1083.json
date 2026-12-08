@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Haarlem was part of the 4th ship trip to the East. Jacob van Neck v commanded six ships of the Old Company. This fleet, consisting of Amsterdam, Dordrecht, Haarlem, Leiden, Delft and the yacht Gouda, left Texel on 28 June 1600.<br>The fleet sailed to the Moluccas, Java Malacca and Macao. They were having a hard time with the Portuguese. On the way back Patani was (again) put on<br>In September 1603, the Haarlem was set on fire and left in Patani in Siam (Thailand) because she could no longer continue due to leakage.</p> <p>In 1601 Jacob van Neck was the first Dutchman to arrive in Patani to see if he could buy pepper and other merchandise here. In May 1602, two other Zeeland ships arrived. Two trade offices were established in the same year; an Amsterdam and a Zeeland. This was abandoned around 1623 when Governor General Jan Pieterszoon Coen tried to concentrate all VOC trade in Batavia.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>350 ton (175 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91099\">Details of voyage 0045.1 from Texel to Bantam</a></li><li>Commelin, Isaac (1646)<br /><a href=\"https://books.google.be/books?vid=GENT900000176303&amp;printsec=frontcover#v=onepage&amp;q=Haerlem&amp;f=false\">Begin ende voortgangh van de Vereenighde Nederlantsche geoctroyeerde Oost-Indische compagnie</a><br />pp 43 - 47</li></ul></div>\n",
+ "code": "haarlem-1603",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-22 11:03:31",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "1083",
+ "lastdate": "1604-01-26",
+ "lastyear": "1604",
+ "lastyearend": null,
+ "lat": "6.8868479",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pattani, Thailand",
+ "lon": "101.2285805",
+ "modified_on": "2025-06-09 16:01:37",
+ "name": "Haarlem",
+ "type": "wreck"
+}

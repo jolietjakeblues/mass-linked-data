@@ -1,0 +1,27 @@
+{
+ "author": "Thomas Dresscher",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Maria Geertruida</em> was a Dutch merchant vessel. It was called <em>Buchanan</em> before, which suggests that the ship possibly sailed under the English flag earlier. The name of the captain (Forrester) also suggests a connection with England. The ship was a so-called 'Strait-sailor' (after the Strait of Gibraltar), trading with the Mediterranean.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004627.jpg\" alt=\"A colored gable stone showing a three masted ship.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">\"Inde Stretsvarer\" ('strait sailor'), a gable stone in the city of Hoorn.</figcaption> </figure> <h2>Lost with a cargo of coins</h2> <p>At the end of 1752, the ship was on its way from Cad&iacute;z in Spain towards London and Amsterdam. It had a large cargo of money in coins on board and cochenille (a colorant), though the sources differ on the amount and kind of coins. It was lost in a storm near Ireland, but little else is known about it.</p> <p>On December 6th, the sloop of the <em>Maria Geertruida</em>, containing the survivors, was found near the Irish coast by an Irish ship from Limerick that was on its way from Lisbon. The <em>Maria Geertruida</em> was lost at 20 miles (this probably concerns leagues<em>,</em> that is around 90 kilometres) from the Irish coast. The crew had been in the sloop for 48 hours and were in bad shape.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: unclear but judging by the period and trade route, it is possible that it was a flute</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004629.jpg\" alt=\"A painting of a ship on a roadstead, seen from behind.\"> <div class=\"img-source\">Gemeentearchief Dordrecht</div> <figcaption class=\"img-description\">The flute Dordrecht, Martinus Schouman (1770-1848).</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Forrester</td></tr><tr><th scope=\"row\">People on board</th><td>39</td></tr><tr><th scope=\"row\">Tonnage</th><td>400 ton (200 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nationaal Archief, Den Haag, Staten Generaal<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02\">ref. no. 1.01.02, nr 5969</a></li><li>Nationaal Archief, Den Haag, Staten Generaal<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02\">ref. no. 1.01.02, nr 1970</a></li><li>National Library Dublin, Faulkners Dublin Journal<br /><a href=\"https://www.nli.ie/\">ref. no. December 12, 1752</a></li><li>Delpher, Oprechte Haerlemsche Courant<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2227-12-1752%22%29&amp;cql%5B%5D=%28date+_lte_+%2231-12-1752%22%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtitel&amp;identifier=ddd:011230167:mpeg21&amp;rowid=2\">ref. no. 28-12-1752</a></li><li>Delpher, Amsterdamse Courant<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2227-12-1752%22%29&amp;cql%5B%5D=%28date+_lte_+%2231-12-1752%22%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtitel&amp;identifier=MMSAA06:165538312:mpeg21&amp;rowid=3\">ref. no. 28-12-1752</a></li></ul></div>\n",
+ "code": "maria-geertruida",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-01-10 11:23:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4357",
+ "lastdate": "1752-12-04",
+ "lastyear": "1752",
+ "lastyearend": null,
+ "lat": "52.1830755",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan, Ireland",
+ "lon": "-11.5004420",
+ "modified_on": "2026-01-14 09:44:05",
+ "name": "Maria Geertruida",
+ "type": "wreck"
+}

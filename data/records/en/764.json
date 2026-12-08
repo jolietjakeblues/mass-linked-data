@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The<em> Bennebroek</em> left Texel 7 may 1709 to Asia. Two years later she left Ceylon on 20-12-1712 for Holland, with a cargo that reportedly included gems, precious stones and other goods. She ran aground in broad daylight and began to break up immediately (16-2-1713).</p> <p>The vessel had a crew of 15 and an unknown number of passengers. 57 Europeans and 20 Malabar slaves managed to get ashore but, tragically, it is thought that there were as much as 146 casualties.</p> <p>The survivors started walking to Cape Town, but most turned back after reaching an unfordable river. Only one enslaved person, but perhaps five enslaved persons according to some sources, reached the Cape alive on 26 February 1714.</p> <p>Those who turned back lived near the wreck until June 1713, trading iron and copper for food with the locals. When this supply was exhausted, they made another attempt to reach the Cape, but after several weeks the survivors (7 Europeans) found refuge with a friendly group of locals.</p> <p>On 4 September 1714 ,a 28ft English decked boat reached Cape Town from Delagoa Bay with 4 of the survivors on board. They'd been found living in a local village near the mouth of a river.</p> <p>A subsequent six-month search by the <em>Postlooper</em> for the wreck and remaining 3 survivors was unsuccessful.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/5596/file/NL-HaNA_1.04.02_5596_0005?eadID=1.04.02&amp;unitID=5596&amp;query=\">Grootboek 1710 Journaal NA VOC</a></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>145 feet (44.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Salvage work was undertaken by Peter Sachs, which delivered porcelain, canons and anchors. Some material was given to Jane Klose at UCT to study, which was then passed on to Iziko Museums. A catalogue of artefacts was written by Jane Klose and SAHRA has a copy.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003798.jpg\" alt=\"A cannon with the VOC logo on it.\"> <figcaption class=\"img-description\">Bennebroek Cannon insignia</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003797.jpg\" alt=\"Porcelain plates, white with blue decorations.\"> <figcaption class=\"img-description\">Bennebroek Porcelain</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97129\">DAS 6243.1</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J. (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives</a><br />SAHRA</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0020?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol 17</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/64/file/NL-HaNA_1.11.06.18_64_0231?eadID=1.11.06.18&amp;unitID=64&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">relaas overlevenden Bennebroek, dagregister kaap september 1714</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/index/nt00444?activeTab=nt&amp;qf_nt-rdf_groupLabel=Opvarenden&amp;qf_nt-rdf_groupLabelLabel=Opvarenden%20(360)&amp;searchTerm=Bennebroek&amp;sortering=prs_voornamen&amp;volgorde=asc\">opvarenden, (people on board of) Bennebroek</a></li></ul></div>\n",
+ "code": "bennebroek",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 17:50:21",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1708",
+ "firstyearend": null,
+ "id": "764",
+ "lastdate": "1713-02-16",
+ "lastyear": "1713",
+ "lastyearend": null,
+ "lat": "-33.3191955",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Mtana river, Hamburg, South Africa",
+ "lon": "27.4335759",
+ "modified_on": "2026-11-04 15:43:01",
+ "name": "Bennebroek",
+ "type": "wreck"
+}

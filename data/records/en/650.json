@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: yacht</p> <p>Built: Middelburg 1613</p> <p>Chamber: Zeeland</p> <p>Master 1 : David Willemsz.<br>Master 2: Bruin Anthonisz.</p> <p>Tonnage: 280 , 140 last</p> <p>Dismantled in Batavia</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hendrik Tielingh van Amsterdam</td></tr><tr><th scope=\"row\">Length</th><td>145 Amsterdam&nbsp;feet (41.1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Dismantled</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0063?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol 60</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1982/file/NL-HaNA_1.04.02_1982_1754?eadID=1.04.02&amp;unitID=1982&amp;query=1982\">NA 1.04.02, 1982, scan 1754 ev</a></li></ul></div>\n",
+ "code": "gamron",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-18 19:30:31",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1706",
+ "firstyearend": null,
+ "id": "650",
+ "lastdate": "1721-11-15",
+ "lastyear": "1721",
+ "lastyearend": null,
+ "lat": "8.8879509",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kollam, India",
+ "lon": "76.5955013",
+ "modified_on": "2025-06-27 21:53:08",
+ "name": "Gamron",
+ "type": "wreck"
+}

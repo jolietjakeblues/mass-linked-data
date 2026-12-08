@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><strong><em>De Amsterdam</em></strong> was een chaloupe (sloep) ook wel jacht genoemd. De boot zou worden ingezet om op de Ganges te worden gebruikt.</p> <p>Ze verging in een zware storm op de rede van Mumbai op 22 november 1702, een dag later dan het Zeeuwse fregat Schellach.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=6&amp;page=274&amp;view=imagePane\">Generale missiven Deel 6, 259</a></li></ul></div>\n",
+ "code": "amsterdam-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-11 14:21:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1691",
+ "firstyearend": null,
+ "id": "908",
+ "lastdate": "1702-11-22",
+ "lastyear": "1702",
+ "lastyearend": null,
+ "lat": "18.9362088",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Mumbai, India",
+ "lon": "72.7138367",
+ "modified_on": "2025-06-30 11:49:00",
+ "name": "Amsterdam",
+ "type": "wreck"
+}

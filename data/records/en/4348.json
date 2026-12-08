@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Lisa </em>(fishery number <em>IJM 207</em>) was a sailing lugger from the Dutch port of IJmuiden.</p> <p>The ship left IJmuiden on August 12th, 1918 to go trawl fishing in the so-called 'free shipping lane'.*</p> <p>The <em>Lisa</em> was lost with all hands. The cause is not certain, but the Shipping Council deemed it likely that it was connected to the wartime circumstances (see references).</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004612.jpg?modifiedon=1765290468\" alt=\"A black and white photo of the ship under sail.\"> <div class=\"img-source\">Stichting Historisch Egmond</div> <figcaption class=\"img-description\">A photo of the Lisa under sail.</figcaption> </figure> <p>Perished crew members (see references):</p> <p>Jacob Stam<br>C. Crab<br>Jac. Zwanenburg<br>W. Zwart<br>Albert Visser<br>H. Vijs</p> <p class=\"note\">*) The 'free shipping lane' was a dedicated shipping route on the North Sea that was indicated by the German government as the only area where neutral ships could still sail in relative safety. The waters outside of this zone were considered to be war areas and there a total U-boat war was waged and sea mines were placed. It ran through the North Sea, roughly in a corridor between waters controlled by the Dutch and the British.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: steel sailing lugger</p> <p>Owner: Visserij Maatsch. Castricum II</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Stam, Jacob</td></tr><tr><th scope=\"row\">People on board</th><td>6</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>zuiderzeecollectie.nl<br /><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40031894\">Centraal Visserijregister 40031894</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22IJM+207%22&amp;coll=ddd&amp;sortfield=datedesc&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1918%7C&amp;identifier=MMKB08:000189773:mpeg21:a0002&amp;resultsidentifier=MMKB08:000189773:mpeg21:a0002&amp;rowid=\">Uitspraken van den Raad voor de Scheepvaart 17-12-1918</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22IJM+207%22&amp;coll=ddd&amp;sortfield=datedesc&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1918%7C&amp;identifier=MMSAVL02:000502117:mpeg21:a00025&amp;resultsidentifier=MMSAVL02:000502117:mpeg21:a00025&amp;\">Nieuwe Vlaardingsche courant 04-09-1918</a></li></ul></div>\n",
+ "code": "lisa-ijm-207",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-12-09 09:51:22",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1896",
+ "firstyearend": null,
+ "id": "4348",
+ "lastdate": "1918-08-13",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee",
+ "lon": null,
+ "modified_on": "2025-12-13 13:52:38",
+ "name": "Lisa  (IJM 207)",
+ "type": "wreck"
+}

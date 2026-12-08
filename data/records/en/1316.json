@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Walcheren</em> made five return voyages to Asia. In 1630, the ship was sent to the Malacca Strait to take part in the siege of Malacca.</p> <h2>The siege of Malacca</h2> <p>The Portuguese city of Malacca was beset by an army of the Sultan of Aceh from 1629. His army consisted of 236 ships and 14.000 soldiers. The Dutch East India Company (VOC) supported Aceh against their common Portuguese enemy. The war yacht the <em>Oostzanen</em> and the ships the <em>Walcheren</em> and <em>Klein Heusden</em> served in the Malacca Strait.</p> <p>In October, the Portuguese relief fleet that consisted of 28 galleys and frigates arrived near Malacca from Goa. Admiral Nuno Alvarez Botelho managed to break the siege and delivered a devastating blow to the attacking fleet. Malacca remained Portuguese and Alvarez Botelho was showered with praise.</p> <p>In the months after this, Alvarez Botelho managed to clear the Malacca Strait. During these actions the Dutch ships were seen and attafked near Jambi on 7 May 1630. The <em>Walcheren</em> and <em>Oostzanen</em> caught fire and were lost. The <em>Klein Heusden</em> was taken. During this fight, Alvarez Botelho fell in the water and drowned. According to the General Missives of the VOC, the <em>Walcheren</em> exploded, causing Alvarez Botelho to fall in the water (Gen. Missiven, part. I, p. 247).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Middelburg.<br>Tonnage: 250 <em>last</em>.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=344&amp;accessor=search_in_text&amp;source=1&amp;view=imagePane&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26\">Generale missiven van gouverneurs-generaal en raden aan heren XVII der Verenigde Oostindische Compagni</a></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91422\">DAS 0384.5</a></li></ul></div>\n",
+ "code": "walcheren-1630",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-05-19 09:50:29",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1613",
+ "firstyearend": null,
+ "id": "1316",
+ "lastdate": "1630-05-07",
+ "lastyear": "1630",
+ "lastyearend": null,
+ "lat": "0.2416985",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Jambi, Sumatra, Indonesia",
+ "lon": "104.1943359",
+ "modified_on": "2026-08-05 10:26:37",
+ "name": "Walcheren",
+ "type": "wreck"
+}

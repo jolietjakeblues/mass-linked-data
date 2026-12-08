@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The<em> Haan</em> was built in 1641. It is unknown what type of ship she was. Based on the tonnage and her function it may have been a flute or a <em>spiegelretourschip</em>.</p> <p>The ship left Amsterdam for its first voyage on 14 January 1642 and arrived in Batavia on 5 March 1643. It was a longer voyage than usual, because of a storm the ship was forced to sail via Brazil. The ship reached Batavia with a crew of 114. Three people had died during the voyage.</p> <p>The ship presumably stayed in Asia. This was not common for new, larger ships, so there may have been need of ships or there may have been a problem with the ship. Somewhere in 1651, the <em>Haan</em> was wrecked near the peninsula Kalpitiya, a few miles to the North of Negombo. Help was sent, and most of the goods were salvaged. The cannons, the ropes and most of the craftsman's tools were also taken from the wreck.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003852.jpg\" alt=\"Plattegrond van het fort Negombo door Tetschner, Johann Carl en Heydt, Johann Wolfgang. Koperdruk, signatuur 2102 A 7, p. 172.\"> <div class=\"img-source\">Koninklijke Bibliotheek</div> <figcaption class=\"img-description\">Plan of the fort Negombo. Copperplate print, J. C. Tetschner en J. W. Heydt.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>VOC chamber: Amsterdam</p> <p>Yard: Amsterdam</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck has not been found yet.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Huygens ING<br /><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/91695\">Dutch Asiatic Shipping</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=2&amp;page=515&amp;view=&amp;accessor=toc\">Generale missiven Deel II, p. 502</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/232/file/NL-HaNA_1.04.02_232_0230?eadID=1.04.02&amp;unitID=232&amp;query=232\">Aankoop: NA 1.04.02 232 [scan 230]</a></li></ul></div>\n",
+ "code": "haan",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-05-25 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1639",
+ "firstyearend": null,
+ "id": "525",
+ "lastdate": null,
+ "lastyear": "1651",
+ "lastyearend": null,
+ "lat": "8.4920000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kalpitiya, Sri Lanka",
+ "lon": "79.7500000",
+ "modified_on": "2025-06-06 15:51:02",
+ "name": "Haan",
+ "type": "wreck"
+}

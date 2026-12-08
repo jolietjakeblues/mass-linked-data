@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Goeree</em> took part in at least two major WIC expeditions aimed to intercept and conquer the Spanish treasure fleet near Havana, Cuba.</p> <p>On 30 August 1638 a naval battle was fought was fought near the the west coast of Cuba around Organos, between a part of the Spanish Tierra Firme fleet under the command of Carlos de Ibarra and a WIC fleet under command of Admiral Cornelis Jol.</p> <p>While the Admiral, Vice Admiral and Rear Admiral engaged the bigger Spanish galleons, the rest of the fleet hesitated. The opportunity was lost and after the battle the captains of three ships , the <em>Zwolle</em>, <em>Overijsel</em> and <em>Goeree</em> were punished and replaced .</p> <p>The <em>Goeree</em> appears on a list from 1639 mentioning that she was in Brazil and only had supplies left for 3 months. It is not clear what became of the ship but apparently it did not return to the Netherlands.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003762.jpg?modifiedon=1701428164\" alt=\"Kaart van het Caribisch gebied uit de Atlas Maior van J. Blaeu, deel Americ. Nationaal Archief, 4.AKF/2.11 blad 8\"> <div class=\"img-source\">Nationaal Archief</div> </figure> <p class=\"figcaption\">Map of the Caribbean from the volume with Cuba <em>America</em> of the <em>Atlas Maior</em> by J. Blaeu.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: frigate</p> <p>WIC chamber: Amsterdam</p> <p>Yard: Amsterdam<br><br>Armament: 8 bronze, 20 iron cannon</p> <p>Archive sources:</p> <p>Nationaal Archief, 1.05.01.01, inv. nr. 57; fo. 185.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>54</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>It is not clear what became of the ship yet it seems it stayed in the West.</p></div>\n",
+ "code": "goeree",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-03 12:26:06",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1630",
+ "firstyearend": null,
+ "id": "743",
+ "lastdate": null,
+ "lastyear": "1641",
+ "lastyearend": null,
+ "lat": "-8.0667081",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Recife, Brazil",
+ "lon": "-34.8631554",
+ "modified_on": "2025-05-23 10:54:20",
+ "name": "Goeree",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The DEI ship '<em>Wapen van Amsterdam'&nbsp;</em> made five voyages to the East Indies between 1654 and 1665. Her sixth voyage began on 21-5-1664. The ship arrived in Batavia 24-1-1665.</p> <p>She was part of the homeward bound DEI fleet that left Batavia 26-1-1667.<br>&nbsp;a convoy of nine ships. A record of the total cargo of the nine ships combined still exists, showing that Wapen van Amsterdam was most likely carrying a cargo of various spices, cloth, wood, and dyes.</p> <p>In September, the convoy was off the coast of Iceland, making it's way west of the British Isles in order to sail to the Netherlands through the North Sea, when it was beset by a violent storm. After drifting away from the rest of the convoy and fighting the storm for two days, Wapen van Amsterdam ran aground on a beach in southern Iceland.<br>Of the 136 passengers, 52 or 53 reached the shore alive. There, several people died from injuries sustained or from the hardships. With 43 men, the journey to civilization was started in the sloop.</p> <h2>Salvage attempt</h2> <p>In the 1960's, a group of Icelanders undertook a search for the wreck site, which resulted in a magnetic anomaly as well as samples of wood and iron.&nbsp;<br><br>Finally in 1983 a excavations revealed a shipwreck on the site. But it turned out to be a German freighter wrecked there in 1903. <br>The wreck of The Wapen van Amsterdam is still somewhere between the deltas of both the Skeibara and Skaftafellsa rivers.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div>Large, heavily armed, East Indiaman, built in Amsterdam in 1653 for the VOC&nbsp;</div> <div> <p>Armament: 35-40 cannons</p> </div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Reinier Brinkmans</td></tr><tr><th scope=\"row\">Tonnage</th><td>920 ton (460 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Paauwe, J.<br /><em>Het Wapen van Amsterdam (1654-1667) a Dutch East Indies' ship, shipwrecked on 19 September 1667, on the south coast of Iceland</em><br />White Oak, Naval Ordnance Laboratory</li><li><a href=\"https://www.vocsite.nl/schepen/10041/\">Gegevens VOC-schip Wapen van Amsterdam (1653)</a></li><li>Jacob Bart Hak (2020)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000032.pdf\">Wapen van Amsterdam. A history.</a></li><li><a href=\"https://anno1667.com/mission-story/\">mission-story</a></li><li><a href=\"https://isgeschiedenis.nl/nieuws/vergeefse-zoektocht-naar-gezonken-schip#:~:text=In%20de%20nacht%20van%2019,ton%20ruwe%20diamanten%20aan%20boord.\">Vergeefse zoektocht naar gezonken schip</a><br />IsGeschiendenis</li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/96457\">DAS 5547.5</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0114?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">1.04.02 4932 uitreisboek</a></li></ul></div>\n",
+ "code": "wapen-van-amsterdam",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-03-21 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1653",
+ "firstyearend": null,
+ "id": "457",
+ "lastdate": "1667-09-19",
+ "lastyear": "1667",
+ "lastyearend": null,
+ "lat": "63.7460000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Southern Iceland, Iceland",
+ "lon": "-17.4710000",
+ "modified_on": "2026-10-20 13:05:54",
+ "name": "Wapen van Amsterdam",
+ "type": "wreck"
+}

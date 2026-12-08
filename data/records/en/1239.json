@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: flute ship<br>Built: DEIC yard in Delfshaven, 1718<br>Owner: DEIC chamber Delft<br>Length: 130 vt<br>Tonnage: 300 last<br>Complement: 150-180 <br>Master: Marten Harting</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93617\">DAS 2579.3</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2171/file/NL-HaNA_1.04.02_2171_0382\">HaNA_1.04.02_2171_0382</a></li></ul></div>\n",
+ "code": "stadhuis-van-delft",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-22 11:25:08",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1718",
+ "firstyearend": null,
+ "id": "1239",
+ "lastdate": null,
+ "lastyear": "1731",
+ "lastyearend": null,
+ "lat": "-5.9439330",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Bokor, Indonesia",
+ "lon": "106.6309363",
+ "modified_on": "2026-05-20 13:18:21",
+ "name": "Stadhuis van Delft",
+ "type": "wreck"
+}

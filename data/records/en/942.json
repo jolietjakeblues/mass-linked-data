@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship stayed in the Indies and was lost off Amboina, 15-02-1645.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: fluit<br>Built: DEIC Amsterdam , 1638<br>Tonnage: 100 last (200 tns)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1154/file/NL-HaNA_1.04.02_1154_0556?eadID=1.04.02&amp;unitID=1154&amp;query=1154\">NL-HaNA_1.04.02_1154_0556</a></li></ul></div>\n",
+ "code": "rog",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-22 14:12:41",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1638",
+ "firstyearend": null,
+ "id": "942",
+ "lastdate": "1645-02-15",
+ "lastyear": "1645",
+ "lastyearend": null,
+ "lat": "-6.0158982",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "De Bril, Java zee, Indonesia",
+ "lon": "119.3354936",
+ "modified_on": "2025-06-30 13:21:57",
+ "name": "Rog",
+ "type": "wreck"
+}

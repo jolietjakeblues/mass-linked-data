@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Passenger-/cargo vessel<br>Built: Maatschappij 'Nieuwe Waterweg' N.V., Schiedam, Zuid-Holland, 1919-1922</p> <p>Owner: N.V. Nederlandsch-Amerikaansche Stoomvaart Maatschappij 'Holland-Amerika Lijn', Rotterdam, Zuid-Holland, Netherlands</p> <p>Length: 141.98 Meters Length overall (Loa)<br>Beam: 17.75 Meters<br>Depth: 12.19 Meters<br>Draught: 9.21 Meters</p> <p>Propulsion: steamship</p> <p>Engine: John Brown &amp; Co. Ltd., Clydebank, Great Britain<br>Steam, Turbine<br>Power: 4200<br>Speed:13<br><br>Gross tonnage: 8857.00&nbsp;<br>Net tonnage: 5406.00</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "spaarndam",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-18 11:01:26",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1927",
+ "firstyearend": null,
+ "id": "854",
+ "lastdate": null,
+ "lastyear": "1939",
+ "lastyearend": null,
+ "lat": "51.4718033",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Thames estuary, United Kingdom",
+ "lon": "1.0294192",
+ "modified_on": "2025-06-07 21:00:59",
+ "name": "Spaarndam",
+ "type": "wreck"
+}

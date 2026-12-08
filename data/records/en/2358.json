@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Missing in The English Chanel november 1689.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: The Europe was a merchantship but fitted for war</p> <p>Built: Amsterdam 1688<br>Owner: sold to the admiralty of Friesland <br>Armament: 48</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Vries, Hidde</td></tr><tr><th scope=\"row\">People on board</th><td>170</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender, J. (2014)<br /><em>Dutch warships in the age of sail (1600-1714) p. 310</em><br />Seaforth Publishing</li></ul></div>\n",
+ "code": "europa-1688",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-04 11:16:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1688",
+ "firstyearend": null,
+ "id": "2358",
+ "lastdate": "1689-11-19",
+ "lastyear": "1689",
+ "lastyearend": null,
+ "lat": "50.1344865",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "English Channel",
+ "lon": "-1.9138205",
+ "modified_on": "2025-06-12 12:09:07",
+ "name": "Europa",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1616, Pieter Adriaansz (Ita) served as captain of the <em><strong>Gouden Haan</strong></em>&nbsp;(\"Golden Rooster\"), a ship sailing from Vlissingen.</p> <p>The vessel transported 150 colonists to the Amazon Delta, near present-day Gurup&aacute;, where the Portuguese had constructed a fort known as Maricay. In 1623, following the establishment of the Dutch West India Company (WIC), the Portuguese authorities in Brazil decided to eliminate all Dutch and English colonies in the region.<br><br>The colony at Maricay was attacked and destroyed in 1623 by the Portuguese general Bento Maciel Parente. During the ensuing conflict, Pieter Adriaansz Ita&rsquo;s ship, the *Gouden Haan*, caught fire&mdash;possibly as a result of enemy fire&mdash;and was lost.</p> <p>Pieter Adriaansz survived and later became a renowned WIC admiral; in 1628, he secured one of the largest privateering prizes ever captured in the Caribbean.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pieter Adriaensz Ita</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://en.wikipedia.org/wiki/Portuguese_Conquest_of_Maricay\">Portuguese Conquest of Maricay</a></li><li>Williamson, J.A.<br /><a href=\"https://archive.org/details/englishcoloniesi00will/page/68/mode/2up\">English colonies in Guiana and on the Amazon, 1604-1668</a></li></ul></div>\n",
+ "code": "gouden-haan",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-17 15:54:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1616",
+ "firstyearend": null,
+ "id": "1540",
+ "lastdate": null,
+ "lastyear": "1623",
+ "lastyearend": null,
+ "lat": "-1.4063250",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gurupa, Brazil",
+ "lon": "-51.6427456",
+ "modified_on": "2026-10-30 16:39:23",
+ "name": "Gouden Haan",
+ "type": "wreck"
+}

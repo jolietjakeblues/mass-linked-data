@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Coaster<br>Built: Bodewes Scheepswerven N.V., Martenshoek, Groningen, NL<br>Length 1: 46.46 Meters (Loa)<br>Beam: 7.98 Meters <br>Depth: 3.10 Meters <br>Tonnage: 400.00 Gross tonnage</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>marhisdata.nl<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=4863\">schip id 4863</a></li><li>De banier : staatkundig gereformeerd dagblad 01-05-1940<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2201-05-1940%22%29&amp;cql%5B%5D=%28date+_lte_+%2212-05-1940%22%29&amp;cql%5B%5D=ppn+any+%28853918880+OR+424436574%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtitel&amp;identifier\">Twintig dagen in Denemarken</a></li></ul></div>\n",
+ "code": "omlandia",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-31 14:27:10",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1938",
+ "firstyearend": null,
+ "id": "987",
+ "lastdate": null,
+ "lastyear": "1973",
+ "lastyearend": null,
+ "lat": "51.3668364",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Brugge, Belgium",
+ "lon": "3.1725769",
+ "modified_on": "2025-10-31 18:18:38",
+ "name": "Omlandia",
+ "type": "wreck"
+}

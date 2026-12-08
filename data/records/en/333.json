@@ -1,0 +1,27 @@
+{
+ "author": "Johan Opdebeeck",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 2012, a birdwatcher named Sjaak van Dijk found a piece of a wreck that had washed up on the beach of the Dutch island of Terschelling near the Boschplaat sand bank and beach pole 27. It had been washed up on the beach of Terschelling due to a strong current. Some of the cargo was still present in the wreck, but the ongoing currents put it all at risk. Before the flood washed over the wreck again and took it away, he managed to take out fragments of the cargo: beads, Frechen pottery and a seal lead. The beads were in between large jars and the seal lead was used to fasten a bundle of copper bars together. Then the wreck washed away again.</p> <p>The next day it was pushed further up the beach by a shovel and more cargo could be salvaged: copper rods bound together with seals, shards of pottery and glass and copper pots or kettles. The finds were brought to the local museum 't Behouden Huys.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000734.jpg\" alt=\"Image 1 :Part of the shipwreck\"><div class=\"img-source\">'t Behouden Huys</div><figcaption class=\"img-description\">Part of the shipwreck.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>There is too little information to say anything about the wreck. The finds date it to the early modern period.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The finds were brought to local museum 'T Behouden Huys.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000735.jpg\" alt=\"some of the beads from the wreck\"><div class=\"img-source\">'t Behouden Huys</div><figcaption class=\"img-description\">Part of the beads. Around a kilo of them were found.</figcaption></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000736.jpg\" alt=\"part of a bottle\"><div class=\"img-source\">'t Behouden Huys</div><figcaption class=\"img-description\">A glass jar found in the wreck.</figcaption></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000737.jpg?modifiedon=1705654332\" alt=\"copper rods with seal\"><div class=\"img-source\">'t Behouden Huys</div><figcaption class=\"img-description\">A bundle of copper rods kept together with a lead seal. All the seals bear a double headed eagle on one side and possibly a palm tree on the other, with the letters TP.</figcaption></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>t' Behouden Huys<br /><a href=\"https://behouden-huys.nl/en\">t' Behouden Huys</a></li></ul></div>\n",
+ "code": "terschelling-strandpaal-27",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-08-30 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1650",
+ "firstyearend": null,
+ "id": "333",
+ "lastdate": null,
+ "lastyear": "1800",
+ "lastyearend": null,
+ "lat": "53.4500000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Terschelling, Netherlands",
+ "lon": "5.5210000",
+ "modified_on": "2024-03-25 12:46:33",
+ "name": "Terschelling Strandpaal 27",
+ "type": "wreck"
+}

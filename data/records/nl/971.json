@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Ritthem vertrok 27 december 1634 uit Wielingen.</p> <p>DE Ritthem bleef na haar eerste uitreis in Azie dienst doen.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: in 1634 werf in Middelburg<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91497\">Details of voyage 0459.1 from Wielingen to Batavia.</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0056?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">1.04.02 4932 uitreisboek.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Ritthem was een fluit vertrok 27 december 1634 uit Wielingen naar Azi&euml;.</p> <p>De Ritthem bleef na haar eerste uitreis in Azi&euml; dienst doen. Het schip wordt nog genoemd in 1644.</p> <p>Onder commando van Adriaan van Liesvelt is de Bredam, Luipaard en de Ritthem oktober 1642 bij Palembang om de pangeran (sultan) over te halen peper te leveren.(<a href=\"https://www.htrhub.nl/document/voc/KG4H867F?query=Rutthum&amp;page=3&amp;position=1&amp;spelling=1&amp;sensitivities=1&amp;semantic=1&amp;invFrom=1053&amp;invTo=11024&amp;periodFrom=1600&amp;periodTo=1800\">1</a>)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: in 1634 werf in Middelburg<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91497\">Details of voyage 0459.1 from Wielingen to Batavia</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0056?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">1.04.02 4932 uitreisboek</a></li></ul></div>\n",
  "code": "ritthem-",
  "country": "Nederland",
  "countrycode": "NL",
@@ -12,7 +12,7 @@
  "firstyearend": null,
  "id": "971",
  "lastdate": null,
- "lastyear": "1636",
+ "lastyear": "1645",
  "lastyearend": null,
  "lat": "-5.5891068",
  "license": {
@@ -21,7 +21,7 @@
  },
  "location": "Indonesië",
  "lon": "106.9568482",
- "modified_on": "2025-03-29 13:22:51",
+ "modified_on": "2026-10-21 14:47:37",
  "name": "Ritthem",
  "type": "wreck"
 }

@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em>De Juno </em>is <em>o</em>p de terugreis uit Oost-Indi&euml; bij het eiland Wight vergaan.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em>De Juno </em>is <em>o</em>p de terugreis uit Oost-Indi&euml; bij het eiland Wight vergaan.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Cornelis de Wit</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/428.1.13/start/90/limit/10/highlight/8\">ref. no. 16576, pp 98-99</a></li><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/409.1.196/start/220/limit/10/highlight/4\">ref. no. 15423, pp 224-225</a></li></ul></div>\n",
  "code": "juno",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Wight, Verenigd Koninkrijk",
  "lon": "-1.5999527",
- "modified_on": "2024-12-04 11:54:57",
+ "modified_on": "2026-04-22 21:08:25",
  "name": "Juno",
  "type": "wreck"
 }

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The&nbsp;<em>Bul van Hoorn&nbsp;</em>was one of four wrecked ships that belonged to the Dutch West India Company&nbsp;(WIC) fleet of admiral Cornelis 'Peg Leg' Jol. When a hurricane raged through the area, the ship went down with all its cannons, taking with it the lives of a 100 men. Only 22 crew members made it to shore alive, where they were immediately arrested by the Spanish.</p> <p>Admiral Jol himself remained unharmed as he was on board a different ship. Jol was commissioned by the WIC to conquer the Spanish silver fleet bound for Havana. Throughout the 1630's, Jol chased down many Spanish ships whilst hoping to catch the biggest prize: a silver fleet. While he never managed to conquer a silver fleet, his efforts would continue to instill fear into the hearts and minds of the Spanish inhabitants of Cuba for many years.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: the <em>Bul van Hoorn</em> was an armed merchant ship of the urca type.</p> <p>Crew: ca. 120</p> <p>Armament: 6 bronze and 13 iron cannon</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001397.jpg\" alt=\"Illustration in black and white of a sailing ship at sea, side view.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">The Dubbele Arend, a WIC ship, part of an etching by Reinier Nooms, ca. 1650.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>122</td></tr><tr><th scope=\"row\">Tonnage</th><td>400 ton (200 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Archivo General de Indias, Audiencia de Santo Domingo<br /><a href=\"https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/agi/portada.html\">ref. no. Legajo: 101. No.: 143B, pp Fecha: 11 de septiembre de 1640</a></li><li>Wright, I. A. (1934)<br /><a href=\"https://www.delpher.nl/nl/boeken/view?coll=boeken&amp;identifier=MMKB05:000038084:00092\">Nederlandsche zeevaarders op de eilanden in de Caraïbische zee en aan de kust van Columbia en Venezuela gedurende de jaren 1621-1648(9)..., II</a><br />pp 45</li></ul></div>\n",
+ "code": "bul-van-hoorn",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-03-28 14:24:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1638",
+ "firstyearend": null,
+ "id": "613",
+ "lastdate": "1640-09-13",
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "23.0223675",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Boca Mosquito, Cuba",
+ "lon": "-82.7194977",
+ "modified_on": "2026-11-07 18:12:32",
+ "name": "Bul van Hoorn",
+ "type": "wreck"
+}

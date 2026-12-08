@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Attacked by German aircrafts 18th March The captain and one other crew-member were killed.<br>10 crew-members survived in the rescue-boat. Two died, the other eight where rescued after 5 days by the British submarine Unity.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: steamtrawler<br>Build: Menzies &amp;Co., Invertkeithing (UK) 1900<br>Owner: NV visserij Mij. De daad</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Klaas Wijker +</td></tr><tr><th scope=\"row\">People on board</th><td>12</td></tr><tr><th scope=\"row\">Tonnage</th><td>202 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;identifier=ddd:110530045:mpeg21:p005&amp;objectsearch=Protinus\">Protinus door Duitsch met bommen bestookt</a><br />Oprechte Haarlemsche courant</li><li><a href=\"https://www.scheveningen-haven.nl/info/schepen/index_ijm.php?nummer=85&amp;lijst=75&amp;af=IJM\">Ijmuiden 85</a></li></ul></div>\n",
+ "code": "protinus-ijm85",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-02 11:01:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1900",
+ "firstyearend": null,
+ "id": "2271",
+ "lastdate": "1940-03-20",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "55.6949258",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Middle Rough, United Kingdom",
+ "lon": "2.2741699",
+ "modified_on": "2025-07-06 19:07:45",
+ "name": "Protinus (IJM85)",
+ "type": "wreck"
+}

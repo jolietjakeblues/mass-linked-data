@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: east indiaman<br>Built: Oostenburg, Amsterdam, 1683<br>Tonnage: 560, 1138<br>Complement: 183<br>Master: Willem Kemp</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96808\">DAS 5899.3</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/323/file/NL-HaNA_1.04.02_323_0062?eadID=1.04.02&amp;unitID=323&amp;query=323\">NA 1.04.02 (VOC) 323, scan 62</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=Waterlant&amp;coll=ddd&amp;sortfield=datedesc&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C17e_eeuw%7C1690-1699%7C1692%7C&amp;identifier=ddd:011226806:mpeg21:p002&amp;resultsidentifier=ddd:011226806:mpeg21:a0002&amp;rowid=2\">Oprechte Haerlemsche courant  16-10-1692</a></li><li>De Jonge,  J.C.  (1869)<br /><em>Geschiedenis van Het Nederlandsche Zeewezen, III, 341</em></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/5327/file/NL-HaNA_1.04.02_5327_0006?eadID=1.04.02&amp;unitID=5327&amp;query=Waterland\">Grootboek en Journaal Waterland 1685/86</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0209?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 206</a></li></ul></div>\n",
+ "code": "waterland",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-06-11 11:32:41",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1683",
+ "firstyearend": null,
+ "id": "1346",
+ "lastdate": "1692-09-12",
+ "lastyear": "1692",
+ "lastyearend": null,
+ "lat": "45.4927286",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische oceaan",
+ "lon": "-15.1265630",
+ "modified_on": "2024-12-23 15:07:13",
+ "name": "Waterland",
+ "type": "wreck"
+}

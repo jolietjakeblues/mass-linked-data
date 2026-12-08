@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Huis te Nasau was part of a fleet of twelve ships sent to Brasil bij the Dutch in 1647 commanded by Admiral Witte Corneliszoon de With.</p> <p><strong>Battle of Itaparica</strong></p> <p>On September the 28th 1648, a flotilla of seven Dutch ships under command of Admiral Witte Corneliszoon de With was raiding along the Brazilian coast, when two Portuguese ships were sighted. Admiral De With quickly moved to attack, steering the flagship Brederode towards the enemy, aided by four other ships. While engaging Nossa Senhorade Ros&aacute;rio, Brederode's rigging got entangled and the Portuguese ship was able to escape.</p> <p>Ros&aacute;rio's luck was however short-lived. The captains of the fast yacht Utrecht and the Huis van Nassau managed to flank the Portuguese vessel, and prepared to board. In a desperate attempt to avoid capture, the Portuguese set fire to their own ship, hoping to damage the Dutch ships as well. The explosion that followed not only took down the Ros&aacute;rio, along with most of its crew and a group of Portuguese nobles on board, but the Utrecht as well. 400 Portuguese and 150 Dutch sailors lost their lives in the incident.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: man-of-war<br>Built: Amsterdam, 1647<br>Owner: Admiralty Amsterdam<br>Dimensions:<br>Complement: 110<br>Master: Mathijs Gillesz. vice admiraal<br>Armament: 40</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The Utrecht was found and partly excavated. The Nassau was not found her fate is unknown.</p></div>\n",
+ "code": "huis-van-nassau",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-25 12:27:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1647",
+ "firstyearend": null,
+ "id": "1561",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "-12.9965292",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bahia todos os santos, Brazil",
+ "lon": "-38.5970306",
+ "modified_on": "2025-06-10 19:08:59",
+ "name": "Huis van Nassau",
+ "type": "wreck"
+}

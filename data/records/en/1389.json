@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In August 1683, a naval squadron under the command of Lt. Admiral Willem Bastiaensz Schepers was sent to Gothenburg to assist Sweden against Denmark that was supported by France. It was not until October that the squadron dared to enter Oresund. When they arrived in Sweden at Gothenburg the Swedish king and his army had already left. The Dutch fleet had to go back.</p> <p>&nbsp;On the homeward journey, the squadron on the North Sea was hit by a heavy storm that lasted for days (11-15 November). Many ships ran into difficulties. 9 of the 24 ships were lost: <em><strong><a href=\"/woerden-1667\">Woerden</a>, Hollandia, <a href=\"/tijdverdrijf\">Tijdverdrijf</a>, <a href=\"/prins-te-paard-1658\">Prins te Paard</a>, <a href=\"/leeuwen\">Leeuwen</a>, Gouda, Wapen van Monnickendam</strong></em>.</p> <p>Nothing was heard from the<em><strong> Westfriesland</strong></em> anymore. All persons on board died. (De Jonge, III, p. 19)</p> <p>In total, this disaster takes the lives of approximately 1,200 people, making it one of the largest disasters in Dutch history.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Vlugh Thomas</td></tr><tr><th scope=\"row\">Length</th><td>170 feet (51.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>43 feet (13.1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Jonge, J.C. (1860)<br /><em>Geschiedenis van het Nederlandsche zeewezen, III. p.19</em><br />Haarlem, Kruseman, 2e</li><li><a href=\"https://babel.hathitrust.org/cgi/pt?id=mdp.39015030981800&amp;seq=804&amp;q1=Vlugh\">Hollandtsche Mercurius, november 1683</a></li></ul></div>\n",
+ "code": "westfriesland-1682",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-16 14:47:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1682",
+ "firstyearend": null,
+ "id": "1389",
+ "lastdate": "1683-11-15",
+ "lastyear": "1683",
+ "lastyearend": null,
+ "lat": "53.0307943",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Texel Noordzee, Netherlands",
+ "lon": "4.6632976",
+ "modified_on": "2025-11-28 14:26:23",
+ "name": "Westfriesland",
+ "type": "wreck"
+}

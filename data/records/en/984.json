@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: spiegelretourschip<br>Built: Yard Amsterdam, 1775<br>Owner: DEIC Chamber Zeeland<br>Tonnage: 575, 1150<br>Length: 150 voet<br>Complement: 275 <br>Master: Paardekoper, Jan</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Schuts, Jan Frederik</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/95564\">DAS 4513.4</a></li><li>Delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Ganges&amp;coll=ddd&amp;sortfield=datedesc&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C18e_eeuw%7C1780-1789%7C1786%7C&amp;facets%5Bspatial%5D%5B%5D=Landelijk&amp;identifier=ddd:010801913:mpeg21:a0002&amp;resultsidentifier=ddd:010801\">oprechte Haarlemse Courant (23-2-1786)</a></li></ul></div>\n",
+ "code": "ganges-1775",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-31 12:53:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1775",
+ "firstyearend": null,
+ "id": "984",
+ "lastdate": "1786-02-02",
+ "lastyear": "1786",
+ "lastyearend": null,
+ "lat": "50.5833453",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Padstow, Cornwall, United Kingdom",
+ "lon": "-5.0247881",
+ "modified_on": "2025-06-23 12:46:26",
+ "name": "Ganges",
+ "type": "wreck"
+}

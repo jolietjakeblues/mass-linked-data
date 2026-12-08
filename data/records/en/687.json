@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Arrived 31-10-1614 in the east. Stayed in the Indies and was, coming from Coromandel, foundered on the rocks of Enggano West Sumatra&nbsp;on 25-08-1616. Part of the cargo was saved.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Yacht <br>Built: yard in Rotterdam 1613<br>Tonnage: 120 last<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91206\">DAS entry,&nbsp;</a></p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91206\">Details of voyage 0168.1 from Maas to Bantam</a></li><li>Colenbrander, H.T.<br /><a href=\"https://archive.org/details/janpieterszcoenb01coen/page/236/mode/2up\">Bescheiden Coen dl 1, 236</a></li></ul></div>\n",
+ "code": "kleine-aeolus",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-16 11:32:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1613",
+ "firstyearend": null,
+ "id": "687",
+ "lastdate": "1616-08-17",
+ "lastyear": "1616",
+ "lastyearend": null,
+ "lat": "-5.3336568",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Palua Enggano, Sumatra, Indonesia",
+ "lon": "102.0701688",
+ "modified_on": "2025-06-07 13:41:40",
+ "name": "Kleine Aeolus",
+ "type": "wreck"
+}

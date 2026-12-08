@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>In de oever van de Waal bij Dreumel gelegen zijn de resten van een houten rivierschip aangetroffen. Door uitzonderlijk lage waterstand werd het wrak,&nbsp;<br><em>'DRE-22' </em>genoemd, zichtbaar en kon het in opdracht van Rijkswaterstaat archeologisch worden onderzocht.</p> <p>Vrijwillige onderwaterarcheologen van Stichting Mergor in Mosam hebben het scheepshout ingemeten en beschreven zonder het wrak op te graven. Het blijkt te gaan om een platbodemachtig binnenvaartschip, waarschijnlijk een aak, dat vermoedelijk tussen de 17e en vroege 19e eeuw heeft gevaren. Een groot deel van de romp ligt nog beschermd onder de oeverafzettingen, waardoor verdere studie in de toekomst mogelijk blijft.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004655.jpg\" alt=\"\"> <div class=\"img-source\">Mergor in mosam</div> <figcaption class=\"img-description\">Situatie tekening DRE-22</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>De constructie bestaat uit een set van ongeveer zeven eikenhouten vlakplanken met variabele breedtes tussen 30- 50 cm. De dikte is 3- 4.1 cm, mogelijk als gevolg van slijtage. Om de slijtage te verhelpen werden beukenhouten planken met een breedte van 30 cm en een dikte van 2.8 cm gemonteerd. De planken werden met de zijkanten bijeengehouden door een serie liggers die op regelmatige afstanden van 40 cm dwars op de lengterichting van de vlakplanken waren gemonteerd (MiM-22 II, 13)</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004657.jpg\" alt=\"\"> <div class=\"img-source\">Mergor in mosam</div> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Seinen, P.A.<br /><a href=\"https://www.mergorinmosam.nl/verslagen/MiM-Rapport-DRE-22-Deel-I-Versie-20.pdf\">Een houten wrak in de Waal bij Dreumel, Deel I</a></li><li>Seinen, P.A.<br /><a href=\"https://www.mergorinmosam.nl/verslagen/MiM-Rapport-DRE-22-Deel-II-Versie-28.pdf\">Een houten wrak in de Waal bij Dreumel, Deel II</a></li></ul></div>\n",
+ "code": "dre-22",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-03-09 10:39:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "4374",
+ "lastdate": null,
+ "lastyear": "1600",
+ "lastyearend": "1850",
+ "lat": "51.8622696",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dreumel, Netherlands",
+ "lon": "5.4231341",
+ "modified_on": "2026-03-10 08:23:35",
+ "name": "DRE 22",
+ "type": "wreck"
+}

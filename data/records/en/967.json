@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: yard in Enkhuizen in 1735&nbsp;<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>145 Amsterdam&nbsp;feet (41.1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94218\">Details of voyage 3180.2 from Texel to Batavia</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0051?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol. 48</a></li></ul></div>\n",
+ "code": "enkhuizen-1742",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-28 12:31:07",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1735",
+ "firstyearend": null,
+ "id": "967",
+ "lastdate": null,
+ "lastyear": "1742",
+ "lastyearend": null,
+ "lat": "51.1411608",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vlaamse bank, Belgium",
+ "lon": "2.1747437",
+ "modified_on": "2025-06-20 10:35:39",
+ "name": "Enkhuizen",
+ "type": "wreck"
+}

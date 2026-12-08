@@ -1,0 +1,26 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>The Burgzand Noord 11 (BZN 11) wreck was probably a 17<sup>th</sup>-century merchant vessel.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck was discovered in 1997 and researched in 2002 and 2007. After 2002, it was decided that this site should be left unprotected, as a reference or benchmark for the other wrecks in the area.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001307.png\" alt=\"Compilation of BZN 11 erosion-sedimentation history. (A) Two multibeam recordings from 2003 and 2015 compared. (B) Burial history of the wreck site (figure courtesy Periplus Archeomare/RCE).\" /><figcaption class=\"img-description\">Compilation of BZN 11 erosion-sedimentation history. (A) Two multibeam recordings from 2003 and 2015 compared. (B) Burial history of the wreck site (figure courtesy Periplus Archeomare/RCE).</figcaption></figure> <p>In 2003, the site consisted of a large wreck section, 25 m long by 8 m wide, surrounded by loose wreck parts. There was a strong erosion gully on the south side of the wreck. The length remained the same, but a large ridge, which was at least 50 m long, was forming to the east. From 2004, the deep erosion gully levelled out. This was still the case in 2006, but in the southwest some strong erosion pits seemed to be undermining the ship construction. In 2008 and 2009, the site was still as large as in 2004, but the seabed around it had flattened out further.</p> <p>In general, the wreck appears to be slowly disappearing, probably because it is falling apart. Evidence of this can also be found in the multibeam data. While in 2003 the height difference between the wreck and the surrounding seabed was still approximately 1.4 m, in 2009 the wreck only protruded 10 cm above the seabed. In 2013 these loose parts and the wreck mound had completely disappeared. The whole area had flattened out, and most of the objects above the seabed (causing eddy currents) had disappeared.</p> <p>The historical and more recent data show that from 1852 onwards the wreck would have eroded gradually, and since its discovery in 1997 this process of erosion accelerated, deepening the site by 6 m in total.</p></div>\n",
+ "code": "burgzand-noord-11-bzn-11",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2018-01-03 00:00:00",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "581",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "53.0440000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wadden Sea, Netherlands",
+ "lon": "4.9570000",
+ "modified_on": "2020-09-12 14:27:26",
+ "name": "Burgzand Noord 11 (BZN 11)",
+ "type": "wreck"
+}

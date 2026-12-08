@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Castel del Rey was a ship of the Dutch West India Company (WIC). When leaving New York, the ship ran aground near New Utrecht, near present- day Brooklyn. Initially, a lifeboat was able to approach the ship from the coast. But the weather worsened: it froze very hard and blizzards prevented further rescue efforts. The ship was reached a day later. Of the 145 persons on board, only four were still alive.</p> <p>Previously, nine men had been rescued. The rest froze to death. The ship was probably overloaded in combination with the bad weather, which was fatal.</p> <p>Among the dead was the ship's captain, Otto van Tuyl, from Gameren. He had fled to New York with his young family in 1663. This was because he stabbed someone in a fight in a caf&eacute; in Tuil (see under references).</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00000404.jpg?modifiedon=1705654283\" alt=\"A watercolor with a bird's eye view of the city of New York with ships on the foreground.\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">New Amsterdam or New York, by Johannes Vingboons, ca. 1665</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Tonnage: 60 <em>last</em> (120 tons)<br>Master: Adriaan Claver, (1704), Otto van Tuyl (1705)<br>Armament: 18 cannon</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>145</td></tr><tr><th scope=\"row\">Length</th><td>80 Amsterdam&nbsp;feet (22.7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>R. L. Van Tuyl and J. N. A. Groenendijk<br /><a href=\"https://books.google.nl/books?id=K49YAAAAMAAJ&amp;printsec=frontcover&amp;redir_esc=y#v=onepage&amp;q=Claver&amp;f=false\">A van Tuyl Chronicle, 650 Years in the History of a Dutch-American Family</a></li><li>Marx, Robert F., (1971)<br /><em>Shipwrecks in the Americas</em><br />New York</li></ul></div>\n",
+ "code": "castel-del-rey",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-15 09:30:42",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1700",
+ "firstyearend": null,
+ "id": "1213",
+ "lastdate": "1705-12-19",
+ "lastyear": "1705",
+ "lastyearend": null,
+ "lat": "40.5952340",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "New Utrecht, United States of America",
+ "lon": "-74.0106971",
+ "modified_on": "2026-09-03 09:25:09",
+ "name": "Castel del Rey",
+ "type": "wreck"
+}

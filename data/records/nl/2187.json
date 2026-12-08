@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>'s lands admiraals hulk vertrok 15 maart uit de haven Harlingen voor een patrouille tocht naar het Vlie . Aan boord een detachement soldaten van de Friese garde. Er ontstond een brand in de kombuis dat zich snel verspreidde. 80.000 pond kruit werd snel overboord gegooid. Maar het vuur kon niet bedwongen worden.</p> <p>Van de opvarenden kwamen 67 man om in de vlammen of verdronken.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Bewapening: 18-22 stukken</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>W.L. Bouricius</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>140</td></tr><tr><th scope=\"row\">Lengte</th><td>140 voet (42,7 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>37 voet (11,3 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Westerbrink,P.<br /><a href=\"https://historischcentrumleeuwarden.nl/images/PDF-bestanden/Friese-Gardes-Peter-Westenbrink.pdf\">Friese gardes.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>'s lands admiraals hulk 'Dwinger' vertrok 15 maart uit de haven Harlingen voor een patrouille tocht naar het Vlie. Aan boord een detachement soldaten van de Friese garde. Er ontstond een brand in de kombuis dat zich snel verspreidde. 80.000 pond kruit werd snel overboord gegooid. Maar het vuur kon niet bedwongen worden.&nbsp;Van de opvarenden kwamen 67 man om in de vlammen of verdronken.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Bewapening: 18-22 stukken</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>W.L. Bouricius</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>140</td></tr><tr><th scope=\"row\">Lengte</th><td>140 voet (42,7 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>37 voet (11,3 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Westerbrink,P.<br /><a href=\"https://historischcentrumleeuwarden.nl/images/PDF-bestanden/Friese-Gardes-Peter-Westenbrink.pdf\">Friese gardes</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=Dwinger&amp;coll=ddd&amp;sortfield=date&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C18e_eeuw%7C1790-1799%7C1793%7C&amp;facets%5Btype%5D%5B%5D=artikel&amp;identifier=ddd:010731056:mpeg21:p002&amp;resultsidentifier=ddd:010731056:mpeg2\">Rotterdamse courant 21-03-1793</a></li></ul></div>\n",
  "code": "dwinger",
  "country": "Nederland",
  "countrycode": "NL",
@@ -14,14 +14,14 @@
  "lastdate": "1793-03-15",
  "lastyear": "1793",
  "lastyearend": null,
- "lat": "53.1274715",
+ "lat": "53.1650727",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "Harlingen, Nederland",
- "lon": "5.2794662",
- "modified_on": "2025-06-11 18:48:48",
+ "location": "Vlie, Nederland",
+ "lon": "4.9405840",
+ "modified_on": "2026-01-22 17:15:17",
  "name": "Dwinger",
  "type": "wreck"
 }

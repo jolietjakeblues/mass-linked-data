@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1629 the Portuguese city of Malacca was besieged by an invading army of the sultan of Aceh. His army consisted of 236 ships and 14,000 soldiers. The VOC supported Aceh. The war yachts Oostzanen, Walcheren and Klein Heusden served in the Strait of Malacca.</p> <p>In October, the <em>armada de rema</em> relief fleet, consisting of 28 galleys and frigates from Goa, arrived at Malacca. Fleetmaster Nuno Alvarez Botelho managed to break the siege and crush the fleet. Malacca was saved and eternal fame fell to Alvarez.</p> <p>In the months that followed he managed to clear the street of Malacca. The VOC squadron was attacked near Jambi. The Walcheren, Oostzanen and Klein Heusden were lost during the fight against the Portuguese on April 5, 1630. The Portuguese admiral Nuno Alvarez Botelho fell into the water and drowned (Gen. Missiven).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: war yacht<br>Built: Amsterdam, 1628<br>Owner: VOC chamber, Amsterdam<br>Tonnage: 50 last</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>30</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>From 28-01-1630 till 17-02 in the Downs; from 22-03 till 17-02 on the Cape Verde I. Blown up near Djambi, fighting the Portuguese, 05-04-1630.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91420\">DAS 0382.1</a></li><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=344&amp;accessor=search_in_text&amp;source=1&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26id\">Gen Missiven, btief 6 jan 1632</a></li></ul></div>\n",
+ "code": "oostzanen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-05-18 12:05:55",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1628",
+ "firstyearend": null,
+ "id": "1315",
+ "lastdate": "1630-04-05",
+ "lastyear": "1630",
+ "lastyearend": null,
+ "lat": "-1.1437038",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Jambi, Indonesia",
+ "lon": "104.9633789",
+ "modified_on": "2024-07-26 11:30:47",
+ "name": "Oostzanen",
+ "type": "wreck"
+}

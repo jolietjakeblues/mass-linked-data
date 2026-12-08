@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Type: yacht<br>Built: Middelburg after 1623<br>WIC chamber Zeeland<br>Tonnage: 30 last<br>Complement 25<br>Armament 10, (1635) 4 (1639)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De 'Fazant' wordt genoemd in de lijst van schepen in Brazili&euml; 1639 (54.15)</p> <p><em>gemant met 25 koppen 4 stukken in 't Recife</em>. <br>Een jacht van de Kamer Zeeland.</p> <p>Op 11 januari raakt een WIC vloot in gevecht met een grote Spaanse vloot voor Paraiba 11,12,13, januari 1640. Alwaar de Swaen aan de grond raakt.</p> <p>De Fazant moet volk en goederen redden van het gestrande schip. (<a href=\"https://htrhub.dekok.xyz/document/amsnotarial/fbe1bb1c?query=Phesandt&amp;page=1&amp;position=2&amp;spelling=1&amp;sensitivities=1&amp;semantic=1&amp;invFrom=56&amp;invTo=16098&amp;periodFrom=1500&amp;periodTo=1900\">GAS, 1285,178</a>)</p> <p>Gerrit Jansz. Robol</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>GAS, Amsterdams notarieel archief, Notaris Hendrik Schaef<br /><a href=\"https://htrhub.dekok.xyz/document/amsnotarial/fbe1bb1c?query=Phesandt&amp;page=1&amp;position=2&amp;spelling=1&amp;sensitivities=1&amp;semantic=1&amp;invFrom=56&amp;invTo=16098&amp;periodFrom=1500&amp;periodTo=1900\">ref. no. 1285, pp 178</a></li></ul></div>\n",
  "code": "fazant",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Recife, Brazilië",
  "lon": "-34.8644188",
- "modified_on": "2023-01-06 15:56:14",
+ "modified_on": "2026-04-21 17:18:46",
  "name": "Fazant",
  "type": "wreck"
 }

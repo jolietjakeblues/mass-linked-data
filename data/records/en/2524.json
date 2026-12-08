@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>All the battles were won by the Spanish. The first battle occurred in 1610. The second and most famous took place in 1617.[2] The third battle took place in 1624.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.todoababor.es/datos_docum/ord_ba_playahonda1617.htm\">Ordenes de batalla y listados de escuadras</a></li><li>Sloos, D.A.  (1898)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000257.pdf\">De Nederlanders in de Philippijnsche wateren vóór 1826</a></li></ul></div>\n",
+ "code": "playa-honda",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-03-24 11:27:30",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1610",
+ "firstyearend": null,
+ "id": "2524",
+ "lastdate": null,
+ "lastyear": "1624",
+ "lastyearend": null,
+ "lat": "16.3859700",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Santa Cruz, Philippines",
+ "lon": "119.6568968",
+ "modified_on": "2026-08-03 11:16:59",
+ "name": "Playa Honda",
+ "type": "site"
+}

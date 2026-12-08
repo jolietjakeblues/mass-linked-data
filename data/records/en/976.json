@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Exploded and perished on May 1, 1661. In April 1661, warlord Zheng Chenggong (Koxinga) landed in Taiwan. In February 1662 he forced the Dutch governor Frederick Coyett to surrender Fort Zeelandia. From that moment Zheng called himself King of Taiwan. Taiwan did not become part of China until 1683.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001636.jpg\" alt=\"Overgave fort Zeelandia\"></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: yard in Amsterdam, 1655<br>Tonnage: 300 last (600 ton)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92020\">Details of voyage 0903.2 from Goeree to Batavia</a></li><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/taiwan/#page=376&amp;accessor=search_in_text&amp;source=4&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Ftaiwan%2Fsearch_in_text%2Findex_html%3Fpage%3D7%26source%3D2%26id%3Dsearch_in_text&amp;vie\">De dagregisters van het kasteel Zeelandia, Taiwan 1629-1662 Deel IV p 356</a></li></ul></div>\n",
+ "code": "hector-1655",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-30 12:59:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1655",
+ "firstyearend": null,
+ "id": "976",
+ "lastdate": "1661-05-01",
+ "lastyear": "1661",
+ "lastyearend": null,
+ "lat": "22.9931313",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tayouan, Taiwan, R.O.C.",
+ "lon": "120.1365280",
+ "modified_on": "2025-06-09 12:16:29",
+ "name": "Hector",
+ "type": "wreck"
+}

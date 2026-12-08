@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Built: yard in Amsterdam, 1675</p> <p>Owner: hired VOC chamber Amsterdam</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92396\">DAS 1313.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/240/file/NL-HaNA_1.04.02_240_0208?eadID=1.04.02&amp;unitID=240&amp;query=240\">NL-HaNA_1.04.02_240_0208</a></li></ul></div>\n",
+ "code": "sint-laurens-1675",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-27 10:51:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1675",
+ "firstyearend": null,
+ "id": "1577",
+ "lastdate": null,
+ "lastyear": "1676",
+ "lastyearend": null,
+ "lat": "16.2398080",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Boa Vista, Cape Verde",
+ "lon": "-22.9422056",
+ "modified_on": "2024-10-15 08:51:17",
+ "name": "Sint Laurens",
+ "type": "wreck"
+}

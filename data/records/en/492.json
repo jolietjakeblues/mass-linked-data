@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>She made two successful voyages to the Dutch East Indies and back to the Netherlands, and on her third voyage, on her way from Batavia to China, she sank near the Chinese coast in 1735.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Dutch East Indiaman<br>Built: Delft 1725<br>Owner: VOC chamber: Amsterdam</p> <p>Captain on final voyage: Michel Vonk</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001178.jpg\" alt=\"A replica of the VOC ship Amsterdam, the original was built in 1748\" height=\"2304\"><figcaption class=\"img-description\">A replica of the VOC ship Amsterdam, the original was built in 1748</figcaption></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=713&amp;accessor=search_in_text&amp;view=imagePane&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D0%26source%3D1\">Generale Missiven, Deel 9, 1729-1739, GS 2, p. 205</a></li><li>NA_1.11.01.01 551<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0008?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">Lijst van alle zoodanige Schepen</a></li></ul></div>\n",
+ "code": "alblasserdam",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-01-29 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1725",
+ "firstyearend": null,
+ "id": "492",
+ "lastdate": null,
+ "lastyear": "1735",
+ "lastyearend": null,
+ "lat": "19.7330000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Near Chinese Coast, China",
+ "lon": "113.0000000",
+ "modified_on": "2024-11-07 12:12:02",
+ "name": "Alblasserdam",
+ "type": "wreck"
+}

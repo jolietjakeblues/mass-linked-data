@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Koningin Regentes was used as a ferry boat between the Netherlands and the United Kingdom until the outbreak of World War I. She sometimes also carried mail as cargo</p> <p>On June 6th, 1918 the Dutch passenger paddlesteamer&nbsp;Koningin Regentes&nbsp;was bound from Boston, Lincolnshire, to Rotterdam when she was torpedoed and sunk by the German submarine UB 107 (Eberhard von Prittwitz und Gaffron). She was in service as a hospital ship at that time. She was attacked 21 miles East of Leman lightship. Seven died.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>60</td></tr><tr><th scope=\"row\">Speed</th><td>20 knots ~ 23 mph (37 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>320 feet (97.5 m)</td></tr><tr><th scope=\"row\">Width</th><td>35 &frac34; feet (10.9 m)</td></tr><tr><th scope=\"row\">Draft</th><td>16 feet (4.9 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1970 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>he wreck of Koningin Regentes lies at a depth of 30 metres (98 ft 5 in) and is broken in several pieces. It lies close to an English drilling site, and the sea floor is level with only sand and shells; visibility is also very good. One of the ship&prime;s steam engines lies on top of the ship and her decks have collapsed.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=3496\">Stichting Maritieme Historische Data</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=%22Koningin+Regentes%22&amp;cql%5B%5D=%28date+_gte_+%2206-06-1918%22%29&amp;cql%5B%5D=%28date+_lte_+%2211-07-1918%22%29&amp;redirect=true&amp;sortfield=date&amp;page=7&amp;identifier=MMKB23:001199106:mpeg21:a00007&amp;result\">Limburger koerier 07-06-1918</a></li></ul></div>\n",
+ "code": "koningin-regentes",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-07-13 03:01:40",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1895",
+ "firstyearend": null,
+ "id": "2917",
+ "lastdate": "1918-06-06",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "52.9420963",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Leman lightvessel, United Kingdom",
+ "lon": "1.8816231",
+ "modified_on": "2025-07-18 16:47:41",
+ "name": "Koningin Regentes",
+ "type": "wreck"
+}

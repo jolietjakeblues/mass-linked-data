@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Wassenaar</em> was a Dutch ship of the line with 56 cannon. It was named after admiral Jacob Wassenaar Obdam who died in the <a title=\"Battle of Lowestoft\" href=\"https://en.wikipedia.org/wiki/Battle_of_Lowestoft\">Battle of Lowestoft </a>in 1665.</p> <h2>Anglo-Dutch wars</h2> <p>The <em>Wassenaar </em>was active in the Four Day's Battle in June 1666. It sank two English ships and it captured the English <em>Convertine</em> (with 54 cannon). A year later, the ship participated in the famous Raid on Chatham under Michiel de Ruiter.</p> <p>The <em>Wassenaar</em> also took part in naval battles in the Third Anglo-Dutch War, amongst which was the <a title=\"Battle of Solebay\" href=\"https://en.wikipedia.org/wiki/Battle_of_Solebay\">Battle of Solebay</a> (June 7th, 1672). The Dutch fleet lost five ships then and both sides claimed victory.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001676.jpg?modifiedon=1705654383\" alt=\"A painting of a naval battle with a burning ship.\"> <div class=\"img-source\">Royal Museums Greenwich</div> <figcaption class=\"img-description\">The Burning of the Royal James at the Battle of Soleba, Willem van de Velde the Younger, after 1672.</figcaption> </figure> <h2>Demise</h2> <p>In 1681, the Wassenaar accompanied a convoy of five merchant ships that were underway from the eastern Mediterranean to Barcelona. On January 17th, the Wassenaar beached during a storm at Cala Mesquida on the northeastern coast of the island Menorca. 233 of the crew died, amongst whom captain de Liefde. Only 24 men survived the disaster. Three of the five merchant ships also struck the rocks and were lost.</p> <p>Remnants of the wreck, including an anchor, are still in place there.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Admiralty Yard, Rotterdam, master Jan van Leeuwen.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001362.jpg?modifiedon=1705654365\" alt=\"A drawing of a 17th century warship without masts\"> <div class=\"img-source\">Royal Museums Greenwich</div> <figcaption class=\"img-description\">Portrait of the Ridderschap, Willem van de Velde the Younger, 1686 (?).</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Liefde, Pieter de</td></tr><tr><th scope=\"row\">People on board</th><td>250</td></tr><tr><th scope=\"row\">Length</th><td>140 feet (42.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>37 feet (11.3 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nederlands Instituut Militaire Historie<br /><a href=\"http://www.nimh.nl\">Wassenaar</a></li><li>Bender J.A. (2014)<br /><em>Dutch Warships in the Age of Sail 1600 - 1714 p. 236</em></li><li>Nationaal archief, Den Haag, Staten Generaal<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.02\">ref. no. 1.01.02, 7078</a></li></ul></div>\n",
+ "code": "wassenaar",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-10 10:55:44",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1666",
+ "firstyearend": null,
+ "id": "1041",
+ "lastdate": "1681-01-17",
+ "lastyear": "1681",
+ "lastyearend": null,
+ "lat": "39.9154522",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cala Mesquida, Spain",
+ "lon": "4.2866860",
+ "modified_on": "2026-08-06 13:42:12",
+ "name": "Wassenaar",
+ "type": "wreck"
+}

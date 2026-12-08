@@ -1,0 +1,27 @@
+{
+ "author": "Charlotte de Hoogd",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00000624.jpg\" alt=\"model of a sailing ship\"> <figcaption class=\"img-description\">Model of Risdam (source: gemeentehuis Hoorn).</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Schoon, Hendrik</td></tr><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>520 ton (260 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of <em>Risdam</em> was discovered in 1984 by Mike Hatcher and was incredibly well-preserved due to her location encased in the muddy sediment of the beach where she was lost. It has even been claimed to be the best-preserved shipwreck together with the wreck of the&nbsp;<em>Amsterdam</em>. Archaeological research was done in the form of a survey by Jeremy Green, an Australian archaeologist working with the Western Australian Maritime Museum, who later published his findings. During the course of the excavation, storage jars, tin and lead ingots, bricks, porcelain, and ivory were found, some of which have been incorporated into the museum collection at Muzium Negara in Malaysia.</p> <p>The ship, and not just her cargo, was extremely well preserved when she was found, making her a find of incredible historical value.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>relaas schipper Schoon<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2041/file/NL-HaNA_1.04.02_2041_0723?eadID=1.04.02&amp;unitID=2041&amp;query=2041\">NA_1.04.02_2041, scan 723 e.v.</a></li><li><a href=\"https://www.vocsite.nl/schepen/detail.html?id=10884\">Gegevens VOC-schip Risdam</a></li><li>Green, J. (1986)<br /><a href=\"https://www.researchgate.net/publication/230485222_The_Survey_of_the_VOC_fluit_Risdam_1727_Malays\">The Survey of the Flute Risdam (1927), Malaysia</a><br />International Journal of Nautical Archaeology. Vol 15 (2)<br />pp 93-104</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0160?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">NA-1.11.01.01-551, Lijst van alle zoodanige Schepen</a></li><li><em>Velde, Paul van der, 1989. The Deshima dagregisters : their original tables of contents : Vol. IV 1710-1720 . - Leiden: Center for the History of European Expansion, 1989. - 217 p., [en].</em></li></ul></div>\n",
+ "code": "risdam",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-06-13 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1713",
+ "firstyearend": null,
+ "id": "308",
+ "lastdate": "1727-01-03",
+ "lastyear": "1727",
+ "lastyearend": null,
+ "lat": "2.4934151",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Batu Gajah, Mersing, Johor, Malaysia",
+ "lon": "103.8534866",
+ "modified_on": "2025-06-19 20:39:55",
+ "name": "Risdam",
+ "type": "wreck"
+}

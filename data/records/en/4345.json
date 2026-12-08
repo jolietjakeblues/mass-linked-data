@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Neeltje Catharina </em>was a Dutch wooden sailing lugger built in 1885.</p> <p>She left the port of IJmuiden in the Netherlands on August 31st, 1918 to the so-called 'free shipping lane' to go fishing for herring between buoys no. 3 and 4.* The ship has been missing ever since. It has probably been lost with all hands due to war actions.</p> <p>Perished crewmen (also see references):</p> <p>Jacob van der Plas, 41 years<br>Johannes den Hollander, 43 years<br>Jacobus Bruin, 41 years<br>Cornelis van der Plas, 37 years<br>Arie Bruin, 16 years<br>Dirk den Hollander, 17 years</p> <p class=\"note\">*) The 'free shipping lane' was a dedicated shipping route on the North Sea that was indicated by the German government as the only area where neutral ships could still sail in relative safety. The waters outside of this zone were considered to be war areas and there a total U-boat war was waged and sea mines were placed. It ran through the North Sea, roughly in a corridor between waters controlled by the Dutch and the British.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Owner: Taconis and de Graaf</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003295.jpg?modifiedon=1705654477\" alt=\"Old, colored postcard of the fishing port of IJmuiden.\"> <div class=\"img-source\">Public Domain</div> <figcaption class=\"img-description\">Postcard of the fishing port of IJmuiden with the fish auction.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Plas, Jacob van der</td></tr><tr><th scope=\"row\">People on board</th><td>6</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1918%7C&amp;query=%22Neeltje+Catharina%22&amp;coll=ddd&amp;sortfield=datedesc&amp;identifier=MMKB08:000189773:mpeg21:a0003&amp;resultsidentifier=MMKB08:000189773:mpeg21:a0003&amp;row\">uitspraak van de raad voor de scheepsvaart</a></li><li>delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22Neeltje+Catharina%22&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1918%7C&amp;page=2&amp;sortfield=datedesc&amp;coll=ddd&amp;identifier=MMKB19:000729221:mpeg21:p00002&amp;resultsidentifier=MMKB19:000729221:mpeg21:a\">Scheepvaart 21-09-1918</a></li><li>Katwijkzee.nl<br /><a href=\"https://katwijkzee.nl/namenlijst-monument-bij-de-oude-kerk/\">namenlijst monument Katwijk</a></li></ul></div>\n",
+ "code": "neeltje-catharina",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-12-07 15:23:44",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1885",
+ "firstyearend": null,
+ "id": "4345",
+ "lastdate": "1918-08-31",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "52.8983410",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee",
+ "lon": "4.2107754",
+ "modified_on": "2025-12-13 12:55:08",
+ "name": "Neeltje Catharina (IJM 482)",
+ "type": "wreck"
+}

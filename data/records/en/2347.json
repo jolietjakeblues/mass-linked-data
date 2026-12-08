@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Armament: 4</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>20</td></tr></tbody></table></div>\n",
+ "code": "zwol-1671",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-29 11:04:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1671",
+ "firstyearend": null,
+ "id": "2347",
+ "lastdate": "1673-06-07",
+ "lastyear": "1673",
+ "lastyearend": null,
+ "lat": "51.4392856",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Schooneveld, Belgium",
+ "lon": "3.2162476",
+ "modified_on": "2025-06-12 11:58:29",
+ "name": "Zwolle",
+ "type": "wreck"
+}

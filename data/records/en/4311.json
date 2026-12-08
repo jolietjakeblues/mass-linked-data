@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship the Luipaard was a frigate of the Noorderkwartier Admiralty. It is first mentioned in 1629. From 1629 to 1633, Boudewijnsz was captain of the ship. After this, Jan Warnaertsz Capelman was captain from 1633 until 1636.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003501.jpg?modifiedon=1705654490\" alt=\"A painting in colour of six ships fighting.\"> <div class=\"img-source\">Royal Museums Greenwich</div> <figcaption class=\"img-description\">Witte de With's Action with Dunkirkers off Nieuwpoort, 1640, by Jacob Loef, 1643. A comparable situation to what the Luipaard faced.</figcaption> </figure> <h2>Demise near Flanders</h2> <p>The <em>Luipaard </em>left from Texel to cruise near the Flemish coast. On October 6, 1635, she was attacked by three vessels from Dunkirk. The ship was very badly damaged. Among other hits, it sustained several hits under the waterline. Twelve people died and 30 were wounded. The ship sank and the crew was taken prisoner and transported to Dunkirk. Capelman managed to escape. He had the events recorded in an attestation in Alkmaar in the Netherlands on March 17th, 1637.</p> <p>In 1639, Jan Warnaertsz Capelman became captain on the <a title=\"Alkmaar\" href=\"https://mass.cultureelerfgoed.nl/alkmaar-2\"><em>Alkmaar</em></a>.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan Warnaertsz Capelman</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>regionaal archief Alkmaar<br /><a href=\"https://www.regionaalarchiefalkmaar.nl/collecties/archieven/archieven-2/scans/NL-AmrRAA-10.3.003/1.16.1.1/start/110/limit/10/highlight/1\">Attestatie</a></li></ul></div>\n",
+ "code": "luipaard-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-09-25 11:22:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1629",
+ "firstyearend": null,
+ "id": "4311",
+ "lastdate": "1636-10-06",
+ "lastyear": "1636",
+ "lastyearend": null,
+ "lat": "51.2262571",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vlaamse banken , Belgium",
+ "lon": "2.2522907",
+ "modified_on": "2025-11-18 10:13:10",
+ "name": "Luipaard",
+ "type": "wreck"
+}

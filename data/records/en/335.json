@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship&nbsp;<em>Nieuwerkerk</em>&nbsp;wrecked in 1748 when she was travelling on a voyage from Batavia to Banda. It was the fourth time the Dutch East Indiaman reached the East for the trade of products such as spices and ceramics. The DAS database states Jan Akkerman was the master of the ship on its last voyage. Two other masters (Francois Pennink and Reinier van der Luchten) are mentioned. The ship failing to reach Banda had an immense impact on life on Banda. Not only did the <em>Nieuwerkerk</em> wreck on her way to Banda, but the <em>Maarsseveen</em> and <em>Leeuwerik </em>were also lost during their trip to Banda from Batavia. These ships carried supplies meant for Banda, and their loss led to a lack of rice in Banda.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000742.jpg\" alt=\"Nieuwerkerk\"> <figcaption class=\"img-description\">Ship on its way to Banda (source: Atlas of Mutual Heritage).</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The <em>Nieuwerkerk</em>&nbsp;was built in Rammekens for the Zeeland Chamber of the VOC. She carried 230-300 souls.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000741.jpg\" alt=\"East Indiaman (source: www.helmink.com).\" width=\"560\" height=\"555\"> <figcaption class=\"img-description\">East Indiaman (source: www.helmink.com).</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pieter Walraven</td></tr><tr><th scope=\"row\">Length</th><td>140 Amsterdam&nbsp;feet (39.6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of the <em>Nieuwerkerk</em> was discovered and excavated by the salvage company Maritime Explorations. This project was led by Michael Flecker, who is the director of the company Maritime Explorations. Reports regarding this excavation are not available at the moment and have yet to be released. Archaeologically we can thus provide no information on the state of the wreck site and its mobilia. Hopefully, an excavation report will be available in the future.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>https://htrhub.dekok.xyz/<br /><a href=\"https://htrhub.dekok.xyz/document/globalise/fwUMBGxa?query=Nieuwerkerk&amp;collection=globalise&amp;page=3&amp;position=0&amp;spelling=0&amp;sensitivities=0&amp;invFrom=1053&amp;invTo=11024&amp;periodFrom=1749&amp;periodTo=1775\">Inv. nr. 2716 (scan 20,21)</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000148.jpg\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 127</a></li></ul></div>\n",
+ "code": "nieuwerkerk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-10-04 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1735",
+ "firstyearend": null,
+ "id": "335",
+ "lastdate": "1748-03-12",
+ "lastyear": "1748",
+ "lastyearend": null,
+ "lat": "-6.0741153",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "rif ten ZO van Pulau Binongko, Indonesia",
+ "lon": "124.3197637",
+ "modified_on": "2025-10-27 11:19:13",
+ "name": "Nieuwerkerk",
+ "type": "wreck"
+}

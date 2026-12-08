@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On the 7th of August, 2000 a shrimp cutter capsized because the nets got tangled up on the so-called wreck 733. The skipper of the shrimper said that his nets got caught up in the wreck because the wreck wasn't properly mapped since 1950.</p> <p>Wreck 733 is the shipwreck of a marine steamer called Koningin Emma der Nederlanden. The ship was built in 1876 on the Rijkswerf in Amsterdam. At first she was named De Ruyter but on the 7th of January 1879 she was renamed as Koningin Emma der Nederlanden. The dimensions were 91,85 x 12,50 x 6,10 metres. The ship was made out of iron and coated in wood and zinc. With a sail of 1585m2, she also had a steam engine that produced 2.732 horsepower and a propeller with a diameter of 4.88m.</p> <p>After her service in the Dutch Indies from 1880 to 1900, she was taken by the Germans at the Rijkswerf Willemmsoord. She then was used as lodging for the workers that repaired german ships on the Rijkswerf in Den Helder.</p> <p>The ship capsized in 1943 in the harbour of Willemsoord in Den Helder and taken by the Germans to be permanently sunken in Malzwin. Why she capsized in the harbour that day is not known. However, some suggest that it was because of sabotage.</p> <h2>Archaeology</h2> <p>Archeoteam Miramar Friesland did an exploratory research on the wreck in 2002. The sight was so bad that the observations had to be done by touching the wood. The archaeologists determined that they could only feel 60 metres in length and 10 metres in width. The research was rather difficult due to iron rods that sticked out of the sand and thus in the way of the archaeologists.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Name: Koningin Emma der Nederlanden (Malzwin 3).</p> <p>Type: Steamer</p> <p>Wharf: Rijkswerf in Amsterdam</p> <p>Length: 91.85 meters.</p> <p>Width: 12.50 meters.</p> <p>Draught: 6.10 meters.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "koningin-emma-hrms",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-02 16:52:03",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1880",
+ "firstyearend": null,
+ "id": "787",
+ "lastdate": null,
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "53.0066675",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Malzwin, Waddenzee, Netherlands",
+ "lon": "4.9468574",
+ "modified_on": "2025-06-07 16:19:44",
+ "name": "Hr.Ms. Koningin Emma der Nederlanden",
+ "type": "wreck"
+}

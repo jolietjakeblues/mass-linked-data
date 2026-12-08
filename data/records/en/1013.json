@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Hoorn. Her third outward bound journey started on December 18, 1636 with her departure from Texel. Due to heavy ice and contrary winds she was forced to return to Zeeland.<br>A second attempt to finish did not go better. In February or March 1637, De Hoorn lost her main mast in the English Channel and had to return. She then ran aground on the sandbanks near Brouwershaven and was lost:</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: yard in Hoorn, 1631<br>Tonnage: 275 last. <a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7345/file/NL-HaNA_1.04.02_7345_0693?eadID=1.04.02&amp;unitID=7345&amp;query=7345\">**</a></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91524\">DAS 0486.3</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7345/file/NL-HaNA_1.04.02_7345_0693?eadID=1.04.02&amp;unitID=7345&amp;query=7345\">NL-HaNA_1.04.02_7345_0693</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/316/file/NL-HaNA_1.04.02_316_0296?eadID=1.04.02&amp;unitID=316&amp;query=316\">NL-HaNA_1.04.02_316_0296</a></li></ul></div>\n",
+ "code": "hoorn-1631",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-05 15:48:47",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1631",
+ "firstyearend": null,
+ "id": "1013",
+ "lastdate": null,
+ "lastyear": "1637",
+ "lastyearend": null,
+ "lat": "51.7496740",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Brouwershaven, Netherlands",
+ "lon": "3.8812981",
+ "modified_on": "2024-07-02 15:21:50",
+ "name": "Hoorn",
+ "type": "wreck"
+}

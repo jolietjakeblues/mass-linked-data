@@ -1,12 +1,12 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Bij Cape Cod in storm lek geraakt en gezonken. Behoorde tot eskader dat Nederlandse gezant naar Noord-Amerika overbracht. 25-11-1783.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: 'lands werf te Amsterdam, door J. May, 1770<br>Eigenaar: Admiraliteit Amsterdam<br>Bewapening: 54-56</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Aberson, L.</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>300</td></tr><tr><th scope=\"row\">Lengte</th><td>154 &frac12; voet (47,1 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>43 voet (13,1 m)</td></tr></tbody></table></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De&nbsp;<em>Erfprins&nbsp;</em>was een fregat gebouwd in Amsterdam. Het nam deel aan de onbesliste Slag bij de Doggerbank in 1781.</p> <h2>Vergaan in een storm</h2> <p>Het schip vertrok uit Nederland op 25 juni 1783 in een smaldeel (met ook de&nbsp;<em>Overijssel</em>, <em>Briel</em>, en de <em>Windhond</em>) met als bestemming de jonge Verenigde Staten van Amerika. Aan boord was de Nederlandse gezant van Berckel.*</p> <p>De <em>Erfprins</em> was in niet al te beste staat en lekte. Dit was geen al te groot beletsel afgezien van het feit dat het daardoor het smaldeel ophield en vertraagde. Commandant Riemersma besloot de <em>Erfprins</em> achter te laten om de gezant op tijd in Philadelphia te kunnen afleveren.<br><br>Ook dit zou niet problematisch zijn ware het niet dat de <em>Erfprins</em> in september 1783 in een langdurige, zware storm terecht kwam en haar grote mast en bezaansmast verloor. Het schip lekte door de storm nog heviger en hinkte voort richting Amerika. Het schip en de bemanning kregen nog weken tegenslag en storm te verduren, ook raakte het water aan boord op. De bemanning was na tien weken aan een stuk door pompen en weinig eten volledig uitgeput.</p> <p>Uiteindelijk werd de ruwe zee te veel voor het zwaar beschadigde schip. Het zonk op 25 november 1783 bij St. George's Bank, nog slechts ca. 50 zeemijl verwijderd van Cape Cod, in 120 vadem water. Het schip was al dagenlang als verloren beschouwd, en de sloepen en tijdelijk getimmerde vlotten lagen al klaar. Toen ze in de verte een zeil zagen, besloten ze het zinkende schip hiermee te verlaten, maar de reddingsmiddelen waren niet voldoende en het grootste deel van de bemanning verdronk. 310 mensen werden door de zee verzwolgen en niet meer dan 40 personen, waaronder kapitein Aberson zelf, wisten in leven te blijven. De volgende ochtend kwam een schip bij hun. Dat bleek een van de schepen was die naar hun op zoek waren, gestuurd nadat de andere Nederlandse schepen in Amerika aangekomen waren. Dit schip had proviand en water bij zich. Als het 24 uur eerder was gekomen, had de tragedie wellicht voorkomen kunnen worden.</p> <p>Een van de opvarenden, J. W. S. van Haersolte, heeft in 1783 een uitgebreid verslag over de schipbreuk en de periode ervoor geschreven en gepubliceerd (zie referenties).</p> <p class=\"note\">*) Dit was de eerste Nederlandse gezant in de Verenigde Staten van Amerika. De Republiek had de kant van Amerika gekozen tegen de Britten in 1780. De <a href=\"https://nl.wikipedia.org/wiki/Vierde_Engels-Nederlandse_Oorlog\">Vierde Engelse oorlog</a> was daarvan het gevolg (1781-1784)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Admiraliteitswerf, Amsterdam, bouwmeester J. May<br>Bewapening: 54-56 kanonnen</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00000686.png?modifiedon=1705654329\" alt=\"Een bouwtekening van een fregat.\"> <div class=\"img-source\">Het Scheepvaartmuseum</div> <figcaption class=\"img-description\">Bouwtekening van een fregat, waarschijnlijk de Alphen, door Willem Lodewijk van Genth, 1762.</figcaption> </figure> <table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Aberson, L.</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>350</td></tr><tr><th scope=\"row\">Lengte</th><td>166 &frac14; Amsterdamse&nbsp;voet (47,1 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>46 &frac14; Amsterdamse&nbsp;voet (13,1 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>21 &frac12; Amsterdamse&nbsp;voet (6,1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>De Jonge,  J.C.<br /><a href=\"https://www.dbnl.org/arch/jong102gesc11_01/pag/jong102gesc11_01.pdf\">Geschiedenis van Het Nederlandsche Zeewezen, V</a></li><li>van Haersolte, J. W. S.  (1783)<br /><a href=\"https://www.maritiemdigitaal.nl/mmr/maridigi2011/index.cfm?event=search.getdetail&amp;id=201011346\">Verhaal van de ongelukkige schipbreuk van 's Lands schip van oorlog de &quot;Erfprins&quot;...</a><br />pp 1-24</li><li>De Jonge, J.C. (1861)<br /><a href=\"https://www.dbnl.org/tekst/jong102gesc11_01/index.php\">Geschiedenis van het Nederlandse Zeewezen, V.</a><br />pp 66</li></ul></div>\n",
  "code": "erfprins-1770",
  "country": "Nederland",
  "countrycode": "NL",
  "created_on": "2020-01-10 13:38:35",
  "deleted_on": null,
- "feet": "feet",
+ "feet": "adam_feet",
  "firstdate": null,
  "firstyear": "1770",
  "firstyearend": null,
@@ -14,14 +14,14 @@
  "lastdate": "1783-11-25",
  "lastyear": "1783",
  "lastyearend": null,
- "lat": "41.9989304",
+ "lat": "41.7073348",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "Cape Cod, Verenigde Staten",
- "lon": "-69.8692016",
- "modified_on": "2025-06-09 13:28:43",
+ "location": "St. George's Bank, Verenigde Staten",
+ "lon": "-68.6442260",
+ "modified_on": "2026-01-08 13:52:21",
  "name": "Erfprins",
  "type": "wreck"
 }

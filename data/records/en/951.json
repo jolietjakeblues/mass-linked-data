@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Took part in the battle of Lowestof in 1665.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Owner: DEIC bought 1666<br>Length: 170 voet<br>Tonnage: 452 last (904 ton)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>153 feet (46.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>37 feet (11.3 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92172\">Details of voyage 1089.1</a></li><li><a href=\"https://www.dbnl.org/tekst/bran002leve01_01/bran002leve01_01_0011.php#3914\">Leven en bedryf van den heere Michiel de Ruiter VIII 405</a></li><li><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.02/invnr/105/file/NL-HaNA_1.04.02_105_0564?query=105&amp;start=0&amp;search-type=item_code\">NA 1.04.02 (VOC) 105, scan 56</a></li></ul></div>\n",
+ "code": "delftland",
+ "country": "Spain",
+ "countrycode": "ES",
+ "created_on": "2019-12-24 10:01:39",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1664",
+ "firstyearend": null,
+ "id": "951",
+ "lastdate": "1668-02-14",
+ "lastyear": "1668",
+ "lastyearend": null,
+ "lat": "50.8892935",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tussen Calais en Boulogne sur mere, France",
+ "lon": "1.6460615",
+ "modified_on": "2024-06-13 12:02:28",
+ "name": "Delfland",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The 's Gravenhage was part of the fleet that departed 3 -5-1629 from Zeeland on her first voyage to the East Indies. She was back in Texel 4 -5-1633. She departed on her 2th trip 26-10- 1634 from Texel.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001445.jpg\" alt=\"Gravenhage en Vlissingen in ge3vecht 1638\"> <div class=\"img-source\">rijksmuseum</div> <figcaption class=\"img-description\">&nbsp;Portuguese galeon attacked by 's Gravenhage (left) and The Vlissingen (right). (Pen drawing Rijksmuseum detail 1640).</figcaption> </figure> <p>'s Gravenhage was part of the fleet sent from Batavia under command of Adam Westerwolt to blokade Goa in India in 1638.</p> <p>In the sea battle just outside Goa, 's Gravenhage entered together with The Vlissingen a Portugese galleon <em>San Bartolomeus</em>. After an explosion on the Galleon the 3 ships went down together.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Master: Jan Cornelisz.</p> <p>Tonnage: 300 , 150 last</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91491\">DAS 0453.2</a></li><li>Valentine Wikaart – Derkzen<br /><a href=\"https://www.wiedenis.nl/gorinchem-en-de-voc/het-zeemansleven-van-dirck-janszn-de-knibber/\">het zeemansleven van dirck janszn de knibber</a></li><li>Barlaues (1672)<br /><a href=\"https://archive.org/details/naauwkeurigebesc00bald/page/n345/mode/2up\">Naauwkeurige beschryvinge van Malabar en Choromandel, der zelfder aangrenzende ryken, en het machtige eyland Ceylon.</a><br />Johannes Janssonius van Waasberge en Johannes van Someren.</li></ul></div>\n",
+ "code": "s-gravenhage",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-19 11:38:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1628",
+ "firstyearend": null,
+ "id": "652",
+ "lastdate": "1638-01-24",
+ "lastyear": "1638",
+ "lastyearend": null,
+ "lat": "15.4422304",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Goa, India",
+ "lon": "73.7386894",
+ "modified_on": "2025-06-27 21:55:50",
+ "name": "'s Gravenhage",
+ "type": "wreck"
+}

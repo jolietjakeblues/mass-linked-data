@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Hr.Ms. Eveline was a Dutch trawler (IJM-115) that diverted to England in May 1940. She was requisitioned by the Royal Dutch Navy and added to the 66th minesweeper group at Milford Haven as an auxiliary minesweeper. Other ships in this group were: Alma, Bergen and Ewald.</p> <p>Mr. Ms. Eveline sank after a collision with the British whaler Shera on 27 January 1942 in the bay of Mildford Haven. One Eveline crew member was killed in the accident.</p> <p>The wreck was later refloated and sold to the Boston Deepsea Fishing Comp. in Fleetwood under the name Honora Evelyn FD 12 (Ijm. Courant)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: trawler <br>Built: G. Seebeck te Geestem&uuml;nde, Duitsland, 1912<br>Tonnage: 206 grt<br>Motor: 1 x 3-cyl. triple expansion engine, single shaft, 1 screw<br>Complement</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>15</td></tr><tr><th scope=\"row\">Power</th><td>320 hp</td></tr><tr><th scope=\"row\">Speed</th><td>11 knots ~ 13 mph (20 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>38 feet (11.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>686 feet (209.1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>78 ton</td></tr><tr><th scope=\"row\">Displacement</th><td>209 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://nl.wikipedia.org/wiki/Hr.Ms._Eveline_(1940)\">Hr.Ms. Eveline (1940)</a></li><li>Munching, L.L. von, (1978)<br /><em>Schepen van de koninklijke marine in de tweede wereldoorlog</em><br />De Alk b.v. Alkmaar</li><li><a href=\"https://nha.courant.nu/issue/IJC/1950-01-28/edition/0/page/10\">Ijmuider Courant, 28-1-1950</a></li><li><a href=\"http://www.fleetwood-trawlers.info/?s=Honora\">The Bosun's watch</a></li><li><a href=\"http://www.naval-history.net/xDKWW2-4201-40RNShips3WApproaches.htm\">Naval history net</a></li></ul></div>\n",
+ "code": "eveline-hrms",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-16 10:41:46",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1912",
+ "firstyearend": null,
+ "id": "822",
+ "lastdate": "1942-01-27",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "51.7009063",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Milford haven, United Kingdom",
+ "lon": "-5.1113205",
+ "modified_on": "2025-06-23 12:28:48",
+ "name": "Hr.Ms. Eveline",
+ "type": "wreck"
+}

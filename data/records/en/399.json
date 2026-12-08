@@ -1,0 +1,27 @@
+{
+ "author": "Remko van de Peppel",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Service and demise</h2> <p>The German battlecruiser <em>SMS L&uuml;tzow</em> was commissioned in 1916, replacing the old cruiser <em>Kaiserin Augusta</em>, and joining the I. Scouting Group (<em>I. Aufkl&auml;rungsgruppe</em>). Despite this fleet's reputation as an active German force during World War I, the <em>L&uuml;tzow </em>saw little action during the first few months of it, until it was put to the test during the Battle of Jutland on 31 May and 1 June 1916, serving as the famous German admiral Franz von Hipper's flagship.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000935.jpg?modifiedon=1705654342\" alt=\"Photograph of the SMS L&uuml;tzow, c. 1916.\"><div class=\"img-source\">Wikimedia Commons</div><figcaption class=\"img-description\">Photograph of the SMS L&uuml;tzow, c. 1916.</figcaption></figure> <p>The vessel proved its worth, sinking the British<em> <a href=\"/hms-invincible\">HMS Invincible</a></em> and perhaps also the <em>HMS Defence</em>. However, having been hit by an estimated 24 heavy-caliber shell hits during the course of the battle, the ship was unable to make the return voyage and was sunk deliberately by a German submarine, after its remaining crew had been evacuated.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000936.jpg\" alt=\"The SMS Derfflinger, to which the L&uuml;tzow was a sister ship, was also heavily damaged during the Battle of Jutland, yet managed to return to port for repairs. Source: German Federal Archive.\"><div class=\"img-source\">Bundesarchiv</div></figure><p class=\"figcaption\">The <em>SMS Derfflinger</em>, to which the <em>SMS L&uuml;tzow</em> was a sister ship, was also heavily damaged during the Battle of Jutland, yet managed to return to port for repairs.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div>Class: <em>Derfflinger</em>-class battlecruiser.</div> <div>Propulsion: Steam turbines. <figure class=\"img-wrapper\"><img src=\"/photos/l/00004123.png\" alt=\"Line drawing of the Derfflinger class battlecruiser. Source: Jane's Fighting ships 1916\"><div class=\"img-source\">Wikimedia Commons</div><figcaption class=\"img-description\">Line Drawing of the Derfflinger class cruiser. Source: Jane's fighting ships 1919.</figcaption></figure> </div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Franz von Hipper</td></tr><tr><th scope=\"row\">Length</th><td>690 &frac14; feet (210.4 m)</td></tr><tr><th scope=\"row\">Draft</th><td>30 &frac14; feet (9.2 m)</td></tr><tr><th scope=\"row\">Beam</th><td>95 &frac14; feet (29 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of the <em>SMS L&uuml;tzow</em> is known to have been commercially salvaged by a German firm in 1960. Further evidence of this action was found by marine archaeologist Innes McCartney, who relocated the wreck in 2000-2001, finding it in bad condition, lying upside down on the seabed. Still, much of the ship has remained recognisable. As a war grave, the shipwreck, along with the other Jutland wrecks, is protected under the Protection of Military Remains Act from 1986.</p> <p>In 2015 it was spotted by the survey vessel <em>HMS Echo</em> during regular work in the area, some eight miles from her last recorded position.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000937.jpg\" alt=\"A cagelamp, lying at the site of the SMS L&uuml;tzow. Source: Periscope Publishing.\"><div class=\"img-source\">Periscope Publishing</div><figcaption class=\"img-description\">A cage lamp lying at the site of the SMS L&uuml;tzow.</figcaption></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000938.jpg\" alt=\"The mount of one of L&uuml;tzow's 5.9 inch guns. Photograph: Innes McCartney.\"><div class=\"img-source\">Innes McCartney</div><figcaption class=\"img-description\">The mount of one of the SMS&nbsp;L&uuml;tzow's 5.9 inch guns.</figcaption></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://en.wikipedia.org/wiki/SMS_Lützow\">SMS Lützow - Wikipedia</a><br />Wikipedia</li><li><a href=\"http://www.periscopepublishing.com/\">HOME</a></li><li>McCartney, I. (2017)<br /><a href=\"http://eprints.bournemouth.ac.uk/29306/3/Battle%20of%20Jutland%20Heritage%20Under%20Threat.pdf\">1 The Battle of Jutland’s Heritage under Threat: The extent of commercial salvage on the shipwrecks as observed 2000-2016.</a><br />Mariner's Mirror, vol. 103</li><li><em>Jane's Fighting Ships.</em></li></ul></div>\n",
+ "code": "sms-lutzow",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2013-04-09 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1914",
+ "firstyearend": null,
+ "id": "399",
+ "lastdate": null,
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "56.5500000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Sea",
+ "lon": "6.1170000",
+ "modified_on": "2024-03-07 11:53:31",
+ "name": "SMS Lützow",
+ "type": "wreck"
+}

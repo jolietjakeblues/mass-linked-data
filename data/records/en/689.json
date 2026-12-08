@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>A small fluyt like ship intended for use in the intra-Asiatic trade.</p> <p>On her first voyage from Texel (29-11-1662) to Asia, one seafarer was thrown overboard because of 'sodomy'. Seven 'passengers' who embarked at the Cape were Portuguese prisoners.</p> <p>The Daghregister of Batavia mentions that on 28-11-1670 news came from Japan that the fluyt Hoogcaspel that had left Toncquin on 3-8-1670 with a cargo worth almost f 200.00 had not arrived in Japan and that it was feared that the fluiyt was lost.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Tonnage: 212 , 106 last<br>Complement: 30-40<br>Master: Andries Brant (1663)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>102 feet (31.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>23 feet (7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.vocsite.nl/schepen/detail.html?id=10471\">Gegevens VOC-schip Hoogkarspel (1662)</a></li><li><em>Dagregister van Batavia 1670/71, p 208</em></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92100\">DAS 0983.1</a></li></ul></div>\n",
+ "code": "hoogkarspel",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-16 15:14:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1662",
+ "firstyearend": null,
+ "id": "689",
+ "lastdate": null,
+ "lastyear": "1670",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Zuid Chinese zee",
+ "lon": null,
+ "modified_on": "2025-06-27 22:06:50",
+ "name": "Hoogkarspel",
+ "type": "wreck"
+}

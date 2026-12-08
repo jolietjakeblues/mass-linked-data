@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Armament: 48</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Boes, Gerbrant</td></tr><tr><th scope=\"row\">People on board</th><td>185</td></tr><tr><th scope=\"row\">Length</th><td>125 feet (38.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>28 &frac34; feet (8.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>400 ton (200 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://archive.org/details/gri_33125011133994/page/252/mode/1up?view=theater\">Leven en bedrijf van den vermaarde zeeheld Cornelis Tromp, 252</a></li><li>Aitzema, L. (1669)<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/aitzema/#page=466&amp;accessor=toc&amp;source=5&amp;view=imagePane&amp;size=1368\">Saken van Staet en oorlogh , boek 45</a></li></ul></div>\n",
+ "code": "ter-goes-1641",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-09 18:55:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1641",
+ "firstyearend": null,
+ "id": "2300",
+ "lastdate": "1665-06-13",
+ "lastyear": "1665",
+ "lastyearend": null,
+ "lat": "52.1631505",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "New anchorage, Noordzee",
+ "lon": "2.8234863",
+ "modified_on": "2025-01-24 14:52:33",
+ "name": "Ter Goes",
+ "type": "wreck"
+}

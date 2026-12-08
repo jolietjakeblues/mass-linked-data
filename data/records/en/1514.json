@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Heijink",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On 5 March 1940, the merchant vessel SS Grutto was on her way from London to Rotterdam, loaded with general cargo. Around the afternoon, the vessel sailed past Gravesend, where the pilot disembarked. After that, nothing was heard of the Grutto and her crew of eighteen. The next morning, several ships found wreckage of the Grutto. This included a part of the wheelhoude roof. The roof was torn off by a powerful explosion and blown away. On 29 March, the bodies of a sailor and the first officer washed ashore in Callantsoog and Texel. After the war, it became clear that the Grutto had been torpedoed by the German submarine U-17. U-17 had sailed from Wilhelmshaven on 29 February and was patrolling west of Walcheren. Walter Behrens, the commanding officer, estimated the tonnage of the Grutto at 4000 (in reality it was 90 tons). Three days before, U-17 had torpedoed MS Rijnstroom at roughly the same location.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Kuyper, B.</td></tr><tr><th scope=\"row\">People on board</th><td>18</td></tr><tr><th scope=\"row\">Displacement</th><td>920 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Due to the torpedo attack, the wreck of the Grutto broke in two parts. These are at a maximum depth of 32 meters, in a straight line. They are about 55 meters apart. The front of the ship heels about 45 degrees to starboard. The rear is about upright, but severely tattered and collapsed.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Agentschap Onroerend Erfgoed<br /><a href=\"http://www.maritieme-archeologie.be/WK_Ship_GenView.aspx?ObjCId=2168&amp;type=1&amp;utype=guest\">Grutto SS</a></li><li>Dirk Termote en Tomas Termote (2009)<br /><em>Schatten en scheepswrakken: boeiende onderwaterarcheologie in de Noordzee</em><br />z.p., Schuyt</li><li>L.L. von Münching (1978)<br /><em>De Nederlandse Koopvaardijvloot in de Tweede Wereldoorlog</em><br />Bussum en Middelburg, De Boer Maritiem</li><li><a href=\"https://oorlogsgravenstichting.nl/zoeken?section%5B%5D=persons&amp;q=Grutto\">oorlogsgravenstichting</a></li></ul></div>\n",
+ "code": "ss-grutto",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-31 15:15:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1925",
+ "firstyearend": null,
+ "id": "1514",
+ "lastdate": "1940-03-05",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "51.5792170",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Belgium",
+ "lon": "2.9100670",
+ "modified_on": "2025-07-03 10:02:25",
+ "name": "SS Grutto",
+ "type": "wreck"
+}

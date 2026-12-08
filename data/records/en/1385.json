@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1683, a naval squadron under the command of Lt. Admiral Willem Bastiaensz Schepers was sent to the Baltic Sea to assist Denmark against Sweden.</p> <p>On the journey home, the North Sea squadron was raided by a heavy storm. In the night of November 15, 1683 the following ships were wrecked: <em><strong><a href=\"/woerden-1667\">Woerden</a>, Hollandia, Tydverdryf, Prins te Paard, Leeuwen, Gouda, Westvriesland, Wapen van Monnickendam</strong>.</em></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001829.jpg\" alt=\"painting of a wild sea, with two ships setting\"> <figcaption class=\"img-description\">Oorlogsschepen in een storm (Ludof Bakhuysen, RM)</figcaption> </figure> <p>In total, the disaster took the lives of approximately 1,200 people, making it one of the largest disasters in Dutch history. (wikipedia)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: admiraliteit yard Amsterdam, 1658?<br>Owner: admiraliteit van Amsterdam<br>Armament: 52, (22: 12 Pounders, 22: 8, 8: 3)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Minne, Jan</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender, J.A. (2014)<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=1260\">Dutch warships in the age of sail p 200</a></li><li>Dutch Language Institute , Couranten transscriptie<br /><a href=\"https://couranten.ivdnt.org/blacklab-frontend/couranten/docs/kranten_17_92636?query=%5Bword%3D%22Hartwijck%22%5D&amp;findhit=153#0\">Oprechte Haerlemsche courant 23-11-1683</a></li></ul></div>\n",
+ "code": "prins-te-paard-1658",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-13 15:58:28",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1658",
+ "firstyearend": null,
+ "id": "1385",
+ "lastdate": "1683-11-15",
+ "lastyear": "1683",
+ "lastyearend": null,
+ "lat": "52.9937380",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noorderhaaks, Netherlands",
+ "lon": "4.6801758",
+ "modified_on": "2025-11-30 13:10:21",
+ "name": "Prins te paard",
+ "type": "wreck"
+}

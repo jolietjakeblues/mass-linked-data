@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: private yard in Amsterdam, 1616<br>VOC chamber of Amsterdam</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://archive.org/details/daghregistergeh01kologoog/page/n113/mode/2up?q=Fortuyn\">Dagregister 1624-1629</a></li></ul></div>\n",
+ "code": "fortuin-goede",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 18:30:27",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1616",
+ "firstyearend": null,
+ "id": "768",
+ "lastdate": "1626-09-23",
+ "lastyear": "1626",
+ "lastyearend": null,
+ "lat": "12.7963026",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Socotra, Yemen",
+ "lon": "53.4258037",
+ "modified_on": "2025-06-27 09:51:01",
+ "name": "Goede Fortuin",
+ "type": "wreck"
+}

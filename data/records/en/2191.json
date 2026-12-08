@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Holland</em></strong> was trying to enter False Bay with a fleet of warships when she struck a reef on the evening of 11 May and became a total wreck. Reportedly, the <em>Holland</em> wrecked in roughly the same location at which another ship, the <em>Napoleon</em>, was lost.</p> <p>Eight lives were lost when the <em>Holland </em>wrecked.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The <em>Holland </em>was built in a yard in Amsterdam for the Admiralty of Amsterdam and had an armament of 68 cannons.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>W. Silvester</td></tr><tr><th scope=\"row\">People on board</th><td>450</td></tr><tr><th scope=\"row\">Length</th><td>167 &frac12; Amsterdam&nbsp;feet (47.4 m)</td></tr><tr><th scope=\"row\">Width</th><td>46 Amsterdam&nbsp;feet (13 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The <em>Holland'</em>s wreck site has not been extensively salvaged but several salvage divers have visited the site and removed a small number of items from the wreck. According to interviews with salvagers, the wreck is located near Olifantsbos. The salvage divers identified the wreck as the <em>Holland</em> due to the large number of cannons, cannon balls and muzzleloaders among the wreckage. However, no further work has been done to locate or make a conclusive identification of this wreck.</p> <p>Some of the material that had been removed from this site was later recovered by SAHRA during a wreck amnesty in the early 1990s</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003760.jpg\" alt=\"-Copper Powder Monkey salvaged from the&nbsp;Holland.\"></figure> <p>-Copper Powder Monkey salvaged from the&nbsp;<em>Holland</em>.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Jonge,  J.C<br /><em>Geschiedenis van Het Nederlandsche Zeewezen, IV, 733</em></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives</a><br />SAHRA</li><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/409.1.204/start/80/limit/10/highlight/3\">ref. no. 15431, pp 83</a></li></ul></div>\n",
+ "code": "holland-1783",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-06 11:10:43",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1783",
+ "firstyearend": null,
+ "id": "2191",
+ "lastdate": "1786-05-11",
+ "lastyear": "1786",
+ "lastyearend": null,
+ "lat": "-34.2699950",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Hout Bay, South Africa",
+ "lon": "18.3687049",
+ "modified_on": "2026-04-22 21:14:35",
+ "name": "Holland",
+ "type": "wreck"
+}

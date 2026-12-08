@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>In 1912 werd bij de aanleg van het Rijn-Schie kanaal resten van een Romeins schip gevonden. De voorzichtige identificatie en datering werd afgeleid uit een tweetal omgevingsvondsten; Romeins terra nigra aardewerk. Later bleek dat de scheepsresten in het trace van het Romeine kanaal van Corbulo lagen vlak bij het toen nog niet ontdekte castellum Matilo.</p> <p>Sindsdien zijn er tal van Romeinse scheepsresten gevonden in Nederland. Meestal waren het afgedankte schepen die als kade beschoeing werden afgezonken.</p> <p>Van het schip is niets bewaard gebleven. De toenmalige onderdirecteur van het Rijksmuseum van Oudheden Holwerda was ter plaatse maar constateerde dat:\"deze belangrijke vondst helaas bij ons te laat berkend werd.\"</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "romeins-schip-leiden",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-15 11:37:47",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "100",
+ "firstyearend": null,
+ "id": "2241",
+ "lastdate": null,
+ "lastyear": "300",
+ "lastyearend": null,
+ "lat": "52.1496989",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Leiden, Netherlands",
+ "lon": "4.5110464",
+ "modified_on": "2025-06-11 19:27:31",
+ "name": "Romeins schip Leiden",
+ "type": "wreck"
+}

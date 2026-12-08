@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Part of the fleet of the<em> Batavia</em></h2> <p>The <em>Buren</em> was part of theso-called '<em>kermis</em>' fleet that departed from Texel on 28-10-1628. The VOC sent out two fleets to Asia per year and one was called after the yearly fair (<em>kermis</em>) in Amsterdam in October. The leader of the fleet was the <a title=\"Batavia\" href=\"https://mass.cultureelerfgoed.nl/batavia\"><em>Batavia</em></a>, which became famous after stranding on the Abrolhos islands near Australia, after which many atrocities were committed against the crew by a part of the same crew.&nbsp;The fleet consisted of the <em>Batavia</em>, <em>Buren</em>, <em>Dordrecht</em>, <em>'s-Gravenhage</em>, <em>Assendelft</em>, <em>Kleine David</em> and the <em>Zaandam.</em></p> <p>After arrival in Asia, the <em>Buren </em>remained there. The General Missives of the VOC mention on January 4th 1636 that the could manage to keep the ship (amongst others) afloat for about a year - probably since it was in bad shape. Yet the VOC site mentions that the ship was still active in the region of Ambon in the middle of 1637 so it possibly remained in service longer.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: VOC yard Enkhuizen</p> <p>Tonnage: 200 tons/100&nbsp;<em>last</em></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000172.jpg?modifiedon=1705654273\" alt=\"De Batavia\"> <div class=\"img-source\">Bataviawerf</div> </figure> <p class=\"figcaption\">The replica of the <em>Batavia</em>, part of the same fleet and of a similar type as the <em>Buren.</em></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The ship was probably dismantled in Asia.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91405\">Details of voyage 0367.1 from Texel to Batavia</a></li><li>Coolhaas, J. P.  (1960)<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=0&amp;accessor=toc&amp;view=homePane\">Generale Missieven deel 1</a><br />pp 548<br />Den Haag: Martinus NijhofF</li><li>Nationaal archief<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0016?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 13</a></li></ul></div>\n",
+ "code": "buren",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-19 13:04:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1628",
+ "firstyearend": null,
+ "id": "654",
+ "lastdate": null,
+ "lastyear": "1637",
+ "lastyearend": null,
+ "lat": "-5.7821523",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Batavia, Indonesia",
+ "lon": "106.9123535",
+ "modified_on": "2026-09-22 09:01:00",
+ "name": "Buren",
+ "type": "wreck"
+}

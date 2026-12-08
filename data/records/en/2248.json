@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Wrecked on a reef in the Pescadores 27-10-1644; crew, except 1 man, and cargo saved.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91714\">DAS 0597.2</a></li><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/taiwan/#page=357&amp;accessor=thumbnails&amp;source=2&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Ftaiwan%2Fthumbnails%2Findex_html%3Fpage%3D7%26source%3D2%26id%3Dthumbnails\">De dagregisters van het kasteel Zeelandia, Taiwan 1629-1662</a></li></ul></div>\n",
+ "code": "zwaan-1642",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-16 16:24:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1642",
+ "firstyearend": null,
+ "id": "2248",
+ "lastdate": "1644-10-27",
+ "lastyear": "1644",
+ "lastyearend": null,
+ "lat": "20.9591624",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Rif near Pescadores, Taiwan, R.O.C.",
+ "lon": "117.2265660",
+ "modified_on": "2025-06-11 19:34:44",
+ "name": "Zwaan",
+ "type": "wreck"
+}

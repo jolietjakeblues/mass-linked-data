@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>She served part of her career in the Dutch East Indies, from 1911-1918 and from 1921 onwards. During the 1920s, her crew included the future Rear Admiral Karel Doorman. She suffered a high profile mutiny on 5 February 1933, which had far-reaching implications for politics in the Netherlands. She was renamed Soerabaja in 1936.</p> <p>On 18 February 1942 she was sunk by Japanese bombers. The Japanese raised her and used her as a battery ship until she was sunk again by Allied aircraft in 1943.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Armored cruiser (pantserschip). Coastal defence ship.</p> <p>Built: 1908-1910 in Amsterdam. The last big warship built by The Royal Dutch navy.</p> <p>Length: 101.5</p> <p>Beam: 17.1</p> <p>Draugth: 6.15</p> <p>Complement : 448</p> <p>Armament: 2&times; 280mm (11inch), 4 &times; 150mm (6 in.), 10 &times; 75mm (3 in.) and 4 &times; 37 mm guns.</p> <p>Speed: 16 knots.</p> <p>Displaced: 6.530 t.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000497.jpg\" alt=\"De Zeven Provinci&euml;n.\" height=\"260\"><figcaption class=\"img-description\">De Zeven Provinci&euml;n.</figcaption></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.defensie.nl/organisatie/marine/eenheden/schepen/zr-ms-de-zeven-provincien\">Hr.Ms. De zeven provincien</a></li></ul></div>\n",
+ "code": "de-zeven-provincien-1943",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2011-05-18 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1908",
+ "firstyearend": null,
+ "id": "268",
+ "lastdate": "1942-02-18",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-8.0830000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Westervaartwater, Netherlands",
+ "lon": "114.4420000",
+ "modified_on": "2024-08-16 18:55:40",
+ "name": "De Zeven Provinciën",
+ "type": "wreck"
+}

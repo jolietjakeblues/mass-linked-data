@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: linieschip rate 6<br>Built: een werf in Amsterdam, 1679<br>Owner: Admiraliteit Amsterdam<br>Dimensions: 132 x 32.5 x 14 ft<br>Complement: 190<br>Master: Hooft , Jan, Erasmus Reyning (1697)<br>Armament: 46</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>James C. Bender.,  Dutch Ships 1600-17 00</em></li><li><em>Schependocumentatie NIMH</em></li></ul></div>\n",
+ "code": "nijmegen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-10 10:46:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1679",
+ "firstyearend": null,
+ "id": "1040",
+ "lastdate": "1697-02-04",
+ "lastyear": "1697",
+ "lastyearend": null,
+ "lat": "43.4410128",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bilbao coast reef, Spain",
+ "lon": "-2.9369888",
+ "modified_on": "2025-06-09 13:25:26",
+ "name": "Nijmegen",
+ "type": "wreck"
+}

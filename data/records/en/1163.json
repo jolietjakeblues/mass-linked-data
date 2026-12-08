@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: fluytship<br>Built: yard Hoorn, 1717<br>Owner: DEIC chamber Hoorn<br>Length: 130<br>Tonnage: 300 last<br>Complement: 70 crew, 10 soldiers, 2 passengers (1722)<br>Master: Pieter Rus</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97387\">DAS 6522.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0078?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol. 75</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/72/file/NL-HaNA_1.11.06.18_72_0025?eadID=1.11.06.18&amp;unitID=72&amp;query=\">Dagregister Kaap 24-2-1722</a></li></ul></div>\n",
+ "code": "huis-te-foreest",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-25 10:36:34",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1717",
+ "firstyearend": null,
+ "id": "1163",
+ "lastdate": "1722-01-17",
+ "lastyear": "1722",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan",
+ "lon": null,
+ "modified_on": "2025-03-31 17:21:21",
+ "name": "Huis te Foreest",
+ "type": "wreck"
+}

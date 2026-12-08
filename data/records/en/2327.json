@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Schotse Lorredraaier</em></strong> was initially an English smuggler called the <em>Brittannia Galley</em> and was commandeered by Simon Hill. The vessel fell into the hands of the VOC in Batavia when the English crew turned themselves in to the authorities. After an investigation, many of the crew found employ in the service of the VOC or sailed onwards towards the East to engage in trade.</p> <p>The name <em>Schotse Lorredraaier</em> roughly translates to &lsquo;Scottish interloper&rsquo; as a reminder of the origin of the vessel. It was then sent from Batavia to Zeeland, where it was readied for its first outward journey under the VOC flag.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The <em>Schotsche Lorredraaier</em> was on an outward-bound journey from the Netherlands to Batavia when she was caught in the gale of 17th June 1722. She broke adrift on the night of 16/17 June and was destroyed in a collision with 2 other ships, the <em>Rotterdam</em> and the <em>Standvastigheid</em>. The next morning all that remained of the vessels were the crushed fragments lying on the beach between the Salt River and the Castle.</p> <p>There were only 45 survivors from the combined crews of 505 from the three vessels. Only 17 of the Schotse Lorrendraaier's crew survived.</p> <p>The gale of 17 June 1722 saw 10 vessels being wrecked during a severe north-westerly gale in Table Bay, with 8 of these vessels belonging to Dutch authorities. This event saw one of the highest losses of life in the history of the Cape in a single event, with 660 casualties. Over &pound;250,000 of goods were lost, which is a vast amount in today&rsquo;s figures!</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Adriaan Heijpe</td></tr><tr><th scope=\"row\">People on board</th><td>47</td></tr><tr><th scope=\"row\">Length</th><td>97 feet (29.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>31 ton (16 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The <em>Schotse Lorredraaier</em> was found in pieces on the shore the morning after the storm and, as such, was likely taken apart for scraps. It is unlikely that anything of the wreckage remains. Moreover, the site where the wreckage would be, if anything remains, lies underneath reclaimed land.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93540\">DAS 2492.1</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=645&amp;accessor=search_in_text&amp;source=7&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%\">Generale missiven, Deel 7, 632</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/72/file/NL-HaNA_1.11.06.18_72_0102?eadID=1.11.06.18&amp;unitID=72&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap 17-6-1722</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li>Negrón, R. (2018)<br /><em>The Schotse Lorrendraaier. [Unpublished paper]</em><br />Leiden University.</li><li>Abraham Storck<br /><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/A_Dutch_Yacht_before_the_Wind_in_a_Harbour_RMG_BHC0919.tiff/lossy-page1-640px-A_Dutch_Yacht_before_the_Wind_in_a_Harbour_RMG_BHC0919.tiff.jpg\">A Dutch Yacht before the Wind in a Harbour</a></li><li><em>SAHRA Database</em></li></ul></div>\n",
+ "code": "schotse-lorredraaier",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2020-11-22 10:44:10",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1715",
+ "firstyearend": null,
+ "id": "2327",
+ "lastdate": "1722-06-17",
+ "lastyear": "1722",
+ "lastyearend": null,
+ "lat": "-33.9241000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tafelbaai, South Africa",
+ "lon": "18.4343000",
+ "modified_on": "2024-10-15 08:46:30",
+ "name": "Schotse Lorredraaier",
+ "type": "wreck"
+}

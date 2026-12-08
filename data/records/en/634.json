@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The fluyt the Juffer wrecked on a reef south of Sulawesi on March 4 1650 when a convoy of five ships (the Tijger, Luipaard, Bergen op Zoom, Aagtekerke and the Juffer) set off for Ternate. All ships were lost. The crew was rescued and most of the cargo retained.</p> <p>The remaining cargo was brought to Ternate by the Concordia. The crew of the ships went to Batavia with a self-built ship from the wreckage, called 't Jagt van Vijven.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>480 ton (240 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Huygens ING<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91753\">DAS 0636.1</a></li><li>Coolhaas, W. Ph.<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=484&amp;accessor=search_in_text&amp;source=2&amp;accessor_href=search_in_text%2Findex_html%3Fsearch_term%253Austring%253Autf-8%3DJuffer%26source_id%3D&amp;size=1219&amp;view=imagePane\">Generale missiven van gouverneurs-generaal en raden aan heren XVII der Verenigde Oostindische Compagnie</a></li><li><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.02/invnr/1179B/file/NL-HaNA_1.04.02_1179B_0405?eadID=1.04.02&amp;unitID=1179B&amp;query=1179A\">NL-HaNA_1.04.02_1179B_0405 (copie daghregister 1650)</a></li></ul></div>\n",
+ "code": "juffer",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-10 12:22:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1644",
+ "firstyearend": null,
+ "id": "634",
+ "lastdate": "1650-03-04",
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "-5.3643855",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sagori, A reef near pulau Kabaena, Indonesia",
+ "lon": "121.7342605",
+ "modified_on": "2024-07-06 17:21:58",
+ "name": "Juffer",
+ "type": "wreck"
+}

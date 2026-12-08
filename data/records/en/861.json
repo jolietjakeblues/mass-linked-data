@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type of ship: hekboot<br>Built: Yard Enkhuizen, 1721<br>Owner: VOC Chamber Enkhuizen</p> <p>Tonnage: 600, 300 last<br>Master:&nbsp;Wouter Brand</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97509\">DAS 6644.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/14692/file/NL-HaNA_1.04.02_14692_0001?eadID=1.04.02&amp;unitID=14692&amp;query=\">NL-HaNA_1.04.02_14692_0001</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/76/file/NL-HaNA_1.11.06.18_76_0026?eadID=1.11.06.18&amp;unitID=76&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap 27-1-1726</a></li></ul></div>\n",
+ "code": "agatha-1721",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-23 14:41:39",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1721",
+ "firstyearend": null,
+ "id": "861",
+ "lastdate": "1726-01-01",
+ "lastyear": "1726",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indisch Oceaan",
+ "lon": null,
+ "modified_on": "2025-02-19 17:49:17",
+ "name": "Agatha",
+ "type": "wreck"
+}

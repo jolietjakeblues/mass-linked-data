@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Wapen of Rotterdam</p> <p>The ship took refuge at Ronas Voe the Shetland Islands in December 1673, where it was taken by the English (Newcastle, Cambridge and Crown) in February 1674 <br>Renamed <em><strong>Arms of Rotterdam</strong></em> 3th rate ship 60 guns.<br>Refitted as an unarmed Hulk in 1675. Broken up, Chatam 1703.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Rotterdam, 1666<br>Length: 160<br>Tonnage: 562 last<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92340\">DAS 1257.3</a></li><li><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=3127\">Arms of Rotterdam</a></li></ul></div>\n",
+ "code": "wapen-van-rotterdam-1666",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-04-01 12:10:29",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1666",
+ "firstyearend": null,
+ "id": "1277",
+ "lastdate": null,
+ "lastyear": "1703",
+ "lastyearend": null,
+ "lat": "60.5115390",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Heylor, Shetland, United Kingdom",
+ "lon": "-1.4676876",
+ "modified_on": "2025-07-21 12:12:13",
+ "name": "Wapen van Rotterdam",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Dutch east indiaman<br>Built: yard in Enkhuizen, 1766<br>VOC chamber of Enkhuizen<br>Length: 140 ft<br>Tonnage: 1150 tons, 425 last<br>Complement: 116 (last voyage)<br>Master: Gerrit Evertz. Popta</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>140 Amsterdam&nbsp;feet (39.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>39 Amsterdam&nbsp;feet (11 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/98797\">Details of voyage 7977.3 from Batavia</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/3447/file/NL-HaNA_1.04.02_3447_0963\">NA_1.04.02 3447 0963</a></li></ul></div>\n",
+ "code": "duivenbrug",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-18 16:58:20",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1766",
+ "firstyearend": null,
+ "id": "771",
+ "lastdate": "1777-05-15",
+ "lastyear": "1777",
+ "lastyearend": null,
+ "lat": "30.2651238",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Spain",
+ "lon": "-16.9136876",
+ "modified_on": "2026-10-21 12:02:25",
+ "name": "Duivenbrug",
+ "type": "wreck"
+}

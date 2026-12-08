@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Het Wapen van Veere was a fluyt ship in the service of the VOC.</p> <p>The return fleet that departed from Batavia on February 4, 1673, was attacked off Saint Helena in May 1673 by an English naval squadron.</p> <p>Abraham Huibrechtsen, the commander of the return fleet, was the skipper of Het Wapen van Veere.</p> <p>Het Wapen van Veere, De Alphen, and fluyt Europa were captured off Saint Helena and taken to England. For the full story regarding the English action, see <a href=\"https://mass.cultureelerfgoed.nl/alphen\">De Alphen</a>.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Huibregtsen, Abraham</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96556\">DAS 5647.3</a></li><li>Kitching, G.C. (1950)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000319.pdf\">The loss and recapture of St. Helena, 1673</a><br />The Mariner's Mirror<br />pp 58-68</li></ul></div>\n",
+ "code": "wapen-van-ter-veere",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-02-15 16:30:57",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1667",
+ "firstyearend": null,
+ "id": "2449",
+ "lastdate": null,
+ "lastyear": "1673",
+ "lastyearend": null,
+ "lat": "-8.1328044",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan, Ascension, St Helena Ascension and Tristan da Cunha",
+ "lon": "-14.2038226",
+ "modified_on": "2026-06-04 07:35:51",
+ "name": "Wapen van ter Veere",
+ "type": "wreck"
+}

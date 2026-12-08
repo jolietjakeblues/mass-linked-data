@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Hoorn, 1711<br>Length: 130 ft.<br>Tonnage: 300<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97254\">DAS 6389.2</a></li></ul></div>\n",
+ "code": "oude-zijpe",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-05-23 09:40:29",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1711",
+ "firstyearend": null,
+ "id": "1320",
+ "lastdate": null,
+ "lastyear": "1717",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": " Indische Oceaan",
+ "lon": null,
+ "modified_on": "2026-10-21 14:16:30",
+ "name": "Oude Zijpe",
+ "type": "wreck"
+}

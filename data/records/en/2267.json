@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On its voyage from Bahia Blanca to Rotterdam the TARA was sunk on 21 February 1940 in the Atlantic Ocean 60 miles south-west of Cape Finisterre in positions 42-49 N and 10-13 WL by the German submarine U 50, and lost. All 35 persons on board the Tara came ashore safely.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Vrachtschip</p> <p>Built: Machinefabriek en Scheepswerf van P. Smit Jr. N.V., Rotterdam,</p> <p>Owner: N.V. Maatschappij Vrachtvaart, Rotterdam, Netherlands<br>Length 1: 406.0 Feet (British) Registered<br>Beam: 54.1 Feet (British) Registered<br>Depth: 25.2 Feet (British) Registered</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Breedijkl, M.</td></tr><tr><th scope=\"row\">People on board</th><td>45</td></tr><tr><th scope=\"row\">Power</th><td>2070 hp</td></tr><tr><th scope=\"row\">Tonnage</th><td>4760 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=6405\">Tara</a></li></ul></div>\n",
+ "code": "tara-1929",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-23 14:22:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1926",
+ "firstyearend": null,
+ "id": "2267",
+ "lastdate": "1940-02-21",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "41.9567711",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cape Finisterre, Spain",
+ "lon": "-12.2265640",
+ "modified_on": "2025-06-11 19:58:20",
+ "name": "Tara",
+ "type": "wreck"
+}

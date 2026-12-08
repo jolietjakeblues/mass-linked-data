@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type:<br>Built: DEIC yard Amsterdam, in 1707<br>Owner: DEIC chamber Zeeland<br>Length: 145 ft<br>Tonnage: 400 last (800 ton)<br>Complement: 90 (1722)<br>Master: Kornelis van Reet</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Cornelis van Reet</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97378\">DAS 6513.5</a></li><li>Dagregister Kaap 3-3-1722<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/72/file/NL-HaNA_1.11.06.18_72_0032?eadID=1.11.06.18&amp;unitID=72&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">NL-HaNA_1.11.06.18_72_0032</a></li></ul></div>\n",
+ "code": "samson-1707",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-19 11:17:44",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1707",
+ "firstyearend": null,
+ "id": "1229",
+ "lastdate": "1722-01-17",
+ "lastyear": "1722",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indian Ocean",
+ "lon": null,
+ "modified_on": "2025-02-22 12:51:15",
+ "name": "Samson",
+ "type": "wreck"
+}

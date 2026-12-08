@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Alkmaar </em>was a frigate of the Dutch Noorderkwartier Admiralty. It was in service from 1639 until 1653 under captain Capelman.</p> <h2>Battle of the Downs</h2> <p>The ship fought in the Battle of the Downs on October 21st 1639. The Spanish Armada was trapped and was definitively beaten by the Dutch fleet.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001587.jpg?modifiedon=1705654377\" alt=\"A drawing of a frigate seen from the port quarter.\"> <div class=\"img-source\">National Maritime Museum, Greenwich</div> <figcaption class=\"img-description\">Portrait of the 'Overijssel', Willem van de Velde the Younger, ca. 1665. The Overijssel was a comparable vessel to the Alkmaar.</figcaption> </figure> <h2>First Anglo-Dutch War</h2> <p>In 1652, the <em>Alkmaar </em>was still active after a long life of service. The commanding officer of the ship in 1639 was Jan Warnaetsz. Capelman. He was still its commander in 1652, which is quite unique.</p> <p>In the mean time, war had broken out with England. The <em>Alkmaar</em> was engaged in a cruising mission in The English Chanel when she was captured on 22 June 1652.</p> <p><em>26 officers as wel as sailors of captain Warnaetsz. were released from English captivity. <a title=\"Admiraliteitsarchief\" href=\"https://htrhub.dekok.xyz/document/admiraliteiten/dnHZXTy9?query=Capelman&amp;page=1&amp;position=0&amp;spelling=1&amp;sensitivities=1&amp;invFrom=1&amp;invTo=630\">1</a><br></em></p> <p>This makes it clear that the ship had fallen into English hands. The Alkmaar still appears on a fleet list of June 30th, 1652. After this, there are no more references to the ship.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Armament: 28 cannon</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan Warnaertsz. Capelman</td></tr><tr><th scope=\"row\">People on board</th><td>95</td></tr><tr><th scope=\"row\">Length</th><td>116 Amsterdam&nbsp;feet (32.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The ship was most likely taken by the English but it is not clear what became of it.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nationaal Archief, Staten Generaal<br /><a href=\"https://www.htrhub.nl/document/statengeneraal/gy2voEkWIej?query=Gerrit%20Femmesz.&amp;page=2&amp;position=3&amp;spelling=2&amp;sensitivities=1,2&amp;semantic=1&amp;collections=statengeneraal%2Cadmiraliteiten\">ref. no. 5553, pp scan272</a></li><li>Gerhard de Kok, HTR Hub<br /><a href=\"https://htrhub.dekok.xyz/document/admiraliteiten/dnHZXTy9?query=Capelman&amp;page=1&amp;position=0&amp;spelling=1&amp;sensitivities=1&amp;invFrom=1&amp;invTo=630\">De Maze, Resolutiën</a></li></ul></div>\n",
+ "code": "alkmaar-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-10-21 11:12:35",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1639",
+ "firstyearend": null,
+ "id": "4313",
+ "lastdate": null,
+ "lastyear": "1652",
+ "lastyearend": null,
+ "lat": "50.4848155",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Het Kanaal",
+ "lon": "-1.0920280",
+ "modified_on": "2026-11-22 18:38:39",
+ "name": "Alkmaar",
+ "type": "wreck"
+}

@@ -1,6 +1,6 @@
 {
  "author": "Gijs Gietema",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het schip <em><strong>Polanen</strong></em> maakte drie succesvolle reizen naar Oost-Indi&euml; en terug naar de Republiek. Op 21 november 1748 verliet het schip Texel voor de vierde reis. Meester Adriaan Waag overleefde de reis niet; hij werd opgevolgd door Hilde Hendriksz Hoek. Polanen deed niet de Kaap aan maar False Bay en kwam op 25 september 1749 in Batavia aan. Op 11 juni 1753 verging het schip nabij een plaats, genaamd \"Carpettie\". Dit zou &lsquo;Calpettij&rsquo; kunnen zijn, het huidige schiereiland Kalpitiya.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het schip <em><strong>Polanen</strong></em> maakte drie succesvolle reizen naar Oost-Indi&euml; en terug naar de Republiek. Op 21 november 1748 verliet het schip Texel voor de vierde reis. Meester Adriaan Waag overleefde de reis niet; hij werd opgevolgd door Hilde Hendriksz Hoek. Polanen deed niet de Kaap aan maar False Bay en kwam op 25 september 1749 in Batavia aan.</p> <p>Op 11 juni 1753 vertrok de Polanen geladen met 18 kisten zilver en P<em>erzisch Ropijen</em> van Colombo Ceylon naar Bengalen. Het schip strandde bij de plaats <em>Talleweriemoendel </em>vlakbij het fort &lsquo;<em>Calpettij</em>&rsquo;.* Na enkele dagen is het schip gebarsten en gezonken</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004626.jpg\" alt=\"\"> <div class=\"img-source\">NA_4.VELH_112</div> <figcaption class=\"img-description\">Deel van west Ceylon</figcaption> </figure> <p><em>Bij X is de Polanen gestrand en vergaan.</em></p>  <p class=\"note\"><em>*) Calpitij is het VOC fort dat de haven van Calpity en de kaneel uitvoer van Ceylon beheerste.</em></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2812/file/NL-HaNA_1.04.02_2812_0076\">NL-HaNA_1.04.02_2812_0076</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0149?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 146</a></li></ul></div>\n",
  "code": "polanen",
  "country": "Nederland",
  "countrycode": "NL",
@@ -14,14 +14,14 @@
  "lastdate": null,
  "lastyear": "1753",
  "lastyearend": null,
- "lat": "8.4920000",
+ "lat": "8.1134925",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "Kalpitiya, Sri Lanka",
- "lon": "79.7750000",
- "modified_on": "2025-01-07 13:05:01",
+ "location": "Talawila, Sri Lanka",
+ "lon": "79.6976522",
+ "modified_on": "2026-01-12 14:53:20",
  "name": "Polanen",
  "type": "wreck"
 }

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The German schip <strong><em>Nordmark</em></strong> was seized on 10 May 1940 at Tandjong Priok, Batavia by the Netherland Royal Navy and renamed Mandalika.</p> <p>Between 00.24 and 00.29 hours on 19 March 1941, U-105 fired torpedoes at convoy SL-68 from within convoy columns and reported two ships sunk and another probably damaged. However, only the Mandalika (Master Leonardus Theodorus Marie Ouwerkerk) was hit on the port side near the engine room by one torpedo. The crew abandoned ship in several lifeboats as the ship slowly sank about 100 miles northeast of Cape Verde Islands. Three crew members were lost. The survivors were picked up by HMS Marguerite (K 54) (LtCdr A.N. Blundell, RNR).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: steamer, cargo<br>Built: Flensburger Schiffbau-Gesellschaft m.b.H. &amp; Co K.G. (D), 1930<br>Owner 1: Hamburg-Amerikanische Packetfahrt A.G., Hamburg (D)<br>Owner 2: From 10th may 1940 Rotterdamsche Lloyd, Rotterdam N.V. (NL)<br>Dimensions: 145.50 x 19.30 x 8.60 Meters<br>Tonnage: 7749<br>Propulsion: steam turbine<br>Speed: 14<br>Complement: 61<br>Master: Leonardus Theodorus Marie Ouwerkerk</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>3 crew members died:</p> <p>G. de Boer 4e machinist<br>.A. Gerritsma ass. machinist<br>J. van Maarschalkerwaard ass. mac</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://uboat.net/allies/merchants/ship/828.html\">Mandalika (Dutch Steam merchant)</a></li><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 82</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=3946\">Maritiem Historische Data ID 3946</a></li></ul></div>\n",
+ "code": "mandalika-3",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2020-01-22 13:22:38",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1930",
+ "firstyearend": null,
+ "id": "1088",
+ "lastdate": "1941-03-18",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "17.8640956",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "CÃ´te d'Ivoire",
+ "lon": "-22.0056150",
+ "modified_on": "2025-06-09 16:04:20",
+ "name": "Mandalika",
+ "type": "wreck"
+}

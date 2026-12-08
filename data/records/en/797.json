@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: flute ship?<br>Yard: VOC yard Middelburg, VOC Chamber Zeeland<br>Length: 130 ft<br>Tonnage: 540<br>Complement: 100<br>Master: Kornelis Stevens</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Chevalier, Jacob</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/94630\">DAS 3568.5</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=383&amp;accessor=search_in_text&amp;source=13&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%2\">Generale missiven Deel 13, 372</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8270/file/NL-HaNA_1.04.02_8270_0133\">NL-HaNA_1.04.02_8270_0133</a></li></ul></div>\n",
+ "code": "ouwerkerk-1758",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-04 11:21:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1738",
+ "firstyearend": null,
+ "id": "797",
+ "lastdate": null,
+ "lastyear": "1758",
+ "lastyearend": null,
+ "lat": "-5.6363912",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "liukangloe, SPhaere mundi eiland, Indonesia",
+ "lon": "120.4439169",
+ "modified_on": "2025-06-02 11:37:26",
+ "name": "Ouwerkerk",
+ "type": "wreck"
+}

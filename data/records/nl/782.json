@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het jacht <em>Wieringen</em> vertrok 12 oktober 1627 naar Azi&euml;.<a href=\"https://www.vocsite.nl/schepen/11183/\">&sup1; </a>Ze bleef dienst doen. in de intra-Aziatische handel van de VOC. Een Nederlandse vloot onder leiding van Cornelis Symonz van der Veer, die bestond uit 25 grote en kleine schepen verscheen eind mei 1636 voor de Portugese stad Malakka in Maleisi&euml;. De VOC was er al lang op gebrand de stad in te nemen en zo de straat van Malakka te beheersen.</p> <p>Bij het daarop volgende treffen op 2 juni met Portugese schepen werden drie Portugese schepen to zinken gebracht. Aangenomen wordt dat een van de Portugese schepen de <em>Madre De Dios</em> was waar 400 man mee ten onder ging. <br>Tijdens de beschietingen vatte ook de Wieringen vlam en zonk. Slechts 14 van de 50 bemanningsleden overleefden.</p> <p>De Wieringen werd in 2004 teruggevonden nabij Tanjung Kling.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>75</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91393\">DAS 0355.1.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het jacht <em>Wieringen</em> vertrok 12 oktober 1627 naar Azi&euml;.<a href=\"https://www.vocsite.nl/schepen/11183/\">&sup1; </a>Ze bleef dienst doen. in de intra-Aziatische handel van de VOC. Een Nederlandse vloot onder leiding van Cornelis Symonz van der Veer, die bestond uit 25 grote en kleine schepen verscheen eind mei 1636 voor de Portugese stad Malakka in Maleisi&euml;. De VOC was er al lang op gebrand de stad in te nemen en zo de straat van Malakka te beheersen.</p> <p>Bij het daarop volgende treffen op 2 juni met Portugese schepen werden drie Portugese schepen to zinken gebracht. Aangenomen wordt dat een van de Portugese schepen de <em>Madre De Dios</em> was waar 400 man mee ten onder ging. <br>Tijdens de beschietingen vatte ook de Wieringen vlam en zonk. Slechts 14 van de 50 bemanningsleden overleefden.</p> <p>De Wieringen werd in 2004 teruggevonden nabij Tanjung Kling.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>75</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91393\">DAS 0355.1</a></li><li>Stadsarchief Rotterdam, 18<br /><a href=\"https://hdl.handle.net/21.12133/963249DD764B46A0B1AB69DC3458FE90\">ref. no. 112, pp 88-89</a></li></ul></div>\n",
  "code": "wieringen",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Tanjung Kling, Malacca, Maleisië",
  "lon": "102.1547928",
- "modified_on": "2025-01-10 16:15:19",
+ "modified_on": "2026-09-17 17:34:02",
  "name": "Wieringen",
  "type": "wreck"
 }

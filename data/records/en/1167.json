@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: yard Amsterdam, 1674<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Barent Boogaert</td></tr><tr><th scope=\"row\">People on board</th><td>214</td></tr><tr><th scope=\"row\">Length</th><td>150 Amsterdam&nbsp;feet (42.5 m)</td></tr><tr><th scope=\"row\">Width</th><td>37 &frac12; Amsterdam&nbsp;feet (10.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1018 ton (509 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92682\">Details of voyage 1622.5 from Texel to Batavia</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000106.pdf\">NA 1.04.02 (VOC) 8171, scan 26 Missive van Macasar naar Batavia 4-5-1697</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0171?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol. 168</a></li><li>Pieter van Dam<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=521&amp;accessor=toc&amp;source=1&amp;view=\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.1  482</a></li></ul></div>\n",
+ "code": "zilverstein",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-25 11:39:43",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1674",
+ "firstyearend": null,
+ "id": "1167",
+ "lastdate": "1697-03-29",
+ "lastyear": "1697",
+ "lastyearend": null,
+ "lat": "-5.5339625",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tanakeke, Indonesia",
+ "lon": "119.2673674",
+ "modified_on": "2025-06-30 18:07:13",
+ "name": "Zilverstein",
+ "type": "wreck"
+}

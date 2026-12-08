@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Keizerin was a flute ship in the service of the Dutch West India Company (WIC). On July 14th ,1640, admiral Cornelis Jol departed from the WIC headquarters in Recife (Brazil) towards Cuba. From Cura&ccedil;ao, two WIC yachts and six commissioned privateers (temporarily contracted privateers) joined the fleet. So the fleet for Cuba consisted of a total of 32 ships. The goal was to intercept the Spanish silver fleet that gathered every year near Havana for the big crossing to Spain.</p> <p>On September 1st, 1640, the fleet arrived north of Havana. There, the ships were divided in squadrons to cruise between Florida and Cuba to await the Spanish silver fleet.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004232.png\" alt=\"A modern map in colour showing shipping routes\"> <div class=\"img-source\">RCE</div> <figcaption class=\"img-description\">A map of the situation around Cuba in 1640. The ships from Honduras, Tiera Firme and Nueva Hispania usually gathered in the bay of Havana. In September, Jol's fleet (red square) blocked the route to Havana. The Keizerin stranded on the coast west of Havana (red triangle). Map by Will Brouwers.</figcaption> </figure> <p>On September 12th, a storm broke out that lasted for three days. The fleet was scattered and for ships stranded on the coast of Cuba between Havana and Mariel, according to a document from the WIC archives:</p> <p>''<em>[...] That they, cruising before Havana, were overrun by a large storm from the north, because of which four ships, the Alckmaer, Bul, Keiserinne and the Cattenbauw were pushed to the coast of Cuba and were lost, so that this, their done expedition, was unlucky.</em>\" <a title=\"WIC archive\" href=\"https://cultureelerfgoed.info/mass/?file=00000265.pdf\">(1)</a></p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001396.jpg?modifiedon=1705654367\" alt=\"Painting of a ship with a rolling landscape and two large mountains in the background.\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">Gezicht op Havana door Johannes Vingboons, ca. 1665</figcaption> </figure> <h2>Aftermath</h2> <p>After the storm, according to Jol's accounting, the fleet had 690 soldiers and 1938 sailors left. Cornelis Jol was no longer able to exact force. The attempt to conquer the Spanish silver fleet had failed. With this, Piet Hein remained the only one to have ever conquered a Spanish silver fleet (that was in the year 1628).</p> <h2>Prisoners</h2> <p>In total, on the beach near Mariel, 261 Dutchmen were taken prisoner. 48 iron and 17 bronze cannons were taken from the ships. Where possible, the sails, ropes and masts were taken from the ships, and the remains were burned.</p> <p>Admiral Jol proposed a prisoner exchange on September 20th. Governor Don Alvaro declined and the prisoners were sent to Spain. Some survivors of the Keizerin returned to the Netherlands after much wanderings.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Tonnage: 200 <em>last</em></p> <p>Crew: 122</p> <p>Armament: 22 cannon (6 bronze)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Archivo General de Indias. Audiencia de Santo Domingo. Legajo: 101. No.: 143B. Fecha: 11 de septiembre de 1640. OWIC 1.05.01.01. 68, 1567, fol 123.</em></li><li>Nationaal Archief, Den Haag, OWIC 1.05.01.01<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000266.pdf\">ref. no. 55, 43</a></li><li><em>OWIC 1.05.01.01. 85, Generale brief (duplicaat) van gouverneur-generaal Johan Maurits van Nassau en raden aan de vergadering van de Heren XIX. 1640 september 13, schepenlijst.</em></li></ul></div>\n",
+ "code": "keizerin",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-03-28 13:42:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1630",
+ "firstyearend": null,
+ "id": "611",
+ "lastdate": "1640-11-12",
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "23.0191813",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Herradura, Cuba",
+ "lon": "-82.9148483",
+ "modified_on": "2026-09-12 20:03:44",
+ "name": "Keizerin",
+ "type": "wreck"
+}

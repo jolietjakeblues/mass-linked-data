@@ -1,0 +1,27 @@
+{
+ "author": "Cimberly Symister",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Several small tugboats were built with the arrival of the&nbsp;Shell on Cura&ccedil;ao. Around 1989 three of the tugboats were sunk as diving objects. This Tugboat has suffered damage while carrying out work in the harbour</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Tugboat of&nbsp;de Cura&ccedil;ao Scheepvaart Maatschappij (C.S.M).</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "tugboat-caracasbaai",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-16 13:41:50",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "931",
+ "lastdate": null,
+ "lastyear": "1989",
+ "lastyearend": null,
+ "lat": "12.0685791",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Willemstad, Curaçao",
+ "lon": "-68.8620071",
+ "modified_on": "2026-05-08 18:08:15",
+ "name": "Tugboat Caracasbaai",
+ "type": "wreck"
+}

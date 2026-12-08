@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On 13 May 1940, Bussum was bombed and badly damaged by German aircraft north of the West Hinder Lightship. The crew abandoned ship and was picked up by the French torpedo boat Bouclier. The ship was taken in tow by HMS Harrier (J 71) (LtCdr B.L. Clark, RN (retired)), later relieved by HMS Lady Brassey and arrived at London on 18 May. She was repaired and returned to service in July 1940.</p> <p>At 21.05 hours on 23 Nov 1940 the Bussum in convoy SC-11 was hit in the bow by the last torpedo of U-100 about 90 miles west of Tory Island and foundered later in 55&deg;37N/08&deg;42W. The entire crew was rescued by HMCS Ottawa (H 60) (Cdr E.R. Mainguy, RCN).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Steamer, Cargo vessel<br>Built: Completed 1917 - A. Vuijk &amp; Zonen, Capelle an der Ijssel <br>Owner: Stoomvaart Mij Oostzee NV (Vinke &amp; Co), Amsterdam<br>Dimensions: 360.00 x 48.20 x 22.80 Feet (British) Registered<br>Tonnage: 3,636 tons<br>Master: L. Wulp</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "bussum",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-06 11:46:29",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1917",
+ "firstyearend": null,
+ "id": "1015",
+ "lastdate": "1940-11-23",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "55.4902662",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Atlantic Ocean",
+ "lon": "-8.9099118",
+ "modified_on": "2025-06-09 12:54:02",
+ "name": "Bussum",
+ "type": "wreck"
+}

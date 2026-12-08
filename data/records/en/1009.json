@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Soesterberg was in convoy SC-7. On 19 october the convoy was attacked by the U101. The Soesterberg was hit. The explosion of the torpedo that hit Soesterberg blew four men overboard and wrecked the starboard lifeboat. <br>While three gunners left the ship on a raft, the rest of the crew abandoned ship in the port lifeboat. After a headcount revealed that the men from the engine room were missing, the master and the first mate reboarded the vessel and unsuccessfully tried to locate them,</p> <p>A stoker from Soesterberg was later picked up by a lifeboat from Empire Brigade, which had been sunk by U-99 (Kretschmer) at the same time like Soesterberg. The survivors were picked up by HMS Leith (L 36) (Cdr R.C. Allen, RN) and landed at Liverpool.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Steam merchant<br>Built: Antwerp Engineering Co Ltd, Hoboken , 1927<br>Owner: Stoomboot Mij Hillegersberg NV (Vinke &amp; Co), Rotterdam <br>Dimensions: 84.89 x 12.24 x 6.27 meter Registered<br>Tonnage: 1891<br>Propulsion: Steam, Triple Expansion, Power: 1250<br>Complement: 25 (6 dead and 19 survivors).<br>Master: D. de Jong</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Sank 50 miles from Roackall Rock ( 57.12&deg; N / 10.43&deg; W). <br><br>Zes crewmembers died.</p> <p>N. Meyer, 1e machinist<br>E. M. Rieffe, 3e machinist<br>W. van Elst, kok<br>W. van Eijk hutjongen<br>A. H.A. Verbruggen donkeyman<br>B. Raymond, tremmer</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 43</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li><li><a href=\"https://uboat.net/allies/merchants/ship/616.html\">U boat net</a></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=6036\">Maritiem Historische Data ID 6036</a></li></ul></div>\n",
+ "code": "soesterberg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-05 14:27:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1927",
+ "firstyearend": null,
+ "id": "1009",
+ "lastdate": "1940-10-18",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "57.0243889",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Atlantic Ocean",
+ "lon": "-10.7358393",
+ "modified_on": "2025-06-09 12:48:51",
+ "name": "SS Soesterberg",
+ "type": "wreck"
+}

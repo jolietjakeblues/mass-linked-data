@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Dit schip is gevonden op kavel C18 in Oostelijk Flevoland, aan de Zilverschoonlaan in de gemeente Lelystad. Het wrak is in 1983 verkend en 1994 vond een herverkenning plaats. Het scheepswrak lag recht in de bodem en was redelijk compleet. Er kon worden vastgesteld dat het ging om een karveel gebouwd vissersschip van het type waterschip. Waterschepen waren de grootste en belangrijkste vissersschepen van de Zuiderzee gedurende de 16de en 17de eeuw. Ze zijn voorzien van een bun gevuld met water, waar de gevangen vis levend in vervoerd kan worden. De vroegste types waterschepen werden overnaads gebouwd, maar vanaf het tweede kwart van de zestiende eeuw werden deze schepen karveel gebouwd, dat wil zeggen gladboordig. Dit waterschip was een groot waterschip met een lengte van 19,80 meter en een breedte van 6,45 meter. Uit de verstoring van het bodemprofiel ter plaatse blijkt dat het schip tegen het einde van de 16de eeuw is vergaan.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Een karveel gebouwd waterschip uit de zestiende eeuw, Lelystad</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"nl\"><figure class=\"img-wrapper\"><img src=\"/photos/l/00002082.jpg\" alt=\"foto van een opgegraven houten Waterschip\"> <div class=\"img-source\">Batavialand te Lelystad, Maritiem Archeologisch Depot</div> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-27x-pq75\">Opgravingsdocumentatie scheepswrak OC18</a></li></ul></div>\n",
+ "code": "oc18",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-14 16:35:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2129",
+ "lastdate": null,
+ "lastyear": "1600",
+ "lastyearend": null,
+ "lat": "52.4908800",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lelystad, Netherlands",
+ "lon": "5.4555700",
+ "modified_on": "2025-06-11 17:40:31",
+ "name": "OC18",
+ "type": "wreck"
+}

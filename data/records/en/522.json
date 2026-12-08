@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship was first called <em>Eendracht</em> and made four return voyages to the East Indies under that name. On 20 May 1754 she left Texel under the name <em>Elswoud&nbsp;</em>for her fifth voyage. On 9 January 1756, the ship was wrecked en route from Batavia (Jakarta) to Siam (Thailand), on a small island 8 miles south of Batticaloa (in Sri Lanka). The crew was saved except for two or three men.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001210.jpg\" alt=\"Replica of a Dutch East Indiaman (the Amsterdam) at the National Maritime Museum in Amsterdam.\" height=\"2304\"><div class=\"img-source\">Wikimedia Commons</div><figcaption class=\"img-description\">Replica of a Dutch East Indiaman (the Amsterdam) at the National Maritime Museum in Amsterdam.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>VOC Chamber: Amsterdam</p> <p>Yard: Amsterdam</p> <p>Crew: 291-364</p> <p>Tonnage: 1150 tons, 575 <em>last</em></p> <p>Master on final voyage: Dirk Stijve</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Dirk Stijven</td></tr><tr><th scope=\"row\">Length</th><td>150 feet (45.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1150 ton (575 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000253.jpg\">NA 1.04.11.01.01. 551-40, Lijst van alle zoodanige Schepen</a></li></ul></div>\n",
+ "code": "elswoud",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-05-19 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1742",
+ "firstyearend": null,
+ "id": "522",
+ "lastdate": "1756-01-09",
+ "lastyear": "1756",
+ "lastyearend": null,
+ "lat": "7.6092045",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Baticaloa t.h.v., Sri Lanka",
+ "lon": "81.8377840",
+ "modified_on": "2024-08-09 09:53:48",
+ "name": "Elswoud",
+ "type": "wreck"
+}

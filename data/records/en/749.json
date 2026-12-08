@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>NA, Den Haag, OWIC, 1.05.01.01, 57. 185.</em></li><li><em>Lijst van schepen en jachten te Brazilië. [1639]</em></li></ul></div>\n",
+ "code": "duijf",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-03 17:24:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1625",
+ "firstyearend": null,
+ "id": "749",
+ "lastdate": null,
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "-8.0751381",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Recife, Brazil",
+ "lon": "-34.8608551",
+ "modified_on": "2025-11-05 12:42:14",
+ "name": "Duif",
+ "type": "wreck"
+}

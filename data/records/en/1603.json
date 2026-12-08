@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Zoutberg </em>was a ship of the Dutch West India Company (WIC). It appears in the \"List of the ships and yachts in Brazil\" from 1639. It is not clear what later became of the ship.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001914.jpg?modifiedon=1705654397\" alt=\"Painting of a three-masted vessel under sail near the coast.\"> <div class=\"img-source\">Het Scheepvaartmuseum</div> <figcaption class=\"img-description\">Dutch ships on the roads of Recife, by Abraham Willaerts, 1640.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>WIC chamber: Amsterdam</p> <p>Armament: 20 cannon.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>46</td></tr><tr><th scope=\"row\">Tonnage</th><td>240 ton (120 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/mode/2up\">Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie, zedert haer begin, tot het eynde van 't jaer sesthien-hondert ses-en-dertich</a></li><li>Nationaal Archief, Den Haag, Oude WIC<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.01\">ref. no. 1.05.01.01, 57, pp 185</a></li></ul></div>\n",
+ "code": "zoutberg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-07 10:49:27",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1623",
+ "firstyearend": null,
+ "id": "1603",
+ "lastdate": null,
+ "lastyear": "1639",
+ "lastyearend": null,
+ "lat": "32.8426736",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": "-34.9804688",
+ "modified_on": "2026-08-16 16:03:21",
+ "name": "Zoutberg",
+ "type": "wreck"
+}

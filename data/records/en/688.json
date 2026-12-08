@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Honselaarsdijk was in use in intra-asiatic trade.&nbsp;On her last voyage from Patara to Batavia with a cargo of wood she sank on the Batavian Roadsted.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>VOC chamber of Zeeland<br>Length: 145 ft<br>Width: 35,5 ft<br>Hold: 14,75 ft<br>Tonnage: 360 last (722 ton)<br>Complement: 180<br>Master: Nicolaas Kolen</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96764\">DAS 5855.3</a></li><li><a href=\"https://www.vocsite.nl/schepen/10469/\">VOC site</a></li></ul></div>\n",
+ "code": "honselaarsdijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-16 11:41:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1679",
+ "firstyearend": null,
+ "id": "688",
+ "lastdate": "1698-08-15",
+ "lastyear": "1698",
+ "lastyearend": null,
+ "lat": "-6.0861639",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Teluk Jakarta, Indonesia",
+ "lon": "106.8327496",
+ "modified_on": "2025-06-07 13:42:51",
+ "name": "Honselaarsdijk",
+ "type": "wreck"
+}

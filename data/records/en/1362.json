@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De <em><strong>Kroonvogel</strong></em> werd ingezet in de zeeslag bij <em>Beachy Head</em> die op 10 juli 1690 als onderdeel van de Negenjarige Oorlog werd uitgevochten. De zeeslag werd uitgevochten tussen Brits-Nederlandse vloot o.l.v. admiraal Arthur Torrington en de Franse vloot o.l.v. De Tourville. De Franse vloot behaalde een klinkende overwinning. (zie slag bij Beachy Head)</p> <p>De Kroonvogel was een brander in het Staatse eskader o.l.v. Cornelis Evertsen de Jongste. Branders waren afgedankt kleiner schip. Een brander was een schip dat vol gestouwd was met brandbaar materiaal. De Primaire doel was het in brand steken van grote vijandelijke schepen.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001676.jpg\" alt=\"schilderij van een zeeslag met brandende schepen\"> <div class=\"img-source\">Royal Museums Greenwich</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>De kroonvogel was bewapend met 6 kanonnen.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Thameszoon</td></tr></tbody></table></div>\n",
+ "code": "kroonvogel-1690",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-06-26 11:09:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1666",
+ "firstyearend": null,
+ "id": "1362",
+ "lastdate": "1690-07-10",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "50.7502290",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Beachy Head, Eastbourne, United Kingdom",
+ "lon": "0.2995491",
+ "modified_on": "2026-11-14 09:48:55",
+ "name": "Kroonvogel",
+ "type": "wreck"
+}

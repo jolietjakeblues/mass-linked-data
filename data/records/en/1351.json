@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Saksenburg</strong></em> was a three-masted, square-rigged sailing vessel that had left Texel on 2 November 1727. The vessel stopped at the Cape between 21 April and 26 May 1728, and arrived in Batavia on 12 August that year. There was a gap of two years in her record before the vessel was wrecked while it was homeward bound near Agulhas in 1730.</p> <p>In the night of 8 to 9 January 1730, the <em>Saksenburg</em> wrecked just before Cape Town on a reef at Cape Agulhas, the southernmost point of Africa. Only 7 of the crew members survived the ordeal when they were eventually picked up by other vessels.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan de Haan</td></tr><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>610 ton (305 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The geographic co-ordinates for what may be the site were provided by Charlie Shapiro on 22 May 2001 from GPS readings taken during a magnetometer survey.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93793\">DAS 2711.2</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=205&amp;accessor=search_in_text&amp;source=9&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%\">Generale missiven Deel 9</a></li><li> La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives</a><br />SAHRA</li></ul></div>\n",
+ "code": "saksenburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-06-12 12:57:32",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1723",
+ "firstyearend": null,
+ "id": "1351",
+ "lastdate": "1730-01-09",
+ "lastyear": "1730",
+ "lastyearend": null,
+ "lat": "-34.8941000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cape Agulhas, South Africa",
+ "lon": "20.1361000",
+ "modified_on": "2024-10-02 11:11:54",
+ "name": "Saksenburg",
+ "type": "wreck"
+}

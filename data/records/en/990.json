@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type:cargop vessel</p> <p>Built: Wilton-Feijenoord N.V., Schiedam, Zuid-Holland (NL)<br>Owner: N.V. Halcyon Lijn te Rotterdam<br>Tonnage: 5799.00 Gross tonnage<br>Length: 441.8 Feet (British) Registered<br>Beam: 59.2 Feet (British) Registered<br>Depth: 25.7 Feet (British) Registered</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "stad-alkmaar",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-31 15:46:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1940",
+ "firstyearend": null,
+ "id": "990",
+ "lastdate": "1940-09-07",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "52.4119974",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lowestoft, United Kingdom",
+ "lon": "1.8476258",
+ "modified_on": "2025-06-09 12:26:36",
+ "name": "Stad Alkmaar",
+ "type": "wreck"
+}

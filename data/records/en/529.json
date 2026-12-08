@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship Polanen made three succesful voyages to the East Indies and back to the Dutch Republic. On 21-11-1748 the ship left Texel for the fourth journey. Master Adriaan Waag didn't survive the voyage; he was succeeded by Hilde Hendriksz Hoek. Polanen didn't call at the Cape but and False Bay, and she arrived in Batavia on 25-09-1749. On 11-06-1753 the ship was wrecked close to a place called \"Carpettie\". This could be \"Calpettij\": the peninsula Kalpitiya as it is now called.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div>Type: Hekboat, or hagboat or hackboat<br>Built in 1737 for the VOC-Chamber of Amsterdam on the wharf of Amsterdam.<br>Length: 130 ft.<br>Tonnage: 650 tons<br>On board: 170-175 <figure class=\"img-wrapper\"><img src=\"/photos/l/00001214.png\" alt=\"A hekboat. Engraving by Adolf van der Laan.\" width=\"628\" height=\"374\"> <figcaption class=\"img-description\">A hekboat. Engraving by Adolf van der Laan.</figcaption> </figure> </div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2812/file/NL-HaNA_1.04.02_2812_0076\">NL-HaNA_1.04.02_2812_0076</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0149?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 146</a></li></ul></div>\n",
+ "code": "polanen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-05-26 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1737",
+ "firstyearend": null,
+ "id": "529",
+ "lastdate": null,
+ "lastyear": "1753",
+ "lastyearend": null,
+ "lat": "8.1134925",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Talawila, Sri Lanka",
+ "lon": "79.6976522",
+ "modified_on": "2026-01-12 14:53:20",
+ "name": "Polanen",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Thomas Dresscher",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>San Francisco de Paulo</em> was a Dutch Merchant ship. Its name, trade route and background point to a connection to the Hapsburg Netherlands/Belgium and Antwerp.</p> <h2>Sunk in the Franco-Dutch War</h2> <p>The Franco-Dutch War (1672-1678) was a war between France and the Republic of the Netherlands. In the final phase of this war, the <em>San Francisco de Paulo</em> was underway from Seville to Amsterdam in a convoy under the protection of warships of the Amsterdam Admiralty. The Admiralty ships were under the command of the captains Tobias and Kint.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004631.jpg\" alt=\"A historical chart of the Channel in black and white.\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">A chart of the English Channel, published by Johannes Loots, first quarter of the 18th century.</figcaption> </figure> <p>When entering the British Channel, the convoy was intercepted by a squadron of seven French warships on July 11th, 1677. The Dutch ships managed to stay out of reach of the French ships until the next morning, but then a heavy fight ensued. Two ships carrying salt, the <em>Zoutvat </em>and <em>Sparreboom</em>, as well as the <em>San Francisco de Paulo</em>, were taken by the French. But shortly afterwards, the <em>San Francisco</em> sank probably due to damage from the battle.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Armament: 12 cannon</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001400.jpg?modifiedon=1705654367\" alt=\"A painting of a three-masted vessel under sail.\"> <div class=\"img-source\">Het Scheepvaartmuseum</div> <figcaption class=\"img-description\">A flute on an unknown roadstead, attributed to Jan Theunisz Blanckerhoff, 1649-1669.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Portogius, Theunis</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Delpher, Oprechte Haerlemsche Courant<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2221-07-1677%22%29&amp;cql%5B%5D=%28date+_lte_+%2230-07-1677%22%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtitel&amp;identifier=MMNHA02:164945088:mpeg21&amp;rowid=5\">ref. no. 24-07-1677</a></li><li>Nationaal Archief, Den Haag, Levantse Handel<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.03.01\">ref. no. 1.03.01, nr. 173</a></li><li>Delpher, Amsterdamse Courant<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2221-07-1677%22%29&amp;cql%5B%5D=%28date+_lte_+%2230-07-1677%22%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtitel&amp;identifier=ddd:010899209:mpeg21&amp;rowid=7\">ref. no. 24-07-1677</a></li><li>Nationaal Archief, Den Haag, Admiraliteitsarchief<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/1423/file?eadID=1.01.46&amp;unitID=1423&amp;query=\">ref. no. 1.01.46, nr1423.</a></li></ul></div>\n",
+ "code": "san-francisco-de-paulo",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-01-14 09:38:26",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4359",
+ "lastdate": "1677-07-12",
+ "lastyear": "1677",
+ "lastyearend": null,
+ "lat": "49.2272583",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": "-5.6866831",
+ "modified_on": "2026-01-16 19:43:34",
+ "name": "San Francisco de Paulo",
+ "type": "wreck"
+}

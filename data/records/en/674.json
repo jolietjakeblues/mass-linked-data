@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The 30 to 35 meter long and 4.75 meter wide flat-bottomed boat dates from around 100 AD, and is therefore one of the earliest examples of this type of ship.<br><br>A special detail is that the bottom planks are fastened to each other with&nbsp;the mortise-and-tenon technique. This is the typical Mediterranean way of shipbuilding.&nbsp;Roman ships built in the mortise-and-tenon tradition could reach huge sizes.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001481.jpg\" alt=\"De meern4\"> <figcaption class=\"img-description\">Still from the 3D Impression of the Meern 4.</figcaption> </figure> <p>The Meern 4 is probably sunk as a bank reinforcement against the Roman road and a heavy crib. It was investigated in 2005 for the popular English archaeology program Time Team.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The wooden fittings are placed singly.&nbsp;The&nbsp;Meern 4 was built in the 'shell first' method (see alsoThe Meern 1).</p> <h2>Cargo</h2> <p>Basalt blocks were found in the ship and also found in the revetment. It is not quite clear whether the basalt stones should be understood as a load or that they later got into the wreck accidentally.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001482.jpg\" alt=\"De meern4_02\"></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Because the ship's wood was not threatened by construction activities, the ship was covered after investigation and became part of a protected national archaeological monument.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>erfgoed Utrecht<br /><a href=\"https://sketchfab.com/3d-models/3-romeinse-schepen-895e16fac98e43d99165b418a84b3871\">3D model of the Meern 4</a></li><li>Martijn Manders, Will Brouwers, Esther Jansma (2013)<br /><a href=\"https://www.academia.edu/6765103/Romeinse_scheepsresten_in_Nederland\">Romeinse scheepsresten in Nederland</a><br />Archeobrief nr. 4 jaargang 17, 2013</li></ul></div>\n",
+ "code": "meern-4",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-10 13:56:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "90",
+ "firstyearend": null,
+ "id": "674",
+ "lastdate": null,
+ "lastyear": "100",
+ "lastyearend": null,
+ "lat": "52.0806006",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Balije park, De Meern, Netherlands",
+ "lon": "5.0228215",
+ "modified_on": "2025-06-27 22:00:30",
+ "name": "Meern 4",
+ "type": "wreck"
+}

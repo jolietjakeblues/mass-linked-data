@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>The Burgzand Noord 13 (BZN 13) is a 17<sup>th</sup>-century shipwreck (board).</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck was recorded for the first time in 2012. The multibeam recording from December 2013 showed that the gully to the north of the site had sanded in. This process had continued in 2014 and the area was flattening out. The resolution of 2015 was lower than the other multibeam recordings, but seemed to show the same flattening out of the surrounding area.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001311.png\" alt=\"the multibeam recording from december 2015 and october 2012\"></figure></div>\n",
+ "code": "burgzand-noord-13-bzn-13",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2018-01-02 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1700",
+ "firstyearend": null,
+ "id": "571",
+ "lastdate": null,
+ "lastyear": "1750",
+ "lastyearend": null,
+ "lat": "53.0320000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wadden Sea, Netherlands",
+ "lon": "4.9300000",
+ "modified_on": "2025-06-06 16:07:52",
+ "name": "Burgzand Noord 13 (BZN 13)",
+ "type": "wreck"
+}

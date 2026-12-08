@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Type: yacht, West India Man</p> <p>Tonnage: 15 last</p> <p>Complement : 13</p> <p>Armament: 4, (1630) 2 (1639)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"en\"><p>type: West india man</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li><em>NA, Den Haag, OWIC, 1.05.01.01, 57. 185.</em></li><li><em>Lijst van schepen en jachten te Brazilië. [1639].</em></li><li><em>De Laet, Kort verhael.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Doffer was een jacht in dienst van de WIC. Het komt een aantal keer voor in de bronnen. In&nbsp;1636 wordt het een galjoot genoemd, toen het voorraden van Recife naar de omgeving van Itamarac&aacute; bracht, tijdens de vijandigheden tussen de Nederlanders en de Portugezen in Brazili&euml;.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001397.jpg\" alt=\"Ets van het zijaanzicht van een zeilschip, met wolken in de lucht.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">De Dubbele Arend, een WIC schip. Deel van een ets van Reinier Nooms, ca. 1650.</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>WIC kamer: Amsterdam</p> <p>onnage: 15 last</p> <p>Bemanning : 20 (1634), 13 (1639)</p> <p>Bewapening: 4 bronzen kanonnen (1634), 2 bronze kanonnen (1639)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Nationaal Archief, Den Haag, OWIC, Lijst van schepen en jachten te Brazilië. [1639]<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000264.pdf\">ref. no. 1.05.01.01/57, p. 185, pp p. 185</a></li><li>Laet, de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/176/mode/2up?q=doffer\">Historie ofte Iaerlijck verhael...</a><br />pp 5, 446, 520</li></ul></div>\n",
  "code": "doffer",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Recife, Brazilië",
  "lon": "-34.8261107",
- "modified_on": "2024-08-19 11:20:50",
+ "modified_on": "2026-10-19 15:27:10",
  "name": "Doffer",
  "type": "wreck"
 }

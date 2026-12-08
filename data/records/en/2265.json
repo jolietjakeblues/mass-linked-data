@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 03.17 hours on 11 March 1940 the unescorted and neutral&nbsp;Eulota&nbsp;(Master Barend Elzinga) was hit on starboard side amidships by one G7e torpedo from&nbsp;U-28&nbsp;while steaming on a non-evasive course at 11 knots in clear weather about 130 miles west of Ushant, France. The explosion broke the back of the tanker and opened a large hole just below the waterline, but she only settled slowly aft with an increasing list to starboard. The U-boat did not wait for the ship to sink before departing the area and left the survivors in doubt about the reason for the explosion.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002235.jpg\" alt=\"Aerial view of a large steamship at sea\"> <figcaption class=\"img-description\">A French patrol aircraft sighted the burning&nbsp;Eulota</figcaption> </figure> <p>The crew of 42 men abandoned ship in three lifeboats after about one hour, remained nearby and reboarded the tanker at dawn in an attempt to right her, but discovered that a fire had broken out amidships and left again at 09.30 hours.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type Motor tanker</p> <p>Built: Dok- en Werf Maatschappij Wilton-Feijenoord N.V., Schiedam, 1936<br>Owner: N.V. Petroleum Maatschappij 'La Corona', The Hague, ZH, NL<br>Length 1: 130.47 Meters Registered<br>Beam: 16.57 Meters Registered<br>Depth: 9.37 Meters Registered<br>Draught: 7.80 Meters Registered<br>Motor: Motor, Oil, 4-stroke single-acting</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Elzinga, B.</td></tr><tr><th scope=\"row\">People on board</th><td>42</td></tr><tr><th scope=\"row\">Speed</th><td>12 knots ~ 14 mph (22 km/h)</td></tr><tr><th scope=\"row\">Tonnage</th><td>6236 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>A French patrol aircraft sighted the burning&nbsp;Eulota&nbsp;in the afternoon and the nearby&nbsp;HMS Broke (D 83)&nbsp;(Cdr B.G. Scurfield, RN) and&nbsp;HMS Wild Swan (D 62)&nbsp;(LtCdr J.L. Younghusband, RN) from convoy OG-21 were directed to the tanker, which broke in two in the meantime and only the bow section was still afloat when the destroyers arrived. The latter picked up the survivors, five of them slightly and one severely wounded, while&nbsp;HMS Broke&nbsp;scuttled the wreck by gunfire in 48&deg;38N/08&deg;22W. They were then ordered to hunt the U-boat together with&nbsp;Frondeur&nbsp;and&nbsp;La Capricieuse&nbsp;that had been sent from Brest, but&nbsp;U-28&nbsp;had long departed the area. The survivors were landed at Plymouth on 12 March.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=2115\">EULOTA - ID 2115</a></li><li>Bezemer, K.W.L. (1986)<br /><em>Geschiedenis van de Nederlandse Koopvaardij in de Tweede Wereldoorlog.</em><br />Elsevier, Amsterdam/Brussel</li></ul></div>\n",
+ "code": "eulota",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-23 13:15:09",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1936",
+ "firstyearend": null,
+ "id": "2265",
+ "lastdate": "1940-03-11",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "48.8631101",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "120 mijl t.w.v. Ouessant, France",
+ "lon": "-6.4550782",
+ "modified_on": "2025-07-06 19:06:00",
+ "name": "Eulota",
+ "type": "wreck"
+}

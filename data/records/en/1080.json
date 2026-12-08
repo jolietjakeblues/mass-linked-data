@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Scheepswerf 'Gideon' J. Koster Hzn., Groningen<br>Owner: Jacobus Patje, Sappemeer, Groningen<br>Tonnage: 197<br>Propulsion: Motor, Oil, 4-stroke single-acting,Power: 150<br>Speed: 7</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>H. Uuldriks</td></tr><tr><th scope=\"row\">People on board</th><td>5</td></tr><tr><th scope=\"row\">Length</th><td>108 feet (32.9 m)</td></tr><tr><th scope=\"row\">Width</th><td>21 feet (6.4 m)</td></tr><tr><th scope=\"row\">Draft</th><td>7 &frac34; feet (2.4 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=2019\">Maritiem Historische Data ID 2019</a></li><li><a href=\"https://krantenbankzeeland.nl/issue/vco/1940-03-05/edition/0/page/1\">Talrijke Nederlandsche schepen door Duitsche vliegtuigen aangevallen</a><br />Vlissingsche Courant, Vlissingen, 05-03-1940</li></ul></div>\n",
+ "code": "elziena",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-21 17:08:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1931",
+ "firstyearend": null,
+ "id": "1080",
+ "lastdate": null,
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "55.5799490",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Longstone, United Kingdom",
+ "lon": "-1.4815063",
+ "modified_on": "2025-06-09 15:59:23",
+ "name": "Elziena",
+ "type": "wreck"
+}

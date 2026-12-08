@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <strong><em>Nijmegen</em></strong> was oorspronkelijk een Duinkerker kaper genaamd <em><strong>Het Kasteel van Medemblik</strong></em>. In 1645 veroverd buiten Duinkerken door het Rotterdamse vlaggenschip <strong>Aemilia</strong>. Ze werd herdoopt in 'De Nijmegen'</p> <p>In 1652 was De Nijmegen het eerste schip dat tot zinken werd gebracht in de Eerste Engels oorlog.<br><br>'Als eerste slachtoffer van deze onzalige politiek viel de met 6 koopvaarders<br>uit de Cara&iuml;ben komende kapitein Van den Kerckhoff,<br>wiens schip de Nijmegen 1o Juni nabij Dover en Calais door 3 Engelsche<br>oorlogsschepen onverhoeds aangevallen en in den grond geboord<br>werd, den Britten in handen.'</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>&nbsp;Type: Fregat, 5e charter<br>Gebouwd: Oorspronkelijk Kasteel van Medemblik' (1639) veroverd 1645.<br>Eigenaar: Admiraliteit van Rotterdam (Maze)</p> <p>Dimensies: 105 x 24,8 x 9,8 Rotterdamse voett</p> <p>Bewapeningt: 24<br>2 x 24 ponders (brons)<br>10 x 12&nbsp;<br>3 x 8<br>7 x 6<br>2 x 4<br>Complement: 95 zeelieden, 25 soldaten</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Kerckhoff, Paulus van den</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>120</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Elias, J.E. (1923).<br /><em>Schetsen uit de geschiedenis van ons zeewezen.</em><br />Martinus Nijhof.</li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <strong><em>Nijmegen</em></strong> was oorspronkelijk een Duinkerker kaper genaamd <em>Het Kasteel van Medemblik</em>. In 1645 veroverd buiten Duinkerken door het Rotterdamse vlaggenschip <strong>Aemilia</strong>. onder admiraal Tromp. Ze werd herdoopt in 'De Nijmegen'</p> <p>In 1652 was De Nijmegen het eerste schip dat tot zinken werd gebracht in de Eerste Engels oorlog.<br><br>'Als eerste slachtoffer van deze onzalige politiek viel de met 6 koopvaarders<br>uit de Cara&iuml;ben komende kapitein Van den Kerckhoff,<br>wiens schip de Nijmegen 1o Juni nabij Dover en Calais door 3 Engelsche<br>oorlogsschepen onverhoeds aangevallen en in den grond geboord<br>werd, den Britten in handen.'</p> <p>Attestatie 24-1-1660</p> <p><em>Jan Blaeru (Blarrusz), 36 jr, schrijver, en Dirck Jorisz, bootsgesel, 30 jr, hebben gevaren bij de inmiddels overleden capteijn Paulus van de Kerckhoff.</em><br><em>Zij zeggen op verzoek van Aeltje Danielsdr, weduwe van de capteijn, dat zij op 10-6-1652, komend uit Brasil, in de hoofden tussen Calas en Douvers in een lang gevecht zijn geraakt met 4 Engelse oorlogsschepen, waarbij hun schip in de grond is geschoten. Nadat het gezonde en gekwetste scheepsvolk door een Engels schip in Engeland aan land is gezet zijn zij, en het scheepsvolk, door de capteijn van kost en drank voorzien totdat zij naar huis teruggekeerd zijn.</em></p> <p>(ONA inv. 561, akte 18, p 34)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>&nbsp;Type: Fregat, 5e charter<br>Gebouwd: Oorspronkelijk Kasteel van Medemblik' (1639) veroverd 1645.<br>Eigenaar: Admiraliteit van Rotterdam (Maze)</p> <p>Dimensies: 105 x 24,8 x 9,8 Rotterdamse voett</p> <p>Bewapeningt: 24<br>2 x 24 ponders (brons)<br>10 x 12&nbsp;<br>3 x 8<br>7 x 6<br>2 x 4<br>Complement: 95 zeelieden, 25 soldaten</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Kerckhoff, Paulus van den</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>120</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Elias, J.E. (1923)<br /><em>Schetsen uit de geschiedenis van ons zeewezen</em><br />Martinus Nijhof</li></ul></div>\n",
  "code": "nijmegen-1645",
  "country": "Nederland",
  "countrycode": "NL",
@@ -14,14 +14,14 @@
  "lastdate": "1652-06-10",
  "lastyear": "1652",
  "lastyearend": null,
- "lat": "51.0033857",
+ "lat": "51.0747551",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
  "location": "Nauw van Calais, Frankrijk",
- "lon": "1.6067505",
- "modified_on": "2025-06-10 19:07:17",
+ "lon": "1.4854879",
+ "modified_on": "2026-11-28 18:07:10",
  "name": "Nijmegen",
  "type": "wreck"
 }

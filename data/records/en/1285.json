@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>The Nieuw Vijvervreugd</strong></em> exploded in 1746 on the roadsted of Batavia.She was ready for her retour voyage. The Powderroom exploded.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Homeward bound<br>Built: VOC werf Middelburg, 1742<br>Owner: VOC chamber Zeeland<br>Length: 150 ft<br>Tonnage: 575 last<br>Complement: 149 crew, 136 soldiers<br>Master: Hendrik Bossen</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94337\">DAS 3299.1</a></li><li>Van Imhoff 15 mrt 1746<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=231&amp;accessor=search_in_text&amp;source=11&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%2\">Generale missiven Deel 11, 220</a></li></ul></div>\n",
+ "code": "nieuw-vijvervreugd-1742",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-04-06 17:13:10",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1742",
+ "firstyearend": null,
+ "id": "1285",
+ "lastdate": "1745-08-20",
+ "lastyear": "1745",
+ "lastyearend": null,
+ "lat": "-6.0703225",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Teluk Jakarta, Indonesia",
+ "lon": "106.8011169",
+ "modified_on": "2025-04-12 11:01:30",
+ "name": "Nieuw Vijvervreugd",
+ "type": "wreck"
+}

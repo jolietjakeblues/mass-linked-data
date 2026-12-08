@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>De <em>Giessenburg</em> was a VOC return vessel. She made four trips between Holland and Batavia (Jakarta) before staying in Asia. The old ship was deployed in the Indonesian archipelago in her last year.</p> <h2>Last trip</h2> <p>The <em>Giessenburg</em> encountered a severe storm on her voyage to Banda and was pushed off course by a strong westerly current on entering Strait of Buton. The ship no longer responded to the rudder, the fore topsail tore and she ran aground.</p> <h2>Cargo and crew rescued</h2> <p>The crew of the <em>Giessenburg</em> was rescued and the cash, papers, textile and slaves were transferred to the ships <em>Kroonprins</em> and <em>Snuffelaar</em> and taken to Banda. A part of the cargo was secured on Buton and remained there in the care of the local king until the factory in Makassar would be able to collect it. Some other goods and gunpowder came with the <em>pantjalang</em> (a local ship type, also spelled <em>pencalang</em>)<em> Swaan</em> to Batavia, where the master H. Huurman and the officers of the wrecked ship were also present.</p> <p>After their journals had been reviewed by the head of the Company's naval forces Nicolaas Houtingh and his staff, in the presence of the Company's lawyer, the master and officers were acquitted of dereliction of duty and they were declared fit for service again in the meeting of 4 July 1766.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Amsterdam<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>H. Huurman</td></tr><tr><th scope=\"row\">Length</th><td>150 feet (45.7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=396&amp;accessor=search_in_text&amp;source=14_2&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%2\">Generale missiven van gouverneurs-generaal en raden aan heren XVII der Verenigde Oostindische Compagnie</a></li><li><a href=\"https://www.vocsite.nl/schepen/10370/\">VOC site</a></li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/94917\">DAS</a></li></ul></div>\n",
+ "code": "giessenburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2018-01-04 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1749",
+ "firstyearend": null,
+ "id": "587",
+ "lastdate": null,
+ "lastyear": "1766",
+ "lastyearend": null,
+ "lat": "-5.4540000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Buton straat, ingang, Indonesia",
+ "lon": "122.5120000",
+ "modified_on": "2025-03-05 10:23:23",
+ "name": "Giessenburg",
+ "type": "wreck"
+}

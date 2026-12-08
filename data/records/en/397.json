@@ -1,0 +1,27 @@
+{
+ "author": "Remko van de Peppel",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Completed in 1909, the HMS&nbsp;<em>Invincible</em> was Britain's and the world's first battle cruiser &ndash; a less armoured and faster cousin of the battleship. The ship saw its first action in 1914, at the Battle of Heligoland Bight in which it played a minor role, and was deployed more successfully during the Battle of the Falklands later that year. After the necessary repairs, the&nbsp;<em>Invincible</em>&nbsp;joined the Grand Fleet and would be involved in the Battle of Jutland from 31 May &ndash; 1 June 1916.</p> <p>During the battle, the ship proved not to be designed as a ship of the line. At 6:30, three German salvoes rained down on the <em>Invincible</em>, including a direct hit by a large 12-inch shell. The <em>I</em><em>nvincible</em>'s armour was simply too thin to withstand and the shell penetrated the front of the ship's Q-turret, detonating the midship magazines, which blew the ship in half. The&nbsp;<em>Invincible</em>&nbsp;sank along with all but six of her crew of 1032.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000928.jpg\" alt=\"Photograph of the HMS Invincible exploding at the Battle of Jutland, 31 May 1916.\"> <figcaption class=\"img-description\">Photograph of the HMS Invincible exploding at the Battle of Jutland, 31 May 1916.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div> <p>The HMS&nbsp;<em>Invincible</em> was an Invincible-class battlecruiser. It was laid down in April 1906, launched in April 1907 and completed in March 1909. The vessel&rsquo;s armament was made up of eight 304.8-mm Mk X guns, 16 102-mm Mk III guns, seven Maxim guns and five 450-mm torpedo tubes.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000927.jpg\" alt=\"Photograph of the HMS Invincible, 1907-1916.\" height=\"392\"> <figcaption class=\"img-description\">Photograph of the HMS Invincible, 1907-1916.</figcaption> </figure> </div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>1,032</td></tr><tr><th scope=\"row\">Length</th><td>567 &frac12; feet (173 m)</td></tr><tr><th scope=\"row\">Draft</th><td>29 &frac34; feet (9.1 m)</td></tr><tr><th scope=\"row\">Beam</th><td>78 &frac12; feet (23.9 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Three years after the battle, the HMS&nbsp;<em>Invincible</em>&nbsp;was located by the Royal Navy and her position was used as a basis for the Harper Report on the battle. During a revisit of the wreck by maritime archaeologist Innes McCartney in 2000-01, the prospects of the shipwreck site proved to be grim, as the vessel was rapidly collapsing under its own weight. As a war grave, the shipwreck, along with the other Jutland wrecks, is protected under the Protection of Military Remains Act 1986.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000929.jpg\" alt=\"Invincible's 'Y' turret on the upright stern half of the wreck\"> <figcaption class=\"img-description\">Invincible's 'Y' turret on the upright stern half of the wreck (source: Periscope Publishing).</figcaption> </figure></div>\n",
+ "code": "hms-invincible",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2013-04-04 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1907",
+ "firstyearend": null,
+ "id": "397",
+ "lastdate": null,
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "57.0330000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Sea",
+ "lon": "7.0000000",
+ "modified_on": "2025-06-22 11:20:37",
+ "name": "HMS Invincible",
+ "type": "wreck"
+}

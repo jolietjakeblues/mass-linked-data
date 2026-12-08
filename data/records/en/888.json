@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Naming</h2> <p>The <em>Frans Naerebout</em> was built as a steam pilot transport vessel and was named after the famous pilot and lifesaver at sea Frans Naerebout (1748 - 1818). Since 1989, another <em>Frans Naerebout</em> works for the Dutch coast guard as a buoy laying vessel.</p> <h2>Mobilisation in 1914</h2> <p>In 1914, the <em>Frans Naerebout</em> was mobilised to serve as an auxiliary mine layer and mine sweeper. The normal crew of eleven men was supplemented to 19 for this goal. With this, the ship became the first Dutch minesweeper.</p> <p>On May 2nd, 1918, a sunny day with a moderate east-northeast breeze, the ship sailed near the Stortemelk, the sea inlet between the Dutch coalstal islands of Vlieland and Terschelling.</p> <p>On March 30th, the torpedo boat <em>Hr. Ms. G11</em> had already run on a mine there. So the inlet needed to be cleared. While the <em>Frans Naerebout</em> was working on this, things went wrong. Around two o'clock in the afternoon, the ship ran onto a mine itself and sunk within two minutes. Nine crew members, amongst which commander J. Gayaard, were saved. Ten men perished. The transporter <em>Amsterdam </em>and the mine sweeper <em>Lutine</em> picked up the victims from the sea. Some had already died by then. A number of crewmen later washed up on the beach of Vlieland.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Koninklijke Maatschappij De Schelde, Flushing (yard number 99)</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001606.jpg?modifiedon=1705654379\" alt=\"A black and white photo of the Hr. Ms. Frans Naerebout under way.\"> <div class=\"img-source\">Marinemusem Den Helder</div> <figcaption class=\"img-description\">The Hr. Ms. Frans Naerebout under way, photographer and date unknown.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gayaard, J.</td></tr><tr><th scope=\"row\">People on board</th><td>19</td></tr><tr><th scope=\"row\">Speed</th><td>11 knots ~ 13 mph (20 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>108 feet (32.9 m)</td></tr><tr><th scope=\"row\">Width</th><td>21 &frac14; feet (6.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>8 feet (2.5 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>232 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.tracesofwar.nl/articles/1991/Nederlandse-mijnenvegers.htm?c=gw\">Nederlandse mijnenvegers</a></li><li><a href=\"https://www.dodenakkers.nl/artikelen-overzicht/oorlog/herdenkingsmonumenten-wo-i/monument-voor-de-slachtoffers-van-hr-ms-frans-naerebout-den-helder.html\">Artikel dodenakkers funerair erfgoed</a></li><li>Onze Marine<br /><a href=\"https://onzemarinevloot.weebly.com/hrms-frans-naerebout.html\">Frans Naerebout</a></li></ul></div>\n",
+ "code": "hr-ms-frans-naerebout",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-11-22 11:36:57",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1902",
+ "firstyearend": null,
+ "id": "888",
+ "lastdate": "1918-05-02",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "53.3214670",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Stortemelk, Netherlands",
+ "lon": "5.0736831",
+ "modified_on": "2025-06-03 11:32:49",
+ "name": "Hr.Ms. Frans Naerebout",
+ "type": "wreck"
+}

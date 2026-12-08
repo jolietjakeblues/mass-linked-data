@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Regenboog</strong></em> (Rainbow) was a fluteship outfitted by the Zeeland chamber of the WIC (Dutch West India Company).</p> <p>On July 4, 1637, it delivered 350 enslaved people&mdash;who had been seized as spoils of war&mdash;to Recife. They had been captured by the yacht <em>Eendracht</em> from a Portuguese barque, the <em>Nossa Senhora da Natividade</em>.<a href=\"https://www.htrhub.nl/document/owic/pVtn_aQeIRE?query=Regenboog&amp;page=1&amp;position=2&amp;spelling=2&amp;sensitivities=2&amp;semantic=1&amp;invFrom=68&amp;invTo=85&amp;periodFrom=1621&amp;periodTo=1674\">&sup1;</a></p> <p>The Rainbow arrived on April 23, 1643. It had departed from Luanda on March 28, 1643, with 544 captives on board, 122 of whom died during the voyage.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.01/invnr/70/file/NL-HaNA_1.05.01.01_70_0059\">&sup2;</a></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004792.jpg\" alt=\"\"> <div class=\"img-source\">Atlas mutual Heritage</div> </figure> <p><strong>Final voyage</strong><br>The Reainbow departed for Angola on its final voyage in January 1648. Due to storms and headwinds, the ship made it no further than the Flemish coast:</p> <p><em>\"Bound for Angola. Wrecked off the Flemish coast; 50 soldiers on board.\"</em><br>This was reported in a dispatch dated 18 January 1648.</p> <p class=\"note\"><br>*) Luanda was captured from the Portuguese in 1641 by Admiral Houtebeen Jol. Between 1641 and 1648, the Dutch managed the slave trade there. During that period, 14,000 enslaved people were transported from Luanda. After 1648, the WIC no longer sailed to Angola.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nationaal archief<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.01/invnr/3/file/NL-HaNA_1.05.01.01_3_0173\">NA_1.05.01.01_3_0173</a></li><li>slavevoyages.org<br /><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">voyage 11334</a></li><li>Nationaal archief<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.01/invnr/72/file/NL-HaNA_1.05.01.01_72_0766\">NA_1.05.01.01_72_0766</a></li></ul></div>\n",
+ "code": "regenboog",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-09-18 10:54:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1629",
+ "firstyearend": null,
+ "id": "4442",
+ "lastdate": null,
+ "lastyear": "1647",
+ "lastyearend": null,
+ "lat": "51.3575297",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vlaamse kust, Belgium",
+ "lon": "2.8036903",
+ "modified_on": "2026-09-18 13:54:56",
+ "name": "Regenboog",
+ "type": "wreck"
+}

@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: Jacht<br>Gebouwd: werf te Amsterdam, 1621<br>Eigenaar: WIC kamer Amsterdam<br>Tonnage: 90<br>Opvarenden: 52 bemanning, 21 soldaten (1629)<br>Opvarenden: 4 bemanning, 48 soldaten (1633)<br>Kapitein:Jacob Barentsz<br>Bewapening: 14 ijzeren stukken (1629), 16 (1633)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>180 ton (90 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>De Laet (1644).<br /><em>Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie, zedert haer begin, tot het eynde van 't jaer sesthien-hondert ses-en-dertich; begrepen in derthien boecken.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><h2>Jacht in dienst van de WIC</h2> <p>De <em>Kat</em> was een jacht in dienst van de WIC en het wordt meerdere malen genoemd in het 17e eeuwse standaardwerk over de WIC, <em>Historie ofte Iaerlijck Verhael</em> door J. de Laet. Dit type jacht werd vaak ingezet voor verkenningen, het versturen van nieuws en bij militaire operaties. Het is niet duidelijk wat er na de laatste vermelding in 1633 van het schip geworden is.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001515.jpg?modifiedon=1705654374\" alt=\"Illustratie van drie schepen, aangeduid met de letters A, D en B.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">Deel van een prent over de verovering van Spaanse schepen door de WIC onder admiraal Ita, 1628, door Hessel Gerritsz, 1628. Het kleine schip onder H is een jacht.</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Werf: Amsterdam<br>Eigenaar: WIC kamer Amsterdam<br>Tonnage: 90 last<br>Bemanning: 52 zeelieden, 21 soldaten (1629), 40 zeelieden, 48 soldaten (1633)<br>Bewapening: 14 ijzeren stukken in 1629, 16 in 1633</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Barendsz, Jacob</td></tr><tr><th scope=\"row\">Tonnage</th><td>180 ton (90 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><h2>Mogelijke slavenhandel</h2> <p>Volgens Slavevoyages.org maakte een WIC schip genaamd de <em>Kat </em>in 1633 een reis met tot slaaf gemaakten van Accra naar Pernambuco. Van de 231 aan boord genomen mensen overleefden 197 de reis.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/320/mode/2up?q=kat\">Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie, zedert haer begin, tot het eynde van 't jaer sesthien-hondert ses-en-dertich; begrepen in derthien boecken</a><br />pp 320</li><li>Slavevoyages.org<br /><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">Slave Voyages</a></li></ul></div>\n",
  "code": "kat-1623",
  "country": "Nederland",
  "countrycode": "NL",
@@ -8,7 +8,7 @@
  "deleted_on": null,
  "feet": "feet",
  "firstdate": null,
- "firstyear": "1623",
+ "firstyear": "1621",
  "firstyearend": null,
  "id": "2215",
  "lastdate": null,
@@ -21,7 +21,7 @@
  },
  "location": "",
  "lon": "5.1175117",
- "modified_on": "2025-06-11 19:09:01",
+ "modified_on": "2026-08-10 09:02:00",
  "name": "Kat",
  "type": "wreck"
 }

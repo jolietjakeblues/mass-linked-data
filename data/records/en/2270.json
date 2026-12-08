@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><strong><em>The Anjelier</em></strong> was a yacht. She left Texel for Batavia on April 26, 1654 (21-10-1654). From there to Goa, Makassar, Deshima and Taiwan, among others.</p> <p>The Anjelier left Batavia back to the Netherlands on January 30 1662.<br>Once back in the Netherlands, the yacht&nbsp;stranded off Terschelling (<a title=\"dagregister 1663 172 anjelier\" href=\"https://cultureelerfgoed.info/mass/?file=00000196.pdf\" target=\"_blank\" rel=\"noopener\">Day Register 1663 p. 172</a>).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Barend Barendsz. Hans</td></tr><tr><th scope=\"row\">Tonnage</th><td>440 ton (220 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96408\">DAS 5498.1</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000109.jpg\">Lijst van alle zoodanige Schepen in soorten als bij de Generale Oostindische Compagnie zijn gemaekt oft gekocht als gehuurt alsmede waer oft de zelfde zijn agter gebleven ofte verongelukt als genoomen en verbrand, vermist</a></li></ul></div>\n",
+ "code": "anjelier",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-26 13:38:59",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1654",
+ "firstyearend": null,
+ "id": "2270",
+ "lastdate": "1662-07-28",
+ "lastyear": "1662",
+ "lastyearend": null,
+ "lat": "53.3237202",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Terschelling Vlie, Netherlands",
+ "lon": "5.1373292",
+ "modified_on": "2024-11-07 17:49:13",
+ "name": "Anjelier",
+ "type": "wreck"
+}

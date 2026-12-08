@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Hertog van Brunswijk vertrekt vanuit Texel naar Oost Indi&euml; . Ze komt 9-7-1794 aan in Batavia.</p> <p>In 1795 of 1796 is&nbsp;<em>de Hertog van Brunswijk </em>bij Batavia<em> </em>vergaan.</p> <p>In 1799 staat het schip echter nog op de equipage lijst.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/2.01.27.02/invnr/107/file/NL-HaNA_2.01.27.02_107_0566?eadID=2.01.27.02&amp;unitID=107&amp;query=107\">&sup1;</a></p> <p><br>Volgens Van Eyck door de Engelsen in 1799 in Azi&euml; genomen.</p> <p>Eyck van Heslinga, E.S. van, 1988. Van compagnie naar koopvaardij : de scheepvaartverbinding van de Bataafse Republiek met de koloni&euml;n in Azi&euml; 1795-1806. - Amsterdam: De Bataafsche Leeuw, 1988.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: werf te Amsterdam, 1792<br>Lengte: 150 vt<br>Tonnage: 575 last<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Hertog van Brunswijk vertrekt vanuit Texel naar Oost Indi&euml; . Ze komt 9-7-1794 aan in Batavia.</p> <p>In 1795 of 1796 is&nbsp;<em>de Hertog van Brunswijk </em>bij Batavia<em> </em>vergaan.</p> <p>In 1799 staat het schip nog op de equipage lijst.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/2.01.27.02/invnr/107/file/NL-HaNA_2.01.27.02_107_0566?eadID=2.01.27.02&amp;unitID=107&amp;query=107\">&sup1;</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: werf te Amsterdam, 1792<br>Lengte: 150 vt<br>Tonnage: 575 last<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Olhoff, Jan</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Eyck van Heslinga, E.S. van,  (1988)<br /><em>Van compagnie naar koopvaardij : de scheepvaartverbinding van de Bataafse Republiek met de koloniën in Azië 1795-1806.</em><br />Amsterdam: De Bataafsche Leeuw</li></ul></div>\n",
  "code": "hertog-van-brunswijk-1795",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Teluk Jakarta, Indonesië",
  "lon": "106.7719684",
- "modified_on": "2025-02-21 20:04:43",
+ "modified_on": "2026-03-26 17:57:23",
  "name": "Hertog van Brunswijk",
  "type": "wreck"
 }

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Completed in February 1930 as <strong><em>Petersfield</em></strong> for Woodfield Steam Shipping Co Ltd (Woods, Tylor &amp; Brown), London. In 1933 renamed <strong><em>Cromarty</em></strong> for B.J. Sutherland &amp; Co Ltd, Newcastle-upon-Tyne.</p> <p>In 1936 sold to the Netherlands and renamed <em><strong>Arundo</strong></em>.</p> <p><strong>Fatale fate</strong><br>Arundo had left New York four hours earlier together with Laertes, Java Arrow and USS Lea (DD 118), but then continued independently while the other ships formed a small southbound convoy. The ships witnessed the sinking from a distance of about 5 miles and the destroyer immediately proceeded to the scene, briefly tried to locate the U-boat and then returned to convoy after picking up all survivors. Twelve hours after the sinking they were landed at Lewes, Delaware.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Northumberland Shipbuilding Co (1927) Ltd, Howden-on-Tyne<br>Owner: N.V. Maatschappij Zeevaart, Rotterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Troeleman, Adrianus Cornelis</td></tr><tr><th scope=\"row\">People on board</th><td>43</td></tr><tr><th scope=\"row\">Length</th><td>412 &frac12; feet (125.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>55 &frac12; feet (16.9 m)</td></tr><tr><th scope=\"row\">Draft</th><td>28 &frac12; feet (8.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>5163 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=643\">Stichting Maritieme Historische Data</a></li><li><a href=\"https://www.uboat.net/allies/merchants/ship/1570.html\">U boat net</a></li></ul></div>\n",
+ "code": "arundo",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-09-15 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1930",
+ "firstyearend": null,
+ "id": "545",
+ "lastdate": "1942-04-28",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "39.8000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "East of New York, United States of America",
+ "lon": "-73.1000000",
+ "modified_on": "2025-06-06 15:57:48",
+ "name": "Arundo",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>An Etruscan cargo ship was discovered near the small island of Grand Ribaud in 1999. On board were 1,000 amphorae, some of which contained wine. The ship likely originated from the important Etruscan port city of Caere, north of Rome. During this period, the Etruscans still dominated large parts of Italy;&nbsp;At that time, Rome was still a small Etruscan provincial town.</p> <p><strong>Wine export</strong><br>The wine was intended for export to Gaul. The Celts in present-day France were major consumers of Etruscan wine during that era.</p> <p>Lattes, in southern France, was an important Etruscan port. It was likely founded as an Etruscan *emporion* (trading settlement) specifically for the wine trade. The distinctive Etruscan wine amphorae found in large numbers on the ship are also frequently found at Lattes. Wine consumption and culture spread from Lattes deep into the Celtic hinterland.</p> <p><strong>Cargo<br></strong>The Grand Ribaud vessel was an Etruscan cargo ship. Its cargo consisted almost exclusively of Etruscan wine amphorae (over 1,000 of them). To date, it remains the only well-documented Etruscan ship from antiquity.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004804.png\" alt=\"\"> <div class=\"img-source\">L. Long</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00004803.jpg?modifiedon=1791718677\" alt=\"\"> <div class=\"img-source\">Fr&eacute;d&eacute;ric Bassemayousse/Fonds DRASSM</div> <figcaption class=\"img-description\">With help from Comex, this amphora will be raised without suffering any damage.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Between 2000 and 2003 the DRASSM team worked on the wreck to develop new recording methods using digital photogrammetry. They could rely on Comex&rsquo;s support, in particular the use of its R&eacute;mora&nbsp;2000 submersible and the ROV&nbsp;Achille. These excavations&nbsp;60&nbsp;m below the sea have given underwater archaeologists a greater operating range and pave the way for the development of deep-water archaeology.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>archeologie.culture.gouv.fr<br /><a href=\"https://archeologie.culture.gouv.fr/archeo-sous-marine/en/grand-ribaud-f-hyeres-var\">Grand Ribaud</a></li><li>LONG Luc, GANTÈS Lucien-François, DRAP Pierre (2002)<br /><a href=\"https://www.researchgate.net/publication/281950042_Premiers_resultats_sur_l'epave_profonde_Grand_Ribaud_F_Giens_Var_Quelques_elements_nouveaux_sur_le_commerce_Etrusque_en_Gaule_vers_500_av_JC#fullTextFileContent\">Premiers résultats sur l'épave profonde Grand Ribaud F (Giens, Var). Quelques éléments nouveaux sur le commerce Etrusque en Gaule, vers 500 av. J.C..</a><br />Cahiers d'Archéologie Subaquatique, 14<br />pp 5-40</li></ul></div>\n",
+ "code": "grand-ribaud",
+ "country": "France",
+ "countrycode": "FR",
+ "created_on": "2026-10-07 20:54:46",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-500",
+ "firstyearend": "490",
+ "id": "4458",
+ "lastdate": null,
+ "lastyear": "-500",
+ "lastyearend": "490",
+ "lat": "43.0175724",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Grand Ribaud, France",
+ "lon": "6.1417673",
+ "modified_on": "2026-10-14 09:04:29",
+ "name": "Grand Ribaud",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Aemila was en route from Ternate to the Pescadores islands southwest of Taiwan. The captain made a navigation error. The ship ran ashore on the coast of Taiwan south of Liuqiu island (Gouden Leeuw eiland, Lameii). Parts of the cargo (pepper) and the the canons were salvaged.</p> <p>The ship stranded on a for the salvagers easy to reach location.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001438.jpg\" alt=\"Pieter v Doornik 1666-68\"> <div class=\"img-source\">Atlas van Stolk object nr. 16121</div> <figcaption class=\"img-description\">Dutch VOC fleet Batavia 1666 (Pieter van Doornik</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Middelburg<br>Tonnage: 600, 300 last<a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91620\">*</a><br>Armament: 28 guns<br>Master: Lambert Jeronimuss</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bruijn et al. (ed.)<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91620\">DAS 0503.3</a></li><li>Blussé, Opstall en Yung-Ho (1986)<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/taiwan/#page=490&amp;accessor=search_in_text&amp;view=imagePane&amp;size=1219&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Ftaiwan%2Fsearch_in_text%2Findex_html%3Fpage%3D0%26source%3D1%26id%3Dse\">De dagregisters van het kasteel Zeelandia, Taiwan 1629-1641 Deel I p. 470</a></li><li>Blussé, Opstall en Yung-Ho (1986)<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/taiwan/#page=502&amp;accessor=search_in_text&amp;view=imagePane&amp;size=1219&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Ftaiwan%2Fsearch_in_text%2Findex_html%3Fpage%3D0%26source%3D1%26id%3Dse\">De dagregisters van het kasteel Zeelandia, Taiwan 1629-1641 Deel I p. 482</a></li><li>Atlas of mutual heritage<br /><a href=\"https://www.atlasofmutualheritage.nl/nl/Kaart-eiland-Formosa.7369\">Taiwan, An-Ping</a></li></ul></div>\n",
+ "code": "aemilia-1",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-15 09:33:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1628",
+ "firstyearend": null,
+ "id": "639",
+ "lastdate": "1639-07-23",
+ "lastyear": "1639",
+ "lastyearend": null,
+ "lat": "22.2889694",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Op de kust van Taiwan, Taiwan, R.O.C.",
+ "lon": "120.6388092",
+ "modified_on": "2025-06-22 14:21:45",
+ "name": "Aemilia",
+ "type": "wreck"
+}

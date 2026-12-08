@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><br>Vertrekt 1639 uit Recife naar Nederland.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Eigenaar: WIC kamer Stad en Land<br>Bewapening: 6 brons -, 16 ijzer - , 6 steenstukken</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Fredericks</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>43</td></tr><tr><th scope=\"row\">Tonnage</th><td>400 ton (200 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>bron:&nbsp;Nationaal Archief, Den Haag, Oude West-Indische Compagnie (OWIC), nummer toegang 1.05.01.01, inventarisnummer 57; 185., Lijst van schepen en jachten te Brazili&euml;. [1639]</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>De Laet, J. (1644).<br /><em>Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie, zedert haer begin, tot het eynde van 't jaer sesthien-hondert ses-en-dertich.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Na de verovering door de WIC van de stad San Salvador In Brazili&euml; op de Portugezen, verwachtte de leiding van de WIC een tegenreactie. Daarom werden in 1624 een grote hoeveelheid schepen uitgerust om naar het gebied te gaan. De <em>Gulden Meulen </em>was volgens een schepenlijst in het Nationaal Archief (zie referenties) uit 1639 teruggekeerd uit Recife naar Nederland. Het werd opnieuw uitgerust en voer samen met een grote vloot onder Jan Dircksz Lam naar Amerika. Het is niet duidelijk wat er verder van het schip geworden is.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001913.jpg?modifiedon=1705654396\" alt=\"Zwart-witte illustratie van aankomende schepen bij een strand.\"> <div class=\"img-source\">Teylers Museum</div> <figcaption class=\"img-description\">Gezicht op Recife, door Frans Post, ca. 1636.</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Eigenaar: WIC kamer Stad en Lande</p> <p>Tonnage: 200 last</p> <p>Bewapening: 6 bronzen kanonnen, 16 ijzeren kanonnen, 6 steenstukken</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Fredericks</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>115</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/306/mode/2up?q=meulen\">Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie, zedert haer begin, tot het eynde van 't jaer sesthien-hondert ses-en-dertich</a><br />pp 22</li><li>Nationaal Archief, Den Haag, Oude West-Indische Compagnie<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.01/invnr/@57/file/NL-HaNA_1.05.01.01_57_100_0001?searchTerm=57\">ref. no. 1.05.01.01/57, pp 185</a></li></ul></div>\n",
  "code": "gulden-meulen",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "",
  "lon": "-22.6757813",
- "modified_on": "2025-06-11 16:36:37",
+ "modified_on": "2026-08-13 09:08:50",
  "name": "Gulden Meulen",
  "type": "wreck"
 }

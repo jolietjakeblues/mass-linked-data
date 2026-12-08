@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Oranjeboom</strong></em>&nbsp;was originally a privately owned ship outfitted for the slave trade. It was a so-called *lorredraaier*&mdash;an illegal trader attempting to bypass the monopoly of the West India Company (WIC). Eventually, the ship was seized by the WIC.</p> <p><strong>In the service of the WIC</strong><br>On its final voyage, the ship took 488 enslaved people on board at the slave depot of Ardra (Benin) and departed for Suriname on December 21, 1682. 419 survived the journey and were sold there for 13,500 lbs of sugar.&sup1;</p> <p>Subsequently, the ship sank in the Suriname River, possibly during a storm.&sup2;<br>Upon returning to the Netherlands, Captain Pijl submitted a request for payment of his wages for the voyage from Ardra* to Suriname.</p>  <p class=\"note\"><br>*) Little Ardra, or Offra, was a major slave depot in the Bight of Benin&mdash;the so-called Slave Coast. The WIC trading post at Offra was established around 1660. According to a report from 1670, the Dutch transported approximately 2,500 to 3,000 enslaved people from Offra annually.&sup3;</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Cornelis Jansz. Pijl</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>slavevoyages.org<br /><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">Oranjeboom</a></li><li><a href=\"https://htrhub.dekok.xyz/document/wic/qZhKp4aU?query=Oranjeboom&amp;page=1&amp;position=4&amp;spelling=2&amp;sensitivities=2&amp;semantic=1&amp;invFrom=1&amp;invTo=1382\">archief WIC</a></li></ul></div>\n",
+ "code": "oranjeboom",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-04-18 13:13:06",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1680",
+ "firstyearend": null,
+ "id": "4380",
+ "lastdate": null,
+ "lastyear": "1683",
+ "lastyearend": null,
+ "lat": "5.8236291",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Paramaribo, Suriname",
+ "lon": "-55.1351649",
+ "modified_on": "2026-09-28 10:23:27",
+ "name": "Oranjeboom",
+ "type": "wreck"
+}

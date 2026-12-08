@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Rarob left the Dutch Republic on 6-12-1634. She arrived in Batavia on 14-07-1635. The ship stayed in Asia and was wrecked on 01-01-1640 (?) between Colombo and Negombo.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Name: <em>Rarop (or Rarob)</em></p> <p>Type: Fluyt</p> <p>Built: 1634</p> <p>Chamber: Amsterdam</p> <p>Wharf: Amsterdam</p> <p>Complement: 68 on arrival in Asia</p> <p>Tonnage: 200 tons</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001215.png\" alt=\"Engraving of a fluyt\" width=\"284\" height=\"177\"> <figcaption class=\"img-description\">Engraving of a fluyt</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0057?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">1.04.02 4932 uitreisboek</a></li><li><a href=\"https://archive.org/details/daghregistergeh03kologoog/page/442/mode/2up?q=Rarop\">Dagregister Batavia, 18-9-1641</a></li></ul></div>\n",
+ "code": "rarop",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-05-26 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1634",
+ "firstyearend": null,
+ "id": "530",
+ "lastdate": null,
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "7.0330000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Between Colombo and Negombo",
+ "lon": "79.8080000",
+ "modified_on": "2025-06-16 19:29:51",
+ "name": "Rarop",
+ "type": "wreck"
+}

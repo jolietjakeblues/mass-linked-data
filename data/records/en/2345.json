@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Black Raven wintered in the Thames. She was sent to Massachusetts to help conquer Dutch Nieuw Amsterdam (New York). The ship was present at the surrender of Port Royal in Jamaica.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Samuel Dickenson</td></tr><tr><th scope=\"row\">People on board</th><td>150</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=13989\">British Fourth Rate ship 'Zwarte Raaf' (1653)</a></li><li>Bender, J. (2014)<br /><em>Dutch warships in the age of sail (1600-1714) p. 167</em><br />Seaforth Publishing</li></ul></div>\n",
+ "code": "zwarte-raaf",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-28 18:56:08",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1640",
+ "firstyearend": null,
+ "id": "2345",
+ "lastdate": null,
+ "lastyear": "1654",
+ "lastyearend": null,
+ "lat": "51.4014771",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "United Kingdom",
+ "lon": "0.5584374",
+ "modified_on": "2025-06-12 11:57:52",
+ "name": "Zwarte Raaf",
+ "type": "wreck"
+}

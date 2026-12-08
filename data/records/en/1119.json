@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Dutch East Indiaman<br>Built: yard Amsterdam, 1715<br>Owner: DEIC chamber Hoorn<br>Length: 145<br>Tonnage: 400 last, 800 tons<br>Complement: 180<br>Master: Leeuwen, Adriaan van</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Leeuwen, Adriaan van</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93791\">Details of voyage 2709.5 from Texel</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/11494/file/NL-HaNA_1.04.02_11494_0004?eadID=1.04.02&amp;unitID=11494&amp;query=11494\">bergingscontract 1727 NA_1.04.02_11494_0004</a></li></ul></div>\n",
+ "code": "luchtenburg-1715",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-07 11:44:21",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1715",
+ "firstyearend": null,
+ "id": "1119",
+ "lastdate": "1727-11-17",
+ "lastyear": "1727",
+ "lastyearend": null,
+ "lat": "51.4585748",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Elleboog, Wielingen, Netherlands",
+ "lon": "3.4440735",
+ "modified_on": "2025-06-09 16:34:46",
+ "name": "Luchtenburg",
+ "type": "wreck"
+}

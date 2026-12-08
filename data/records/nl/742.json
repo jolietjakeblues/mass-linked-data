@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Op 30 augustus 1638 vond er een zeeslag plaats tussen een deel van de Spaanse Tierra Firme vloot onder bevel van Carlos de Ibarra en een WIC vloot onder bevel van admiraal Cornelis Jol. De zeeslag werd uitgevochten nabij de westkust van Cuba.</p> <p><em><strong>De Faam </strong></em>was een vice-admiraalschip. In de slag was vice-admiraal Roosendael erin geslaagd langszij het Spaanse galjoen San Marcos te komen en zich eraan vast te klampen. Hij zelf sneuvelde tijdens dit gevecht. De San Marcos wist los te komen en zette koers naar Jol die op zijn schip de Salamander de Spaanse admiraal aanviel. Ook de actie van schout bij nacht Jan Mast tegen de Carmen werd afgeslagen.</p> <p>Het gevecht wordt levendig beschreven door de kapitein van de Carmen, Urdanivia.* Schout bij Nacht Jan Mast sneuvelde tijdens dit gevecht.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>NA, OWIC, 1.05.01.01, 57-185.<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000263.pdf\">Lijst van schepen en jachten te Brazilië. [1639].</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><h2>Zeeslag bij Cuba</h2> <p>Op 30 augustus 1638 vond er een zeeslag plaats tussen een deel van de Spaanse Tierra Firme vloot onder bevel van Carlos de Ibarra en een WIC vloot onder bevel van admiraal Cornelis 'Houtenbeen' Jol. De zeeslag werd uitgevochten nabij de westkust van Cuba.</p> <p>De<em> Faam </em>was een vice-admiraalsschip. In de slag was viceadmiraal Roosendael erin geslaagd langszij het Spaanse galjoen <em>San Marcos</em> te komen en zich eraan vast te klampen. Hijzelf sneuvelde tijdens dit gevecht. De <em>San Marcos</em> wist echter los te komen en zette koers naar Jol die op zijn schip de <em>Salamander</em> de Spaanse admiraal aanviel. Ook de aanval van schout-bij-nacht Jan Mast tegen de <em>Carmen</em> werd afgeslagen. Dit gevecht wordt levendig beschreven door de kapitein van de <em>Carmen</em>, Urdanivia&nbsp;(zie referenties) Jan Mast sneuvelde tijdens dit gevecht.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Werf: Amsterdam<br>Bewapening: 40 kanonnen</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001514.jpg?modifiedon=1705654374\" alt=\"Deel van een illustratie met een zeegevecht tussen diverse grote en kleine schepen bij Cuba.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">Verovering van twee schepen van de zilvervloot door admiraal Ita in 1628. (Hessel Gerritsz, 1628). Deze afbeelding is van een andere, maar vergelijkbare slag bij Cuba.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>In 1639 werd er een schepenlijst samengesteld die de staat van de WIC schepen in Brazili&euml; beschreef. De <em>Faam</em> was oud en beschadigd en was toen niet in gebruik.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>NA, OWIC, 1.05.01.01, 57-185<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000263.pdf\">Lijst van schepen en jachten te Brazilië. [1639]</a></li><li>Wright, I. A. (1934)<br /><a href=\"https://www.delpher.nl/nl/boeken/view?coll=boeken&amp;identifier=MMKB05:000038084:00092\">Nederlandsche zeevaarders op de eilanden in de Caraïbische zee en aan de kust van Columbia en Venezuela gedurende de jaren 1621-1648(9)..., II</a><br />pp 45</li></ul></div>\n",
  "code": "faam",
  "country": "Nederland",
  "countrycode": "NL",
@@ -8,7 +8,7 @@
  "deleted_on": null,
  "feet": "feet",
  "firstdate": null,
- "firstyear": "1625",
+ "firstyear": "1627",
  "firstyearend": null,
  "id": "742",
  "lastdate": null,
@@ -21,7 +21,7 @@
  },
  "location": "Brazilië",
  "lon": null,
- "modified_on": "2024-09-24 09:48:22",
+ "modified_on": "2026-10-13 14:48:55",
  "name": "Faam",
  "type": "wreck"
 }

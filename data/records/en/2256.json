@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Zoetigheid</em></strong> was an outward-bound vessel wrecked with nine other vessels in the Bay after she broke adrift in a north-westerly gale on the night of 16/17 June. The vessel went ashore a little beyond the Castle and had broken up by dawn on the 17th. Tragically, 126 lives were lost when the <em>Zoetigheid</em> wrecked.</p> <p>The gale of 16 June 1722 saw 10 vessels wrecked during a severe north-westerly gale in Table Bay, with 8 of these vessels belonging to Dutch authorities. This event saw one of the highest losses of life in the history of the Cape in a single event, with 660 casualties. Over &pound;250,000 of goods were lost, which is a vast amount in today&rsquo;s figures!</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Abraham van der Ceel</td></tr><tr><th scope=\"row\">People on board</th><td>150</td></tr><tr><th scope=\"row\">Length</th><td>130 feet (39.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton (300 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>An English salvor by the name of John Lethbridge was engaged in 1727 to try and recover some of the losses experienced by the VOC. He was a former wool merchant who had invented a &lsquo;diving machine&rsquo; which was essentially an airtight wooden barrel with a glass window and armholes which enabled a brave person to be sealed inside and lowered underwater for up to 30 minutes at a time. His method was most successful in the regions of the bay with calmer conditions. However, he did manage to salvage some of the specie of the <em>Zoetigheid</em>.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93533\">DAS 2485.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/72/file/NL-HaNA_1.11.06.18_72_0102?eadID=1.11.06.18&amp;unitID=72&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap 13-17-6-1722</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li></ul></div>\n",
+ "code": "zoetigheid",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-20 21:14:09",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1718",
+ "firstyearend": null,
+ "id": "2256",
+ "lastdate": "1722-06-17",
+ "lastyear": "1722",
+ "lastyearend": null,
+ "lat": "-33.9104883",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "woodstock beach, South Africa",
+ "lon": "18.4661285",
+ "modified_on": "2025-03-28 13:35:34",
+ "name": "Zoetigheid",
+ "type": "wreck"
+}

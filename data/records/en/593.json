@@ -1,0 +1,26 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Description</h2> <p>A joint diving expedition between the former coordinator of underwater archaeology in the Netherlands and the sport diving club Shadow Diving was organized after a new wreck was located in the summer of 1980. During the expedition it was stated that the wreck was that of a seaworthy late medieval vessel that looked 'cog alike'.</p> <h2>The wreck itself</h2> <p>The hull was clinker built and the bottom was carvel built, which is a typical cog type construction. However, it had some diffrences to a cog as well. For example, the stern was placed directly on the keel whereas typical cogs have the sternpost connected to the keel by a keel knee. Suspected cargo is found e.g. boulders (ballast?), slate, flint and stoneware.</p> <p>In 1982 a second expedition was organised with the main goal to try out a specific measuring technique. With succes, the first drawing was made of the wreck (image 1). The third dive took place in 1983. This time three trial slots revealed several cross sections of the ship. Because of the extraordinary construction it was decided that the wreck would be given the status of a protected monument.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001296.jpg\" alt=\"Drawing of the shipwreck.\" width=\"640\" height=\"342\" /><figcaption class=\"img-description\">Drawing of the shipwreck.</figcaption></figure> <h2>Twenty years later</h2> <p>In 2005 the divers of the LWAOW (National working group archaeology underwater) were asked to check up on the condition of the wreck. Their impression was that the sand was slowly washing away and exposing the wreck. Samples of the wood were taken for dendrochronological research but without reliable results. This could be because the origin of the wood is not compatible for the test. It is very likely that the ship will be physically protected in a few years due to the increasing rate of exposure.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "medemblik-1",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2018-01-24 00:00:00",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "593",
+ "lastdate": null,
+ "lastyear": "1450",
+ "lastyearend": null,
+ "lat": "52.8020000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "IJsselmeer, Netherlands",
+ "lon": "5.1730000",
+ "modified_on": "2019-05-27 15:45:35",
+ "name": "Medemblik 1",
+ "type": "wreck"
+}

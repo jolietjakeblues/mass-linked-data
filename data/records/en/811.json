@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Lost on the homeward voyage near Texel in October 1631.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: East Indiaman<br>Yard: Amsterdam, 1629<br>VOC Chamber Amsterdam<br>Tonnage 550, 275 Last<br>Master: Klaas Jansz. Bruin</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96040\">DAS entry 5212.1</a></p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96040\">DAS 5212.1</a></li><li><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.02/invnr/315/file/NL-HaNA_1.04.02_315_0305?query=315&amp;start=0&amp;search-type=item_code\">NA 1.04.02 (VOC) 315,  Scan 305</a></li></ul></div>\n",
+ "code": "deventer-1630",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-09 08:46:38",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1629",
+ "firstyearend": null,
+ "id": "811",
+ "lastdate": "1631-10-07",
+ "lastyear": "1631",
+ "lastyearend": null,
+ "lat": "53.0123762",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Texel, Netherlands",
+ "lon": "4.7094955",
+ "modified_on": "2025-06-23 12:26:38",
+ "name": "Deventer",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The 'Gouden Leeuw' (Golden Lyon of Flushingen) was a ship of the Dutch West India Company (WIC.) It is primarily known for the reputation it held among English ships. Captured by Robert Holmes on April 8, 1664, off the coast of Liberia.</p> <p>The ship the Gouden Leeuw lay at anchor off Anta (Takoradi), a WIC fort on the Gold Coast, on February 26, 1662. Skipper Jacob Jansen was Scotish.*</p> <p><strong>Cape Corso</strong><br>Cape Coast Castle was a place of constant rivalry. Having started as a Swedish colony, it changed hands several times (Danish, Swedish, Dutch, and finally English). In 1663-1664, it was briefly in Dutch hands. Three WIC ships were involved in the 1663 siege: the Gouden Leeuw, Christina, and the Faam Cabo Corso.&sup1; The fort was in Swedish hands. While the Dutch ships were anchored, they were attacked by 2 Danish ships. The Danish Crown was formally an ally of the Netherlands but collaborated closely with the English in Africa to thwart the WIC.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004678.jpg?modifiedon=1775128717\" alt=\"\"> <div class=\"img-source\">NL-HaNA_4.VEL 105</div> <figcaption class=\"img-description\">Vingboons</figcaption> </figure> <p><em>This map was commissioned by Michiel de Ruyter in 1666 following his expedition against the English in Africa.</em></p> <p><strong>Captured</strong><br>On March 28, 1664, the Gouden Leeuw was captured by Robert Holmes at Cape Palmas (Liberia). The Gouden Leeuw was attacked by 3 English ships and quickly overpowered and fell. When the English came aboard, a Dutch sailor tried to detonate the powder magazine. The English managed to prevent this. The WIC ship entered English service under the name Walcheren. (Ollard, 102)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jansen (Johnson), Jacob</td></tr><tr><th scope=\"row\">People on board</th><td>74</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Ollard, R.L.<br /><a href=\"https://archive.org/details/manofwarsirrober00olla/page/102/mode/2up?q=Lyon\">Man of war</a><br />pp 102</li></ul></div>\n",
+ "code": "gouden-leeuw",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-03-05 12:13:27",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1660",
+ "firstyearend": null,
+ "id": "4373",
+ "lastdate": "1664-04-08",
+ "lastyear": "1664",
+ "lastyearend": null,
+ "lat": "4.3649055",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cape Palmas, Liberia",
+ "lon": "-7.7409408",
+ "modified_on": "2026-04-13 10:04:29",
+ "name": "Gouden Leeuw",
+ "type": "wreck"
+}

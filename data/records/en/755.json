@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In addition to its role as a minelayer, the Nautilus also served as police supervision of sea fishing.</p> <p>On May 22, 1941, the Nautilus collided with the British steamship Murrayfield and sank near Saltfleet England.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: minelayer class<br>Built: R.D.M. yard 1929<br>Commissioned: 2-5-1930<br>BRT: 800&nbsp;<br>Length: 66.0 m (216 ft 6 in)<br>Beam: 11.0 m (36 ft 1 in)<br>Draft: 3.55 m (11 ft 8 in)<br>Propulsion: 2 &times; triple-expansion engines, 2 &times; screws<br>Speed: 14 kn (28 km/h; 17 mph)<br>Complement: 57<br>Armament: 2x 75 mm (3.0 in) guns, machine guns, 4 x 12.7 mm (0.5 in), 40 mines</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://onzemarinevloot.weebly.com/hrms-nautilus.html\">Onze vloot</a></li></ul></div>\n",
+ "code": "nautilus",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 12:51:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1930",
+ "firstyearend": null,
+ "id": "755",
+ "lastdate": null,
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "53.4749700",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Saltfleet, United Kingdom",
+ "lon": "0.3087158",
+ "modified_on": "2025-06-07 14:45:53",
+ "name": "Hr.Ms. Nautilus",
+ "type": "wreck"
+}

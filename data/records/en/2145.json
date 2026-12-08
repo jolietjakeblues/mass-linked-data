@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Westerwijk left Batavia (Indonesia) on 6-2-1737 in homeward bound fleet consisting of six ships: the Buis, Duinbeek, Goudriaan, Rodenrijs, Westerwijk and Papenburg. Previously, the Iepenrode, Flora and Paddenburg had already left in January.</p> <p><strong>Table Bay</strong><br>The Westerwijk arrived at the roadstead of Tafel Bay on May 11, 1737. There were 8 DEIC ships: Paddenburg (27-4), Flora (29-4), Goudriaan (6-5), Westerwijk (7-5), Rodenrijs (7-5), Papenburg (10-5), Buis (11-5) Duinbeek (16-5) and finally the Iepenrode (20-5). On May 20, all return ships were ready for the journey to the Netherlands.</p> <p><strong>Disaster May 21, 1737</strong><br>At 8 o'clock the next morning the masters of the return fleet were at the Castle on land to get the last instructions from the Governor of the Cape.</p> <p>When the wind became stronger and stronger, the skippers of the ships could no longer return. Emergency shots sounded around 11:00 in the morning. The first ship to lose its anchor and become stranded and shattered by the sea was the Iepenrode. Subsequently, a similar fate befell all ships in the roadstead during the course of the day:</p> <p>The <strong><em>Westerwijk</em></strong> was driven ashore in a westerly gale at 14:30 on the 21st of May. Luckily, she landed high on the beach without breaking up, and most of the crew members were saved.</p> <p>Of the vessels that ran aground on that day, the <em>Westerwijk</em> was the only ship not completely torn apart by the waves and wind after it parted from its anchors. The <em>Westerwijk</em> stayed relatively intact only because the crew had managed to cut down two of its masts when it beached.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004101.png\" alt=\"Map that shows the stranded ships around the Soute River\"> <div class=\"img-source\">NA.4.VEL_182 bewerking WB</div> <figcaption class=\"img-description\">The map from 1731 shows the stranded ships around the Soute River. The numbers 1-9 are the (time) order of the wreckage. 1: Iepenrode 2: Goudriaan 3: Flora 4: Paddenburg 5: Westerwijk 6: De Buis 7: Duinbeek 8: Rodenrijs 9: Brigantijn Victoria 10: De Papenburg remained unscathed. A: Good Hope Castle with the 't Hoofd jetty.</figcaption> </figure> <p class=\"figcaption\">The map from 1731 shows the stranded ships around the Soute River. The numbers 1-9 are the (time) order of the wreckage.<br>1: Iepenrode 2: Goudriaan 3: Flora 4: Paddenburg 5: Westerwijk 6: De Buis 7: Duinbeek 8: Rodenrijs 9: Brigantijn Victoria 10: De Papenburg remained unscathed.<br>A: Good Hope Castle with the 't Hoofd jetty.</p> <p>The only ship that remained unscathed and ready to sail was the <em>Papenberg</em>.</p> <p><strong>Loss</strong><br>A total of nine ships sank that day, causing a total of 208 lives to be lost 531 men survived the disaster. Ultimately, the VOC lost 1,921,532 guilders due to a single storm. (<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4134/file/NL-HaNA_1.04.02_4134_0584?eadID=1.04.02&amp;unitID=4134&amp;query=4134\">Daily register 29-6-1738</a>)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Bos, Wouter</td></tr><tr><th scope=\"row\">People on board</th><td>120</td></tr><tr><th scope=\"row\">Length</th><td>145 feet (44.2 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bruijn et al. (eds)<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97834\">DAS 7003.1</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</a></li><li>Jan Lettens<br /><a href=\"https://www.wrecksite.eu/wreck.aspx?184502\">Westerwijk (+1737)</a></li><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/340.1.11/start/180/limit/10/highlight/1\">ref. no. 10130, pp 181</a></li></ul></div>\n",
+ "code": "westerwijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-15 09:57:23",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1735",
+ "firstyearend": null,
+ "id": "2145",
+ "lastdate": "1737-05-21",
+ "lastyear": "1737",
+ "lastyearend": null,
+ "lat": "-33.9076082",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Salt river, Capetown, South Africa",
+ "lon": "18.4704000",
+ "modified_on": "2026-04-06 09:42:39",
+ "name": "Westerwijk",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Homeward bound<br>Built: Oosterburg VOC yard, Amsterdam, 1773<br>Owner: VOC chamber Amsterdam, VOC chamber Zeeland (v.a. 1785)<br>Tonnage: 575</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://htrhub.dekok.xyz/document/voc/NWyyWGxY?query=Tritoon&amp;page=3&amp;position=7&amp;spelling=1&amp;sensitivities=1&amp;semantic=1&amp;invFrom=1053&amp;invTo=11024&amp;periodFrom=1793&amp;periodTo=1800\">Lijst van de scheepen welke in 1790. 1791. en 1792. verongelukt en ter sloop verkogt zijn.</a></li></ul></div>\n",
+ "code": "triton",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-30 13:01:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1773",
+ "firstyearend": null,
+ "id": "1264",
+ "lastdate": "1791-03-12",
+ "lastyear": "1791",
+ "lastyearend": null,
+ "lat": "-6.0476472",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Rede van Djakarta, Indonesia",
+ "lon": "106.8136685",
+ "modified_on": "2026-05-20 15:33:20",
+ "name": "Triton",
+ "type": "wreck"
+}

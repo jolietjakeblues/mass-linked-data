@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The wreck was discovered during dredging operations in 1961.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The wreck seemed to be comparable to the logboat from the Lecker Au in terms of construction and age.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>36 feet (11 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>It was destroyed<em> in situ</em> with no documentation.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Kühn, H.-J. (1999)<br /><em>Gestrandet bei Uelvesbüll - Wrackarchäologie in Nordfriesland</em><br />Husum</li></ul></div>\n",
+ "code": "gotteskoog",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-03-08 12:43:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1",
+ "firstyearend": null,
+ "id": "2490",
+ "lastdate": null,
+ "lastyear": "400",
+ "lastyearend": null,
+ "lat": "54.8409817",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gotteskoog, Germany",
+ "lon": "8.7675190",
+ "modified_on": "2025-06-14 15:48:05",
+ "name": "Gotteskoog",
+ "type": "wreck"
+}

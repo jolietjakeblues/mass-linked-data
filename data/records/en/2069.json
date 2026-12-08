@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1989 the remains of an extended logboat were found in Zeewolde. The fragment measures 5.5 by 2.5 by 0.75 meters. Parts of the bottom have been preserved, without a clear front or back side being distinguishable. The logboat according to the c14 date from around 900.</p> <p>The boat was probably&nbsp;extended with one or two strakes to create a higher freeboard. This can be deduced from the flat bent shape of the bottom. Pin holes for fixing the trusses were found.</p> <p>Expanded log boats were made by heating the log using fire, so that it could be manipulated into another shape. They were often extended to heighten the freeboard with extra straks.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-znh-6suu\">Opgravingsdocumentatie scheepswrak ZP49-II</a></li></ul></div>\n",
+ "code": "zp49-ii",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-14 16:35:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2069",
+ "lastdate": null,
+ "lastyear": "900",
+ "lastyearend": null,
+ "lat": "52.3167400",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Zeewolde, Netherlands",
+ "lon": "5.5428200",
+ "modified_on": "2025-06-11 17:12:22",
+ "name": "ZP49-II",
+ "type": "wreck"
+}

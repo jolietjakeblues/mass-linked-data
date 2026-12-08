@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>'<em><strong>T Vliegend Hart</strong></em> was door de WIC kamer Zeeland gehuurd van reder Simon Willemsz. Het schip was uitgerust voor een reis naar Argijn in West Afrika. Het moest daar Arabische gom laden.</p> <p>Vertrok 30 november 1684 uit Nederland maar moest terug keren. Het is ter hoogte van Zandvoort door storm gestrand. Een deel van de lading is aangespoeld en gered.</p> <p>Bewaard is de <a href=\"https://www.htrhub.nl/document/wic/yDdZlltC?query=Vliegend%20Hart&amp;page=6&amp;position=6&amp;spelling=1&amp;sensitivities=1,0&amp;semantic=1&amp;invFrom=1&amp;invTo=1382\">Instructie</a> voor schipper Isaac Stevensz Heuvel.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Zeeuws Archief<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000330.jpg\">Lijst van verongelukte schepen</a></li><li>Nationaal archief<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/340/file/NL-HaNA_1.05.01.02_340_0190\">NA_1.05.01.02_340_0190</a></li></ul></div>\n",
+ "code": "vliegend-hart",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-09-17 12:03:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1683",
+ "firstyearend": null,
+ "id": "4441",
+ "lastdate": null,
+ "lastyear": "1685",
+ "lastyearend": null,
+ "lat": "52.3602153",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Netherlands",
+ "lon": "4.5090635",
+ "modified_on": "2026-09-21 16:18:15",
+ "name": "Vliegend Hart",
+ "type": "wreck"
+}

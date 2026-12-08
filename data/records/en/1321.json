@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>&nbsp;In 2018 archaeologists armed with a motorized high resolution georadar have found a Viking ship and a large number of burial mounds and longhouses in &Oslash;stfold County in Norway.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001784.jpg\" alt=\"Georadar_Jellhaugen_med-struktur-i-bildet\"> <div class=\"img-source\">Lars Gustavsen, NIKU</div> <figcaption class=\"img-description\">Geo radar on the site (picture NIKU)</figcaption> </figure> <p>The discoveries were made by the&nbsp;archaeologists Lars Gustavsen and Erich Nau from the Norwegian Institute for Cultural Heritage Research (NIKU) with technology developed by the Ludwig Boltzmann Institute for Archaeological Prospection and Virtual Archaeology (LBI ArchPro).</p> <p><iframe src=\"https://www.youtube-nocookie.com/embed/SpOtjcPwin4\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p> <p>The Viking ship find is just below the topsoil, at a depth of approximately 50 cm initially buried in a burial mound. The digital data visualisations reveal a large and well-defined 20 m long ship-shaped structure. The data indicated that the lower part of the ship is still preserved. <br>The sensational find is located at Viksletta right next to the monumental Jell Mound in &Oslash;stfold County, Norway.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Viking longschip,drakar<br>Built: Western Norway<br>Propulsion: oar and sail<br>Rigging: square rigged<br>Length: 20 m</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001785.jpg\" alt=\"gjellestad_oversikt\"> <figcaption class=\"img-description\">The site from the air (picture NIKU)</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p><strong>Trial trench survey 2019</strong><br>In 2019, a small study was conducted in which parts of the keel were found. Dendro analyzes date the grave between the late 8th to the early 10th century.<br>It is interesting that the wood sample from the keel is very similar to samples from Oseberg and one of the small boats from Gokstad. Which indicates that the wood comes from the same area in Southwest Norway, says project leader R&oslash;dsrud.</p> <p>During the small-scale study, it was established that degradation takes place at a rapid pace. The reason is that in the past 70 years a lot of damage has been caused by drainage and plowing and that the wood has been strongly affected by fungi. Leaving it in situ is therefore not an option.</p> <p><strong>Excavation summer 2020</strong></p> <p>A unique excavation in Norway will commence in June 2020. The Norwegian government has allocated NOK 15.6 million for the excavation of a Viking shipgrave discovered in 2018.<br>There are very few surviving Viking ships in the world, and any new knowledge about them contributes to a better understanding of society in the Viking era, says director H&aring;kon Gl&oslash;rstad of the Museum of Cultural History responsible for the excavation.</p> <p>It has been more than a hundred years since the last archaeological excavation of a ship's grave, and with modern excavation methods and technology, we can obtain much more information than from the previous two excavations, says Gl&oslash;rstad. The excavation is expected to take five months.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>NIKU<br /><a href=\"https://www.vikingtidsmuseet.no/forskning/gjellestadskipet/\">The Gjellestad Ship</a></li><li>Kulturhistorisk museum<br /><a href=\"https://kommunikasjon.ntb.no/pressemelding/na-skal-gjellestadskipet-graves-ut?publisherId=13668647&amp;releaseId=17885192\">Nå skal Gjellestadskipet graves ut</a></li></ul></div>\n",
+ "code": "gjellestad-ship",
+ "country": "Norway",
+ "countrycode": "NO",
+ "created_on": "2020-05-24 13:31:39",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "780",
+ "firstyearend": null,
+ "id": "1321",
+ "lastdate": null,
+ "lastyear": "920",
+ "lastyearend": null,
+ "lat": "59.1485508",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gjellestad, Norway",
+ "lon": "11.2506008",
+ "modified_on": "2025-06-10 13:32:03",
+ "name": "Gjellestad Ship",
+ "type": "wreck"
+}

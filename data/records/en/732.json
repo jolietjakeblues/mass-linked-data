@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The&nbsp;<em>Aemilia</em> was the famous 17th-century flagship of Lieutenant Admiral of Zeeland Philips van Dorp (1587-1652). In 1635, it was the biggest warship of the Dutch Republic. From 1637 the <em>Aemilia</em> was the flagship of Lieutenant Admiral Maarten Tromp and was active during the destruction of the Second Spanish Armada by the Dutch fleet during the naval battle of the Downs (October 31, 1639). In 1647 the ship was sold to the French. It was used in the war between Spain and France in the Mediterranean.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001522.jpg?modifiedon=1705654374\" alt=\"Aemilia before the battle of the Downs, 1639, by Reinier Nooms.\"> <div class=\"img-source\">National Maritime Museum, Greenwich (public domain)</div> <figcaption class=\"img-description\">The Aemilia before the battle of the Downs in 1639, painting by Reinier Nooms.</figcaption> </figure> <p>The&nbsp;<em>Aemilia</em> was last mentioned in a news report in the Dutch <em>Hollandsche Mercurius</em> in June 1651, when it was captured by two Spanish warships in the Mediterranean in the service of French privateers and brought to Naples. There the the <em>Aemilia</em> spent its last days chained in the harbour, stripped of its rigging.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Armament: first 46 guns, later 58 (12 24-pound, 8 18-pound, 20 12-pound, 10 6-pound and 4 4-pound guns).</p></div>\n",
+ "code": "aemilia-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-29 17:51:08",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1633",
+ "firstyearend": null,
+ "id": "732",
+ "lastdate": null,
+ "lastyear": "1651",
+ "lastyearend": null,
+ "lat": "40.8397621",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Napels, Italy",
+ "lon": "14.2625971",
+ "modified_on": "2025-06-07 14:21:45",
+ "name": "Aemilia",
+ "type": "other"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Utrecht</strong></em> was a frigate belonging to the Rotterdam Admiralty. It was initially named <em>Prinses Aemilia</em>.</p> <p><strong>Battle of Lowestoft</strong><br>The Battle of Lowestoft was the first major engagement between the Republic of the Seven United Netherlands and England during the Second Anglo-Dutch War. The battle began off the English coast, near Lowestoft. As the day progressed, the fighting shifted toward the middle of the North Sea, in the direction of the Dutch coast. The <em>Utrecht</em> was assigned to the squadron commanded by Cornelis Evertsen.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004544.png\" alt=\"\"> <div class=\"img-source\">National Maritime Museum, Greenwich (BHC0283)</div> <figcaption class=\"img-description\">Hendrik van Minderhout</figcaption> </figure> <p><strong>Entangled</strong><br>The Dutch fleet fell into chaos following the explosion of the *Eendracht* (c. 14:00) and the death of Admiral van Obdam.<br>The <em>Koevorden</em>, <em>Utrecht</em>, and <em>Prins Maurits</em> became entangled in one another&rsquo;s rigging, rendering them unable to maneuver.<br>These trapped vessels became easy targets for an English attack. All three ships were set ablaze by the English vessel *<em>Fame</em>* (Tromp 257) and subsequently sank.</p> <p>Historical sources generally provide only broad estimates regarding the total number of Dutch casualties during the Battle of Lowestoft (often cited as approximately 2,000 to 4,000 killed or wounded, in addition to some 1,500 to 2,000 taken prisoner across the entire fleet). Specific figures for individual ships, such as the *Utrecht*, are unavailable.</p> <p>After June 1665, Captain Oudaert no longer appears as captain of the admiraqlty of the Maze. He likely perished when his ship went down.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Oudaert, Jacob</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Hildebrand van Wouw<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000069.jpg\">Lijst van deelnemende schepen in de slag bij Lowestoft</a></li><li><a href=\"https://archive.org/details/gri_33125011133994/page/252/mode/2up?view=theater\">Leven en bedrijf van den vermaarde zeeheld Cornelis Tromp, 252</a></li></ul></div>\n",
+ "code": "utrecht-7",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-17 13:54:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1653",
+ "firstyearend": null,
+ "id": "702",
+ "lastdate": "1665-06-13",
+ "lastyear": "1665",
+ "lastyearend": null,
+ "lat": "52.0654170",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "New Anchorage, Netherlands",
+ "lon": "2.8474437",
+ "modified_on": "2026-11-20 11:26:17",
+ "name": "Utrecht",
+ "type": "wreck"
+}

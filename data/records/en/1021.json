@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>When the ship did not sink after a coup de gr&acirc;ce hit at 21.30 hours, the U-boat began shelling the ship at 22.02 hours. 16 rounds were fired that caused the ship to sink at 22.42 hours. The crew abandoned ship in three lifeboats, but one of them capsized when it was lowered incorrectly, the occupants fell into the sea and drowned.</p> <p>The master and four men were picked up by <em>HMS Matabele</em> (G 26) (Cdr R.St.V. Sherbrooke, RN), which probably also picked up the remaining survivors and landed them all at Scapa Flow on 16 December.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: steamship, Cargo vessel<br>Built: Machinefabriek en Scheepswerf van P. Smit Jr. N.V., Rotterdam<br>Owner: N.V. Maatschappij Vrachtvaart, Rotterdam<br>Dimensions: 128.01 (Loa) x 16.84 x 8.81 m<br>Tonnage: 5418<br>Propulsion: Steam, Triple Expansion<br>Speed: 11<br>Complement: 37<br>Master: W. Smit</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>37</td></tr><tr><th scope=\"row\">Length</th><td>420 feet (128 m)</td></tr><tr><th scope=\"row\">Width</th><td>55 &frac12; feet (16.9 m)</td></tr><tr><th scope=\"row\">Draft</th><td>28 &frac34; feet (8.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>5418 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 54</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li><li><a href=\"https://uboat.net/allies/merchants/ship/713.html\">U Boat net</a></li><li><a href=\"https://oorlogsgravenstichting.nl/zoeken?section%5B%5D=persons&amp;q=Towa\">oorlogsgraven stichting</a></li></ul></div>\n",
+ "code": "towa",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-07 12:16:48",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1930",
+ "firstyearend": null,
+ "id": "1021",
+ "lastdate": "1940-12-11",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "58.0701295",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantic Ocean",
+ "lon": "-12.4453104",
+ "modified_on": "2025-06-09 13:01:30",
+ "name": "SS Towa",
+ "type": "wreck"
+}

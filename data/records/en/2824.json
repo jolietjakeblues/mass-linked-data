@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Bandoeng</em> was a steamer of the Rotterdamsche Lloyd. On a voyage with a cargo of general cargo from Batavia to Rotterdam, the Bandoeng was ordered to go to the British port of Falmouth for inspection. After the inspection it was released and left Falmouth on February 22nd, 1917 for Rotterdam in a convoy with six other Dutch ships, with an guarantee of the German government. Notwithstanding this guarantee, the convoy was stopped on Februari 22nd by the <em>U-21 </em>at about 20 nautical miles west of Bishop Rock. They had been sailing west from Falmouth to reach neutral waters.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003118.png\" alt=\"Black and white photo of a long ship seen from the side with two masts and a funnel in the middle.\"> <div class=\"img-source\">Stichting Maritiem historische databank</div> <figcaption class=\"img-description\">The Bandoeng, photographer unknown.</figcaption> </figure> <h2>Neutral convoy destroyed</h2> <p>The captain of the <em>Bandoeng</em> tried to negotiate with the commander of the submarine but to no avail. The crews were ordered to go into the boats. Six of the seven ships were sunk: asides from the <em>Bandoeng</em> also the <em>Jacatra</em>, <em>Noorderdijk</em>, <em>Eemland</em>, <em>Gaasterland</em> and the <em>Zaandijk</em>. The <em>Menado</em> was the only ship that stayed afloat, even though it was heavily damaged.</p> <p>The <em>Noorderdijk</em> and the <em>Jacatra</em> were torpedoed. The rest was sunk with bombs that the German crew placed on the other ships. This was done from one of the lifeboats of the <em>Bandoeng</em> which had been commissioned by the Germans for this purpose.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003134.jpg\" alt=\"A black and white photo of a group of sailors posing together.\"> <div class=\"img-source\">De aanval op de zeven schepen, 1917</div> <figcaption class=\"img-description\">(A part of) the crews of the ships, photographer and date unknown.</figcaption> </figure> <p>All six passengers and the 48 crew members could leave the Bandoeng and safely reached the shore. Though it was a heavy stretch of rowing due to the increasing wind. They were picked up by a British patrol vessel near Bishop Rock.</p> <p>After long negotiations, the German government offered a German ship that was lying in the Dutch East Indies, which from then sailed under the same name.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003132.jpg?modifiedon=1705654466\" alt=\"2D drawing of seven cargo ships.\"> <div class=\"img-source\">De aanval op de zeven schepen, 1917</div> <figcaption class=\"img-description\">Silhouttes of the seven schips.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Bonn &amp; Mees, Rotterdam/Katendrecht</p> <p>Propulsion: triple expansion steam engine.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Huisman, Nantko</td></tr><tr><th scope=\"row\">People on board</th><td>54</td></tr><tr><th scope=\"row\">Power</th><td>2400 hp</td></tr><tr><th scope=\"row\">Tonnage</th><td>3769 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=785\">Bandoeng ID 785</a></li><li>Delpher<br /><a href=\"https://www.delpher.nl/nl/kranten/view?facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;query=Bandoeng+Bishop+rock&amp;coll=ddd&amp;sortfield=date&amp;page=1&amp;identifier=MMKB08:000143158:mpeg21:a0002&amp;resultsidentifier=MM\">Delftsche courant (02-06-1917)</a></li><li>Delpher<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Bandoeng+Bishop+rock&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;page=1&amp;sortfield=date&amp;coll=ddd&amp;identifier=MMKB19:003540126:mpeg21:a00105&amp;resultsidentifier=M\">De Courant (02-06-1917)</a></li><li>Hodder &amp; Stoughton (1917)<br /><em>De aanval op de zeven schepen</em><br />London, New York, Toronto</li><li>Nationaal Archief, Den Haag, Raad voor de Scheepvaart<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/2.16.58\">ref. no. 2.16.58; 130</a></li></ul></div>\n",
+ "code": "bandoeng",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-04-06 13:12:09",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1910-06-25",
+ "firstyear": "1910",
+ "firstyearend": null,
+ "id": "2824",
+ "lastdate": "1917-02-22",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "49.8681051",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bishop rock, United Kingdom",
+ "lon": "-7.0065783",
+ "modified_on": "2026-01-17 07:53:24",
+ "name": "Bandoeng",
+ "type": "wreck"
+}

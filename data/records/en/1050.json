@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In the morning of January 20, 1941, the Heemskerk was attacked by a German plane 220 miles west of Foynes (Ireland). The dropped bombs caused damage to the deck and the machine. The weather was rough and the engine room and the spacious V were full of water running through the seas.<br>Since the damage was so great that the ship could no longer be saved, it was decided to go into the lifeboats. After a few hours, the crew was picked up by the English warship Delphiniuma.</p> <p>Eight of the crew on board lost their lives. On January 26, 1941, the burning wreck of the Heemskerk on 53˚43&rsquo;N and 16 ˚07&rsquo;WL was torpedoed by the German submarine U105, eventually sinking.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Steam, cargo vessel<br>Built: Neptunus, Schiffswerft &amp; Maschinenfabrik, Rostock, Germany, 1920<br>Owner: Vereenigde Nederlandsche Scheepvaart Maatschappij , The Hague<br>Dimensions: 438 x 57.20 x 30.20 ft (British)<br>Tonnage: 6516 tons<br>Propulsion: Steam, Quadruple Expansion, Power: 3500<br>Speed:11<br>Complement:<br>Master:</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>War grave. Eight of the crew on board lost their lives.</p> <p>An abandoned ship sunk by U-105 during the night of 25/26 January was earlier identified as <em>Heemskerk</em>, but this ship had been bombed on 20 January and was seen to sink the next day by HMS Arbutus. The description of the wreck and the date of the sinking prove that the ship finished off by U-105 was the Lurigethan.</p></div>\n",
+ "code": "heemskerk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-14 11:16:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1920",
+ "firstyearend": null,
+ "id": "1050",
+ "lastdate": "1941-01-21",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "53.2393589",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "220 miles west of Foynes, Ireland",
+ "lon": "-21.0278315",
+ "modified_on": "2025-06-09 13:36:39",
+ "name": "SS Heemskerk",
+ "type": "wreck"
+}

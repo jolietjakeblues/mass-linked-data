@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The fluteship 'Otter' left Texel for Batavia in January 1636. She then stayed and continued to serve in Asia.</p> <p>She made her last voyage from Banda to Batavia with a cargo of spices: <em>Besuijden Buton versijlt op een onbekende drooghte</em> op 7 september 1643.&sup1;</p> <p>The cargo and ship were lost. About 30 survivors tried to reach Makassar by boat. The account of the only surviving boat scourge Abraham Thomassen of Amsterdam has been preserved:</p> <p>After five days of sailing behind the large country Maccasaer arrived at a negorij Selanea. There they were initially treated kindly ... unexpectedly attacked and killed with krisses and other guns.<br>Most of the passengers died. Abraham Thomassen was wounded and fled into the jungle. He remained there for 3 months, survived and was taken to Buton where he was eventually transferred to the VOC.<br>(Dagregister 1644)</p> <p>The VOC was on hostile terms with the rajah of Buton who did not want to submit to the VOC. Following this incident and the transfer of the only survivor, a kind of peace was agreed (Macleod, 296)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hans Jacobssen</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=214&amp;accessor=toc&amp;source=2&amp;view=\">Generale missiven Deel 2, 201</a></li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/91506\">DAS 0468.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0058?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">uitreis boek, 1.04.02/invnr/4932</a></li><li>Macleod, N. (1927)<br /><em>De Oost-Indische compagnie  Deel 2</em><br />pp 296</li><li><a href=\"https://babel.hathitrust.org/cgi/pt?id=pst.000053235183&amp;seq=102&amp;q1=Otter\">Dagregister Batavia 25-5-1644, 84, 115</a></li></ul></div>\n",
+ "code": "otter",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2018-01-16 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1635",
+ "firstyearend": null,
+ "id": "590",
+ "lastdate": "1643-09-07",
+ "lastyear": "1643",
+ "lastyearend": null,
+ "lat": "-5.7484846",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Buton , t.z.v. , Indonesia",
+ "lon": "122.7832779",
+ "modified_on": "2025-06-22 14:05:28",
+ "name": "Otter",
+ "type": "wreck"
+}

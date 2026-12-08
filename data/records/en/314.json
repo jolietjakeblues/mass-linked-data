@@ -1,0 +1,27 @@
+{
+ "author": "Charlotte de Hoogd",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>Banda </em>was a merchant vessel that sailed for the Dutch East India Company (VOC) during the early 17th century. On her second homeward voyage, <em>Banda </em>left Bantam on 27 December 1614 as part of a fleet of four ships. The three other ships in the fleet were <em>Delft</em>, <em>Gelderland </em>and <em>Geunieerde Provincien. </em>The commander of the fleet was Dutch Admiral Pieter Both. On the night of 5 March 1615, the fleet was hit by a hurricane, and Banda struck a reef near Mauritius, while she was seeking shelter in the bay of a river.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000645.jpg\" alt=\"Detail of Het uitzeilen van een aantal Oost-Indi&Atilde;&laquo;vaarders uit het Marsdiep; depicted is the Mauritius from C. Vroom\"> <figcaption class=\"img-description\">Detail of the painting \"departure from Texel\". Depicted is Mauritius by C. Vroom.</figcaption> </figure> <p>30 deaths were reported, among them the fleet commander Pieter Both. Two other ships of the fleet were lost and only <em>Delft </em>made it back to the Netherlands. This was a significant loss for the VOC and led to the naming of the highest peak of the island after Pieter Both, the Pieter Bothsberg.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000642.jpg\" alt=\"portrait of Pieter Both, gouvernor general of India and commander of the fleet which included Banda\"> <figcaption class=\"img-description\">Pieter Both, gouvernor general of India and commander of the fleet which included Banda</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000648.jpg\" alt=\"Mauritius on 17th century Dutch map\"> <figcaption class=\"img-description\">Mauritius on 17th-century Dutch map.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Thijsz., Roelof</td></tr><tr><th scope=\"row\">People on board</th><td>100</td></tr><tr><th scope=\"row\">Length</th><td>137 &frac34; feet (42 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>800 ton (400 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of <em>Banda </em>was discovered in 1979 by a French team (Patrick Liz&eacute; and Jacques Dumas).is the conceivor of the Geldermalsen wreck file that he entrusted to Max the Rham in the 80's.). After the discovery, a contract regarding her salvage was made between the Dutch government and R. Cowan, who later wrote an article about the ship. Some artefacts retrieved from the wreck site included gold, coins, porcelain and cannons. The recovered artefacts were later sold at auction, and some are displayed in the National Museum of Mauritius. Among the artefacts was a marine astrolabe, an instrument used to measure longitude. It was a rare Portuguese item bearing the year 1568, making it the third oldest known Portuguese marine astrolabe.</p> <p>The Dutch are not recognized as the owners of the wreck, which is currently controlled and maintained by the Mauritian ministry of culture. The site is protected by law but is threatened by natural erosion, coral overgrowth, diving, and tourism.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000646.jpg\" alt=\"Artifacts from the Banda\"> <figcaption class=\"img-description\">Artefacts from the Banda.</figcaption> </figure> <h2>Marine astrolabe</h2> <p>The mariner's astrolabe, also called the sea astrolabe, was an inclinometer used to determine the latitude of a ship at sea by measuring the sun's noon altitude (declination) or the meridian altitude of a star of known declination. Not an astrolabe proper, the mariner's astrolabe was rather a graduated circle with an alidade used to measure vertical angles. They were designed to allow for their use on boats in rough water and in heavy winds, which astrolabes are ill-equipped to handle. In the 16th century, the instrument was also called a ring.</p> <p>The earliest known description of how to make and use a sea astrolabe comes from Mart&iacute;n Cort&eacute;s de Albacars Arte de Navegar and was published in 1555.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000647.jpg\" alt=\"The marine astrolabe from Banda(Mauritius museum)\"> <figcaption class=\"img-description\">The marine astrolabe from Banda (Mauritius museum).</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91048\">DAS 0146.2</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0010?query=\">NL-HaNA_1.04.02_4932</a></li></ul></div>\n",
+ "code": "banda",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-06-21 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1606",
+ "firstyearend": null,
+ "id": "314",
+ "lastdate": null,
+ "lastyear": "1615",
+ "lastyearend": null,
+ "lat": "-20.1779782",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Port Louis, t.z.v., Mauritius",
+ "lon": "57.4262363",
+ "modified_on": "2026-02-05 16:19:33",
+ "name": "Banda",
+ "type": "wreck"
+}

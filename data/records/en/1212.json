@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: fluit schip<br>Build: DEIC yard in Amsterdam, 1668<br>Owner: DEIC chamber Amsterdam</p> <p>Length: 128<br>Width: 27,5<br>Draft: 12,75<br>Tonnage: 224 last<br>Complement: 80-125, 38 last voyage 1677</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://archive.org/details/daghregistergeh00hullgoog/page/41/mode/2up\">Dagh-register gehouden int Casteel Batavia vant passerende daer ter plaetse als over geheel Nederlandts-India. 1624/29-1682</a><br />pp 41<br />Den Haag</li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92268\">DAS 1185.2</a></li></ul></div>\n",
+ "code": "uitdam",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-14 14:54:48",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1668",
+ "firstyearend": null,
+ "id": "1212",
+ "lastdate": "1677-11-02",
+ "lastyear": "1677",
+ "lastyearend": null,
+ "lat": "-2.0248679",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tuapejat, Sipor, Indonesia",
+ "lon": "99.6246071",
+ "modified_on": "2026-05-20 17:12:52",
+ "name": "Uitdam",
+ "type": "wreck"
+}

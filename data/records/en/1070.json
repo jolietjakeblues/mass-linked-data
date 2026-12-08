@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>De Steenbergen</strong></em> was one of the largest Amsterdam warships at the time.</p> <p>In the battle of Palermo French fireship attack the <em><strong>Steenbergen</strong></em> which collided with two other Dutch ships, 50-gun <em><strong>Vrijheid</strong></em> and 36-gun <strong><em>Leiden</em></strong>, in a failed evasive manoeuvre. All three Dutch ships caught fire and exploded, though most of their crews escaped successfully. Rear Admiral Pieter van Middelandt was killed in the fight.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: ship-of-the-line<br>Built: Amsterdam, 1664<br>Owner: Admiralty Amsterdam<br>Dimensions: 150 x 38 x15<br>Complement: 110, 350 men in 1676<br>Master: rear admiral Pieter van Middelandt<br>Armament: 68</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://en.wikipedia.org/wiki/Battle_of_Palermo\">Battle of Palermo</a></li><li><em>James Bender, 2014, Dutch warships in the age of sail. p. 244</em></li></ul></div>\n",
+ "code": "steenbergen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-17 17:25:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1664",
+ "firstyearend": null,
+ "id": "1070",
+ "lastdate": "1676-06-06",
+ "lastyear": "1676",
+ "lastyearend": null,
+ "lat": "38.1255523",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Palermo, Sicily, Italy",
+ "lon": "13.3879566",
+ "modified_on": "2025-06-09 15:49:45",
+ "name": "Steenbergen",
+ "type": "wreck"
+}

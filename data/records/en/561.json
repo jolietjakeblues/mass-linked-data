@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "snape-ship-burial",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2016-03-08 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "550",
+ "firstyearend": null,
+ "id": "561",
+ "lastdate": null,
+ "lastyear": "650",
+ "lastyearend": null,
+ "lat": "51.9620000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Snape, Suffolk, United Kingdom",
+ "lon": "1.5080000",
+ "modified_on": "2025-06-06 15:59:30",
+ "name": "Snape ship burial",
+ "type": "wreck"
+}

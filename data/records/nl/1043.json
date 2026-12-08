@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Amsterdam vertrok in 1689 onder Philips van Almonde naar de Middellandse Zee en nam in 1692 deel aan de slag bij La Hougue onder leiding van kapitein Graaf Lodewijk van Nassau. Het schip is afgevoerd in 1712.</p> <p><strong>Zeeslag Barfleur La Hougue</strong><br>De eerste slag vond op 29 mei 1692 (gregoriaanse kalender) plaats in de buurt van Barfleur (); meer gevechten volgden op 4 juni 1692 bij Cherbourg en Saint-Vaast-la-Hougue nabij het Normandische schiereiland Cotentin. Het was de beslissende zeeslag in de Negenjarige Oorlog. De overwinning ging naar de Engelsen en de Nederlanders.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: ship of the line <br>Built: Oostenburg yard in Amsterdam, 1688<br>Owner: DEIC chamber of Amsterdam<br>Dimensions:<br>Tonnage: last<br>Complement: 121<br>Master: <br>Armament: 64-68</p> <p><br>Type: linieschip<br>Gebouwd: OostenburgVOC werf in Amsterdam, 1780<br>Eigenaar: VOC kamer Amsterdam</p> <p>Dimensies:<br>Tonnage: 300 last (x 2 = ton)<br>Bemanning:<br>Kapitein:<br>Bewapening: 64-68</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Amsterdam vertrok in 1689 onder Philips van Almonde naar de Middellandse Zee en nam in 1692 deel aan de slag bij La Hougue onder leiding van kapitein Graaf Lodewijk van Nassau.</p> <p>Het schip is afgevoerd in 1712.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Amsterdam, 1688.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/13/file/NL-HaNA_1.01.46_13_010\">&sup1;</a><br>Bewapening: 64</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/13/file/NL-HaNA_1.01.46_13_010\">Lijst schepen gebouwd 1688-1700</a></li></ul></div>\n",
  "code": "amsterdam-1688",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Kattenburg, Amsterdam, Nederland",
  "lon": "4.9160664",
- "modified_on": "2025-06-09 13:27:53",
+ "modified_on": "2026-01-22 13:57:37",
  "name": "Amsterdam",
  "type": "wreck"
 }

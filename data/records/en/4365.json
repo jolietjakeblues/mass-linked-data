@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The 'Barouw' was a paddle steamer of the Dutch East Indies government.</p> <p>The Dutch government steamship Berouw became known in August 1883 when, during the violent eruption of the Krakatau volcano, it was swept kilometers inland by a huge tsunami. The ship was swept 3,300 meters inland by the tidal wave.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004642.jpg\" alt=\"\"> <div class=\"img-source\">wikimedia</div> </figure> <p>A description by the French journalist Edmond Cotteau from 1884</p> <p>We forded the Koeripan River and then continued our journey upstream, along the right bank. Finally, after a very tiring hour's journey, we suddenly see a most extraordinary sight before us at a bend in the river: a large paddle steamer, completely undamaged, lies there, in the middle of the forest, like a bridge over the river, which flows peacefully under its keel over a bed of wide black pebbles.</p> <p>At the moment of the disaster, the only two Europeans aboard the Barouw, the captain and the engineer, thought they could save themselves by clinging to the branches of a tree; but a second wave, even more powerful than the first, swept the tree away in its wake, so that the two unfortunate souls drowned. The crew, however, who had remained on board, escaped unharmed.(1)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?facets%5Bperiode%5D%5B%5D=2%7C19e_eeuw%7C1880-1889%7C1883%7C&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bspatial%5D%5B%5D=Nederlands-Indi%C3%AB+%7C+Indonesi%C3%AB&amp;query=Barouw&amp;coll=ddd&amp;sortfield=datedesc&amp;page=1&amp;iden\">Javabode 15-9-1883</a></li></ul></div>\n",
+ "code": "berouw",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-02-03 16:57:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4365",
+ "lastdate": "1883-08-27",
+ "lastyear": "1883",
+ "lastyearend": null,
+ "lat": "-5.4542527",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Teluk Betung, Sumatra, Indonesia",
+ "lon": "105.2508956",
+ "modified_on": "2026-02-05 14:43:07",
+ "name": "Berouw",
+ "type": "wreck"
+}

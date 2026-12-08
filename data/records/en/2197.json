@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><em><strong>De Kortgene</strong></em> werd in 1687 gebouwd in Middelburg voor de admiraliteit van Zeeland. was onderdeel van de vloot van Willem III tijdens de invasie in 1688 (<em>Glorious Revolution</em>). Ze nam deel aan de zeeslag bij <a href=\"/slag-bij-beachy-head\">Beachy Head</a> tegen de Franse vloot. In september nam ze deel aan de verovering van Cork en Kensdale in Ierland. De twee laatste grote steden in Ierland in handen van de afgezette koning Jacobus.</p> <p>21 oktober op de terugweg vergaan in het Engelse Kanaal ter hoogte van Portland.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003715.png\" alt=\"Tekening van een zinkend schip\"> <div class=\"img-source\">RP-P-OB-82.728</div> <figcaption class=\"img-description\">De verovering van kinsdale</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Armament: 50</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>A.J. Den Boer</td></tr><tr><th scope=\"row\">Length</th><td>150 feet (45.7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><em>Schependocumentatie NIMH</em></li><li>De Jonge,  J.C.<br /><em>Geschiedenis van Het Nederlandsche Zeewezen, III, 238</em></li></ul></div>\n",
+ "code": "kortgene",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-08 10:08:39",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1683",
+ "firstyearend": null,
+ "id": "2197",
+ "lastdate": "1690-10-21",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "50.4763446",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Portland, United Kingdom",
+ "lon": "-2.3522043",
+ "modified_on": "2025-07-06 18:49:16",
+ "name": "Kortgene",
+ "type": "wreck"
+}

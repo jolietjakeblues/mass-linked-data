@@ -1,0 +1,27 @@
+{
+ "author": "Remko van de Peppel",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Not much is known about Brielle's history. Although sources indicate that a 36 gun fourth-rate ship-of-the line named Brielle was built for the Admiralty of Rotterdam in 1786, it is unlikely that this was the same ship. The 1786 ship supposedly wrecked in 1790, while Bugge's Brielle was reported to have been lost on its maiden voyage from the Netherlands to Lisbon and Demerarain 1791/1792. Possibly, the first Brielle was quickly replaced by the latter, which unfortunately was to suffer the same fate.</p> <p>On December 22nd, 1791, the Dutch 4th rate Ship of the Line (Den) Briel, on her way to Suriname with troops to be stationed there, was wrecked in a storm off Ebber Rocks, near Falmouth.</p> <p>As soon as this was known to the locals, they went down to the wreck in great numbers, armed with weapons, and plundered the ship and people of everything they could lay hold of. They even stripped the people of the cloaths off their backs. In total there were only 6 casualties, most of them drowned.</p> <p>After the Dutch frigate had struck shore near Chynhalls Point on the night of 22 December 1791, its hold filled with water as the tide rose. The signal guns that were fired not only attracted the attention of rescue boats, which succeeded to save all but 6 of the 350 sailors and soldiers on board, but also that of the local inhabitants.</p> <p>According to Lieut. Webber, who had been sent to Falmouth to inspect the loss of the Brielle, \"the country people [...] went down to the wreck in great numbers, armed with weapons, and plundered the ship and people of everything they could lay hold of [...]\", adding that \"they even stripped the people of the cloaths off their backs!\". Just five days after the incident, the ship was found broken to pieces.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div>Type: fregat, Linie schip 4e charter<br>Built: Rotterdam, by P. Glavimans 1784<br>Armament: 36<br><br> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001072.jpg\" alt=\"A frigate (left) escorts two Dutch East Indiamen. Etching by Adolf van der Laan, 1716-1742 (Geheugen van Nederland).\" width=\"1511\" height=\"1011\"> <figcaption class=\"img-description\">A frigate (left) escorts two Dutch East Indiamen. Etching by Adolf van der Laan, 1716-1742 (Geheugen van Nederland).</figcaption> </figure> </div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gobius, O.W.</td></tr><tr><th scope=\"row\">People on board</th><td>350</td></tr><tr><th scope=\"row\">Length</th><td>145 &frac14; feet (44.3 m)</td></tr><tr><th scope=\"row\">Width</th><td>40 feet (12.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Discovery<br>In the 1980s, the British treasure hunter J.Bugge reported to have located an 18th century shipwreck at the Ebber Rocks of Cornwall. Bugge had spent several years surveying the area, in search for the Dutch Admiralty warship Brielle, which was known to have wrecked there in 1791 or 1792, and he now claimed success. From a depth of 7 meters, he raised several cannon, cannonballs, ceramic fragments and otherartefacts, which supposedly confirmed the identification. However, detailed information on the items and characteristics of the wreck has remained absent, and not much is known of its current condition.</p> <p>The site is listed as an underwater archaeological monument by English Heritage.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001073.jpg\" alt=\"one of the many beaches along the English coastline.\"> <figcaption class=\"img-description\">Chynhalls Point in 2013 (virtualtenby.co.uk).</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Jonge,  J.C<br /><em>Geschiedenis van Het Nederlandsche Zeewezen, V, 121</em></li><li>Glavimans,<br /><em>Beschrijving van Rotterdam, Bijlage: II Schepen op de admiraliteitswerf gebouwd p 108</em></li><li>Otto Willem Gobius<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/543/file/NL-HaNA_1.01.46_543_002\">NL-HaNA_1.01.46_543_002</a></li></ul></div>\n",
+ "code": "brielle-1786",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-01-13 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1786",
+ "firstyearend": null,
+ "id": "440",
+ "lastdate": "1791-12-22",
+ "lastyear": "1791",
+ "lastyearend": null,
+ "lat": "50.1377891",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Falmouth, Ebbers rock, United Kingdom",
+ "lon": "-5.0053883",
+ "modified_on": "2026-01-22 11:54:58",
+ "name": "Brielle",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The German<em> SS Vogtland </em>was stationed in Tandjoeng Priok in September 1939. She was confiscated there by the Government of the Dutch East Indies. When Germany invaded the Netherlands on May 10, 1940, the ship was seized and brought under the Dutch flag, renamed <em>Berakit</em> and given to the Stoomvaart-Maatschappij Nederland.</p> <p>The ship left Colombo for Durban on May 5, 1943. Two days after departure, the Berakit was hit amidships by a torpedo from the Japanese submarine I-27. After this the ship was shelled with cannon fire for about 4 hours. The ship sank around 3:15 p.m.: Most of the crew were able to get into two lifeboats.</p> <p>Four crew members lost their lives:<br>The captain M. S. Kruisinga, who fell into enemy hands and later died (25-2-1944 in Ashio Japan); the Javanese servant Ardjiman, who died of his injuries in the lifeboat; the Javanese servant Doelmanan becomes, as does the Lascarian cook boy Mohd. Saruque, missing.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Kruisinga M.S.</td></tr><tr><th scope=\"row\">Length</th><td>449 &frac14; feet (136.9 m)</td></tr><tr><th scope=\"row\">Width</th><td>58 feet (17.7 m)</td></tr><tr><th scope=\"row\">Draft</th><td>28 &frac34; feet (8.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>6608 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=899\">Berakit</a></li></ul></div>\n",
+ "code": "berakit",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2021-12-09 11:34:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1924",
+ "firstyearend": null,
+ "id": "2762",
+ "lastdate": "1943-05-07",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "-7.1183314",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan",
+ "lon": "93.8671875",
+ "modified_on": "2024-12-23 15:35:55",
+ "name": "Berakit",
+ "type": "wreck"
+}

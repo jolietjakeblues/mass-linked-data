@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Builder: Burgerhout<br>Laid down: 15 August 1928<br>Launched: 14 November 1929<br>Commissioned: 14 November 1930<br>Fate: Sunk as targetship, 1949<br>General characteristics<br>Class and type: Admiralen-class destroyer<br>Displacement:</p> <p>1,316 long tons (1,337 t) standard<br>1,640 long tons (1,666 t) full load</p> <p>Length: 98 m (321 ft 6 in)<br>Beam: 9.53 m (31 ft 3 in)<br>Draft: 2.97 m (9 ft 9 in)<br>Installed power:</p> <p>3 &times; Yarrow type boilers<br>31,000 hp (23 MW)</p> <p>Propulsion:</p> <p>2 &times; Parsons geared turbines<br>2 &times; shafts</p> <p>Speed: 36 knots (67 km/h; 41 mph)<br>Range: 3,200 nmi (5,900 km; 3,700 mi) at 15 kn (28 km/h; 17 mph)<br>Complement: 149</p> <p>Armament:</p> <p>4 &times; 120 mm (4.7 in) guns (4&times;1)<br>1 &times; 75 mm (3 in) AA gun<br>4 &times; 40 mm (1.6 in) AA guns<br>4 &times; 12.7 mm (0.50 in) guns<br>6 &times; 533 mm (21 in) torpedo tubes (2&times;3)</p> <p>Aircraft carried: 1 &times; Fokker C.VII-W floatplane<br>Aviation facilities: crane</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "hr-ms-banckert",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-06 15:02:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1929",
+ "firstyearend": null,
+ "id": "895",
+ "lastdate": "1942-03-02",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-7.2310628",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Surabaja, Indonesia",
+ "lon": "112.9421998",
+ "modified_on": "2025-06-08 21:15:40",
+ "name": "Hr. Ms. Banckert",
+ "type": "wreck"
+}

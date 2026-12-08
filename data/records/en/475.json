@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1691, she wrecked off Point Pedro in modern day Sri Lank carrying 47 sailors, 40 soldiers, and 3 passengers. The ship was subsequently broken up and the wood was used to build a new boat.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>&nbsp;is a Kat, which is a Dutch ship type from the 17th and 18th centuries that was used in the Netherlands, England, and Scandanavia mostly as a merchant vessel. These vessels were very angular, with a flat bottom and shallow draft, suitable to shallow waters. They were light but slow, and could not be heavily loaded.</p> <p>Wharf: Amsterdam</p> <p>Complement: 80</p> <p>Tonnage: 416</p> <p>Length: 116 ft</p> <p>Beam: 27 ft</p> <p>Moulded depth (top of keel to bottom of upper deck): 12 ft</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001155.png\" alt=\"A Dutch Kat (painting by J.C. Rietschoof, ca. 1700).\" width=\"552\" height=\"357\"> <figcaption class=\"img-description\">A Dutch Kat (painting by J.C. Rietschoof, ca. 1700).</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dam, Pieter van<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=521&amp;accessor=searchText&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=1\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.1  483</a></li><li><a href=\"https://www.atlasofmutualheritage.nl/nl/page/8247/point-pedro\">Atlas of mutual heritage</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1492/file/NL-HaNA_1.04.02_1492_0379?eadID=1.04.02&amp;unitID=1492&amp;query=1492\">NA 1.04.02 (VOC) 1492, fol 321</a></li><li><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.02/invnr/918/file/NL-HaNA_1.04.02_918_0273?eadID=1.04.02&amp;unitID=918&amp;query=918\">NA_1.04.02_918_0273</a></li></ul></div>\n",
+ "code": "tamen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-10-22 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1687",
+ "firstyearend": null,
+ "id": "475",
+ "lastdate": "1691-05-11",
+ "lastyear": "1691",
+ "lastyearend": null,
+ "lat": "9.8291868",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Point Pedro, Sri Lanka",
+ "lon": "80.2340451",
+ "modified_on": "2026-01-19 11:09:35",
+ "name": "Tamen",
+ "type": "wreck"
+}

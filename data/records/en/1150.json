@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>A fire in the galley during a voyage from Bengal to Batavia destroyed the ship on 20-12-1689.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: fluytship<br>Built: yard Amsterdam, 1680<br>Owner: DEIC chamber Amsterdam<br>Length: 130 x 28.5 x 13<br>Tonnage: 244 last 488 tns<br>Complement: 165<br>Master: Groot, Reinier de</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>41</td></tr><tr><th scope=\"row\">Length</th><td>131 Amsterdam&nbsp;feet (37.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>30 Amsterdam&nbsp;feet (8.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92479\">Details of voyage 1419.1 from Texel to Batavia</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=5&amp;page=520&amp;accessor=search_in_text&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D1%26source%3D1%26i\">Generale missiven Deel 5, 500, 505,535</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7532/file/NL-HaNA_1.04.02_7532_1070\">Navale macht dec. 1690</a></li></ul></div>\n",
+ "code": "waveren",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-19 16:34:12",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1679",
+ "firstyearend": "1680",
+ "id": "1150",
+ "lastdate": "1691-12-20",
+ "lastyear": "1691",
+ "lastyearend": null,
+ "lat": "12.4624361",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Andaman, India",
+ "lon": "92.2144368",
+ "modified_on": "2025-07-31 12:17:07",
+ "name": "Waveren",
+ "type": "wreck"
+}

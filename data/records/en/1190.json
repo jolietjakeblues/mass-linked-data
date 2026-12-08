@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On 16-09-1661 blown up in a battle against the Chinese off Formosa.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>200 ton (100 last)</td></tr></tbody></table></div>\n",
+ "code": "koudekerke",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-06 13:26:10",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1654",
+ "firstyearend": null,
+ "id": "1190",
+ "lastdate": "1661-09-16",
+ "lastyear": "1661",
+ "lastyearend": null,
+ "lat": "22.7786084",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tayouan, Taiwan, R.O.C.",
+ "lon": "120.1804047",
+ "modified_on": "2025-06-10 11:34:49",
+ "name": "Koudekerke",
+ "type": "wreck"
+}

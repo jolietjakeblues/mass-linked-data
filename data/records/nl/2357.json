@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Spanderswoud</em> maakte 6 retourreizen tussen 1744 en 1757.</p> <p>&nbsp;De laatste thuis reis begon 28-4-1757 . Ze kwam bij Texel aan op 11-12-1757</p> <p>Twaalf dagen na aankomst op 23 december 1757, brak er brand uit op de Spanderswoud. De meeste lading was van boord maar er was nog salpeter en wat peper waardoor het schip volledig uitbrandde.<a title=\"S-11_551\" href=\"https://cultureelerfgoed.info/mass/?file=00000127.jpg\" target=\"_blank\" rel=\"noopener\">&sup1;</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Amsterdam, 1744<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Pietersz., Nikolaas</td></tr><tr><th scope=\"row\">Lengte</th><td>136 Amsterdamse&nbsp;voet (38,5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94740\">DAS 7503.6.</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000127.jpg\">1.11.01.01.551 Lijst van alle zoodanige Schepen.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Spanderswoud</em> maakte 6 retourreizen tussen 1744 en 1757.</p> <p>&nbsp;De laatste thuis reis begon 28-4-1757 . Ze kwam bij Texel aan op 11-12-1757</p> <p>Twaalf dagen na aankomst op 23 december 1757, brak er brand uit op de Spanderswoud. De meeste lading was van boord maar er was nog salpeter en wat peper waardoor het schip volledig uitbrandde.<a title=\"S-11_551\" href=\"https://cultureelerfgoed.info/mass/?file=00000127.jpg\" target=\"_blank\" rel=\"noopener\">&sup1;</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Amsterdam, 1744<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Pietersz., Nikolaas</td></tr><tr><th scope=\"row\">Lengte</th><td>136 Amsterdamse&nbsp;voet (38,5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94740\">DAS 7503.6</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0178?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 175</a></li></ul></div>\n",
  "code": "spanderswoud",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Texel, rede van, Nederland",
  "lon": "4.8851395",
- "modified_on": "2024-11-12 17:45:18",
+ "modified_on": "2026-10-31 17:43:04",
  "name": "Spanderswoud",
  "type": "wreck"
 }

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Litigation as a source of information</h2> <p>The <em>Concordia</em> was a ship in the service of the Dutch West India Company. She was on her way back to the Netherlands from Curacao and Honduras. The usual route was past Havana trough the Bahama strait, due to the prevailing winds. The <em>Concordia</em> was wrecked somewhere of the coast of Cuba in 1744, probably due to bad weather.</p> <p>Not much is known about this ship and her demise. But there are a few records. Jan van Stralsund was a sailor who served on the <em>Concordia</em> and who came back to Amsterdam. He testified before a notary to prove that he had sailed on the ship as a means to get his back wages for the work on the ship paid.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00001397.jpg?modifiedon=1705654367\" alt=\"Part of a print after Reinier Nooms, mid 17th century. The original depicts a VOC and a WIC ship. The name of the ship is the Dubbele Arend. Mr. and Mrs. Lewis B. Williams Collection.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">Detail of a print after Reinier Nooms, mid 17th century. The original depicts a VOC and a WIC ship. The name of the WIC ship shown here is the Dubbele Arend.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Spoor, Jan</td></tr></tbody></table></div>\n",
+ "code": "concordia",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-02 15:55:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1740",
+ "firstyearend": null,
+ "id": "617",
+ "lastdate": null,
+ "lastyear": "1744",
+ "lastyearend": null,
+ "lat": "22.2565631",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "In between Yucatan and Cabo San Anton, Cuba",
+ "lon": "-84.7166744",
+ "modified_on": "2025-11-05 12:33:51",
+ "name": "Concordia",
+ "type": "wreck"
+}

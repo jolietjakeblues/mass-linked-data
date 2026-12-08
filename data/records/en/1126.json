@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: frigate, 5th rate<br>Built: Amsterdam, 1647<br>Owner: Admiralty Amsterdam<br>Dimensions:<br>Complement: 110<br>Master: Pieter Stolwijk<br>Armament: 24</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>NIMH scheepsdocumentatie nr 729</em></li><li>De Jonge, J.C (1859)<br /><a href=\"https://www.dbnl.org/arch/jong102gesc05_01/pag/jong102gesc05_01.pdf\">Geschiedenis van Het Nederlandsche Zeewezen, II, 156</a></li><li>Institute of Nautical Archaeology.<br /><em>Rockley bay research project.</em></li></ul></div>\n",
+ "code": "popkensburg-1667",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-10 15:48:40",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1667",
+ "firstyearend": null,
+ "id": "1126",
+ "lastdate": "1677-03-03",
+ "lastyear": "1677",
+ "lastyearend": null,
+ "lat": "11.1852893",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Scarborough, Trinidad and Tobago",
+ "lon": "-60.7350240",
+ "modified_on": "2025-07-08 18:13:25",
+ "name": "Popkensburg",
+ "type": "wreck"
+}

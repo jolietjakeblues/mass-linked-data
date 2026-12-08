@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Zwammerdam 1 was found before the outermost quay of the Roman castellum harbor. More than half of the mid ship has been destroyed by a dragline. Parts of the stern and stern have been preserved.</p> <p>The vessel was equipped with a forecourt and boarded up against the oars to protect.</p> <p>The Zwammerdam 1 looks like a fishing boat because it has been equipped with a fish bun. Part of the border is perforated for this purpose;&nbsp;to allow water to flow in and out.</p> <p>The remaining stem was sealed with a vertical shelf. A recess was provided in the front cover for a hatch.</p> <p>The boat can be dated&nbsp;roughly in the last quarter of the second century or the beginning of the third century AD.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: logboat<br>Length: 6.99 meters<br>Width: around 1.05 meters.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000513.jpg\" alt=\"Zwammerdam 4\"></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>19 &frac34; feet (6 m)</td></tr><tr><th scope=\"row\">Width</th><td>3 &frac12; feet (1.1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Partly preserved ex situ.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Weerd, M.D. (1988)<br /><em>Schepen voor Zwammerdam.</em><br />Universiteit van Amsterdam</li><li>will brouwers, Esther Jansma en Martijn Manders (2013)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000073.pdf\">Romeinse scheepsresten in Nederland</a><br />Archeobrief 4 2013</li></ul></div>\n",
+ "code": "zwammerdam-1",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-10 15:50:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "180",
+ "firstyearend": null,
+ "id": "677",
+ "lastdate": null,
+ "lastyear": "234",
+ "lastyearend": null,
+ "lat": "52.1048836",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Zwammerdam, Netherlands",
+ "lon": "4.7264313",
+ "modified_on": "2025-06-27 22:04:05",
+ "name": "Zwammerdam 1",
+ "type": "wreck"
+}

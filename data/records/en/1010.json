@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: <br>Built: A. Vuijk &amp; Zonen, Capelle aan dr Ijssel , 1930<br>Owner: NV Stoomvaart Mij &acute;Noordzee&acute;, Amsterdam&nbsp;<br>Dimensions: 281.20 x 42.70 x 19.00 Feet (British) Registered<br>Displacement: 2118 tons<br>Propulsion: <br>Complement:<br>Master:</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 37</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li></ul></div>\n",
+ "code": "boekelo",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-05 14:46:21",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1930",
+ "firstyearend": null,
+ "id": "1010",
+ "lastdate": "1940-10-18",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "57.0674176",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "200 miles west of Ireland, Ireland",
+ "lon": "-10.8413081",
+ "modified_on": "2025-06-09 12:49:26",
+ "name": "SS Boekelo",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The VROUWE ELISABETH DOROTHEA departed from Batavia with at least 91 men on board; the 2 passengers were condemned persons. The ship called at St. Helena (departure on 09-09). During the voyage 12 members of the crew died. In the night of 27/28-11-1767 the VROUWE ELISABETH DOROTHEA ran ashore between Petten and Callantsoog and was wrecked; only 6 persons were rescued.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2201-11-1767%22%29&amp;cql%5B%5D=%28date+_lte_+%2231-12-1767%22%29&amp;cql%5B%5D=ppn+any+%28852115210+OR+832989185+OR+424119862%29&amp;facets%5Btype%5D%5B%5D=artikel&amp;redirect=true&amp;so\">Leeuwarder courant (30-12-1767)</a></li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/98583\">DAS 7738.2</a></li></ul></div>\n",
+ "code": "vrouw-elisabeth-dorothea",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-08 14:00:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1757",
+ "firstyearend": null,
+ "id": "843",
+ "lastdate": "1767-11-28",
+ "lastyear": "1767",
+ "lastyearend": null,
+ "lat": "52.8210332",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Petten t.h.v., Netherlands",
+ "lon": "4.6810770",
+ "modified_on": "2025-06-30 13:11:00",
+ "name": "Vrouw Elisabeth Dorothea",
+ "type": "wreck"
+}

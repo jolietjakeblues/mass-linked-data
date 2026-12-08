@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Used in intra Asiatic trade, from Batavia to Japan and Formosa. Wrecked near the Pescasores islands Taiwan.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: fluyt<br>Built: Enkhuizen 1638, VOC chamber of Enkhuizen<br>Tonnage: : 200, 100 last</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/taiwan/#page=225&amp;accessor=search_in_text&amp;source=2&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Ftaiwan%2Fsearch_in_text%2Findex_html%3Fpage%3D7%26source%3D2%26id%3Dsearch_in_text&amp;v\">De dagregisters van het kasteel Zeelandia, Deel II, 202</a></li></ul></div>\n",
+ "code": "vliegend-hert-1638",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-22 18:37:24",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1638",
+ "firstyearend": null,
+ "id": "716",
+ "lastdate": "1643-10-10",
+ "lastyear": "1643",
+ "lastyearend": null,
+ "lat": "23.5007832",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pescadores, Taiwan, R.O.C.",
+ "lon": "119.6040825",
+ "modified_on": "2025-08-17 16:37:34",
+ "name": "Vliegend Hert",
+ "type": "wreck"
+}

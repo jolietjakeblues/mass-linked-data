@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>An well-preserved Roman shipwreck has been fully uncovered in Barbir Bay, Suko&scaron;an. Archaeologists from the International Centre for Underwater Archaeology in Zadar first discovered the wreck four years ago while researching the ancient Roman harbour at Barbir.</p> <p>&ldquo;<em>We came across a piece of timber with an iron nail, which suggested there might be something more significant nearby. The following year we expanded the search area and realised it was a Roman shipwreck. After four and a half years of research, this final season has allowed us to uncover the entire ship,</em>&rdquo; Mladen Pe&scaron;ić, director of the International Centre for Underwater Archaeology in Zadar.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004638.webp\" alt=\"\"> <div class=\"img-source\">Mladen Pe&scaron;ić,</div> </figure> <p>The numerous wooden elements discovered during the research will allow scientists to create a model of the ship in the coming years that shows what it originally looked like.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004639.webp\" alt=\"\"> <div class=\"img-source\">Mladen Pe&scaron;ić,</div> </figure> <p>The Roman merchant ship dates probably to the first or second century CE. The ship was likely lost in a storm.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004636.webp\" alt=\"\"> <div class=\"img-source\">Mladen Pe&scaron;ić,</div> </figure> <p>The vessel is approximately 40 feet long and still retains elements of the ship&rsquo;s upper works, a rare find for such an ancient craft</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>40 feet (12.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Most recently, the archaeological team carried out photogrammetric imaging of the ship&rsquo;s cleaned remains. Utilizing 3D modeling, they aim to reconstruct the ancient ship to gain new insight into its navigational capabilities, which will in turn reveal details of regional trade and sailing during the period. &ldquo;This is a very precise and stable type of ship construction, capable of carrying heavy loads and sailing medium to long distances explained Anton Divić, owner of the Croatian underwater archaeology company NavArchos.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.icua.hr/clanak/istrazivanja-antickog-brodoloma-u-sukosanu/649\">straživanja antičkog brodoloma u Sukošanu</a></li></ul></div>\n",
+ "code": "sukosan-roman-shipwreck",
+ "country": "Croatia",
+ "countrycode": "HR",
+ "created_on": "2026-02-05 12:23:40",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "100",
+ "firstyearend": null,
+ "id": "4367",
+ "lastdate": null,
+ "lastyear": "100",
+ "lastyearend": "200",
+ "lat": "44.0362595",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Suskosan, Croatia",
+ "lon": "15.2993206",
+ "modified_on": "2026-02-05 13:09:22",
+ "name": "Sukošan Roman shipwreck",
+ "type": "wreck"
+}

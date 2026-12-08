@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Wrecked on the coast of Portugal 22 January 1626; 198 men were taken prisoner in Lisboa. Archaeologists in&nbsp;Portugal&nbsp;have discovered a wreck in September 2018 that could be a Dutch East Indiaman.</p> <p>The peppercorns, fragments of Chinese porcelain and bronze cannon among the sunken remains of a 400-year-old ship that once sailed the spice route between Europe and India. Cowrie&nbsp;shells were also found, which were used in the slave trade on the West coast of Africa.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001558.jpg\" alt=\"wreck cascais\"></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Kornelis Hartman</td></tr><tr><th scope=\"row\">People on board</th><td>198</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91362\">Details of voyage 0324.3 from Texel</a></li></ul></div>\n",
+ "code": "schoonhoven",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-13 14:03:04",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1619",
+ "firstyearend": null,
+ "id": "820",
+ "lastdate": "1626-01-22",
+ "lastyear": "1626",
+ "lastyearend": null,
+ "lat": "38.1466538",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Melides beach, Portugal",
+ "lon": "-8.8549805",
+ "modified_on": "2024-10-11 12:45:53",
+ "name": "Schoonhoven",
+ "type": "wreck"
+}

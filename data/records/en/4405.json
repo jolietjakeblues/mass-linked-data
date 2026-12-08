@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Steam warship, later paddle steamer. Laid down in Surabaya in 1848 and launched in 1849. Built of wood. Engine power: 25 HP and sail power. Entered service on August 16, 1849.</p> <p>The Tjipanas was originally built for the Royal Netherlands Navy, but was not suitable for it. In 1852, it was transferred to the so-called Civil Service, later the Government Navy. The Tjipanas was the first steamship of this service.</p> <p>Bandjermasin Uprising<br>In early 1859, an uprising broke out in the residency of Bandjermasin that threatened both Dutch authority and the production of coal mining, which had started relatively recently in a number of mines there. Together with a number of other ships (De Onrust, Zr Ms Celebes, Montrado, and Ardjoeno), the Tjipanas patrolled rivers in Bandjermasin to secure coal shipments and carry out attacks on groups of insurgents.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004739.jpg\" alt=\"\"> <div class=\"img-source\">W.A. van Rees - 1865</div> <figcaption class=\"img-description\">Celebes</figcaption> </figure> <p>An operation was carried out on July 27, 1859, together with the steamship Celebes, to destroy three reinforced rafts (floating Bentengs) with low roofs equipped with loopholes under construction in the Kapuas River. The rebellious Pangeran Antasari had erected a Benteng upstream of the Dutch post Pulau Petak. The Tjiipanas led the way and discovered the Benteng. After the arrival of the much larger Celebes, fire was opened and the Benteng was destroyed. One of the rafts was carried away.<a href=\"https://www.delpher.nl/nl/kranten/view?query=Tjipanas&amp;coll=ddd&amp;sortfield=date&amp;page=1&amp;facets%5Bspatial%5D%5B%5D=Nederlands-Indi%C3%AB+%7C+Indonesi%C3%AB&amp;facets%5Bperiode%5D%5B%5D=2%7C19e_eeuw%7C1850-1859%7C1859%7C&amp;identifier=ddd:010483065:mpeg21:a0031&amp;resultsidentifier=ddd:010483065:mpeg21:a0031&amp;rowid=4\">&sup1;</a></p> <p>A month later, Tjipanas sank due to an accident:</p> <p>The steam advisory vessel Tjipanas sank in the Kapuas River as a result of the steam boiler bursting at Poelo Kanamit. All those on board were rescued by the crew of the nearby steamship Montrado. The engineer and three stokers of the Tjipanas sustained burns in this disaster, from which one of the latter died.&nbsp;<em><a href=\"https://www.delpher.nl/nl/kranten/view?query=Tjipanas&amp;coll=ddd&amp;sortfield=date&amp;page=1&amp;facets%5Bspatial%5D%5B%5D=Nederlands-Indi%C3%AB+%7C+Indonesi%C3%AB&amp;facets%5Bperiode%5D%5B%5D=2%7C19e_eeuw%7C1850-1859%7C1859%7C&amp;identifier=ddd:010483085:mpeg21:p006&amp;resultsidentifier=ddd:010483085:mpeg21:a0025&amp;rowid=5\">&sup2;</a></em></p> <p>The ship sank at the scene.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Willem Adriaan van Rees<br /><a href=\"https://www.dbnl.org/tekst/_gid001186601_01/_gid001186601_01_0045.php?q=Tjipanas#hl1\">De Bandjermasinsche krijg van 1859-1863</a></li><li>delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Tjipanas&amp;coll=ddd&amp;sortfield=date&amp;page=1&amp;facets%5Bspatial%5D%5B%5D=Nederlands-Indi%C3%AB+%7C+Indonesi%C3%AB&amp;facets%5Bperiode%5D%5B%5D=2%7C19e_eeuw%7C1850-1859%7C1859%7C&amp;identifier=ddd:110531809:mpeg21:p004&amp;\">Bataviaasch handelsblad (30-11-1859)</a></li><li>Hokke, C. (1950)<br /><em>Opkomst en ondergang van onze gouvernements marine</em></li></ul></div>\n",
+ "code": "tjipanas",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-08-04 12:36:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1848",
+ "firstyearend": null,
+ "id": "4405",
+ "lastdate": "1859-09-24",
+ "lastyear": "1859",
+ "lastyearend": null,
+ "lat": "-2.9193853",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "pulau Kanamit, Indonesia",
+ "lon": "114.3659639",
+ "modified_on": "2026-08-12 12:48:51",
+ "name": "Tjipanas",
+ "type": "wreck"
+}

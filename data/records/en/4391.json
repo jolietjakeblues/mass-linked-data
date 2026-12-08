@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Santa Clara</em> a Dutch West Indiaman. The Santa Clara is first mentioned in De Laet before the year 1632. That year, the ship departed in January for Pernambuco in Brazil with a cargo of 130 <em>last</em>. She also sailed for Brazil in 1635 and 1636. She arrived in Recife on December 26th, 1636 (see de Laet, pp. 283, 446, 497 and 531). After this, she went missing.</p> <h2>Hurricane</h2> <p>An attestation in the notarial archives of Amsterdam gives the cause of the loss of the <em>Santa Clara</em>. On June 28th, 1638, the ship lay at anchor at Sandy Point off Saint Christopher (Saint Kitts), an island of the Lesser Antilles.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004705.jpg?modifiedon=1780905669\" alt=\"An old map with islands.\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">Detail of a chart of the Caribbean, published by Hencrick Doncker, with Saint Kitts in the middle.</figcaption> </figure> <p>She was loaded with tobacco. There were other ships at anchor. One of them was the <a title=\"Kalmar Nyckel\" href=\"https://mass.cultureelerfgoed.nl/kalmar-nyckel\"><em>Kalmar Nyckel</em></a>, a Swedish ship. Six of crewmen from the Santa Clara, including skipper Jan van Leiden, went to the Kalmar Sleutel at sunset to trade tobacco for a few parrots. In the evening, a hurricane raged over the island. Ships broke free from their anchors and became scattered (see references).</p> <p>The <em>Kalmar Nyckel </em>returned to the anchorage after days, yet the <em>Santa Clara</em> had disappeared. The ship was likely lost during the hurricane. The Dutch ship the <a title=\"Vliegende Hert\" href=\"https://mass.cultureelerfgoed.nl/vliegende-hert\"><em>Vliegende Hert </em></a>was also lost.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Tonnage: 180 last.</p> <p>Armament: 20 iron cannon (16 during the voyage in 1632).</p> <p>Crew: 28 sailors, 36 soldiers (during the voyage in 1632).</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001397.jpg?modifiedon=1705654367\" alt=\"An etching of a three masted ship under sail.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">The Dubbele Arend , part of an etching by Reinier Nooms, ca. 1650.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Leijden, Jan van</td></tr><tr><th scope=\"row\">Tonnage</th><td>360 ton (180 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck has not been found.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Laet, Johannes (1644)<br /><a href=\"https://books.google.nl/books?id=8QJjAAAAcAAJ&amp;printsec=frontcover&amp;hl=nl&amp;source=gbs_ge_summary_r&amp;cad=0#v=onepage&amp;q=Clara&amp;f=false\">Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie, zedert haer begin, tot het eynde van 't jaer sesthien-hondert ses-en-dertich</a><br />pp 531</li><li>Gemeente Amsterdam Stadsarchief, notarieel archief<br /><a href=\"https://htrhub.dekok.xyz/document/amsnotarial/bf6b2472?query=schip%20Clara&amp;page=2&amp;position=0&amp;spelling=1&amp;sensitivities=1,1&amp;semantic=2&amp;near=1&amp;invFrom=56&amp;invTo=16098&amp;periodFrom=1635&amp;periodTo=1640\">ref. no. Inv. nr. 1280 (scan 168)</a></li></ul></div>\n",
+ "code": "santa-clara",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-06-08 07:18:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1635",
+ "firstyearend": null,
+ "id": "4391",
+ "lastdate": "1638-06-28",
+ "lastyear": "1638",
+ "lastyearend": null,
+ "lat": "17.3578379",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sandy point, Saint Kitts and Nevis",
+ "lon": "-62.8610419",
+ "modified_on": "2026-06-30 09:10:08",
+ "name": "Santa Clara",
+ "type": "wreck"
+}

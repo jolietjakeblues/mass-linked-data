@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>Yacht of the WIC fleet under command of admiral Jol in 1640.</p> <p>Drifted into the Bahama strait away from Cuba after a violent storm that occured on 11 September 1640. The fleet was discarded and De Haas tried to get back home. The 28th of November it reached the English shore near Lundey island. There the ship sank. The crew was saved.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Type: yacht</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li><em>OWIC 1.05.01.01. 55-42.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><h2>WIC schip vergaan bij Engeland</h2> <p>De Haas was een jacht van de WIC en behoorde tot de vloot onder bevel van admiraal Jol uit 1640. Na een heftige storm op 11 september 1640 werd het weggeblazen van Cuba naar het Oude Bahamakanaal. De vloot raakte verspreid en de Haas probeerde terug naar Nederland te gaan. Op 28 november bereikte het de Engelse kust nabij het eiland Lundy. Daar zonk het schip, maar de bemanning werd gered.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003835.jpg\" alt=\"Foto van de replica van het jacht de Duyfken op zee.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">De replica van de Duyfken onder zeil.</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Nationaal Archief, Den Haag, OWIC<br />ref. no. 1.05.01.01, 55-42</li></ul></div>\n",
  "code": "haas",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Lundy island, Verenigd Koninkrijk",
  "lon": "-4.6899261",
- "modified_on": "2025-05-23 10:55:13",
+ "modified_on": "2026-08-10 10:52:53",
  "name": "Haas",
  "type": "wreck"
 }

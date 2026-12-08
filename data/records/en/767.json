@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: hoeker<br>Built: Delfshaven, 1673<br>VOC chamber of Delft<br>Length: 80 ft<br>Width: 20 ft<br>Draft: 11 ft<br>Tonnage: 96 tons, 48 last<br>Complement: 22</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>80 Amsterdam&nbsp;feet (22.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>20 Amsterdam&nbsp;feet (5.7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92334\">DAS 1251.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1404/file/NL-HaNA_1.04.02_1404_1165?eadID=1.04.02&amp;unitID=1404&amp;query=1404\">NA 1.04.02 (VOC) 1404 . scan 1165</a></li><li>Pieter van Dam<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/vandam/#page=526&amp;accessor=searchText&amp;accessor_href=searchText%2Findex_html%3Fsearch_term%253Austring%253Autf-8%3DBode%26source_id%3D%26batch_start%3D0&amp;source=1\">Beschrijvinge van de Oostindische Compagnie 1639-1701.</a></li></ul></div>\n",
+ "code": "bode-1673",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 18:16:11",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1673",
+ "firstyearend": null,
+ "id": "767",
+ "lastdate": "1684-09-10",
+ "lastyear": "1684",
+ "lastyearend": null,
+ "lat": "-5.6965397",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Pentiki, Indonesia",
+ "lon": "106.7104861",
+ "modified_on": "2025-06-30 10:58:12",
+ "name": "Bode",
+ "type": "wreck"
+}

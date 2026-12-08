@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>From November 1627 till 07-01-1628 at Maio Island; she was blown up near Negapatnam during a fight with the Portugese 14-4-1630.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Yacht</p> <p>Yard: Amsterdam</p> <p>Built for the VOC chamber Amsterdam</p> <p>Tonnage: 80</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91391\">Details of voyage 0353.1 from Texel to Pulicat</a></li><li>Nationaal Archief, VOC<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1099/file/NL-HaNA_1.04.02_1099_0068\">ref. no. 1099, pp 68</a></li></ul></div>\n",
+ "code": "terschelling-2ng",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-08 17:12:29",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1627",
+ "firstyearend": null,
+ "id": "625",
+ "lastdate": "1630-04-14",
+ "lastyear": "1630",
+ "lastyearend": null,
+ "lat": "10.6908374",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nagapattinam, India",
+ "lon": "80.0167239",
+ "modified_on": "2026-05-02 16:43:22",
+ "name": "Terschelling",
+ "type": "wreck"
+}

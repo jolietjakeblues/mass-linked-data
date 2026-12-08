@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p><br>Built: DEIC yard in Middelburg in 1681<br>Dimensions: 110 x 28 11,5 ft<br>Tonnage: 126 last</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Huygens KNAW<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=706&amp;accessor=toc&amp;source=5\">Generale missiven van gouverneurs-generaal en raden aan heren XVII der Verenigde Oostindische Compagnie</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0116?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 113</a></li><li>VOCsite<br /><a href=\"https://www.vocsite.nl/schepen/detail.html?id=10640\">Vocsite Maartensdijk</a></li></ul></div>\n",
+ "code": "sint-maartensdijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-16 12:32:05",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1681",
+ "firstyearend": null,
+ "id": "1216",
+ "lastdate": null,
+ "lastyear": "1693",
+ "lastyearend": null,
+ "lat": "20.8078138",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Orissa coast, India",
+ "lon": "87.2358396",
+ "modified_on": "2025-06-10 11:50:40",
+ "name": "Sint Maartensdijk",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In July 2025, a Roman wreck was discovered during routine surveys of the seabed off the southern Italian coast near Gallipoli. The exceptional discovery has been kept secret until now (3-2-2026).</p> <p>The newly revealed shipwreck identified as a large <em>navis oneraria</em>, a Roman commercial vessel used for long-distance maritime trade. Resting on the seabed at considerable depth off the Gallipoli coastline, the ship is described as being exceptionally well preserved.</p> <p><strong>Garum</strong><br>What makes the discovery particularly significant is the nature of the cargo: amphorae filled with garum, the fermented fish sauce that was one of the most prized and expensive commodities of the Roman world. Garum was not only a staple of Roman cuisine but also a luxury product, traded across the empire from Hispania to Gaul and beyond. The arrangement of the amphorae on the seabed traces the original outline of the vessel.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004640.gif\" alt=\"\"> <div class=\"img-source\">wiki commons</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p><strong>Container ship of the Romans; Navis Onaria</strong><br>It is generally believed that in the maritime field, container ships date from the 1950s. However, the concept of boarding food of all kinds, liquid and solid in identical terracotta jars (amphora), standardized to the extreme, is a very old practice. Certainly an amphora is more modest than a modern container, but still well suited to storage in the merchant ships of the time.</p> <p>The Navis Oneraria was the standard cargo freighter in Roman times. It is even in some respects a generic term that intersects sub-variants, like Corbita, cargo of heavy wheat.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>According to the Ministry of Culture, secrecy was essential in the months following the discovery. Underwater archaeological sites are especially vulnerable to illegal salvage, and the presence of a cargo as valuable as (garum) amphorae posed a high risk of looting.</p> <p>The Ministry of Culture has announced that the discovery will now be followed by systematic documentation, advanced underwater surveys, and the planning of future excavation and conservation activities. These efforts aim not only to protect the wreck but also to make its historical value accessible through research, exhibitions, and public communication.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Arkeo news<br /><a href=\"https://arkeonews.net/exceptional-discovery-in-the-ionian-sea-newly-revealed-roman-shipwreck-found-off-gallipoli-italy/\">Exceptional Discovery in the Ionian Sea: Newly Revealed Roman Shipwreck Found off Gallipoli, Italy</a></li><li>ground.news/<br /><a href=\"https://ground.news/article/roman-ship-loaded-with-garum-the-emperors-sauce-unprecedented-discovery-in-gallipoli\">ground.news/</a></li></ul></div>\n",
+ "code": "gallipoli-wreck",
+ "country": "Italy",
+ "countrycode": "IT",
+ "created_on": "2026-02-04 09:50:27",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "300",
+ "firstyearend": null,
+ "id": "4366",
+ "lastdate": null,
+ "lastyear": "300",
+ "lastyearend": "400",
+ "lat": "40.0234745",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gallipoli, Italy",
+ "lon": "17.9602332",
+ "modified_on": "2026-02-05 13:09:31",
+ "name": "Gallipoli wreck",
+ "type": "wreck"
+}

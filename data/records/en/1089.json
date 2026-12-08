@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: M.S. cargo<br>Built: 1927, N.V. Industrie&euml;le Maatschappij 'De Noord', Alblasserdam<br>Owner: N.V. Motorschip 'Antwerpen', Terneuzen, Zeeland<br>Dimensions: 148.10 x 24.20 x 9.70 Feet (British) Registered<br>Tonnage: 364<br>Propulsion: Motor, Oil, 4-stroke single-acting .Power: 195 pk<br>Complement:<br>Master: Goldewijk</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>3 members of the crew were killed:</p> <p>F. de Kraker, 1e machinist, <br>H. Kruidhof, stuurman <br>J. Hagedon. matroos (UK)</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 84</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=545\">Maritiem Historische Data ID 545</a></li></ul></div>\n",
+ "code": "antwerpen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-22 14:26:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1927",
+ "firstyearend": null,
+ "id": "1089",
+ "lastdate": "1941-03-28",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "51.3074951",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bristol channel, United Kingdom",
+ "lon": "-4.9504392",
+ "modified_on": "2025-06-09 16:05:20",
+ "name": "MV Antwerpen",
+ "type": "wreck"
+}

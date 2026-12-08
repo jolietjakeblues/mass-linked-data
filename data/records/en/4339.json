@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Valk</em> was a frigate of the Dutch Batavian Navy. The ship was commissioned on Mach 5th, 1774. When the ship was lost in 1799, it had had a long period of service: amongst other things missions in the Mediterranean, the Caribbean area, Asia and the North Sea.</p> <h2>From the Batavian Navy to the Oranges</h2> <p>In 1797 the ship - then part of the North Sea squadron of the Batavian Navy - surrendered without a fight to the British near the island of Texel. The <em>Valk </em>was one of the five Batavian frigates that fell into British hands then (together with the <em>Hector</em>, <em>Heldin</em>, <em>Minerva</em> and <em>Venus</em>).*</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001819.jpg?modifiedon=1705654391\" alt=\"An engraving in black and white of a frigate under sail.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">An engraving of a frigate, N. de Poilly, ca. 1675-1680</figcaption> </figure> <h2>Prince's Squadron</h2> <p>The frigates were given over to the supporters of the house of Orange by the British (and thus became a part of the so-called Prince's Squadron, as part of the armed forces that had remained loyal to the house of Orange and manned with sailors, also from the <a title=\"Vlieter-incident\" href=\"https://mass.cultureelerfgoed.nl/vlieter-incident\">Vlieter-incident</a>. After the failure of the Anglo-Russian invasion of the Netherlands, their troops needed to leave Batavian territory. The Prince's Squadron was used to transport the English and Orangist troops to England.</p> <h2>Crossing</h2> <p>The <em>Valk</em> left Den Helder on October 30th, 1799 with destination England under the command of the Dutch captain Martinius. There were a total of 419 people on board, amongst whom were 265 soldiers and 37 women and children. At nightfall they were about 30 miles from Yarmouth. The captain decided to not go in yet because they had no pilot.</p> <h2>Adrift</h2> <p>In the night, the wind turned south-west and increased to a storm. The Valk was driven back to the east across the Dogger Bank and ended up west of Norway. Days later, on November 10th, the ship struck the ground. The captain thought they were stranded near Yarmouth on a sandbank. The Valk got loose again but was then smashed to pieces in the surf.</p> <p>Only about 25 people survived the disaster and managed to reach the beach. Among them was the fusilier Hill who later wrote the report. It turned out that they had not ended up in Britain but on the Dutch island of Ameland. They were well received there by the orangist inhabitants. The dead were partly buried in sacred ground (see De Jonge V, p 487).</p> <p class=\"note\">*)It was the time of the patriots. The house of Orange had fled the Netherlands and the Batavian Republic had been proclaimed. At the foundation of the Batavian Republic, the naval forces, consisting of five different Admiralty colleges, were merged and renamed 'The Committee for Matters of the Navy'.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Admiralty yard, Amsterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Martinius</td></tr><tr><th scope=\"row\">People on board</th><td>419</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Jonge,  J.C.<br /><a href=\"https://www.dbnl.org/arch/jong102gesc12_01/pag/jong102gesc12_01.pdf\">Geschiedenis van Het Nederlandsche Zeewezen, V, 487</a><br />pp 487</li><li>Leeuwarder courant 06-12-1988<br /><a href=\"https://www.delpher.nl/nl/kranten/view?facets%5Btype%5D%5B%5D=artikel&amp;cql%5B%5D=%28date+_gte_+%2206-12-1988%22%29&amp;cql%5B%5D=%28date+_lte_+%2207-12-1988%22%29&amp;query=Engelsmanduun&amp;coll=ddd&amp;sortfield=date&amp;redirect=true&amp;identifier=ddd:010566826:mpeg21:a0\">Engelsmanduun</a></li></ul></div>\n",
+ "code": "valk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-12-02 12:30:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1770",
+ "firstyearend": null,
+ "id": "4339",
+ "lastdate": "1799-11-11",
+ "lastyear": "1799",
+ "lastyearend": null,
+ "lat": "53.4579143",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Engelsmanduun, Ameland, Netherlands",
+ "lon": "5.6205593",
+ "modified_on": "2025-12-23 13:31:16",
+ "name": "Valk",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In the North Sea north of Vlieland, a shipwreck was found during the salvage of containers that were lost by the MSC&nbsp;<em>Zoe</em> on the night of 1 to 2 January 2019. The remains are those of a Dutch wooden shipwreck dating to the first half of the 16th century.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001403.jpg\" alt=\"Bruegel,_fall of icarus\"> <figcaption class=\"img-description\">The fall of Icarus with the depiction of a (Dutch) Carrack ca. 1550 by&nbsp;Pieter Breughel the elder.&nbsp;</figcaption> </figure> <p>Copper plates, wooden frames and planks were found during the salvage operation. With a group of specialists, the wood and a cargo of 4700 kilograms of copper plates were investigated. Dendro-analysis dated the wood to ca. 1536. And that makes it the oldest shipwreck found in the Dutch part of the North Sea.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001406.jpg\" alt=\"hout\"> <figcaption class=\"img-description\">Wooden parts of the shipwreck.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The ship was probably ca. 30 x 7 metres and was carvel-built. Meaning that hull planks are laid edge to edge and fastened to a robust frame, thereby forming a smooth surface. In this way, much bigger vessels could be built than with the conventional lap strake (clinker-built) method.</p> <p>This new way of building bigger ships was still in full development in the 16th century. These ships were called carrack (<em>Kraak</em>) and were developed on the Iberian Peninsula from the caravels. A three-mast system was developed to deploy more sailing power.</p> <p>The new carracks were perfect for long-distance voyages. The age of great sea voyages started with the carrack in 1519 when Magellan set out to circumnavigate the earth. The development of this type of ship was a major maritime stepping stone.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001404.jpg\" alt=\"copperplates\"> <figcaption class=\"img-description\">Part of the cargo consisted of 4900 kilograms of copper plates (source: RCE).</figcaption> </figure> <p>A part of the cargo has been salvaged. The cargo of copper plates is also special. About 5000 kilograms of copper have thus far been salvaged. The plates are marked with the sign of the well-known Fugger family. The Fuggers were German bankers and one of the most influential families of Europe at the time. They owned copper mines in Bohemia in what is now modern Slovakia. They probably made use of Dutch shipping to bypass the Hanseatic league.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001405.jpg\" alt=\"fugger_2\"> <figcaption class=\"img-description\">Left: the Fuggers with their distinctive 'logo'. Right: the logo depicted on the copper plates.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "copperplate-wreck",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-08 15:13:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1530",
+ "firstyearend": null,
+ "id": "623",
+ "lastdate": null,
+ "lastyear": "1540",
+ "lastyearend": null,
+ "lat": "53.5233294",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North sea, north of Vlieland, Netherlands",
+ "lon": "5.2124633",
+ "modified_on": "2025-06-22 14:08:50",
+ "name": "Copper Plate wreck",
+ "type": "wreck"
+}

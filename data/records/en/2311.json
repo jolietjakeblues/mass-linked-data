@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Bewapening/Armament: 30</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Zhum</td></tr><tr><th scope=\"row\">People on board</th><td>110</td></tr><tr><th scope=\"row\">Length</th><td>105 feet (32 m)</td></tr><tr><th scope=\"row\">Width</th><td>28 &frac34; feet (8.8 m)</td></tr></tbody></table></div>\n",
+ "code": "brak-1694",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-11 12:49:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1694",
+ "firstyearend": null,
+ "id": "2311",
+ "lastdate": "1712-10-17",
+ "lastyear": "1712",
+ "lastyearend": null,
+ "lat": "53.3743991",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Netherlands",
+ "lon": "5.0986862",
+ "modified_on": "2020-11-11 12:52:13",
+ "name": "Brak",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <strong><em>Catharina</em></strong> was een schip dat gehuurd werd door de WIC kamer Zeeland van een particuliere reder.</p> <p>Het schip vertrok 29-11-1687 naar Argijn (Arguin Mauretania). Het schip is vlak na het uitzeilen veroverd en opgebracht naar Brest door Franse kapers.&sup1;</p> <p>Wat er verder van de Catharina is geworden is onbekend.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000330.jpg\">RAZ lijst verongelukte schepen WIC zeeland 1674-1740</a></li><li>Henk den Heijer (1997)<br /><em>Goud, ivoor en slaven: scheepvaart en handel van de Tweede Westindische Compagnie op Afrika, 1674-1740</em></li></ul></div>\n",
+ "code": "catharina-2",
+ "country": "Frankrijk",
+ "countrycode": "FR",
+ "created_on": "2026-09-21 16:23:03",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1685",
+ "firstyearend": null,
+ "id": "4445",
+ "lastdate": null,
+ "lastyear": "1688",
+ "lastyearend": null,
+ "lat": "49.9771164",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kanaal",
+ "lon": "-1.2858050",
+ "modified_on": "2026-09-22 08:59:52",
+ "name": "Catharina",
+ "type": "wreck"
+}

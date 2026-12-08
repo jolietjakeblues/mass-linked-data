@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The<em> Aagtekerke</em> was built for use by the Zeeland chamber of the Dutch East India Company (VOC), but was lost on her maiden voyage to Asia. She ran aground and sank near Plymouth, England, in December 1721. The Dutch National archives hold a report on the loss in an archive connected to VOC archives, which indicates that there was a cargo of silver on board that was brought ashore by the crew during the loss. A part of it was stolen by the crew (Radermacher archive,&nbsp;<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.10.69/invnr/247/file/NL-HaNA_1.10.69_247_0011?eadID=1.10.69&amp;unitID=247&amp;query=\">1.10.69, 247</a>).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: VOC yard in Middelburg.</p> <p>Tonnage: 800 tons (400 <em>last</em>).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000670.jpg?modifiedon=1609093932\" alt=\"Painting of the Slot ter Hooge at Rammekens, Jan Voerman, ca. 1780\"><div class=\"img-source\">Muzeeum/Wikimedia Commons</div><figcaption class=\"img-description\">A painting of a different Dutch East Indiaman of the Zeeland Chamber: The Slot ter Hoge on the Roads of Rammekens, Jan Voermans, ca. 1780.</figcaption></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Rabodus, Nikolaas</td></tr><tr><th scope=\"row\">People on board</th><td>250</td></tr><tr><th scope=\"row\">Length</th><td>145 feet (44.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>In 2010 a wrecksite was discovered by four commercial divers - Howard Jones, Ray Ives, Chris Bird and Mike Pellet, who after two years of work concluded this to be the final resting place of the <em>Aagtekerke</em>. There was no consent for their work on the wreck site and their claim that this is the <em>Aagtekerke</em> has not been confirmed. Jones self-published a book on the process: <em>Blind Faith.</em></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001132.jpg\" alt=\"One of the cannons from the site that may be Aagtekerke\"><figcaption class=\"img-description\">Howard Jones with a cannon on the wreck site. Western Morning News, 31 October 2012.</figcaption></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93525\">DAS 2477.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.10.69/invnr/247/file/NL-HaNA_1.10.69_247_0011?eadID=1.10.69&amp;unitID=247&amp;query=\">NL-HaNA_1.10.69_247_0011</a></li><li><a href=\"https://www.heritagegateway.org.uk/Gateway/Results_Single.aspx?uid=6114b1ad-5419-4803-bc4c-8c38ee819e39&amp;resourceID=19191\">Historic England Research Records</a></li></ul></div>\n",
+ "code": "aagtekerke-1720",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-05-19 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1720",
+ "firstyearend": null,
+ "id": "461",
+ "lastdate": null,
+ "lastyear": "1721",
+ "lastyearend": null,
+ "lat": "50.3356728",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bovisand bay,  Plymouth, United Kingdom",
+ "lon": "-4.1249743",
+ "modified_on": "2024-06-01 12:40:57",
+ "name": "Aagtekerke",
+ "type": "wreck"
+}

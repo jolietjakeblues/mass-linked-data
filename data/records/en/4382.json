@@ -1,0 +1,27 @@
+{
+ "author": "Johan Opdebeeck",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Merchantman lost in a battle</h2> <p>The <em>Sampson</em> was a merchant ship, a so-called straatsvaarder (a ship that sailed the route through the Strait of Gibraltar towards the Mediterranean). We find the ship in a declaration (attestation) in the notarial archives of Amsterdam. On its way back from the Strait of Gibraltar, the ship was <em>'verongelukt int</em> <em>slaen'</em>, or lost in a fight. It does not become clear from the attestation what exactly happened.<a title=\"Notarial archive\" href=\"https://htrhub.dekok.xyz/document/amsnotarial/8612b0d5?query=Sampson&amp;page=1&amp;position=3&amp;spelling=0&amp;sensitivities=0&amp;semantic=1&amp;invFrom=56&amp;invTo=16098&amp;periodFrom=1635&amp;periodTo=1638\">&sup1;</a></p> <p>Because of the date, it could concern a fight with a Spanish ship, because the 80 years' war between Spain and the Netherlands was still going on, or a fight with a Algerian privateer.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004627.jpg?modifiedon=1768309443\" alt=\"A colored gable stone showing a three masted ship.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">Inde Stretsvarer (straatvaarder), gable stone on the Oude Doelenkade in Hoorn.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>It becomes clear from the attestation that the ship was armed, yet it does not say what kinds of guns were on board.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Adriaen Bouwensen van Delfshaven</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck has not been found.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/17.1.66/start/420/limit/10/highlight/3\">ref. no. 416, pp 423</a></li></ul></div>\n",
+ "code": "sampson",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-04-21 18:26:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4382",
+ "lastdate": null,
+ "lastyear": "1637",
+ "lastyearend": null,
+ "lat": "36.0064573",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Buiten de Straat van Gibraltar, Spain",
+ "lon": "-6.2594702",
+ "modified_on": "2026-08-06 13:22:14",
+ "name": "sampson",
+ "type": "wreck"
+}

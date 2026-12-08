@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Departs Texel on 30 April 1654 for her maiden voyage to the East Indies. The Zwarte Bul remained in the East and sailed between China, Taiwan and Japan, among others.</p> <p>The Zwarte Bul left Batavia on 28-6-1659 and was destined for Japan, but never arrived there. As early as December 1659, it was assumed in Batavia that the ship had wrecked, because at that time a message arrived from Japan that the ship had not arrived there, and no reports had been received that it had arrived in Taiwan or the Pescadores. The accident can therefore be put in 1659.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: yacht<br>Built: Oostenburg VOC yard, 1654<br>Owner: VOC chamber Amsterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>400 ton (200 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bruijn et al. (eds)<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91909\">DAS 0792.1</a></li><li>Nationaal Archief<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1229/file/NL-HaNA_1.04.02_1229_0262\">NA 1.04.02 (VOC) 1229, fol 125v</a></li><li>Nationaal archief<br /><em>NA 1.04.02 (VOC) 7247 (scan 82)</em></li></ul></div>\n",
+ "code": "zwarte-bul",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-16 16:02:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1653",
+ "firstyearend": null,
+ "id": "2246",
+ "lastdate": null,
+ "lastyear": "1659",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Zuid Chinese zee",
+ "lon": null,
+ "modified_on": "2024-11-16 17:12:24",
+ "name": "Zwarte Bul",
+ "type": "wreck"
+}

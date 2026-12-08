@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Akerendam left Texel on the 17th of January 1725, on her maiden voyage to the Dutch East Indies. She took the northern route around Scotland (route achterom) but was struck by a blizzard in the North Sea. She was pushed off course and stranded near Runde Island in Norway. All of her crew members perished. A large portion of the cargo was silver and gold coins which had been produced specifically for inter-Asiatic trading purposes, and Akerendam carried 19 chests of these newly minted coins. The loss of Akerendam was a big loss for the VOC.</p> <p>The year she sank, locals from Goks&oslash;yrs in Norway discovered parts of the wreck and other debris on the beach. Part of the cargo was then salvaged from the wreck itself, and auctioned on the 19th of March 1725, which was only eleven days after Akerendam sank. Among the items auctioned were five of the nineteen chests of coins and barrels of French wine.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000944.gif\" alt=\"Drawing of a model of Akerendam.\"> <figcaption class=\"img-description\">Drawing of a model of Akerendam.</figcaption> </figure> <h2>Archaeological Description</h2> <p>The wreck site of Akerendam was discovered by amateur divers in July, 1972, at a depth of 12 meters around 100 meters off the shore of Norway. Three divers stumbled upon some coins as well as a cannon. Three weeks later, over 500 kg of coins had been salvaged. In 1973 the Bergen Sj&oslash;fartsmuseum did a survey of the wreck site. In 1999, there was a three day expedition that had been initiated by Dutch divers, which resulted in the recovery of one cannon and some cannon balls. These were brought to the Netherlands and restored.</p> <p>The government of the Netherlands is considered to be the authority of the wreck and the contents, and the site is legally protected. The wreck was destroyed, and no wooden parts of the ship remain, and the artifacts were scattered along the sea floor.</p> <h2>The Runde hoard</h2> <p>Ca 57.000 coins were recovered and examined from the wreck site. The gold coins were preserved very well, although the silver coins were heavily corroded. The coins were found in clusters, and the best specimens were found in the center. The coins found from Akerendam is Norway's largest find of coins. 67.7% of the find went to the finders, 24.7% went to the Norwegian government, and 7% went to the government of the Netherlands. The finders share was sold in Switzerland in 1978. Part of the hoard is on display in Oslo University Coin Cabinet.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000945.jpg\" alt=\"Gold coins recovered from the wreck site.\"> <figcaption class=\"img-description\">Gold coins recovered from the wreck site.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000941.jpg\" alt=\"The Runde coin hoard.\"> <figcaption class=\"img-description\">The Runde coin hoard.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000942.gif\" alt=\"picture of research and cleaning coins \"> <figcaption class=\"img-description\">Research and cleaning coins (Oslo University).</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div>Armament: 40</div> <div>She stranded on 8-3-1725, all 200 crew members perished. <figure class=\"img-wrapper\"><img src=\"/photos/l/00000940.jpg\" alt=\"Modern replica of Dutch East Indiaman The Amsterdam.\" width=\"648\" height=\"583\"> <figcaption class=\"img-description\">Modern replica of Dutch East Indiaman The Amsterdam.</figcaption> </figure> </div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Roy, Nikolaas de</td></tr><tr><th scope=\"row\">People on board</th><td>200</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p class=\"figcaption\"><iframe src=\"https://www.youtube-nocookie.com/embed/K1wGw-aMV30\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p> <p class=\"figcaption\">Dutch documentary about an expedition to the Akerendam in 1999.</p> <p><iframe src=\"https://www.youtube-nocookie.com/embed/lOLxLpQH5oA\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p> <p class=\"figcaption\">Norwegian documentary about the Akerendam.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://www.seafari.nl/akerendam/\">Akerendam expedition 1999</a></li><li><a href=\"http://www.abc.se/~pa/uwa/akerendam.htm\">Akerendam</a></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93691\">DAS 2609.1</a></li></ul></div>\n",
+ "code": "akerendam",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2013-05-17 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1724",
+ "firstyearend": null,
+ "id": "405",
+ "lastdate": "1725-03-08",
+ "lastyear": "1725",
+ "lastyearend": null,
+ "lat": "62.4290000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Runde, Norway",
+ "lon": "5.5880000",
+ "modified_on": "2025-10-07 09:10:08",
+ "name": "Akerendam",
+ "type": "wreck"
+}

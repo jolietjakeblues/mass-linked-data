@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>Sparenrijk</em> was built by the Verenigde Oost-Indische Compagnie (VOC), the Dutch East India Company, in 1745. She made four successful voyages to the Dutch East Indies and back to the Netherlands. Returning to Patria on her fifth voyage, she encountered a heavy storm on 27 March 1762 and sank in the harbour of Matara, along with the ships <em>Rhoon</em> and <em>Rijder</em>.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Armed merchantman</p> <p>Built: 1745</p> <p>VOC Chamber: Amsterdam</p> <p>Wharf: Amsterdam</p> <p>Length: 136 ft</p> <p>Complement: 174 - 236</p> <p>Tonnage: 850 tons, 425 last</p> <p>Captain on final voyage: Andries Lint</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001169.jpg\" alt=\"A replica of the VOC Ship Amsterdam, built in 1748, three years after Sparenrijk.\" width=\"2560\" height=\"2304\"> <figcaption class=\"img-description\">A replica of the VOC Ship Amsterdam, built in 1748, three years after Sparenrijk.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>136 Amsterdam&nbsp;feet (38.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=273&amp;accessor=search_in_text&amp;source=14_1&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5\">Generale missiven Deel 14, 261</a></li></ul></div>\n",
+ "code": "sparenrijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-11-19 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1745",
+ "firstyearend": null,
+ "id": "483",
+ "lastdate": "1762-03-27",
+ "lastyear": "1762",
+ "lastyearend": null,
+ "lat": "5.9416534",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Matara, Sri Lanka",
+ "lon": "80.5402587",
+ "modified_on": "2025-08-04 16:19:19",
+ "name": "Sparenrijk",
+ "type": "wreck"
+}

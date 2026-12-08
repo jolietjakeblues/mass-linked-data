@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Grote Neptunus</em> was the flagship of a private fleet of traders who sailed to Cuba in 1605 under the leadership of Abraham Le Verne to trade and purchase skins. The fleet consisted of English, French and Dutch ships.</p> <p>On February 7, 1606 the fleet was intercepted by the Spanish <em>Armada de Barlovento</em>&nbsp;(Windward Fleet) at the Cape Cruz (Niquero district) entrance to Guacanayabo Bay. It came to a fight and the <em>Grote Neptunus</em> exploded and sunk with its Spanish opponent.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The<em> Grote Neptunus</em> was an armed merchantman.</p> <ul> <li>Armament: 14 guns</li> </ul><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Marten Jaspersz van Rotterdam</td></tr><tr><th scope=\"row\">Tonnage</th><td>75 ton (38 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>It is possible that there are remnants of the two protagonists of this fight nearby. The chance that there are remains of the Spanish and the Dutch ship <em>in situ</em> is high.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Gemeente Amsterdam Stadsarchief, Archief van de Notarissen ter Standplaats Amsterdam<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/8.1.42/start/100/limit/10/highlight/8\">ref. no. 5075, pp fol. 99,100</a></li></ul></div>\n",
+ "code": "nlwcw01",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-03-28 11:08:55",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "609",
+ "lastdate": "1606-02-22",
+ "lastyear": "1606",
+ "lastyearend": null,
+ "lat": "19.8283378",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cabo Cruz, (Niquero district) Bahia Guacanayabo, Cuba",
+ "lon": "-77.7806969",
+ "modified_on": "2026-04-20 16:46:36",
+ "name": "Neptunus, De Grote",
+ "type": "wreck"
+}

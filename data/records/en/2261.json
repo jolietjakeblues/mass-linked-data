@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Vickers Wellington Mk. II W5375 en code PH-D (D for Dog) <br>Built: Vickers-Armstrongs, 1936-1945<br>Owner: 12th squadron Royal Airforce<br><br>Crew:<br>Pilot W/C. V.Q. Blackden 16236 RAF Lemmer C 10 260<br>Co-Pilot P/O. J.C.A. Bond 85271 RAF Bergen NH 1 E 9<br>Observer F/O. J.D.V. Broughton 82722 RAF Lemmer C 10 262<br>Wo ag Sgt. G.H. Bishop 747971 RAF Amersfoort 13 8 171<br>Wo ag F/Sgt. D. McDougall 751148 RAF Amersfoort 13 9 192<br>Air gunner F/O. H. Marshall 77376 RAF Harderwijk 2 11</p> <p><strong><br>Vickers Wellington</strong><br>The Wellington was a Medium bomber used as a night bomber in the early years of the Second World War, performing as one of the principal bombers used by Bomber Command. During 1943, it started to be superseded as a bomber by the larger four-engined \"heavies\" such as the Avro Lancaster. The Wellington continued to serve throughout the war in other duties, particularly as an anti-submarine aircraft.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Flevoland Erfgoed<br /><a href=\"https://www.flevolanderfgoed.nl/home/erfgoed/zuidelijk-flevoland-2/vliegtuigwrakken/wellington-w-5375.html\">Vickers Wellington Mk. W5375</a></li><li>Aviation Safety Net<br /><a href=\"https://aviation-safety.net/wikibase/53599\">ASN Wikibase Occurrence # 53599</a></li></ul></div>\n",
+ "code": "vickers-wellington",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2020-10-23 09:48:03",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1941",
+ "firstyearend": null,
+ "id": "2261",
+ "lastdate": "1942-04-10",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "52.3528790",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Harderwijk, Netherlands",
+ "lon": "5.6106652",
+ "modified_on": "2025-06-11 19:45:28",
+ "name": "Vickers Wellington Mk. II W5375",
+ "type": "plane"
+}

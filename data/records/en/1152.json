@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: yard Amsterdam, 1716<br>Length: 130 ft<br>Tonnage: 300 last (600 tons)<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97438\">Details of voyage 6573.3 from Batavia to Texel</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0211?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=9&amp;page=674&amp;accessor=toc&amp;view=imagePane\">Generale missiven Deel 9, 661</a></li></ul></div>\n",
+ "code": "wendela",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-20 11:27:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1716",
+ "firstyearend": null,
+ "id": "1152",
+ "lastdate": "1735-02-25",
+ "lastyear": "1735",
+ "lastyearend": null,
+ "lat": "-3.4549225",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "pulau Stupai, Sumatra, Indonesia",
+ "lon": "100.6833768",
+ "modified_on": "2025-06-24 18:37:56",
+ "name": "Wendela",
+ "type": "wreck"
+}

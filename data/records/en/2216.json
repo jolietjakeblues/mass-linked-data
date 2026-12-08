@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Koning van Zweden</em> was a ship in the service of the Dutch West India Company (WIC) and it is mentioned several times in the 17th-century standard work on the WIC, <em>Historie ofte Iaerlijck Verhael</em> by J. de Laet. The last reference is that the ship arrived in Pernambuco from Hoorn in the Netherlands in 1634. It is not clear what became of the ship after that.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001913.jpg?modifiedon=1705654396\" alt=\"Painting in black and white of ships arriving at a beach.\"> <div class=\"img-source\">Teylers Museum</div> <figcaption class=\"img-description\">View of Recife, by Frans Post, ca. 1636.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Amsterdam<br>Owner: WIC chamber Amsterdam<br>Tonnage: 140 <em>last</em><br>Crew: 24 sailors, 52 soldiers (on other moments 24 sailors and 51 soldiers and 19 sailors)<br>Armament: 19 iron cannon (on other moments 11 and 15)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/320/mode/2up?q=koningh\">Historie ofte Iaerlijck verhael...</a><br />pp 283, 320, 374, 375</li></ul></div>\n",
+ "code": "koning-van-zweden",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-09 12:26:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1623",
+ "firstyearend": null,
+ "id": "2216",
+ "lastdate": null,
+ "lastyear": "1635",
+ "lastyearend": null,
+ "lat": "53.3800518",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Netherlands",
+ "lon": "5.1168823",
+ "modified_on": "2026-08-11 10:39:51",
+ "name": "Koning van Zweden",
+ "type": "wreck"
+}

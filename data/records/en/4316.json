@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Confiscation and loss</h2> <p>The <em>Koenjit</em> was originally the Danish ship <em>Stjerneborg</em>. On May 12th 1940, after the start of the Second World War, it was confiscated in Surabaya. The ship was placed in the service of the Koninklijke Rotterdamsche Lloyd NV under the name Koenjit (the Indonesian word for the spice turmeric).</p> <p>On a voyage with a cargo of war materials from Halifax in Canada to Alexandria via the Cape of Good Hope, the solitary sailing Koenjit was torpedoed in the Atlantic Ocean on May 13th, 1942 by the German submarine <em>U-156</em>. This happened at the height of Barbados, in position 5&deg;30&rsquo;N/52&deg;40&rsquo;W. The ship sank yet all 38 crew members were saved.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004568.jpg?modifiedon=1761839178\" alt=\"A black and white photo of the ship in a port, seen from behind.\"> <div class=\"img-source\">Marhisdata</div> <figcaption class=\"img-description\">The Koenjit when she was still called Stjerneborg. Photohgrapher and date unknown.</figcaption> </figure> <h2>The crew after the attack</h2> <p>Before the attack, Master Rasmus M. Rosenh&oslash;j was sailing a zigzag course at about 420 miles norhteast of Barbadoes because the ship had already been followed by a submarine for eight hours. In the end, it was struck by a torpedo on the starboard side aft in the engine room, which caused her to sink by the stern. All crew members abandoned ship in two lifeboats, except the master and the chief officer who remained aboard to make sure that everybody had left. They had to jump overboard and swam to the boats when the ship eventually sank. The submarine surfaced to question the survivors and its commander Hartenstein asked for the name, nationality and destination of the ship. The answers he got from the men were so short and so vague that he was not able to establish the identity. Nevertheless he told them their position and course to the nearest land before leaving the area.</p> <p>The lifeboat in the charge of the master with 25 occupants managed to reach the French island La D&eacute;sirade, but were not allowed to land there as the island served as a leper colony. Fearing internment on the Vichy controlled Guadeloupe, they decided to head for Dominica and reached Roseau on 19 May. The thirteen occupants of the other lifeboats were picked up by the US steam tanker <em>Christy Payne</em> and were landed at Newark, New Jersey on May 27th.</p> <p>(Also see Uboat.net under references for this story).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: A/S Burmeister &amp; Wain's Maskin-Og Skibsbyggeri , Copenhagen</p> <p>Propulsion: 12 cylinder, 4 stroke oil engine, 2 screws</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Rasmus M. Rosenhøj</td></tr><tr><th scope=\"row\">People on board</th><td>38</td></tr><tr><th scope=\"row\">Power</th><td>3000 hp</td></tr><tr><th scope=\"row\">Speed</th><td>12 knots ~ 14 mph (22 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>380 feet (115.8 m)</td></tr><tr><th scope=\"row\">Draft</th><td>25 &frac14; feet (7.7 m)</td></tr><tr><th scope=\"row\">Beam</th><td>54 feet (16.4 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>4551 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Marhisdata<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=3477\">schip id 3477</a></li><li>uboat.net<br /><a href=\"https://uboat.net/allies/merchants/ship/1641.html\">U156 Koenjit</a></li></ul></div>\n",
+ "code": "koenjit",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-10-30 16:27:41",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1929",
+ "firstyearend": null,
+ "id": "4316",
+ "lastdate": "1942-05-13",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "14.3360590",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": "-49.7124303",
+ "modified_on": "2025-12-16 10:41:37",
+ "name": "Koenjit",
+ "type": "wreck"
+}

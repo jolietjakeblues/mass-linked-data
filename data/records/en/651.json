@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Vlissingen was part of VOC fleet under command Adam Westerwolt that tried to conquer Portuguese Goa in India.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001444.jpg\" alt=\"battle of goa_1638 RP-T-1883-A-214\"> <figcaption class=\"img-description\">Scheeps Strijt tusschen de Hollantsche Scheepen ondert Commandemt van D Heer Adam Westerwolt geboortigh van Delft ende de Spaensche vloot [...] den 24 Januario anno 1638 voor Goa. Pen drawing (Dutch anonymus ca. 1640 Rijksmuseum, RP-T-1883-A-214)</figcaption> </figure> <p>On 4th of January 1638 a battle between the Spanish Portuguese fleet (6 galleons 17 frigates) and the Dutch fleet ended in a defeat of the Portuguese. That is the Dutch view. Goa was not conquered, the Dutch lost two ships. One of them was the Vlissingen that caught fire while entering a Portuguese galleon together with the 's Gravenhage.</p> <p>The next year, 1639, the Dutch Admiral Cornelis Simonsz van der Veere would conduct a new raid on Goa's port.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built 1627</p> <p>VOC chamber of Zeeland</p> <p>Tonnage: 350, 175 last</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Maybe in situ.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://www.atlasofmutualheritage.nl/en/Sea-battle-off-Goa-between-Dutch-Portuguese-fleets-1638.7443\">Atlas of mutual heritage</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7345/file/NL-HaNA_1.04.02_7345_0377?eadID=1.04.02&amp;unitID=7345&amp;query=7345\">1.04.02_7345_0377</a></li><li>Teensma, B. (2014)<br /><a href=\"https://marsethistoria.nl/images/Teensma.pdf\">Wij verklaren dat alles is gedaan wat menschen connen prakeseren tot nadeel van den vijandt</a><br />Tijdschrift voor Zeegeschiedenis vol. 33<br />pp 3-18</li><li>Barlaeus (1672)<br /><a href=\"https://archive.org/details/naauwkeurigebesc00bald/page/n345/mode/2up\">Naauwkeurige beschryvinge van Malabar en Choromandel, der zelfder aangrenzende ryken, en het machtige eyland Ceylon.</a><br />pp 52-53<br />Johannes Janssonius van Waasberge en Johannes van Someren.</li></ul></div>\n",
+ "code": "vlissingen-1627",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-18 20:08:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1627",
+ "firstyearend": null,
+ "id": "651",
+ "lastdate": "1638-01-04",
+ "lastyear": "1638",
+ "lastyearend": null,
+ "lat": "15.4330304",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Goa, India",
+ "lon": "73.7491608",
+ "modified_on": "2025-06-27 21:55:20",
+ "name": "Vlissingen",
+ "type": "wreck"
+}

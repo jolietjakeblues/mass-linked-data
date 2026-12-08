@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><h2>Gecharterd voor een reis naar Portugal</h2> <p>De <em>Wapen van Nijmegen </em>was een kleine koopvaarder. Het schip was van schipper Rijkck Frederiksz. van Enkuizen. Het werd in augustus 1656 gehuurd door de Portugese koopman/bevrachter Sebastiaan Continho, die in Amsterdam gevestigd was (zie notarieel archief onder referenties). Het werd gecharterd voor een reis naar Aveiro in Portugal en vandaar via Porto terug naar Amsterdam.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004588.jpg?modifiedon=1764244408\" alt=\"Ets van de stad Porto met de rivier.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">Ets van de stad Porto door Teodoro Maldonaldo, 1789.</figcaption> </figure> <p>In oktober 1656 was de <em>Wapen van Nijmegen</em> in Porto. Volgens een attestatie van een ooggetuige, Gerard Hartman (een koopman gevestigd in Bahia in Brazili&euml;), is het schip bij het uitlopen van de baai en haven van Porto verongelukt.</p> <p>Het schip is op de zuidzijde van de baai op een rif geraakt en \"aan stukken gestoten en gezonken zonder dat er iets van de geladen goederen geborgen zijn<em>.\"</em></p> <p>In mei 1657 verklaarde schipper Frederiksz. het volgende over de ramp: \"Delen van het wrak zijn op het strand gesmeten, waaronder masten en zeilen, ijzeren staven. de wrakresten werd verkocht.\" (Zie notarieel archief onder referenties).</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Tonnage: 75 &aacute; 80 last</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Rijkck Frederiksz. van Enkuizen</td></tr><tr><th scope=\"row\">Tonnage</th><td>160 ton (80 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Stadsarchief Amsterdam, Notarieel Archief<br /><a href=\"https://htrhub.dekok.xyz/document/saanotarial/965417-465?query=schip%20nimwegen&amp;collection=saanotarial&amp;page=1&amp;position=5&amp;spelling=2&amp;sensitivities=2%2C2\">ref. no. inv. nr. 2202_KLAC03939, pp 465, 671</a></li><li>Stadsarchief Amsterdam, Notarieel Archief, 980<br /><a href=\"https://htrhub.dekok.xyz/document/saanotarial/965394-582?query=Wapen%20van%20Nimwegen&amp;page=1&amp;position=3&amp;spelling=2&amp;sensitivities=2,0,2\">ref. no. 2271_KLAB0008, pp 582</a></li></ul></div>\n",
+ "code": "wapen-van-nijmegen",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2025-11-27 10:25:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4336",
+ "lastdate": null,
+ "lastyear": "1656",
+ "lastyearend": null,
+ "lat": "41.1372216",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Porto, Portugal",
+ "lon": "-8.6686157",
+ "modified_on": "2026-08-06 22:26:42",
+ "name": "Wapen van Nijmegen",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Robert de Hoop",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 2004, a dredger hit an 18<sup>th</sup>-century shipwreck, upon which thousands of artifacts washed up on Lewes Beach, Delaware. In total, an estimated 40,000 artifacts have been recovered by archaeologists from the Delaware Department of State Division of Historical and Cultural Affairs, as well as private individuals who donated their finds to the DDoS.</p> <p>In 2006 DDoS ordered Southeastern Archaeological Research to execute remote sensing research on the wreck. By then it was known as the Roosevelt Inlet Shipwreck (RIS). On November 16, 2006 the location of the wreck was included in the National Register of Historic Places.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The original name of the Roosevelt Inlet Shipwreck is still not known. Between 1772 and 1800, over 30 ships were wrecked near Lewes. As stated by Southeastern Archaeological Research, there are clues that the RIS very well could be the <em>Maria Johanna</em>.</p> <p>In the Fall of 2019, the Cultural Heritage Agency of the Netherlands commissioned Bureau Hak to investigate historic sources in the Netherlands in order to find information about the ship <em>Maria Johanna</em>, Captain Pieter Tjallings Bonk, the owner(s) of the vessel, crew, cargo and final voyage. See the references for the report with the results of the archival research in Dutch historic sources.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Faye L. Stocum (2017)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000030.pdf\">Roosevelt Inlet Shipwreck: What do we know?</a></li><li>Jacob Bart Hak (2020)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000025.pdf\">Notes on the Stocum Document (2017) in relation to the 2019 Research</a></li><li>Jacob Bart Hak (2020)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000026.pdf\">Maria Johanna 1784 Archival Research</a></li><li>Jacob Bart Hak (2020)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000027.pdf\">Notes on Artefacts Roosevelt Inlet Shipwreck</a></li></ul></div>\n",
+ "code": "roosevelt-inlet-wreck",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2020-03-23 09:36:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "1243",
+ "lastdate": null,
+ "lastyear": "1700",
+ "lastyearend": null,
+ "lat": "39.0860269",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Delaware Bay, United States of America",
+ "lon": "-75.1913210",
+ "modified_on": "2025-06-10 12:17:22",
+ "name": "Roosevelt inlet wreck",
+ "type": "wreck"
+}

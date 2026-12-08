@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>&nbsp;<br>Built: Naval Yard, Rotterdam by van Leeuwen, 1693</p> <p>Armament: 66</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>145 feet (44.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>40 feet (12.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=989\">Overijssel</a></li></ul></div>\n",
+ "code": "overijssel",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-07 10:08:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1693",
+ "firstyearend": null,
+ "id": "2288",
+ "lastdate": null,
+ "lastyear": "1695",
+ "lastyearend": null,
+ "lat": "51.8517281",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Goeree, Netherlands",
+ "lon": "3.9138794",
+ "modified_on": "2025-06-11 23:41:54",
+ "name": "Overijssel",
+ "type": "wreck"
+}

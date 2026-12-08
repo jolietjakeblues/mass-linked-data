@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1983 Michael Hatcher discovered a wreck of a Chinese junk that sank in the port of Batavia (today Jakarta). He recovered a part of the cargo. A small part of what, at the time, was the largest cargo of Chinese porcelain ever recovered in good condition from a shipwreck. Captain Michael Hatcher and his crew brought up about 25,000 pieces of unbroken porcelain from the Hatcher junk, which were then sold at Christie's Amsterdam. The wide diversity and quality of many of the pieces created great interest.</p> <p>The date of sinking was established by two pieces with the Chinese cyclical date for 1643.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>There&nbsp;are a number&nbsp;of controversies surrounding the salvage of historic wreck cargo undertaken by Michael Hatcher. The salvage of both the <em>Tek Sing</em> and the <em>Geldermalsen</em> have been heavily criticized by archaeologists for stripping archaeological sites of valuable artefacts without recording any context and destroying the less economically valuable parts of the assemblage, such as the ships themselves.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Pieces of the cargo&nbsp;are now on display at the&nbsp;<a href=\"/ https://www.princessehof.nl/te-zien-en-te-doen/tentoonstellingen/gezonken-schatten/\">exhibition</a>&nbsp;'Sunken Treasures' in museum Princessehof in Leeuwarden (the Netherlands).</p></div>\n",
+ "code": "hatcher-junk",
+ "country": "China",
+ "countrycode": "CN",
+ "created_on": "2019-09-23 06:38:29",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1640",
+ "firstyearend": null,
+ "id": "826",
+ "lastdate": null,
+ "lastyear": "1646",
+ "lastyearend": null,
+ "lat": "-6.0508331",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Teluk Jakarta, Indonesia",
+ "lon": "106.7501640",
+ "modified_on": "2025-06-07 20:32:56",
+ "name": "Hatcher Junk",
+ "type": "wreck"
+}

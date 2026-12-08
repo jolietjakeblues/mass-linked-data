@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Beurs van Amsterdam</em> was an Amsterdam-based ship. It was chartered by the Zeeland chamber of the WIC (Dutch West India Company) for 1,400 guilders per month (July 1690)<a title=\"WIC Archives\" href=\"https://www.htrhub.nl/document/wic/ADtlRPX0?query=Beurs%20Amsterdam&amp;page=8&amp;position=7&amp;spelling=1&amp;sensitivities=1,1&amp;semantic=1&amp;near=1&amp;invFrom=1&amp;invTo=1382\">*</a>.<br>It was outfitted for a slave trading voyage and departed from Texel on September 29th, 1690. Its destination was Ardra in the Bight of Benin, where 512 enslaved people were taken on board. On April 24th, 1691, the ship departed to make the crossing to Suriname. Upon arrival in Paramaribo on July 22, 1691, 490 (or 487) of the captives were still alive. The enslaved people were sold, and sugar was loaded in their place. The <em>Beurs</em> departed for Holland around October 10th, 1691.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004795.jpg\" alt=\"A painting of two ships engaged in a fight.\"> <div class=\"img-source\">Mus&eacute;e de La Roche-sur-Yon</div> <figcaption class=\"img-description\">The Confiance, a French privateer, capturers the Kent, by Ambroise Louis Garneray.</figcaption> </figure> <h2>Taken</h2> <p>During that voyage, the ship was attacked and captured by two French privateers - most likely in the English Channel - on December 3rd, 1691. The ship was taken to Saint-Malo as a prize.<a title=\"WIC Archives\" href=\"https://www.htrhub.nl/document/wic/rTaZmJXu?query=Beurs%20Amsterdam&amp;page=1&amp;position=9&amp;spelling=2&amp;sensitivities=1,2&amp;semantic=1&amp;near=1&amp;invFrom=1&amp;invTo=1382\">*</a> What became of the Beurs van Amsterdam after that is unknown.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Remeus Olen</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><h2>Slave Voyages</h2> <p>According to Slavevoyages.org, a ship of this name made a number of voyages with enslaved people. Because of the time difference, it is not sure if the first voyages concern the same ship.</p> <p>1670: Loango to Cura&ccedil;ao. Of the 455 people taken on board, 391 survived the voyage.</p> <p>1673: Elmina to Cura&ccedil;ao. Of the&nbsp;500 people taken on board, 422 survived the voyage.</p> <p>1676: Ardra to Cura&ccedil;ao. Of the&nbsp;487 people taken on board,&nbsp;419 survived the voyage.</p> <p>1691: Ardra to Suriname: Of the&nbsp;512 people taken on board,&nbsp;487 survived the voyage.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000330.jpg\">Lijst van verongelukte schepen</a></li><li>Sociëteit van Suriname<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.03/invnr/221/file/NL-HaNA_1.05.03_221_0154\">NA_1.05.03_221_0154</a></li><li>slavevoyages.org<br /><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">Slavevoyages</a></li></ul></div>\n",
+ "code": "beurs-van-amsterdam",
+ "country": "France",
+ "countrycode": "FR",
+ "created_on": "2026-09-22 09:48:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1690",
+ "firstyearend": null,
+ "id": "4447",
+ "lastdate": "1691-12-13",
+ "lastyear": "1691",
+ "lastyearend": null,
+ "lat": "49.7771339",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Engels Kanaal",
+ "lon": "-3.4702708",
+ "modified_on": "2026-11-04 16:23:03",
+ "name": "Beurs van Amsterdam",
+ "type": "wreck"
+}

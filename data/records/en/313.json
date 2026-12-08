@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Zoutelande</em> belonged to the Dutch West Indian Company (WIC). This counterpart of the Dutch East Indian Company had its main focus on the Atlantic and the West Indies. This included the Western parts of Africa and the Americas.</p> <h2>Demise?</h2> <p>An unnamed WIC ship lost sank in 1659 off Sennen Cove in Cornwall. It was loaded with a precious cargo of silver ingots. It is possible that this is the <em>Zoutelande</em>. Salvage work on the wreck supposedly was carried out by Rex Cowan, but unfortunately, little is known from these excavations.</p> <p>The exact details of the ship's journey and the circumstances of its wreck remain shrouded in mystery, encapsulating the intrigue that surrounds many maritime disasters.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00000640.jpg?modifiedon=1705654327\" alt=\"A painting of a large ship and a small ship on the forground, before a coastline.\"> <div class=\"img-source\">Maritiem Museum Rotterdam</div> <figcaption class=\"img-description\">Zicht op de rede van Fort Rammekens bij Vlissingen, Willem van Diest,1657. Het linker schip is een bewapend koopvaardijschip zoals de Zoutelande.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><h2>Possible slave voyage</h2> <p>A ship named the Soutelande (an alternative spelling of Zoutelande) made at least one voyage with enslaved people. The ship left on December 31st, 1644 for Luanda in Angola. The skipper then was Cornelis Pietersz Hose. In Angola, 450 enslaved people were taken on board and shipped to Pernambuco. Of those 450 people, 406 survived the voyage. Yet it is uncertain if it concerns the same ship in view of the time passed.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>slavevoyages.org<br /><a href=\"https://www.slavevoyages.org/\">Voyage ID 11315</a></li></ul></div>\n",
+ "code": "zoutelande",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-06-21 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "313",
+ "lastdate": null,
+ "lastyear": "1659",
+ "lastyearend": null,
+ "lat": "50.0789992",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sennen Cove?, United Kingdom",
+ "lon": "-5.7099570",
+ "modified_on": "2026-08-18 10:40:10",
+ "name": "Zoutelande",
+ "type": "wreck"
+}

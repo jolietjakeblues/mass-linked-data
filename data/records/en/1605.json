@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>After the conquering by the Dutch West India Company (WIC) of the city of San Salvador in Brazil, the WIC expected a counterreaction. Because of this, a large amount of ships were fitted out in 1624 to go to the area The<em> Gulden Meulen</em> had returned from Recife to the Netherlands in 1639, according to a ship list in the National Archives (see references). It was fitted out again and sailed to America with a large fleet under Jan Dircksz Lan. It is not clear what became of the ship.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001913.jpg?modifiedon=1705654396\" alt=\"Black and white illustration of approaching ships at a beach.\"> <div class=\"img-source\">Teylers Museum</div> <figcaption class=\"img-description\">View of Recife, by Frans Post, ca. 1636.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Owner: WIC chamber Stad en Lande</p> <p>Tonnage: 200 <em>last</em><br>Armament: 6 bronze cannon, 16 iron cannon , 6 stone pieces</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Fredericks</td></tr><tr><th scope=\"row\">People on board</th><td>115</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/306/mode/2up?q=meulen\">Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie, zedert haer begin, tot het eynde van 't jaer sesthien-hondert ses-en-dertich</a><br />pp 22</li><li>Nationaal Archief, Den Haag, Oude West-Indische Compagnie<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.01/invnr/@57/file/NL-HaNA_1.05.01.01_57_100_0001?searchTerm=57\">ref. no. 1.05.01.01/57, pp 185</a></li></ul></div>\n",
+ "code": "gulden-meulen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-08 09:50:58",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1623",
+ "firstyearend": null,
+ "id": "1605",
+ "lastdate": null,
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "44.2137099",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": "-22.6757813",
+ "modified_on": "2026-08-13 09:08:50",
+ "name": "Gulden Meulen",
+ "type": "wreck"
+}

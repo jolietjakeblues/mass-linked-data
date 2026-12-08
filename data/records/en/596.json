@@ -1,0 +1,27 @@
+{
+ "author": "Lieke Broekman",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The East Indiaman&nbsp;<em><strong>Ridderschap van Holland</strong></em> departed from Wielingen on 11 July 1693 and sailed&nbsp;towards Batavia under command of skipper Dirk de Lange.&nbsp;The ship made a stop at the Cape of Good Hope on the 9th of January and departed from the Cape on the 5th of February 1694. Thereafter nothing was ever&nbsp;heard of the Ridderschap van Holland again. Before she went missing she had completed four succesful voyages between the Netherlands and Batavia, over the period of 1683 to 1692.</p> <p>It was assumed that the ship stranded somewhere near the Houtman Abrolhos (Western Australia) or taken hostage near Madagascar. Rumors had&nbsp;reached the Cape that pirates had taken the ship, which led the governement to decide to send out the yacht Tamboer in May of 1699 to search for wreckage and survivors. None of the latter was found however.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The 164 feet long vessel was built in Amsterdam in 1681 and thereby part of the largest class of vessels of that time. The East Indiaman weighed 1,138 tons and was equipped with square sails and armed with 36 cannons and four so-called 'bassen' (smaller guns). The ship carried about 325 crew soldiers and passengers.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92731\">Details of voyage 1671.5 from Wielingen</a></li><li>G. Henderson<br /><em>Unfinished Voyages: Western Australian Shipwrecks 1622-1850 (University of Western Australia Press 1980), 41-44.</em></li><li><em>P. Van Den Boogaerde, Shipwrecks of Madagascar (Houston 2008), 75-76</em></li><li><em>C. Halls, 'The loss of the Ridderschap van Holland', Annual Dog Watch 22 (1965), 3-8.</em></li><li>ANRI_K66a  file 2517 scan 223<br /><a href=\"https://sejarah-nusantara.anri.go.id/pagebrowser/icaatom-dasa-anri-go-id_339-ead-xml-1-2517/#source=1&amp;page=304&amp;accessor=thumbnails&amp;size=857&amp;view=imagePane\">Dagregister 17 maart 1697</a></li><li>ANRI_K66a  file 2519 scan 552<br /><a href=\"https://sejarah-nusantara.anri.go.id/pagebrowser/icaatom-dasa-anri-go-id_339-ead-xml-1-2519/#source=1&amp;page=630&amp;accessor=thumbnails&amp;view=imagePane\">Dagregister 27 augustus 1699</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0159?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 156</a></li></ul></div>\n",
+ "code": "ridderschap-van-holland",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2018-10-02 16:13:41",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1681",
+ "firstyearend": null,
+ "id": "596",
+ "lastdate": null,
+ "lastyear": "1694",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan",
+ "lon": null,
+ "modified_on": "2025-07-28 11:50:01",
+ "name": "Ridderschap van Holland",
+ "type": "wreck"
+}

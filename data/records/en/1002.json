@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: DEIC yard in Amsterdam, 1707<br>Length: 100 ft<br>Tonnage: 150 last (300 ton)<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93150\">DAS 2090.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0063?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol. 60</a></li></ul></div>\n",
+ "code": "gelukkig-uur",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-03 07:41:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1707",
+ "firstyearend": null,
+ "id": "1002",
+ "lastdate": null,
+ "lastyear": "1720",
+ "lastyearend": null,
+ "lat": "-5.9989315",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indonesische archipel, Indonesia",
+ "lon": "106.8253899",
+ "modified_on": "2025-02-21 10:50:02",
+ "name": "Gelukkig Uur",
+ "type": "wreck"
+}

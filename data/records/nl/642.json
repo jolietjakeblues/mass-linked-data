@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Zuid Beveland was een jacht gebouwd in Middelburg.</p> <p>Het schip vertrok 1-7-1681 naar Batavia.</p> <p>De Zuid Beveland bleef een aantal jaren dienst doen in Azi&euml;. Kwam terug in Nederland 27-8-1687.<br>&nbsp;Vervolgens maakte ze spoedig daarop opnieuw een retourreis vanuit&nbsp;Wielingen vertrokken 22-4-1688, aankomst Batavia 19-11-1688.<br>Om 2-3-1689 weer retour naar Nederland te vertrekken met een lading voor de kamer Amsterdam. Schipper was Willem Borghgraaf.</p> <p>De Zuid Beveland lag in 1690 in Amsterdam in de haven toen ze in brand raakte en verging. Het schip was nog ongeladen.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/96771\">DAS 5862.2</a></li><li>Gerhard de Kok, HTR Hub<br /><a href=\"https://www.htrhub.nl/document/voc/DKb6SXS7?query=Zuijt+bevelant&amp;page=4&amp;position=7&amp;spelling=2&amp;sensitivities=1%2C2&amp;semantic=1&amp;near=1&amp;invFrom=1053&amp;invTo=11024&amp;periodFrom=1689&amp;periodTo=1691\">Inv. nr. 1467 (scan 79)</a></li></ul></div>\n",
+ "code": "zuid-beveland",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2019-04-16 10:42:21",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1681",
+ "firstyearend": null,
+ "id": "642",
+ "lastdate": null,
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "52.3761512",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Amsterdam, haven, Nederland",
+ "lon": "4.9038185",
+ "modified_on": "2026-11-01 15:02:20",
+ "name": "Zuid beveland",
+ "type": "wreck"
+}

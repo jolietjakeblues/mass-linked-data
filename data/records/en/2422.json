@@ -1,0 +1,27 @@
+{
+ "author": "Tomas Termote",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type : Gun-brig, archer classe</p> <p>Built: King's Lynn yard - Norfolk, Josiah &amp; Thomas Brindley, Frindsbury</p> <p>Commisioned 24-9-1804</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>E. Morris</td></tr><tr><th scope=\"row\">People on board</th><td>50</td></tr><tr><th scope=\"row\">Length</th><td>80 feet (24.4 m)</td></tr><tr><th scope=\"row\">Width</th><td>22 &frac34; feet (6.9 m)</td></tr><tr><th scope=\"row\">Draft</th><td>15 feet (4.6 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>182 ton (91 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=4565\">British gun-brig 'Griper' (1804)</a></li></ul></div>\n",
+ "code": "hms-griper",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2021-02-05 09:43:09",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1804",
+ "firstyearend": null,
+ "id": "2422",
+ "lastdate": "1807-02-18",
+ "lastyear": "1807",
+ "lastyearend": null,
+ "lat": "51.2593940",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Stroombank, Belgium",
+ "lon": "2.8057709",
+ "modified_on": "2025-06-12 18:10:54",
+ "name": "HMS Griper",
+ "type": "wreck"
+}

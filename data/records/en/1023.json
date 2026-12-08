@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The m.s. <em>Diana</em> left Newport for Watchet on January 18, 1941. The m.s.<em> Crescendo</em> joined the Diana. At 15.20 a major explosion took place at the stern of the Diana. The sailors Schuls and Spieker, who were on the fore ship, observed that either the captain and the pilot were hurled from the bridge. The stern was knocked away and the ship sank in 2 minutes.<br>The two afore mentioned sailors were able to clamp themselves on the raft, They were picked up by the <em>Crescendo</em>.</p> <p>Casualites:<br>A. Doeksen gezagvoerder<br>J. A. v. d. Windt 1e machinist<br>W. J. Bosman stuurman<br>A. Kool , kok<br>and the English pilot Fred Gapper.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Coaster<br>Built: Firma Gebr. Niestern &amp; Co., Delfzijl,<br>Owner: Doeksen<br>Dimensions: 38.89 x 7.34 x 2.64 m.<br>Tonnage: 313 tons<br>Propulsion: Motor, Oil, 2-stroke single-acting<br>Speed:8<br>Complement: 6<br>Master: Doeksen, A.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Doeksen, A.</td></tr><tr><th scope=\"row\">People on board</th><td>6</td></tr><tr><th scope=\"row\">Speed</th><td>8 knots ~ 9 mph (15 km/h)</td></tr><tr><th scope=\"row\">Tonnage</th><td>313 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 64</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=1683\">marhisdata id 1683</a></li></ul></div>\n",
+ "code": "diana",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-07 13:04:26",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1937",
+ "firstyearend": null,
+ "id": "1023",
+ "lastdate": "1941-01-18",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "51.3945216",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Newport, United Kingdom",
+ "lon": "-5.0745848",
+ "modified_on": "2025-06-09 13:02:48",
+ "name": "MV Diana",
+ "type": "wreck"
+}

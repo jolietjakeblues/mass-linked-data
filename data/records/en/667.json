@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1983, remains of ships were found during archaeological research in the IJsselstraat in the Dutch city of Deventer.</p> <p>Three medieval quay works that were placed parallel to the river IJssel were found. In these, wooden ship fragments had been reused as revetments. Artefacts found in the vicinity (earthenware) date the embankments between the tenth and the twelfth century. This way of constructing quays with parts of old ships was common in the area in the Middle Ages. The archaeological ship remains were named Deventer I, <a title=\"Deventer 2\" href=\"https://mass.cultureelerfgoed.nl/deventer-2\">II</a> and <a title=\"Deventer 3\" href=\"https://mass.cultureelerfgoed.nl/deventer-3\">III</a>.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001461.jpg?modifiedon=1705654371\" alt=\"Een overzichtsfoto van de gevonden beschoeiing\"><div class=\"img-source\">K. Vlierman 1996</div><figcaption class=\"img-description\">An overview of the found quay parts.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: flat-bottomed vessel/barge</p> <p>A fairly complete chine strake, two bottom strakes and a fragment of a third strake were recovered. The ship fragment consists of oak and measures around 5.4 by 1.1 m. The preserved bottom strakes show no scarf joints.</p> <p>The outside of the chine, on which the edges are attached in carvel fashion, has been planed off. The bottom parts and sides were joined with arched timbers, which consisted of a frame with a raised branch as the frame part. The frames were fixed with treenails. The chine- and the hull planks were also secured in this way.</p> <p>The treenails were secured with wedges. The seams of the bottom gates were caulked with moss from below. Moss slats were fastened over this with wooden pegs.</p> <p>Dendrochronological analysis of the oak wood gives a logging date in the spring of 990 AD. The wood came from the Ardennes.</p> <p>The <em>Deventer I</em> and<em> III</em> fragments show many similarities with the <a title=\"Utrecht 3\" href=\"https://mass.cultureelerfgoed.nl/utrecht-3\"><em>Utrecht 3</em></a>.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001460.jpg\" alt=\"Het gevonden deel van Deventer 1\"><div class=\"img-source\">K. Vierman 1996</div><figcaption class=\"img-description\">The Deventer I fragment.</figcaption></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Vlierman, K. (1996), Kleine bootjes en middeleeuws scheepshout met constructiedetails, Lelystad (Flevoberichten 404/Scheepsarcheologie II) p. 93</em></li><li>W. Brouwers/E. Jansma/M. Manders (2015)<br /><a href=\"https://www.academia.edu/27529112/Middeleeuwse_scheeps-_resten_in_Nederland\">Middeleeuwse scheepsresten in Nederland</a><br />Archeo, 2015 (3)<br />pp 6-24</li><li>E. Mittendorff (2017)<br /><em>Publicaties Archeologische Depot Overijssel 6 - Tussen Wal en schip</em></li></ul></div>\n",
+ "code": "deventer-1",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-09 18:40:44",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "990",
+ "firstyearend": null,
+ "id": "667",
+ "lastdate": null,
+ "lastyear": "1020",
+ "lastyearend": null,
+ "lat": "52.2521027",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "IJsselstraat, Deventer, Netherlands",
+ "lon": "6.1549530",
+ "modified_on": "2025-01-07 11:49:02",
+ "name": "Deventer I",
+ "type": "wreck"
+}

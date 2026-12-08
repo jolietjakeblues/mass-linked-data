@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>During excavations of the medieval harbour on the river Linge in Tol-Zuid near Tiel in the Netherlands in 1996, wooden parts belonging to ships were found. They were deemed to belong to shipwrecks, one of which received the name Tiel 2. Among the others were Tiel 3 and the Tiel ship fragment of a longboat.</p> <p>These pieces of wood had been reused as a revetment that was built around 1015 AD. The parts include fragments of the bottom of a ship and a part of a board. The fragments seem to originate from a barge whose timber was felled after around 980 AD.</p> <p>These parts had been reused in a quay bank that was dated to 985. Thus, the Tiel 2 ship only seems to have been in use for a maximum of five years.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001451.gif\" alt=\"One of the uncovered revetments.\"><div class=\"img-source\">NAVISone/Creative Commons</div><figcaption class=\"img-description\">One of the uncovered revetments.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>type: barge.</p><p>These types of river barges were especially built for navigating the rivers and intended to transport heavy goods. They had a roughly rectangular floor plan and were ideally suited for sailing and maneuvering on shallow, slow-flowing rivers. The flat bottom consisted of carvel laid planks which merge into special, often L-shaped, bilge strakes. Cattle, goods and carts could be transported with the boats.</p><p>The ship was not longer than 20 meters.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The boards and trussings are made of oak. The planks are at least 8 meters long. Treenails connections were used for assembly. A hole was drilled with an auger (a medieval spoon drill) through the boards and frames of the ship in which a round wooden pin was struck, fastening the two elements together. The ship had a flat bottom and a raised board of a height of possibly 1 meter. The draft was very small because of the large surface of the bottom.</p><h2>Caulking</h2><p>The ship of the oldest revetment was made watertight by putting moss in the seams between the boards. This moss was sealed with moss slats. These slats were made from long twigs cut along the length. In this wreck they were held in place with small wooden wedges, 2 cm long.</p><p>10th and 11th century quays made from ship parts have also been excavated in Deventer and Utrecht in the Netherlands. The two Tiel ship fragments show similarities with the Utrecht boats (see Utrecht 1) as well as with the Deventer ship parts.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>W. Brouwers, E. Jansma, M. Manders (2015)<br /><em>Middeleeuwse scheepsresten in Nederland, de vroege middeleeuwen 500-1050</em><br />Archeobrief, 3</li><li>Volkskrant<br /><a href=\"https://www.volkskrant.nl/voorpagina/middeleeuwse-kade-opgegraven-in-tiel~bbf54e33/\">Middeleeuwse kade opgegraven in Tiel</a></li><li>NAVISone<br /><a href=\"https://www2.leiza.de/navis/object.html?id=100035\">Tiel 2</a></li></ul></div>\n",
+ "code": "tiel-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-09 12:01:48",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "991",
+ "firstyearend": null,
+ "id": "665",
+ "lastdate": null,
+ "lastyear": "1001",
+ "lastyearend": null,
+ "lat": "51.8873841",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tiel Tol Zuid, Netherlands",
+ "lon": "5.4422321",
+ "modified_on": "2024-03-26 11:39:03",
+ "name": "Tiel 2",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Rasika Muthucumarana",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>The Silver Coin wreck at the Great Basses Reef</h2> <p>This is one of the shipwrecks found by Sir Arthur C. Clarke and his friends in the 1960s. It sank in 1702 by hitting the Great Basses Reef (also known as Maha Ravan Kotuwa). She was carrying a cargo of sacks of silver coins minted in India and is believed to be a type of ship called Surat Junk. Its name is unknown.</p> <p>The wreck was first recorded by Sir Arthur C. Clark and after that by Peter Throkmorton in 1960s. In 1993 and again in 2008, the Maritime Archeology Unit (MAU) of Sri Lanka performed surveys and research work. At the moment around 18 cannons and few anchors are visible at the site. The site can be located in a narrow gap between two reefs south of the Lighthouse. Due to the rough waves and the environment no organic remains are found on the site. Many concreted lumps of coin were found in this area.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000538.jpg\" alt=\"Mugal silver coins from the wreck\"><div class=\"img-source\">MAU, Sri Lanka</div><figcaption class=\"img-description\">Silver Mughal coins from the wreck.</figcaption></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000539.jpg?modifiedon=1705654290\" alt=\"Anchor at the site\"><div class=\"img-source\">MAU, Sri Lanka</div><figcaption class=\"img-description\">Anchor at the site in the 1960's.</figcaption></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000541.jpg\" alt=\"2008 exploration\"><div class=\"img-source\">MAU, Sri Lanka</div><figcaption class=\"img-description\">The 2008 survey by the MAU.</figcaption></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000540.jpg\" alt=\"Coins at the MAU Galle\"><div class=\"img-source\">MAU, Sri Lanka</div><figcaption class=\"img-description\">Coins conserved at the MAU in Galle.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00000542.jpg\" alt=\"site map made in 1962\"><div class=\"img-source\">MAU, Sri Lanka</div><figcaption class=\"img-description\">Site map made in 1962.</figcaption></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>S. Devendra, R. Mutchucumarana (2013)<br /><a href=\"https://www.researchgate.net/publication/293116275_Maritime_Archaeology_and_Sri_Lanka_Globalization_Immigration_and_Transformation_in_the_Underwater_Archaeological_Record\">Maritime Archaeology and Sri Lanka: Globalization, Immigration, and Transformation in the Underwater Archaeological Record</a><br />Historical Archaeology, vol. 17 (1)<br />pp 15-65</li><li>Arthur C, Clarke Trust<br /><a href=\"http://arthurcclarke.org/site/sri-lanka/clarke-and-sri-lanka/treasure/\">Discovering buried treasure!</a></li><li>Maritime Archaeology Unit<br /><a href=\"https://mau.ccf.gov.lk/\">Maritime Archaeology Unit</a></li></ul></div>\n",
+ "code": "silver-coin-wreck",
+ "country": "Sri Lanka",
+ "countrycode": "LK",
+ "created_on": "2011-09-09 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1650",
+ "firstyearend": null,
+ "id": "284",
+ "lastdate": null,
+ "lastyear": "1702",
+ "lastyearend": null,
+ "lat": "6.2139346",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Great Basses reef, Kirinda, Sri Lanka",
+ "lon": "81.3471668",
+ "modified_on": "2024-08-09 09:50:55",
+ "name": "Silver coin wreck",
+ "type": "wreck"
+}

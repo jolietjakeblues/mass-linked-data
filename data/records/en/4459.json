@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship the<em> Bosbeek</em> was outfitted for the Trans-Atlantic slave trade by the Zeeland chamber of the WIC (West India Company). The ship departed on its final voyage from Flushing for West Africa on January 27th, 1718. There, 381 enslaved people were taken on board.</p> <p>Upon arrival in the colony of Essequibo on December 17th, 1718, 303 of them were still alive and were sold there. Subsequently, the <em>Bosbeek </em>was wrecked after springing a leak in the Essequibo River.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004777.jpg?modifiedon=1788432105\" alt=\"An old chart of a river mouth with a red square drawn in.\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">Chart of the River and colony Essequibo, by C. v. Heeneman, 18th century. In the square on the left is Fort Kijk Overal.</figcaption> </figure> <p>The ship also appears in the <a title=\"WIC Archive\" href=\"https://cultureelerfgoed.info/mass/?file=00000332.jpg\" target=\"_blank\" rel=\"noopener\">list</a> of lost ships of the WIC chamber Zeeland.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004826.png\" alt=\"A map in colour with a triangular route from Europe to Africa, America and back again.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">Triangular trade in a map.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><h2>Slave voyages</h2> <p>According Slavevoyages.org, the <em>Bosbeek </em>made a number of voyages with enslaved people.</p> <p>1714: Keta to Berbice. Of the 467 people taken on board, 394 survived the voyage.</p> <p>1715: Congo to Berbice.&nbsp;Of the 140 people taken on board,&nbsp;127 survived the voyage</p> <p>1717: Jacquin to Essequibo. Of the 467 people taken on board, 394 survived the voyage.</p> <p>1718: Jacquin to Essequibo. Of the&nbsp;345 people taken on board, 303 survived the voyage.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>slavevoyages.org<br /><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">Slave Voyages ID 10059</a></li></ul></div>\n",
+ "code": "bosbeek",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-10-09 11:48:57",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4459",
+ "lastdate": null,
+ "lastyear": "1718",
+ "lastyearend": null,
+ "lat": "6.8950875",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Essequebo, Guyana",
+ "lon": "-58.3913581",
+ "modified_on": "2026-11-04 16:57:55",
+ "name": "Bosbeek",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>This Anglo-Saxon boat was discovered in 1970 near the village of Graveney, in Kent. The boat lay in a silted watercourse in what is now an old marsh.</p> <p>The boat has been dated using the C 14 method (giving it a date of AD 944 AD with a margin of 30 years to either side), and by dendrochronology. The latter dating method, performed in 1978, provided a date of AD 927 AD with a margin of two years either side, and this was revised in 1983 to 895 AD with a two year margin.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003834.jpg?modifiedon=1703176480\" alt=\"Een replica op halve grootte van de Graveney Boat, gebouwd door de Faversham Creek Trust: Ottor.. https://favershamcreektrust.com/ottor-and-the-graveney-boat/\"> <div class=\"img-source\">Faversham Creek Trust</div> <figcaption class=\"img-description\">A half scale replica of the Graveney Boat: the&nbsp;Ottor.</figcaption> </figure> <p>The appearance of the boat has been reconstructed at about 13.60 m long, 4 m wide and 1 m high amidships. A hydrostatic study shows that it was seaworthy and was capable of sailing with a cargo of 6-7 tonnes. The low freeboard, however, made the boat less capable of handling rough seas.</p> <p>The boat was probably in use in trade across the English Chanel. Fragments of Mayener lava querns from the Rhineland and traces of hops that were found in the wreck may be remnants of cargo.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The boat was constructed of oak and was clinker built, its remains being 8.9 m long, 3.4 m wide and up to 1.5 m high.</p> <p>The flat keel had eight strakes fastened to ten frames. Iron rivets, some fastened with wooden pegs, held the overlapping strakes, with a caulking of wool treated with vegetable tar. The frames were attached to the strakes by treenails of willow.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001459.jpg?modifiedon=1609094197\" alt=\"Selina Ali, A Digital Re-Examination of the Graveney Ship Find. Master's thesis, University of Southern Denmark, 2016).\"> <div class=\"img-source\">Selina Ali</div> <figcaption class=\"img-description\">3D impression of the Graveney Boat (source: Selina Ali, A Digital Re-Examination of the Graveney Ship Find. Master's thesis, University of Southern Denmark, 2016).</figcaption> </figure> <p>Presumably, the boat was originally pointed at both ends, though only part of the stern had survived.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The boat was carefully removed by the National Maritime Museum to be conserved and stabilized by the Mary Rose Trust.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Fenwick,  F. (1978)<br /><em>The Graveney Boat.</em><br />British Archaeological Reports, British Series 53.</li><li>Selin Ali (for master’s thesis completed at the University of Southern Denmark.)<br /><a href=\"https://sketchfab.com/3d-models/graveney-boat-model-eef24bfa058e4b098dc9190d4af56b36\">Graveney Boat Model</a></li><li>Oddy, W. A. and van Geersdale, P.C.  (1972)<br /><a href=\"https://www.jstor.org/stable/1505559\">The recovery of the Graveney Boat.</a><br />Studies in Conservation, vol. 17 no. 1<br />pp 30-38</li><li><a href=\"https://favershamcreektrust.com/ottor-and-the-graveney-boat/\">Ottor and the Graveney Boat</a></li></ul></div>\n",
+ "code": "graveney-boat",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2019-05-09 17:38:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "890",
+ "firstyearend": null,
+ "id": "666",
+ "lastdate": null,
+ "lastyear": "950",
+ "lastyearend": null,
+ "lat": "51.3286380",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Graveney, Kent, United Kingdom",
+ "lon": "0.9445839",
+ "modified_on": "2025-06-07 12:35:04",
+ "name": "Graveney boat",
+ "type": "wreck"
+}

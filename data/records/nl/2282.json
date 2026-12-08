@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Tijdens de zeeslag bij Ter Heijde (10 augustus 1653) raakte <em><strong>de Rozenkrans</strong></em> zwaar beschadigd. De masten waren weggeschoten en het schip stond in brand. Het gros van de opvarenden sprongen al in zee. Desondanks wist kapitein De Haas de romp naar Goeree te brengen. (zie ook <a href=\"https://mass.cultureelerfgoed.nl/zeeslag-bij-ter-heijde\">Zeeslag Bij Ter Heijde)</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Johan de Haas</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>aitzema.<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/aitzema/#page=847&amp;accessor=toc&amp;source=3&amp;view=\">Zaken van staat en oorlog, XXXIII, 831.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <strong><em>Rozenkrans</em></strong> was een particulier koopvaardijschip ingehuurd door de admiraliteit van Amsterdam in 1652.</p> <p>Tijdens de zeeslag bij Ter Heijde (10 augustus 1653) raakte <em><strong>de Rozenkrans</strong></em> zwaar beschadigd. Tegen het middag uur werd de grote mast weggeschoten. Het gros van de opvarenden was al overboord gesprongen en werden krijgsgevangen gemaakt.(Aitzema XXXIII, 832)</p> <p>Kapitein De Haas wist de stuurloze romp met behulp van ... naar Goeree te brengen. (zie ook <a href=\"https://mass.cultureelerfgoed.nl/zeeslag-bij-ter-heijde\">Zeeslag Bij Ter Heijde)</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Johan de Haas</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>aitzema<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/aitzema/#page=847&amp;accessor=toc&amp;source=3&amp;view=\">Zaken van staat en oorlog, XXXIII, 831</a></li></ul></div>\n",
  "code": "rozenkrans",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Ter Heijde, Nederland",
  "lon": "4.1509438",
- "modified_on": "2025-06-11 23:37:25",
+ "modified_on": "2026-11-29 10:17:38",
  "name": "Rozenkrans",
  "type": "wreck"
 }

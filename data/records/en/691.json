@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Hired by the VOC from 1690.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: in Amsterdam.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92664\">Details of voyage 1604.1 from Texel to The Cape</a></li></ul></div>\n",
+ "code": "alida",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-16 15:51:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1690",
+ "firstyearend": null,
+ "id": "691",
+ "lastdate": null,
+ "lastyear": "1698",
+ "lastyearend": null,
+ "lat": "-6.0646325",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Batavia, Indonesia",
+ "lon": "106.8256989",
+ "modified_on": "2026-01-27 17:38:28",
+ "name": "Alida",
+ "type": "wreck"
+}

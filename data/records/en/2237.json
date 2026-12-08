@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>The <strong><em>Zeeland</em></strong> made only two outgoing voyages between 1783 and 1793. She left Zeeland for her last trip to Asia on March 30, 1791. She arrived in Batavia and left from there for China. In 1792, the <em>Zeeland</em> entered Canton. From there she left for the Netherlands with tea and porcelain.</p> <p>On the homeward journey, the ship foundered in a north-westerly storm on May 22, 1793 in Table Bay near Cape Town. This storm also resulted in the wrecking of the <em>Sterreschans</em>.</p> <p>Fortunately, all crew members survived the shipwreck.</p> <p>The Coin Archive shows a coin recovered from the <em>Zeeland</em>, sunk in 1793 off South Africa:</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003495.jpg\" alt=\"The image shows a double penny from Utrecht\"> <div class=\"img-source\">Coin archive</div> <figcaption class=\"img-description\">The image shows a double penny from Utrecht</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Tjerksz., Albert</td></tr><tr><th scope=\"row\">Tonnage</th><td>1150 ton (575 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The cargo was taken over by the 'Dregterland' and auctioned in 1794 under the name of the 'Dregterland'.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/99136\">DAS 8353.2</a></li><li><a href=\"https://htrhub.dekok.xyz/document/voc/csvswm3B?query=Sterrenschans&amp;page=7&amp;position=3&amp;spelling=2&amp;sensitivities=2&amp;semantic=1&amp;invFrom=1053&amp;invTo=11024&amp;periodFrom=1793&amp;periodTo=1800\">NA VOC Inv. nr. 4358 (scan 210)</a></li><li> La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</a></li></ul></div>\n",
+ "code": "zeeland-1783",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-13 14:01:46",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1783",
+ "firstyearend": null,
+ "id": "2237",
+ "lastdate": "1793-05-20",
+ "lastyear": "1793",
+ "lastyearend": null,
+ "lat": "-33.9079898",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tafel Baai, South Africa",
+ "lon": "18.4679697",
+ "modified_on": "2026-05-08 12:57:15",
+ "name": "Zeeland",
+ "type": "wreck"
+}

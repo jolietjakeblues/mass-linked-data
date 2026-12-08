@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The screw-driven steamship <em><strong>Falcon</strong></em> (De Valk) was a patrol vessel of the Government Navy, designed for coastal surveillance and light transport duties in the outlying regions of the Dutch East Indies.</p> <p>Upon its arrival in the Dutch East Indies, *De Valk* was stationed at Ambon to support the civil administration and maritime police, as well as to combat opium smuggling.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004809.jpg\" alt=\"\"> <div class=\"img-source\">NA_4.MST_5288</div> <figcaption class=\"img-description\">Bouwtekening van de SS Valk II</figcaption> </figure> <p>Early Sunday morning, an explosion was heard, and the ship caught fire. A blaze had broken out aboard the Falcon despite various attempts, the vessel could not be saved, as the fire kept flaring up repeatedly. Due to the risk of explosion posed by the carbide cargo, the harbormaster decided to tow the wreck away from the anchorage. The SS *Kotei* towed it to the beach at Poka, where the carbide was still burning two days later.</p> <p>Attempts were made to raise the wreck or salvage parts of it in order to keep the shipping channel clear.</p> <p>Because the ship had run aground and burned out in the shallow waters along the coast near Poka, the ruined hull remained there for years as a striking and recognizable wreck on the shoreline. It was only much later that the remaining sections gradually disappeared due to salvage operations and the effects of rust.</p> <p>The *Valk* was manned by a mixed crew&mdash;typical of the Government Navy (*Gouvernementsmarine*) at the time&mdash;consisting of European officers and engineers in command, supplemented by sailors, stokers, and oilers of East Indian and Asian origin</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Rothmeier</td></tr><tr><th scope=\"row\">Speed</th><td>10 knots ~ 12 mph (19 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>163 &frac12; feet (49.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>29 &frac12; feet (9 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>720 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Het nieuws van den dag voor Nederlandsch-Indië 14-3-1918<br /><a href=\"https://www.delpher.nl/nl/kranten/view?facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1918%7C&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bspatial%5D%5B%5D=Nederlands-Indi%C3%AB+%7C+Indone\">Het verbranden van het Gouv. SS Valk</a></li><li>Nationaal Archief, 4.MST bouwtekeningen marine<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/4.MST/invnr/@5277/file/NL-HaNA_4.MST_5277_deelopname01?searchTerm=Valk&amp;searchField=all&amp;searchTermID=dhcl-0\">ref. no. 5277</a></li><li>Hokke, C., (1950)<br /><em>Opkomst en ondergang van onze Gouvernements Marine</em><br />Leidsche Uitgeversmij</li></ul></div>\n",
+ "code": "valk-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-10-06 15:15:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1898",
+ "firstyearend": null,
+ "id": "4457",
+ "lastdate": "1918-02-17",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "-3.6431850",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Poka, Ambon, Indonesia",
+ "lon": "128.1945923",
+ "modified_on": "2026-10-11 16:24:05",
+ "name": "Valk",
+ "type": "wreck"
+}

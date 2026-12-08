@@ -1,0 +1,27 @@
+{
+ "author": "Charlotte de Hoogd",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The&nbsp;<em>Naarstigheid</em>&nbsp;was a Dutch East Indiaman (<em>spiegelretourschip</em>) sailing for the Dutch East India Company (VOC). She was on her way from Bengal in the East, sailing homebound when she was demasted by a hurricane. During the six weeks that followed, they attempted to reach the Cape but failed. The ship was in very poor condition and they had to steer for Mozambique.</p> <p class=\"figcaption\">Painting of a Dutch East Indiaman.</p> <p>The ship reached the Bay of Delagoa in very poor condition. She put into the bay dismasted and so leaky that it was difficult to keep her afloat. The anchor was cast in front of the ruins of the abandoned Dutch fort in the Bay of Delgoa, fort Lijdsaamheijd.</p> <p>On 1 July 1757, she was set on fire after the company gave up on her due to the condition she was in. The crew remained on the location for two years before they were relieved by the ship&nbsp;<em>Scholtenburg</em>. Its cargo was transported to the cape and Patria by the ships <em>Hector</em> and <em>Scholtenburg</em>.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The&nbsp;<em>Naarstigheid</em>&nbsp;was a Dutch East Indiaman (<em>spiegelretourschip</em>) built in Delftshaven for the Delft Chamber of the VOC. She carried 250-295 souls.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>136 Amsterdam&nbsp;feet (38.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Archaeologically we have no information regarding the wreck of the&nbsp;<em>Naarstigheid</em>. We only learn from the sources that they set her on fire in the Bay of Delagoa due to the poor condition she was in. No artefacts have been found. The only information about the wreck that we have is from the story written in 1761:</p> <p><em>Rampspoedige reize van het O.I. schip de Naarstigheid in de terugreize enz., waarvan de schepelingen zijn thuisgekomen den 13en Juni 1760 met 't schip Scholtenburg.</em></p> <p>This story was written by Jacob de Bucquoy, one of the people on board the ship.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.vocsite.nl/schepen/detail.html?id=10710\">Gegevens VOC-schip Naarstigheid</a></li><li><em>Bucquoy, J. (1761) Rampspoedige reize van het O.I. schip de Naarstigheid in de terugreize enz., waarvan de schepelingen zijn thuisgekomen den 13en Juni 1760 met 't schip Scholtenburg.</em></li><li><em>McCall Theal, G.(2010) History and Ethnography of Africa South of the Zambesi, from the settlement of the Portuguese at Sofala in September 1505 to the Conquest of the Cape Colony by the British in September 1795. Volume 3. Cambridge Library Collecti</em></li><li><em>NA-1.11.01.01-551,</em></li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/98347\">DAS 7502.3</a></li><li><em>RGP-GS167, 1979. Dutch-Asiatic Shipping in the 17th and 18th centuries, Volume III, Homeward-bound voyages from Asia and the Cape to the Netherlands (1597-1795). - Den Haag: Martinus Nijhoff, 1979. - 626 p., [en] - ISBN 90-247-228</em></li></ul></div>\n",
+ "code": "naarstigheid",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-10-24 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1746",
+ "firstyearend": null,
+ "id": "346",
+ "lastdate": null,
+ "lastyear": "1760",
+ "lastyearend": null,
+ "lat": "-26.0697408",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Maputo, Mozambique",
+ "lon": "32.6767782",
+ "modified_on": "2025-07-02 11:25:52",
+ "name": "Naarstigheid",
+ "type": "wreck"
+}

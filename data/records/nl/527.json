@@ -1,6 +1,6 @@
 {
  "author": "Gijs Gietema",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>The Zwemmer made one succesful voyage to the East Indies and back. On 5 January 1680, the ship ran ashore and was wrecked in Colombo. By then she was in the service of the Chamber of Amsterdam.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001302.jpg\" alt=\"Hoeker\"> <figcaption class=\"img-description\">The Zwemmer was a hoeker, This shiptype can be seen on the above image.</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Built: Delftshaven, 1669<br>Chamber: Delft, later Amsterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>25</td></tr><tr><th scope=\"row\">Lengte</th><td>80 Amsterdamse&nbsp;voet (22,7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>80 ton (40 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li><a href=\"https://www.vocsite.nl/schepen/detail.html?id=11260\">Gegevens VOC-schip Zwemmer.</a></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92379\">DAS 1296.2.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em><strong>De Zwemmer</strong></em> was een hoeker in dienst van de VOC. Ze maakte twee retour reizen. Het schip vertrok de eerste keer uit Nederland op 7-12-1669 naar Batavia (Jakarta) en bleef dienst doen in Azi&euml; tot 1674. Toen ging het schip van Ceylon terug naar Nederland en kwam in Texel aan op 25-9-1674.</p> <p>Op 25-4-1675 vertrok de Zwemmer weer naar Azi&euml; nu voor de VOC kamer Amsterdam. Ze bleef vervolgens dienst doen op routes in de Indische Oceaan tussen Ceylon, Malabarkust (India) en Perzi&euml; tot 1680.<br><br></p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004811.jpg\" alt=\"\"> <div class=\"img-source\">NA_4.VELH_619.115</div> <figcaption class=\"img-description\">Vogelvlucht kaart van Colombo, Vingboons ca. 1665</figcaption> </figure> <p>Op 3 januari was de Zwemmer op de rede van Colombo. Ze was geladen met peper en koeienhuiden uit Malabar aangekomen. Met mooi weer gestrand en verongelukt. LAsding en bemanning werden gered. (Dagregister 9-4-1680)</p> <p><em>uijt een Brieffie vand' Ed=le heer Eerste command&bdquo;r en bestierder van't Ceijlonse &mdash; gouvernement Lourens Pijl, en Raad tot. &mdash; colombo komen te blijcken, genoemde Bodem met mooij weder, en slappe koelte Jn colombos Bhaij gestrand, en vervolgens is komen te vergaen.&nbsp;</em></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd:</p> <p>NL-HaNA_4.VELH_619.115</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Aantal opvarenden</th><td>25</td></tr><tr><th scope=\"row\">Lengte</th><td>80 Amsterdamse&nbsp;voet (22,7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>80 ton (40 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>VOC site<br /><a href=\"https://www.vocsite.nl/schepen/detail.html?id=11260\">Reizen Zwemmer</a></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92379\">DAS 1296.2</a></li><li><a href=\"https://babel.hathitrust.org/cgi/pt?id=pst.000053235381&amp;seq=162&amp;q1=Swemmer\">Dagregister 9-4-1680</a></li></ul></div>\n",
  "code": "zwemmer",
  "country": "Nederland",
  "countrycode": "NL",
@@ -11,17 +11,17 @@
  "firstyear": "1669",
  "firstyearend": null,
  "id": "527",
- "lastdate": "1680-01-05",
+ "lastdate": "1680-01-03",
  "lastyear": "1680",
  "lastyearend": null,
- "lat": "6.8830000",
+ "lat": "6.9359261",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
  "location": "Colombo, Sri Lanka",
- "lon": "79.8370000",
- "modified_on": "2025-08-04 16:07:33",
+ "lon": "79.8476627",
+ "modified_on": "2026-10-16 17:35:09",
  "name": "Zwemmer",
  "type": "wreck"
 }

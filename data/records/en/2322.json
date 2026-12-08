@@ -1,0 +1,26 @@
+{
+ "author": "Ryan Espersen",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Governor&rsquo;s Rock is a large boulder found sitting along the waterline immediately north of the &ldquo;small pier&rdquo; at Fort Bay. It is a popular fishing spot among Sabans. The name originates from Saba&rsquo;s vice commander in the late 17th century, Lucas van Beverhout. He had gone fishing one day atop the rock and was struck by a falling rock from the hillside above and died. Since that day it has been known as the &ldquo;Governor&rsquo;s Rock&rdquo;.</p> <p>Engel van Beverhoudt was apointed in 1687 vice commander of Saba.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Knappert L. (1930)<br /><em>GESCHIEDENIS VAN DE NEDERLANDSCHE BOVENWINDSCHE EILANDEN IN DE 18de EEUW</em><br />Nieuwe West-Indische Gids, Jaargang XI<br />pp 353</li></ul></div>\n",
+ "code": "governors-rock",
+ "country": "Caribbean Netherlands",
+ "countrycode": "BQ",
+ "created_on": "2020-11-20 22:43:38",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1696",
+ "firstyearend": null,
+ "id": "2322",
+ "lastdate": null,
+ "lastyear": "1696",
+ "lastyearend": null,
+ "lat": "17.6178136",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tent Bay, Saba, Caribbean Netherlands",
+ "lon": "-63.2559299",
+ "modified_on": "2026-04-24 16:21:12",
+ "name": "Governor's Rock",
+ "type": "other"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1668, 5 Hoekers were built in Rotterdam for intra-Asian traffic of the VOC. <em><strong>De Zeelt, Baers, Bonte Kraay, Voorn en Zwaardvis</strong></em>.</p> <p>De Zeelt leaves on January 11, 1669 from the Maas to Batavia. She arrives at the roadstead of Batavia on August 9, 1669. She is then used to supply VOC stations. De Zeelt sails between Batavia, Samarang (rice), Ceylon and the Cape, among others.</p> <p>On Dec. 21 1671 the Zeelt sails to the Cape. On her returnvoyage to Batavia in 1672 she disapered.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: yard Rotterdam 1668<br>Dimensions: 76 x21x 10,5 / 82 x 22 x 11<br>Tonnage: 45 last<br>Complement: 16</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92213\">DAS 1130.1</a></li><li><a href=\"https://babel.hathitrust.org/cgi/pt?id=mdp.39015020146091&amp;view=2up&amp;seq=390&amp;skin=mobile\">Daghregister gehouden op het kasteel Batavia, 1669</a></li></ul></div>\n",
+ "code": "zeelt",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-05-04 12:05:59",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1669",
+ "firstyearend": null,
+ "id": "1308",
+ "lastdate": null,
+ "lastyear": "1672",
+ "lastyearend": null,
+ "lat": "-37.8583479",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan",
+ "lon": "68.4934361",
+ "modified_on": "2025-03-08 12:31:24",
+ "name": "Zeelt",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Many ships have been wrecked at Prawle Point, the most recent being in December, 1992, when the ship Demetrios, formerly the Long Lin from China was being towed by a tug from Dunkirk to a Mediterranean scrapyard.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: hekboot<br>Built: Yard in Rotterdam, 1733<br>Owner: DEIC, chamber of Rotterdam</p> <p>Length: 130 ft<br>Tonnage: 325 last (650 ton)</p> <p>Complement: 150-175 <br>Master: Jakob van Duinen</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jakob van Duinen</td></tr><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>650 ton (325 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The Boot was en route from Batavia to Texel.</p> <p>She ran aground on Prawle pt. Devon, UK.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97871\">DAS 7040.2</a></li></ul></div>\n",
+ "code": "boot-1738",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-13 18:00:19",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1733",
+ "firstyearend": null,
+ "id": "924",
+ "lastdate": "1738-11-08",
+ "lastyear": "1738",
+ "lastyearend": null,
+ "lat": "50.2212630",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Start Point, Devon, United Kingdom",
+ "lon": "-3.6379889",
+ "modified_on": "2026-01-25 13:37:01",
+ "name": "Boot",
+ "type": "wreck"
+}

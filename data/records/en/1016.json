@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>19 survivors abandoned ship in lifeboats and were eventually picked up by HMS Ambuscade (D 38) (LtCdr R.A. Fell, RN) with severe signs of frostbite, four of them died.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Steamer, cargo<br>Built: A. Vuyk &amp; Zonen, Capelle aan den IJssel, NL, 1929<br>Owner: Stoomvaart Mij. \"Oostzee\" N.V. te Amsterdam<br>Dimensions: 128.55 x 17.12 x 8.88 Meters Registered<br>Tonnage: 5251.00 Gross tonnage</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=2165\">Maritiem Historische Data ID 2165</a></li></ul></div>\n",
+ "code": "farmsum",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-06 12:08:48",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1929",
+ "firstyearend": null,
+ "id": "1016",
+ "lastdate": "1940-12-07",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "52.5380546",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantic Ocean",
+ "lon": "-24.5039041",
+ "modified_on": "2025-06-09 12:54:57",
+ "name": "SS Farmsum",
+ "type": "wreck"
+}

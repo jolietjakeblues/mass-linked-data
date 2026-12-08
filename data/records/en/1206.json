@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Ridderschap van Holland </em>was the flagship of vice admiral Johan de Liefde during the Four Days' Battle in 1666. Later it was the flagship of rear admiral Jan Jansse van Nes during the <a title=\"Battle of Solebay\" href=\"https://en.wikipedia.org/wiki/Battle_of_Solebay\">Battle of Solebay</a> on June 7th, 1672. During the <a title=\"Battle of Texel\" href=\"https://en.wikipedia.org/wiki/Battle_of_Texel\">Battle of Texel</a> on August 21st, 1673, it was the flagship of Eland du Bois.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001362.jpg?modifiedon=1705654365\" alt=\"Sketch of a 17th century warship, without masts.\"> <div class=\"img-source\">Royal Museums Greenwich</div> <figcaption class=\"img-description\">Portrait of the Ridderschap, Willem van de Velde the Younger, 1686 (?).</figcaption> </figure> <h2>Lost in a storm after a long career</h2> <p>The <em>Ridderschap</em> was lost later in her life during a convoy voyage in a heavy coast before the Spanish coast in the Gulf of Biscay.</p> <p>The convoy, consisting of around 400 ships, had left Torbay on Marchi 17th, 1690. Admiral Russel, who was also part of the convoy and who had the queen of Spain on board, left the convoy for a different destination with a part of the ships, and the other part went on towards Cape Finisterre. On the 25th, they ended up in a heavy storm. It blew harder then the crew had ever witnessed and they were forced to drift on with their sails down.</p> <p>A letter written by the crew of the <em>Sint Joseph</em> reports that they saw the <em>Ridderschap</em> and that the ship had lost all her masts. The crew was taken over by other ships and she sank immediately after that. Many ships in the convoy were damaged, yet most made it to A Coru&ntilde;a at the start of the next month.</p> <p>The loss of the <em>Ridderschap</em> was around 45 degrees, 38 minutes north but the latitude is not clear. This is put at 59 degrees and 23 minutes. In this period (before the Greenwich meridian became the standard), several zero meridians were in use, yet none of these makes sense with this position. Furthermore, it is not very likely that they were able to take such specific positions in such a storm.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Rotterdam (Admirality Yard?), master Salomon Janszoon<br>Crew: 350 (1666)<br>Bewapening: 66 cannon (1666)</p> <p>12 x 24 pounder</p> <p>18 x 18 pounder</p> <p>26 x 12 pounder</p> <p>2 x 6 pounder</p> <p>8 x 4 pounder</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001685.jpg?modifiedon=1705654383\" alt=\"A painting of a naval battle.\"> <div class=\"img-source\">Royal Museums Greenwich</div> <figcaption class=\"img-description\">Four Days' Battle, June 1666, A. Storck, ca. 1670.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Liefde, Pieter de</td></tr><tr><th scope=\"row\">Length</th><td>150 Amsterdam&nbsp;feet (42.5 m)</td></tr><tr><th scope=\"row\">Width</th><td>40 Amsterdam&nbsp;feet (11.3 m)</td></tr><tr><th scope=\"row\">Draft</th><td>15 Amsterdam&nbsp;feet (4.3 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>G. van Reyn, Glavimans<br /><a href=\"http://rjb.x-cago.com/GARJB/1900/12/19001231/GARJB-19001231-0129/story.pdf\">Beschrijving van Rotterdam, Bijlage: II Schepen op de admiraliteitswerf gebouwd</a></li><li>Rijksuniversiteit Groningen, Europische Mercurius<br /><a href=\"http://www.rug.nl\">ref. no. Maart 1690</a></li><li>Nationaal archief, Den Haag, Staten Generaal<br />ref. no. 1.01.04, nr 7089.</li><li>Nationaal Archief, Den Haag, Admiraliteitsarchief<br />ref. no. 1.01.47,27, nr 440.</li><li>Delpher, Oprechte Haerlemsche Courant<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=russel&amp;cql%5B%5D=%28date+_gte_+%2210-04-1690%22%29&amp;cql%5B%5D=%28date+_lte_+%2230-04-1690%22%29&amp;redirect=true&amp;identifier=ddd:011226462:mpeg21:a0001&amp;resultsidentifier=ddd:011226462:mpeg21:a0001&amp;rowi\">ref. no. 29-04-1690, pp 1</a></li><li>Delpher, Amsterdamsche Courant<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=hoope&amp;cql%5B%5D=%28date+_gte_+%2210-03-1690%22%29&amp;cql%5B%5D=%28date+_lte_+%2230-04-1690%22%29&amp;redirect=true&amp;identifier=MMSAA06:165522030:mpeg21:a00001&amp;resultsidentifier=MMSAA06:165522030:mpeg21:a0\">ref. no. 11-03-1690, pp 1</a></li></ul></div>\n",
+ "code": "ridderschap-van-holland-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-12 12:10:45",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1665",
+ "firstyearend": "1666",
+ "id": "1206",
+ "lastdate": "1690-03-29",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "46.0663031",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Golf van Biskaje",
+ "lon": "-8.7359171",
+ "modified_on": "2026-01-08 11:15:34",
+ "name": "Ridderschap van Holland",
+ "type": "wreck"
+}

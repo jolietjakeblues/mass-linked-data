@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Friesland was part of the State squadron in the fleet of William III in the naval battle near the South English Beachy Head that was fought on July 10, 1690 as part of the Nine Years' War. The naval battle was fought between the British-Dutch fleet under Admiral Arthur Torrington and the French fleet under De Tourville. (see: Battle of Beachy Head).</p> <p>&nbsp;The Friesland was captured and burnt by the French.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001811.png\" alt=\"The text on the image describes the movements of fleets in the English Channel during a military campaign, probably related to the Nine Years' War and the Battle of Beachy Head\"> <div class=\"img-source\">Historicair</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Owner: admiraliteit van Amsterdam<br>Armament: 68<br>Commander: 1688, Hendrick Titus van Nassau</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Philips van der Goes</td></tr><tr><th scope=\"row\">People on board</th><td>285</td></tr><tr><th scope=\"row\">Length</th><td>145 feet (44.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>38 feet (11.6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender, J. (2014)<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=1026\">Dutch Warships in the age of sail p. 289</a></li></ul></div>\n",
+ "code": "friesland",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-06-27 17:59:56",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1685",
+ "firstyearend": null,
+ "id": "1364",
+ "lastdate": "1690-07-10",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "50.7626089",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Beachy Head, United Kingdom",
+ "lon": "0.3046989",
+ "modified_on": "2025-06-25 00:04:39",
+ "name": "Friesland",
+ "type": "wreck"
+}

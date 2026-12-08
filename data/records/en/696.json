@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>The <strong><em>Amstelveen</em></strong> foundered offshore along with the <em>Sampson</em> in a great gale on her second return voyage to Holland. Only two members of her crew survived (another source suggests only one crew member was saved) and were found clinging to wreckage some hours later by other ships of the fleet. One crew member of the <em>Sampson</em> was also saved.</p> <p>Below is an Eyewitness account by Pieter Eekhof van Lubeck, the constapelmaat, as recorded in the Cape of Good Hope - Council of Policy - C.58-pp.89-99. on Wednesday 11 March 1722:</p> <p>The&nbsp;<em>Amstelveen</em> was caught in a strong north-easterly gale on the 17th of January while it was travelling as part of a fleet somewhere in the Indian Ocean (26;15 ZB, 88,4 OL). The captain commanded that the sails be taken down for the night to prevent being separated. The crew subsequently spent the whole night bucketing water out of the ship due to the rough ocean conditions.</p> <p>The next morning, none of the other ships were in sight. The captain then decided to try and get in front of the wind, at which point the ship keeled over to the starboard side. Attempts to get the ship upright again failed and the vessel sank quickly, and many sailors trapped in the ship drowned in the process. The eyewitness, Pieter Eckhof van Lubeck, managed to drift on some of the pieces of the wreck till the 19th of January, when he was picked up by the <em>Den Dam</em>, which had also rescued other survivors.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Theunis de Haan</td></tr><tr><th scope=\"row\">Tonnage</th><td>1150 ton (575 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/97386\">DAS 6521.2</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/72/file/NL-HaNA_1.11.06.18_72_0040?eadID=1.11.06.18&amp;unitID=72&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">NL-HaNA_1.11.06.18_72_0042</a></li></ul></div>\n",
+ "code": "amstelveen-1717",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-17 11:44:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1717",
+ "firstyearend": null,
+ "id": "696",
+ "lastdate": "1722-01-18",
+ "lastyear": "1722",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan",
+ "lon": null,
+ "modified_on": "2025-02-22 12:53:24",
+ "name": "Amstelveen",
+ "type": "wreck"
+}

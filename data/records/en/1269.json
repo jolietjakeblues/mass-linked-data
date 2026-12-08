@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>De <strong>Trouw </strong>was a fluyt ship purchased in Zaandam (Sardam) by the VOC chamber Amsterdam.*</p> <p>She departed on April 3, 1649, for the Zeeland chamber bound for Batavia (arrival September 20, 1649). De Trouw remained in Asia after her outward journey. She sailed, among other routes, on the Far East route (Batavia-Siam-Taiwan-Japan).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002826.jpg\" alt=\"\"> <div class=\"img-source\">Koninklijke Bibliotheek</div> </figure> <p><em>Fort Zeelandia in Tayouan</em></p> <p>De Trouw arrived in Batavia on December 3, 1658. By then, she was so worn out that she was only usable on relatively safe routes, such as in the Indonesian archipelago and the routes to the Spice Islands.</p> <p>On May 2, 1659, she was torn from her anchor during a storm and driven onto the cliffs. She sprang a leak and took on water. The crew and the cattle on board were rescued.1</p> <p class=\"note\">*NA 1/04.02 (VOC) 234 (Resolutie. . Amsterdam) , 25-5-1648<br>alsoo nu twee fluydschepen gecoft syn ...goetgevonden dat men de fluyt de Trouw aen de camer van Seelant sal presenteren om deselve op dherbst voor haer naer Indie te equiperen ende dat deynstvolg d vrnd fluydt nu tot cruysen gedestineert met haer Vwachte retourschip naer Selant sal laten gaen</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Tonnage: 250<br>Master: Bartholomeus Roos (until 1656)<br>Armament: 20 (1655)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Resources Huygens ING<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91822\">DAS 0705.1</a></li><li>Resources Huygens ING<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/taiwan/#page=7&amp;accessor=search_in_text&amp;source=2&amp;view=imagePane&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Ftaiwan%2Fsearch_in_text%2Findex_html%3Fpage%3D7%26source%3D2%26id%3Dsearc\">De dagregisters van het kasteel Zeelandia, Taiwan 1629-1662</a></li><li>Nationaal archief<br /><a href=\"https://htrhub.dekok.xyz/document/voc/BxtILB1A?query=Trouw&amp;collection=voc&amp;page=2&amp;position=2&amp;spelling=1&amp;semantic=1&amp;sensitivities=1&amp;invFrom=1053&amp;invTo=11024&amp;periodFrom=1660&amp;periodTo=1661\">NA 1/04.02 (VOC) 234 (Res. K. Amst) , 25-5-1648</a></li><li>Wouter Schouten (1676)<br /><a href=\"https://books.google.nl/books?id=Mi5nAAAAcAAJ&amp;printsec=frontcover&amp;hl=nl&amp;source=gbs_ge_summary_r&amp;cad=0#v=onepage&amp;q&amp;f=false\">Reistogt naar en door Oostindiën</a></li></ul></div>\n",
+ "code": "trouw-1649",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-31 11:33:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1649",
+ "firstyearend": null,
+ "id": "1269",
+ "lastdate": "1659-05-02",
+ "lastyear": "1659",
+ "lastyearend": null,
+ "lat": "-3.6418762",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Hitoe Ambon, Indonesia",
+ "lon": "127.9578667",
+ "modified_on": "2026-10-25 14:16:44",
+ "name": "Trouw",
+ "type": "wreck"
+}

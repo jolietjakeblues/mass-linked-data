@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Coaster<br>Built: 1927, E.J. Smit &amp; Zoon's Scheepswerven N.V., Westerbroek, Groningen (NL)<br>Owner: Roelof Jan Kajuiter, Groningen<br>Dimensions: 43.30 X 8 X 3.60 m<br>Tonnage: 453<br>Propulsion: Motor, Oil, 4-stroke single-acting<br>Speed:10<br>Complement: 7<br>Master: H. Menninga</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 85</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=1340\">Maritiem Historische Data ID 1340</a></li></ul></div>\n",
+ "code": "celebes",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-23 14:53:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1936",
+ "firstyearend": null,
+ "id": "1090",
+ "lastdate": null,
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "51.4802425",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Irish Sea, Ireland",
+ "lon": "-6.6599118",
+ "modified_on": "2025-06-09 16:06:25",
+ "name": "Celebes",
+ "type": "wreck"
+}

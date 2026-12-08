@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Delfshaven in 1613<br>Master: Goedheid, Jakob Kornelisz. in 1615</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Willem Dirckxs van Leeuwen  </td></tr><tr><th scope=\"row\">Tonnage</th><td>300 ton (150 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1072/file/NL-HaNA_1.04.02_1072_0880?eadID=1.04.02&amp;unitID=1072&amp;query=1072\">NL-HaNA_1.04.02_1072_0880</a></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91219\">DAS 0181.1</a></li></ul></div>\n",
+ "code": "engel-1613",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-28 12:54:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1613",
+ "firstyearend": null,
+ "id": "969",
+ "lastdate": "1620-03-31",
+ "lastyear": "1620",
+ "lastyearend": null,
+ "lat": "26.1029253",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Okinawa, Japan",
+ "lon": "127.5447511",
+ "modified_on": "2024-06-19 17:17:19",
+ "name": "Engel",
+ "type": "wreck"
+}

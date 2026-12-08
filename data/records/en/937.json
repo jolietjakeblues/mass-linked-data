@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Frigatte <br>Built: VOC yardf Oostenburg in 1697<br>Owner: DEIC chamber Amsterdam</p> <p>Length: 100 fnnat<br>Width: 27 ft 8 duim<br>Draft: 10 ft<br>Tonnage: 139 Last (278 tns)</p> <p>Complement: 75<br>Master: Klaas Dekker</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Dam, Pieter van, 1927. Beschrijvinge van de Oostindische Compagnie, Eerste boek, deel I. - 's-Gravenhage: Martinus Nijhoff, 1927.</em></li><li><a href=\"https://am.adlibhosting.com/amonline/details/collect/38739\">Amsterdam Museum Collectie on Line</a></li><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96943\">Details of voyage 6057.1 from Batavia to Rammekens</a></li><li><a href=\"https://sejarah-nusantara.anri.go.id/pagebrowser/icaatom-dasa-anri-go-id_339-ead-xml-1-2532/#source=1&amp;page=750&amp;accessor=thumbnails&amp;view=imagePane\">ARSIP Marginalia</a></li><li><a href=\"https://www.vocsite.nl/schepen/detail.html?id=10824\">Gegevens VOC-schip Pieter en Paul</a></li></ul></div>\n",
+ "code": "pieter-en-paul",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-20 10:29:29",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1697",
+ "firstyearend": null,
+ "id": "937",
+ "lastdate": null,
+ "lastyear": "1717",
+ "lastyearend": null,
+ "lat": "-6.1026519",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Djakarta, Indonesia",
+ "lon": "106.8405991",
+ "modified_on": "2025-06-08 21:47:16",
+ "name": "Pieter en Paul",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>During excavations of the medieval harbour on the river Linge in Tol-Zuid near Tiel in the Netherlands in 1996, wooden parts belonging to ships were found. They were deemed to belong to shipwrecks, one of which turned out to be a Viking type ship. Among the others were Tiel 2 and 3. The fragments were reused as revetment reinforcements in the port of Tiel around 1015 AD.</p> <p>One group of planks originate from a clinker built ship in a Scandinavian style. Very few fragments of these ship types found in the Netherlands. It was built in the Scandinavian building tradition, similar to the Skudelev 1-wreck (1030).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001453.jpg\" alt=\"The fragment belonging to the Viking ship.\"> <div class=\"img-source\">NAVISone/Creative Commons</div> <figcaption class=\"img-description\">The fragment belonging to the Viking ship.</figcaption> </figure> <h2><strong>Dating&nbsp;<br></strong></h2> <p>Based on samples taken from the wood, the logging date of the wood was put approximately between 995 and 1008. One of the dated elements comes from the Ardennes. The remaining wood comes from Southwest England. This has demonstrated an archaeological link between Tiel and England. Burning traces on the corners of the edges of the wood suggest that the original ship burnt out and was subsequently scrapped and reused in the habour of Tiel.</p> <p>There are other sources showing Viking links to Tiel. For instance, a Viking attack on Tiel is mentioned by Alpertus of Metz in the year 1006.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Length: estimated 15-22 m.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Clinker built<br>Clinker built (also known as lapstrake) is a method of boat building where the edges of strakes or hull planks overlap each other. The technique developed in northern Europe and was successfully used by the Anglo-Saxons and Scandinavians, and is typical for the Hanseatic cog. A contrasting method, where plank edges are butted smoothly seam to seam, is known as carvel construction.</p> <p>The V-shaped frames that form the transverse connections of clinker built ships have stepped indentations on the outside, against which the overlapping strakes of the ship's hull are attached.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www2.leiza.de/navis/object.html?id=100036\">Tiel in Navis project</a></li><li>W. Brouwers, E. Jansma, M. Manders (2015)<br /><em>Middeleeuwse scheepsresten in Nederland, de vroege middeleeuwen 500-1050</em><br />Archeobrief 3</li></ul></div>\n",
+ "code": "tiel-longboat",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-08 11:26:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "995",
+ "firstyearend": null,
+ "id": "658",
+ "lastdate": null,
+ "lastyear": "1008",
+ "lastyearend": null,
+ "lat": "51.8847034",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tiel, Tol Zuid, Netherlands",
+ "lon": "5.4384899",
+ "modified_on": "2025-06-27 21:57:43",
+ "name": "Tiel ship fragment longboat",
+ "type": "wreck"
+}

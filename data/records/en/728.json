@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>First date of departure from Texel is 16-11-1705.</p> <p>The Baarzande was wrecked on her second retour voyage. Lost at the coast of Mozambique on 9- 6-1711.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Dutch East Indiaman, (spiegelretour schip)<br>Yard: Amsterdam, 1705<br>Owner: VOC Chamber Amsterdam<br>Complement: 130</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93182\">Details of voyage 2122.2 from Texel</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/11410/file/NL-HaNA_1.04.02_11410_0001?eadID=1.04.02&amp;unitID=11410&amp;query=11410\">NA 1.04.02 (VOC) 11410</a></li></ul></div>\n",
+ "code": "baarzande",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-28 18:16:46",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1705",
+ "firstyearend": null,
+ "id": "728",
+ "lastdate": "1711-06-09",
+ "lastyear": "1711",
+ "lastyearend": null,
+ "lat": "-17.8762615",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Quelimane, Mozambique",
+ "lon": "36.8731678",
+ "modified_on": "2025-06-07 14:17:40",
+ "name": "Baarzande",
+ "type": "wreck"
+}

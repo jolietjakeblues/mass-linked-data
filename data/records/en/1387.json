@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1683, a naval squadron under the command of Lt. Admiral Willem Bastiaensz Schepers was sent to the Baltic Sea to assist Denmark against Sweden.</p> <p>On the journey home, the North Sea squadron was hit by a heavy storm. In the night of November 15, 1683 the following ships were wrecked: Woerden. Hollandia, Tydverdryf. Prins te paard. Leeuwen, Gouda, Westfriesland, Wapen van Monnickendam.</p> <p>In total, the disaster took the lives of approximately 1,200 people, making it one of the largest disasters in Dutch history. (wikipedia)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: admiraliteit werf Amsterdam, 1665<br>Owner: admiraliteit Amsterdam<br>Armament: 50 (12x 18p , 10 x 12p, 22 x8p, 6x3p)<br>Complement 200 crew, 45 soldiers (1672)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gilles Scheij</td></tr><tr><th scope=\"row\">People on board</th><td>255</td></tr><tr><th scope=\"row\">Length</th><td>141 feet (43 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender, J.A. (2914)<br /><em>Dutch warships in the age of sail p.250</em></li><li>De Jonge,  J.C (1860)<br /><em>Geschiedenis van Nederland ter zee. Deel III, p. 17 ev</em></li></ul></div>\n",
+ "code": "leeuwen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-14 16:43:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1665",
+ "firstyearend": null,
+ "id": "1387",
+ "lastdate": "1683-11-15",
+ "lastyear": "1683",
+ "lastyearend": null,
+ "lat": "53.0221511",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Spanjaardsgat, voormalige, Texel, Netherlands",
+ "lon": "4.7202988",
+ "modified_on": "2025-11-30 13:11:28",
+ "name": "Leeuwen",
+ "type": "wreck"
+}

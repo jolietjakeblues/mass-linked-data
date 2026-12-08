@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Gehuurd, op de Waal vernietigd.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"nl\"><p>bron Vreugdenhil, A. 670</p></div>\n",
+ "code": "drummelaar",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-30 11:00:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1660",
+ "firstyearend": null,
+ "id": "2353",
+ "lastdate": null,
+ "lastyear": "1672",
+ "lastyearend": null,
+ "lat": "51.8215191",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tiel, Netherlands",
+ "lon": "5.0595474",
+ "modified_on": "2020-11-30 11:05:52",
+ "name": "Drummelaar",
+ "type": "wreck"
+}

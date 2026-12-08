@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>October 7th, 1916, the trawler Zaanstroom III, left IJmuiden, and went missing. The ship was owned by NV Stoomvisscherij Maatschappij, Holland; Manager P.J.D. &amp; Jon Dil and S.YFF</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: trawler<br>Yard: Duthie, Sons &amp; Co. - Torry Shipbuilding Co. Ltd., Aberdeen, 1903<br>Dimensions: 35.4 x 6.7 x 3.7 m<br>Tonnage: 194 grt</p> <p>Propulsion: stoom 1 x 3-cyl. triple expansion engine, single shaft, 1 screw</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>10</td></tr><tr><th scope=\"row\">Tonnage</th><td>194 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40031824\">Centraal Visserijregister</a></li><li>Delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22Zaanstroom+III%22&amp;coll=ddd&amp;sortfield=date&amp;page=5&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1916%7C&amp;identifier=ddd:010653102:mpeg21:a0069&amp;resultsidentifier=ddd:0\">Algemeen Handelsblad   (29-12-1916)</a></li></ul></div>\n",
+ "code": "zaanstroom",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-30 13:34:01",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1903",
+ "firstyearend": null,
+ "id": "833",
+ "lastdate": "1916-10-07",
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "52.4791002",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Sea, Netherlands",
+ "lon": "4.2739563",
+ "modified_on": "2025-06-07 20:39:28",
+ "name": "Zaanstroom III (IJM 188)",
+ "type": "wreck"
+}

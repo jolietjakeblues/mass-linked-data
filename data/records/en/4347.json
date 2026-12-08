@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Nora (fishery number IJM 178) was a sailing lugger from the Dutch port of IJmuiden.</p> <p>The ship sailed out on July 17th, 1918 and never came back.</p> <p>The Nora was lost with all hands. The cause is not certain, but the Shipping Council deemed it likely that it was connected to the wartime circumstances (see references).</p> <p>All seven crew members died.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: steel sailing lugger</p> <p>Yard: 's Lands Welvaren, I.S. Fig&eacute;e (Vlaardingen)</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004609.jpg?modifiedon=1765188318\" alt=\"A black and white photo of a lugger under sail.\"> <div class=\"img-source\">Visserijschepen IJmuiden</div> <figcaption class=\"img-description\">The sailing lugger Helena (IJM 312).</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hollenberg, L.N.</td></tr><tr><th scope=\"row\">People on board</th><td>7</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40031785\">Visserijregister 40031785</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1918%7C&amp;query=Nora+IJM+178&amp;coll=ddd&amp;sortfield=datedesc&amp;identifier=MMKB08:000189762:mpeg21:a0002&amp;resultsidentifier=MMKB08:000189762:mpeg21:a0002&amp;rowid=1\">Uitspraken van den Raad voor de Scheepvaart 8-10-1918</a></li></ul></div>\n",
+ "code": "nora-ijm-178",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2025-12-08 17:40:10",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1911",
+ "firstyearend": null,
+ "id": "4347",
+ "lastdate": "1918-07-17",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": null,
+ "modified_on": "2025-12-13 13:41:35",
+ "name": "Nora (IJM 178)",
+ "type": "wreck"
+}

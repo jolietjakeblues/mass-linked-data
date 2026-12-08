@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Victoria</em></strong> served as a Cape packet but was wrecked after her anchor cables parted in a violent north-westerly gale and was subsequently driven onto the shore.</p> <p>Fortunately, nearly the entire crew of 30 was saved.</p> <p>In total, 9 vessels wrecked that day, which resulted in a total of 208 lives and &pound;160 000 of cargo being lost. At the time of the gale, the commanders of the ships were onshore to get the documentation for the fleet to leave for the Netherlands.</p> <p>After this tragedy, Saldahna bay 100 km to the North was considered as an alternative harbour, but this ultimately did not materialise.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jakob Groot</td></tr><tr><th scope=\"row\">Length</th><td>75 &frac14; feet (22.9 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>160 ton (80 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The exact location of the <em>Victoria</em> is currently unknown as it lies beneath reclaimed land.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93690\">DAS 2608.1</a></li><li>Valckenier 1737<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=29&amp;accessor=search_in_text&amp;source=10&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26id\">Generale missiven van gouverneurs-generaal en raden aan heren XVII der Verenigde Oostindische Compagnie</a></li><li><em>SAHRA Database</em></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li></ul></div>\n",
+ "code": "victoria",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-05-12 10:54:39",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1724",
+ "firstyearend": null,
+ "id": "1312",
+ "lastdate": "1737-05-21",
+ "lastyear": "1737",
+ "lastyearend": null,
+ "lat": "-33.9171069",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tafel baai, Cape Town, South Africa",
+ "lon": "18.4578173",
+ "modified_on": "2025-06-10 13:24:25",
+ "name": "Victoria",
+ "type": "wreck"
+}

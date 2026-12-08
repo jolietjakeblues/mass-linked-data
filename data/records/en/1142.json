@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Mentor</em></strong> (a frigatte ship) foundered off the southern Cape coast in a gale. Tragically, many aboard were lost, with only two survivors. The survivors were found on 9 January by the French vessel <em>Salomon</em>, clinging to a piece of the wreckage.</p> <p>An Invoice value of 150971 guilders was attached to the cargo of the <em>Mentor</em> (Bruijn et al., 1979) The <em>Mentor&rsquo;s</em> cargo was owned by the VOC Amsterdam Chamber, but the <em>Mentor</em> itself may have been privately owned.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Johan de Korte</td></tr><tr><th scope=\"row\">Length</th><td>150 Amsterdam&nbsp;feet (42.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1150 ton (575 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0121?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol. 118</a></li><li> La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives</a><br />SARHA</li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/98865\">DAS 8045.2</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/131/file/NL-HaNA_1.11.06.18_131_0010?eadID=1.11.06.18&amp;unitID=131&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister 20-1-1780</a></li></ul></div>\n",
+ "code": "mentor-1774",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-18 15:23:43",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1774",
+ "firstyearend": null,
+ "id": "1142",
+ "lastdate": "1780-01-05",
+ "lastyear": "1780",
+ "lastyearend": null,
+ "lat": "-34.9019363",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Agulhas, off cape, South Africa",
+ "lon": "20.0369719",
+ "modified_on": "2025-07-02 10:33:05",
+ "name": "Mentor",
+ "type": "wreck"
+}

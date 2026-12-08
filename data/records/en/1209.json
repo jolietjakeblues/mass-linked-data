@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>The London</strong></em> was a 76 gun second-rate ship of the line. She gained fame as one of the ships that escorted Charles II from Holland back to England during the English Restoration, carrying Charles' younger brother James Duke of York, and commanded by Captain John Lawson.</p> <p>London was accidentally blown up in 1665 and sank in the Thames Estuary. According to Samuel Pepys 300 of her crew were killed, 24 were blown clear and survived, including one woman.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type:&nbsp;second-rate ship of the line<br>Built:&nbsp;Chatham Dockyard , 1656<br>Owner: Navy of the Commonwealth of England<br>Complement: 325<br>flag-captain:<br>Armament: 76</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "london-1656",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2020-03-13 10:39:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1655",
+ "firstyearend": null,
+ "id": "1209",
+ "lastdate": "1665-03-07",
+ "lastyear": "1665",
+ "lastyearend": null,
+ "lat": "51.5228148",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Southend on Sea, United Kingdom",
+ "lon": "0.7201537",
+ "modified_on": "2025-06-10 11:47:15",
+ "name": "London",
+ "type": "wreck"
+}

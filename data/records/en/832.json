@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>SS Zeearend, built by N.V. Werf De Noord, Alblasserdam in 1913 and owned by N.V. Overzeesche Vrachtvaart Mij. Rotterdam, was a steamer of 462 tons.</p> <p>On September 1st, 1916, Zeearend, on a voyage from Rotterdam to London with a cargo of piece goods, was scuttled with explosives by the German submarine UB-17 (Hans Degetau), 19 miles WNW of the Maas light vessel. There were no casualties.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: cargo vessel</p> <p>Yard: N.V. Werf De Noord, Alblasserdam in 1913</p> <p>Length: 44,95 m<br>Beam: 7,74 m<br>Depth: 3,10 m</p> <p>Tonnage: 462 tons</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritieme Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=7436\">Zeearend - ID 7436</a></li></ul></div>\n",
+ "code": "zeearend-ss-1916",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-30 11:04:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1913",
+ "firstyearend": null,
+ "id": "832",
+ "lastdate": "1916-09-01",
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "52.0202166",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Approach to Europoort, Netherlands",
+ "lon": "3.7974930",
+ "modified_on": "2025-06-07 20:38:10",
+ "name": "SS Zeearend",
+ "type": "wreck"
+}

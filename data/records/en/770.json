@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: yard in Hoorn, 1606<br>Tonnage: 420 tons, 210 last<br>Complement: 121<br>Master: Cornelis Maartensz.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Jonge, J.K.J (1870)<br /><a href=\"https://www.digitale-sammlungen.de/de/view/bsb10483508?page=86,87&amp;q=China\">De Opkomst van het Nederlandsch gezag in Oost-Indië, Volume 3 p. 66</a><br />Martinus Nijhoff, 's-Gravenhage</li><li>Werken Linschoten Vereeniging dl 71  (1969)<br /><em>De derde reis van de VOC naar Oost-Indie onder het beleid van admiraal Paulus van Caerden, uitgezeild in 1606. Deel 2, p. 65</em></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0010?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">NL-HaNA_1.04.02_4932_0010</a></li></ul></div>\n",
+ "code": "china",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 19:19:50",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1606",
+ "firstyearend": null,
+ "id": "770",
+ "lastdate": null,
+ "lastyear": "1608",
+ "lastyearend": null,
+ "lat": "0.3301717",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tafasoho, Makian, Indonesia",
+ "lon": "127.3417568",
+ "modified_on": "2025-04-14 16:43:38",
+ "name": "China",
+ "type": "wreck"
+}

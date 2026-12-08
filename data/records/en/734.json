@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Wrecked on the reefs of the Vuile Eiland in the Pescadores on 26-09-1655.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: galjoot<br>Yard Enkhuizen<br>VOC chamber Enkhuizen<br>Tonnage 150, 75 last</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91871\">Details of voyage 0754.1 from Texel to Batavia</a></li><li>NA 1.04.01.01. 551, folio 192<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000184.jpg\">Lijst van alle zoodanige Schepen in soorten als bij de Generale Oostindische Compagnie zijn gemaekt oft gekocht als gehuurt alsmede waer oft de zelfde zijn agter gebleven ofte verongelukt als genoomen en verbrand, vermist</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/taiwan/#page=589&amp;accessor=search_in_text&amp;source=3&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Ftaiwan%2Fsearch_in_text%2Findex_html%3Fpage%3D7%26source%3D2%26id%3Dsearch_in_text&amp;s\">Dagregister Zeelandia Deel III, 568</a></li><li>NL-HaNA_1.04.02_4932_0090<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0090?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">uitreisboek</a></li></ul></div>\n",
+ "code": "vleermuis",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-29 19:24:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1651",
+ "firstyearend": null,
+ "id": "734",
+ "lastdate": "1655-09-26",
+ "lastyear": "1655",
+ "lastyearend": null,
+ "lat": "23.6473700",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pescadores, Taiwan, R.O.C.",
+ "lon": "119.6184736",
+ "modified_on": "2025-06-27 22:18:15",
+ "name": "Vleermuis",
+ "type": "wreck"
+}

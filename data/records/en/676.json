@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>De Woerden 1 was discovered in 1978 in Woerden. The wreck was reused as part of the bank protection. About 10 meters of the wreck have been excavated and documented from bow to the mast track. The rest of the Woerden 1 is protected in situ.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001486.jpg\" alt=\"woerden-01\"></figure> <p>The length (29.6 meters = 100 Roman feet) is derived from the mast-bow ratio, which makes up approximately a quarter of the total length.</p> <p>The maximum width was 3 meters (10 Roman feet).</p> <p>The ship was clinker built and the frames were placed in pairs. The mast block was fastened on an extra wide frame. The bow consisted of one piece of pointed shaped wood. The wood of the Woerden 1 was felled after 169 AD. Behind the mast was a shelter for the crew with a fireplace of roof tiles.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001488.jpg\" alt=\"RS_zwam2_doorsnede\"> <figcaption class=\"img-description\">Cross section of a Roman Barge.</figcaption> </figure> <h2>Date</h2> <p>Pottery found under the wreck indicate a date in the last quarter of the second century AD. Shoe soles found in the wreck, point to a date in the third century. The ship must therefore have sunk at the start of the third century AD.</p> <h2>Cargo</h2> <p>Archeo botanic samples taken from the Woerden 1 suggest that the cargo&nbsp;consisted of grain from the Belgian loess region</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Partly preserved ex situ , partly preserved in situ.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Brouwers,  W. , Jansma, E. Manders, M. (2013)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000073.pdf\">Romeinse scheepsresten in Nederland</a><br />Archeobrief 4</li><li>Haalebos (1997)<br /><a href=\"https://repository.ubn.ru.nl/bitstream/handle/2066/26411/26411___.PDF\">Een Romeins graanschip in Woerden</a><br />jaarboek Oud-Utrecht</li></ul></div>\n",
+ "code": "woerden-1",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-10 15:21:42",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "165",
+ "firstyearend": null,
+ "id": "676",
+ "lastdate": null,
+ "lastyear": "225",
+ "lastyearend": null,
+ "lat": "52.0872805",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Woerden, Netherlands",
+ "lon": "4.8838735",
+ "modified_on": "2026-05-19 10:34:11",
+ "name": "Woerden 1",
+ "type": "wreck"
+}

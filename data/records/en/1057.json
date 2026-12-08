@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Camel leaves Texel for Batavia on January 4, 1625. She arrives there on September 19, 1625. Stayed in the Indies and was lost on 'Boompjes-eiland', 17-02-1630.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001797.gif\" alt=\"Insulae Iavae Pars Occidentalis Edente Hadriano Relando (\"> <div class=\"img-source\">Rijksmuseum NG-501-78</div> </figure> <p>Sent to Siam on July 23, 1627 to have the skin doubled (again). (Daily register 1627)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: yard in Amsterdam, 1624<br>Tonnage: 250 last<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91354\">Details of voyage 0316.1 from Texel to Batavia</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7345/file/NL-HaNA_1.04.02_7345_0377?eadID=1.04.02&amp;unitID=7345&amp;query=7345\">NL-HaNA_1.04.02_7345_0377</a></li><li><a href=\"https://archive.org/details/daghregistergeh01kologoog/page/n211/mode/2up?q=Cameel\">Dagh-register gehouden int Casteel Batavia 1625-27</a></li></ul></div>\n",
+ "code": "kameel",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-15 09:39:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1624",
+ "firstyearend": null,
+ "id": "1057",
+ "lastdate": "1630-02-17",
+ "lastyear": "1630",
+ "lastyearend": null,
+ "lat": "-5.9105916",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "pulau Rakit, Indonesia",
+ "lon": "108.3660878",
+ "modified_on": "2025-06-09 13:43:26",
+ "name": "Kameel",
+ "type": "wreck"
+}

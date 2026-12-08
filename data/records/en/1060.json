@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Traveling with a load of sugar from Palembang via Freetown to London on the Atlantic Ocean, north-west of Ireland, in positions 56.43 N and 10.46 WL caught fire in a German air raid where the people on board left the ship. Two Chinese crew members lost their lives. The wreck was seen floating on March 4, 1941, but was sunk later. The vessel was not in convoy due to low speed.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Cargo vessel<br>Built: N.V. Nederlandsche Scheepsbouw-Maatschappij, Amsterdam, 1921<br>Owner: Eigenaar: N.V. Stoomvaart Maatschappij 'Nederland', Amsterdam<br>Dimensions: 128.02 x 16.61 x 10.97 Meters Registered<br>Tonnage: 6587<br>Propulsion: Steam, Triple Expansion<br>Speed: 12<br>Complement:<br>Master:</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>420 feet (128 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>6587 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Two Chinese crewmemberswere killed:<br>Lai Wah stoker, Yip Fook Lin stoker</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 75</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li></ul></div>\n",
+ "code": "simaloer",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-15 16:06:27",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1920-10-13",
+ "firstyear": "1920",
+ "firstyearend": null,
+ "id": "1060",
+ "lastdate": "1941-03-02",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "56.5820775",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Atlantic Ocean",
+ "lon": "-13.9218707",
+ "modified_on": "2025-06-09 13:45:38",
+ "name": "SS Simaloer",
+ "type": "wreck"
+}

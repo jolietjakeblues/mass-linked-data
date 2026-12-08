@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>SS Dahomey </strong></em>was a Russian freighter en route from Riga (Latvia) to Schiedam with a load of grain. The ship beached on the Noorderhaaks. The crew, consisting of 22 people, was rescued by the tug Hercules.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Rose</td></tr><tr><th scope=\"row\">People on board</th><td>22</td></tr><tr><th scope=\"row\">Length</th><td>250 feet (76.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>30 &frac34; feet (9.4 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1044 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Type: Iron Screw Steamer</p> <p>Built: Richardson, Duck &amp; Company Ltd. 1878<br>Owner: S Deubner, Riga</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>RN<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Dahomey&amp;facets%5Bperiode%5D%5B%5D=0%7C19e_eeuw%7C&amp;facets%5Btype%5D%5B%5D=artikel&amp;page=1&amp;sortfield=date&amp;cql%5B%5D=%28date+_gte_+%2205-08-1880%22%29&amp;cql%5B%5D=%28date+_lte_+%2225-11-1880%22%29&amp;coll=ddd&amp;redir\">Rotterdams Nieuwsblad (22-9-1880)</a></li></ul></div>\n",
+ "code": "dahomey",
+ "country": "Russia",
+ "countrycode": "RU",
+ "created_on": "2014-10-01 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1850",
+ "firstyearend": null,
+ "id": "470",
+ "lastdate": "1880-09-20",
+ "lastyear": "1880",
+ "lastyearend": null,
+ "lat": "52.9666826",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noorder Haaks, Netherlands",
+ "lon": "4.6542746",
+ "modified_on": "2025-06-22 12:01:07",
+ "name": "Dahomey",
+ "type": "wreck"
+}

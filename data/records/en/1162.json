@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship stayed in the Indies and ran ashore near the Isle Pandy</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Yacht<br>Built: yard Middelburg, 1646<br>Tonnage: 200 last<br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91785\">Details of voyage 0668.1 from Wielingen to Batavia</a></li><li>Dirk Schouten<br /><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.02/invnr/1209/file/NL-HaNA_1.04.02_1209_0551?eadID=1.04.02&amp;unitID=1209&amp;query=1209\">NA 1.04.02 (VOC) 1209, fol 269 [scan 551]</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=31&amp;accessor=search_in_text&amp;source=3&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%2\">Generale missiven Deel 3, 18</a></li></ul></div>\n",
+ "code": "jonge-prins",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-24 15:33:40",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1646",
+ "firstyearend": null,
+ "id": "1162",
+ "lastdate": "1655-05-23",
+ "lastyear": "1655",
+ "lastyearend": null,
+ "lat": "0.8071211",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pandije, sabon , Indonesia",
+ "lon": "103.3275993",
+ "modified_on": "2025-04-02 12:43:25",
+ "name": "Jonge Prins",
+ "type": "wreck"
+}

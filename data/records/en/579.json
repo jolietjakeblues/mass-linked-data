@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>The Burgzand Noord 9 (BZN 9) is the wreck of a 17<sup>th</sup>-century armed merchantman.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck was found in the 1990s and investigated in 1998. It was recorded for the first time in 2007. The sediment layer in the wreck area eroded approximately 5 m between 1850 and ca. 1985. Subsequently, the area remained fairly stable, but from 1995 on the area began to erode yet again, by another 1.5 m. Over the last couple of years, sedimentation and erosion seem to be fluctuating, with some net sedimentation in recent years, but more pronounced individual wreck parts visible on site.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001319.png\" alt=\"The image shows a comparison of an underwater area in two different years: 2007 and 2015.\"></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Arent D. Vos (2012)<br /><a href=\"https://www.cultureelerfgoed.nl/publicaties/publicaties/2012/01/01/onderwaterarcheologie-op-de-rede-van-texel\">Onderwaterarcheologie op de Rede van Texel</a><br />NAR 41</li><li>RCE<br /><a href=\"https://sketchfab.com/3d-models/shipwreck-burgzand-noord-9-waddenzee-nl-597c2597901b409b9ab453a5948e2a3f\">3D model Scheepswrak Burgzand Noord 9 (BZN 9)</a></li><li>RCE<br /><a href=\"https://www.cultureelerfgoed.nl/actueel/nieuws/2023/07/31/opgraving-burgzand-noord-9-afgerond?fbclid=IwAR3CXv2AQrXBp31KbolV7IcHouQflN1We0gKLJrKz7fdnd8W4JXSXsWx3XY\">Opgraving Burgzand Noord 9 afgerond</a></li></ul></div>\n",
+ "code": "burgzand-noord-9-bzn-9",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2018-01-03 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "579",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "53.0460000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wadden sea, Netherlands",
+ "lon": "4.9450000",
+ "modified_on": "2025-06-22 14:02:30",
+ "name": "Burgzand Noord 9 (BZN 9)",
+ "type": "wreck"
+}

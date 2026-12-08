@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Zeearend</em> (visserijnummer <em>YM 307</em>) was een zeillogger uit IJmuiden.</p> <h2>Waarschijnlijk verloren door oorlogsgeweld</h2> <p>Het schip vertrok op 11 juni 1918 uit IJmuiden. Ze zou gaan vissen in de zg. 'vrije vaargeul'* ter hoogte van de lichtschepen <em>Doggerbank Noord</em> en <em>Doggerbank Zuid</em>. Ze zou 42 dagen op zee blijven.</p> <p>Het schip vertrok samen met de<em> Stern I.</em> Op 10 juli verloor de <em>Stern</em> de <em>Zeearend </em>uit het oog tussen boei 2 en 4. Er is verder niets meer van het schip vernomen en het is waarschijnlijk met man en muis vergaan. Het rapport van de Raad voor de Scheepvaart stelt: \"<em>De oorzaak kan niet met zekerheid worden vastgesteld, doch de raad acht het waarschijnlijk dat, deze verband houdt met de oorlogsomstandigheden\" </em>(zie referenties).</p> <p class=\"note\">*) De 'vrije vaargeul' was een bepaalde scheepsroute op de Noordzee die door de Duitse regering was aangewezen als enig gebied waar neutrale schepen nog relatief veilig konden varen. Buiten die zone beschouwde Duitsland de zee als oorlogsgebied en werd onbeperkte duikbootoorlog gevoerd en zeemijnen geplaatst. Hij liep door de Noordzee, ruwweg in een corridor tussen Nederlands en Brits gecontroleerde wateren.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: stalen zeillogger<br>Werf: Industrie/Vooruitgang, Boot (Alphen aan de Rijn)</p> <p>Eigenaren: N.V. Zeearend</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004608.jpg?modifiedon=1765187917\" alt=\"Een ingekleurde ansichtkaart van de visserijhaven van IJmuiden.\"> <div class=\"img-source\">Zuiderzee collectie</div> <figcaption class=\"img-description\">Zeilloggers in de haven van IJmuiden.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Schaap, J.</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>8</td></tr><tr><th scope=\"row\">Lengte</th><td>82 voet (25 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>21 &frac34; voet (6,6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>113 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40032343\">Visserijregister-40032343</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=Zeearend&amp;coll=ddd&amp;sortfield=datedesc&amp;page=2&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1918%7C&amp;identifier=MMKB08:000189759:mpeg21:a0004&amp;resultsidentifier=MMKB08:000189759:mpeg21:a0004&amp;rowid=4\">uitspraak van de raad voor de scheepsvaart</a></li></ul></div>\n",
+ "code": "zeearend",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2025-12-08 10:19:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1916",
+ "firstyearend": null,
+ "id": "4346",
+ "lastdate": "1918-07-10",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "54.8830591",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Doggersbank",
+ "lon": "3.4952222",
+ "modified_on": "2026-01-01 15:05:36",
+ "name": "Zeearend (IJM 307)",
+ "type": "wreck"
+}

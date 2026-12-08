@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The 'SS Van Riebeeck' was a ship in the service of the Royal Packet Navigation Company (KPM). This company focused primarily on passenger and cargo shipping connections between the islands of the Dutch East Indies, the so-called 'inter-island shipping'. The KPM emerged from the war heavily battered. It lost 96 ships, resulting in the deaths of approximately 1,000 people.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004680.jpg\" alt=\"\"> <div class=\"img-source\">Stadsarchief Amsterdam/Oosterhuis, Gustaaf (1858-1938)</div> <figcaption class=\"img-description\">Het vrachtpassagiersschip ss. Van Riebeeck in het IJ bij haar vertrek naar Nederlands-Indi&euml;</figcaption> </figure> <p>The Van Riebeeck had departed from Pasoeroean (east Java, south of Surabaya) on January 2, 1942. On January 8, southeast of Java, it was attacked by the Japanese submarine I-56. The submarine fired two torpedoes, both of which missed their target. Subsequently, the Japanese submarine surfaced and fired at the Van Riebeeck with its onboard gun. The ship caught fire, and the crew abandoned the vessel. Four severely mutilated bodies were floating in the sea at the time. The lifeboat was also fired upon before the enemy departed. On January 11, the lifeboat reached the south coast of Java. 13 crew members had died.</p> <p>The victims can be found on the website of the War Graves Foundation.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Venema, Jan</td></tr><tr><th scope=\"row\">Length</th><td>317 feet (96.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>41 &frac34; feet (12.7 m)</td></tr><tr><th scope=\"row\">Draft</th><td>27 feet (8.2 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2263 ton (1132 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Wikiwand<br /><a href=\"https://www.wikiwand.com/nl/Lijst_van_rampen_buiten_Nederland_met_Nederlandse_dodelijke_slachtoffers\">Lijst van rampen buiten Nederland met Nederlandse dodelijke slachtoffers</a></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=6906\">VAN RIEBEECK - ID 6906</a></li><li><a href=\"https://archief.amsterdam/beeldbank/detail/34a8084a-8524-70c6-575f-b8f0b4b54640\">Archief Amsterdam, Archief Nederlandse Dok- en Scheepsbouw</a></li></ul></div>\n",
+ "code": "van-riebeeck",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-18 12:50:06",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2378",
+ "lastdate": "1942-01-08",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-8.1100000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cijulang, ter hoogte van, Indonesia",
+ "lon": "108.4800000",
+ "modified_on": "2026-04-13 09:59:14",
+ "name": "Van Riebeeck",
+ "type": "wreck"
+}

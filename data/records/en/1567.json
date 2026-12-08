@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>De Herder was a fireship equipped in the combined Anglo-Dutch fleet that bombarded Saint Malo on July 14 and 15, 1695.</p> <p>This was an action within the framework of the Nine Years' War against France. King-Stadtholder William III of Orange played a leading role in this.</p> <p>The fleet arrived at the port city in Brittany on July 14. On a small rocky islet in front of the harbor lay Fort Conchee, which was under construction.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004784.jpg\" alt=\"\"> <div class=\"img-source\">Rijksmuseum RP-P-OB-77.234</div> <figcaption class=\"img-description\">bombardement van St Malo 14-15 juli 1695</figcaption> </figure> <p>Lieutenant-Admiral Van Almonde sent Captain Speelman with De Herder to the fort to create a smoke screen. This would allow bombardment ships to slip past the fort. Once past the fort, the harbor and city of Saint Malo came within range of the fleet. The plan succeeded. Captain Speelman ran De Herder aground on the cliffs close to the fort, causing it to partially catch fire as well. Not a single shot was fired from the fort. St Malo was subsequently heavily bombed</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Jonge,  J.C,<br /><em>Geschiedenis van Het Nederlandsche Zeewezen, III, 446</em><br />pp 446</li></ul></div>\n",
+ "code": "herder-1693",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-25 18:13:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1693",
+ "firstyearend": null,
+ "id": "1567",
+ "lastdate": "1695-07-14",
+ "lastyear": "1695",
+ "lastyearend": null,
+ "lat": "48.6832734",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Fort de la Conchee, France",
+ "lon": "-2.0440183",
+ "modified_on": "2026-09-07 18:46:16",
+ "name": "Herder",
+ "type": "wreck"
+}

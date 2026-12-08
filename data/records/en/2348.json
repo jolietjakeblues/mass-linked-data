@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Zwolle was a frigate in the service of the Amsterdam Admiralty.</p> <h2>Convoy service</h2> <p>During the Nine Years' War, Dutch merchant ships needed to be protected from attacks by French ships. The <em>Zwolle</em> left from Torbay on January 23rd, 1691 to the Iberian Peninsula to make such a convoy voyage, together with the <a title=\"Oudkarspel\" href=\"https://mass.cultureelerfgoed.nl/oudkarspel\"><em>Oudkarspel</em></a>.<a title=\"Admiralty Archive\" href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/475/file/NL-HaNA_1.01.46_475_002?eadID=1.01.46&amp;unitID=475&amp;query=\">&sup1;</a></p> <p>The had a convoy with them of Dutch and English merchant ships with them with several destinations in Spain. In the Gulf of Biscay, at the height of Castro Urdiales in Northern Spain, they were attacked in the night of 29 to 30 January by three French warships and two privateers. The French had used the cover of darkness to get close to them unseen. Even though the Dutch ships were heavily outnumbered, they positioned themselves between the French ships and the merchant vessels, to give these the opportunity to escape. A heavy fight followed at one and a half miles from shore (here, probably the so-called 'German mile' of 7.4 km is used) in which both Dutch ships sunk yet most of the merchants managed to escape to several ports in Northern Spain.</p> <p>The <em>Zwolle</em> sank first after captain Bontemantel had fallen, and half an hour later the Oudkarspel sank. The captain of that ship managed to hold on to wreckage with a small part of his crew and was later saved. The French captain Augers, the leader of the squadron, sailed off without saving the drowning crew, something which caused some diplomatic unrest. Of the Zwolle, only a few men were saved, and thus only 32 or 33 of the total of over 400 men on board of the ships survived the fight.</p> <p>Even thought the Dutch ships sank, the action was not very successful for the French. Only two small merchant ships were taken. The largest French ship was so badly damaged that it sank shortly after the battle and two others hardly made it to port.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: admiralty yard Amsterdam, master Jan van Rheenen, 1688<br>Armament: 34 guns</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001819.jpg?modifiedon=1705654391\" alt=\"Engraving of the side of a sailing ship with three masts.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">Engraving of a frigate, N. de Poilly, circa 1675-1680.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Bontemantel, Frederik</td></tr><tr><th scope=\"row\">Length</th><td>125 Amsterdam&nbsp;feet (35.4 m)</td></tr><tr><th scope=\"row\">Width</th><td>30 Amsterdam&nbsp;feet (8.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/475/file/NL-HaNA_1.01.46_475_002?eadID=1.01.46&amp;unitID=475&amp;query=\">Brief Barent van der Pot</a></li><li><em>Schepenlijst NIMH nr. 1175</em></li><li>J. C. de Jonge<br /><a href=\"https://www.dbnl.org/arch/jong102gesc07_01/pag/jong102gesc07_01.pdf\">Geschiedenis van het Nederlandse Zeewezen, V.</a><br />pp 334-336</li><li>Koninklijke Bibliotheek, Europische Mercurius, februari 1692</li></ul></div>\n",
+ "code": "zwolle-1688",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-29 11:20:22",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1688",
+ "firstyearend": null,
+ "id": "2348",
+ "lastdate": "1691-01-30",
+ "lastyear": "1691",
+ "lastyearend": null,
+ "lat": "43.4686426",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Golf van Biskaje",
+ "lon": "-3.2287836",
+ "modified_on": "2026-01-01 13:15:33",
+ "name": "Zwolle",
+ "type": "wreck"
+}

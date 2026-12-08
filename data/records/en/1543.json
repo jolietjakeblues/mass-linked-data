@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De boomstamboot van Hazendonk is gedeeltelijk bewaard gebleven enkel 2,5 meter van het middendeel van de bodem is bewaard gebleven. De boot is gemaakt van eikenhout en is gedateerd uit 4400&plusmn;160 BP (vroeg-Vlaardingencultuur).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Fragment 2,5 m van een eiken houten boomstamkano.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "hazendonk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-18 09:53:03",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-3200",
+ "firstyearend": null,
+ "id": "1543",
+ "lastdate": null,
+ "lastyear": "-3000",
+ "lastyearend": null,
+ "lat": "51.8047088",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Hazendonk, Netherlands",
+ "lon": "4.9699402",
+ "modified_on": "2023-04-17 12:27:15",
+ "name": "Hazendonk",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Elzenburg</em></strong> was a fluytship (a type of Dutch merchant vessel) outfitted for the transatlantic triangular trade. She sailed for the WIC (Dutch West India Company) chamber of the Noorderkwartier.</p> <p>The ship was in Suriname in February 1730 when the skipper, Isaak Roelofsz Schooneveldt, passed away. He was succeeded by Jan Haack. The ship departed Suriname for the Netherlands on August 25, 1730.</p> <p><strong>Cargo</strong><br>The return cargo consisted of 970 barrels of sugar and 18,000 pounds of coffee beans.</p> <p><strong>Ran aground</strong><br>On November 11, they sighted Lizard Point in England. The following day, a strong westerly wind sprang up. The captain and chief mate calculated that the ship should be off the Isle of Wight. Consequently, they set an easterly course, believing they were following the south coast of England. However, a few hours later, the ship ran aground on a beach. It turned out they had not been following the southern English coast but had ended up much further along&mdash;specifically, off the coast of northern France, near &Eacute;taples.</p> <p>They then launched the longboat in an attempt to save themselves. Three men drowned when the boat broke loose and capsized.<br>The rest of the crew remained on board. They cut down the mainmast to help keep the wreck somewhat upright. The next morning, the tide went out, leaving the *Elzenburg* high and dry. This allowed the crew to walk from the wreck to the shore.</p> <p><strong>Salvage</strong><br>Local authorities arrived quickly on the scene. Sails, anchors, and other equipment were salvaged from the ship with the crew's assistance. Eight days later, the vessel was sent to the Netherlands. Only the captain and the chief mate remained behind in &Eacute;taples. The cargo was salvaged by the French authorities. The Amsterdam archival document does not state what subsequently became of the cargo. However, a surviving document from the Society of Suriname, dated 15 February 1732, reveals that a portion of the cargo (amounting to 44 hogsheads) was saved and accounted for.* The ship was lost.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Haack, Jan</td></tr><tr><th scope=\"row\">People on board</th><td>25</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>SAA, Inventarissen<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/314.1.45/start/140/limit/10/highlight/4\">ref. no. KLAC03106000144.jp2 2.0 M</a></li></ul></div>\n",
+ "code": "elzenburg-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-09-26 17:11:31",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1718",
+ "firstyearend": null,
+ "id": "4449",
+ "lastdate": null,
+ "lastyear": "1731",
+ "lastyearend": null,
+ "lat": "50.5852902",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Etaples, France",
+ "lon": "1.5749688",
+ "modified_on": "2026-10-01 12:07:35",
+ "name": "Elzenburg",
+ "type": "wreck"
+}

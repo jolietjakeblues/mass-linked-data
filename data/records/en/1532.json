@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>650 ton (325 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p><em><strong>The Strijen</strong></em>&nbsp;departed March 1744 from Batavia destination Holland. Lost somewhere between Batavia and Cape Goede Hoop in the Indian Ocean.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/98096\">DAS 7203.3</a></li></ul></div>\n",
+ "code": "strijen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-14 10:40:32",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1735",
+ "firstyearend": null,
+ "id": "1532",
+ "lastdate": null,
+ "lastyear": "1744",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vermist tussen Batavia en de Kaapkolonie",
+ "lon": null,
+ "modified_on": "2024-10-15 10:51:44",
+ "name": "Strijen",
+ "type": "wreck"
+}

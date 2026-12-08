@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On January 13, 1945, several mini submarines (Biber type) were directed from Emmerich to Nijmegen to destroy the bridge at Nijmegen. Several attempts were made to plant explosives. Defense against such attacks was relatively simple by placing (iron) nets in the Waal river.</p> <p>At least 8 submarines were damaged and their crews killed. The Biber wreck found in Gendt was one of these submarines destroyed during this attack.</p> <p><strong>Biber Gendt</strong><br>In September 2009, the rear part of a Biber was found on the river beach near Gendt. The submarine was stationed in the German town of Emmerich near the German-Dutch border and was destroyed several kilometers downstream near Gendt.<br>This Biber was probably deployed in January or February 1945 during an attack on the bridge at Nijmegen. The Biber has been excavated and can now be seen in the National Liberation Museum Groesbeek.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000871.jpg\" alt=\"Submarine on display\"> <figcaption class=\"img-description\">Biber on display in Speyer (Picture Wikicommons).</figcaption> </figure> <p>On the 29th of August 1944, 18 Bibers where put in action against allied supply vessels in the allied invasion fleet near Normandy. Later they where transferred to Holland in Scheldt Estuary. In all 324 Bibers were built, success was very limited. In Emmerich 5 Bibers were stationed in January and February 1945 to attack the bridge near Nijmegen.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div>Biber a midget submarine. The smallest in the German navy.<br>Built in Lubeck.<br> <table border=\"0\" width=\"310\">  <tr> <td valign=\"top\" width=\"114\">Length:</td> <td valign=\"top\" width=\"148\">9.00 m</td> </tr> <tr> <td valign=\"top\">Beam:</td> <td valign=\"top\">0.89 m</td> </tr> <tr> <td valign=\"top\">Draught:</td> <td valign=\"top\">1.1 m</td> </tr> <tr> <td valign=\"top\">Propolsion:</td> <td valign=\"top\">32 HP Opel petrol engine</td> </tr> <tr> <td valign=\"top\">Armament:</td> <td valign=\"top\">2 torpedo's G7</td> </tr> <tr> <td valign=\"top\">Complement:</td> <td valign=\"top\">1</td> </tr>  </table> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000872.jpg\" alt=\"A man digging something out\"> <figcaption class=\"img-description\">The remains of a Biber in Gendt (foto William Moore).</figcaption> </figure> </div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>1</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://www.uboat.net/types/biber.htm\">U boat net</a></li><li><em>F. van Hemmen, Ooievaar brengt zondvloed. De onderwaterzetting van de Betuwe, December 1944-maart1945. 1995</em></li><li><a href=\"https://www.theisland44-45.nl/wp-content/uploads/2019/02/Gendt-Biber.pdf\">Gendt biber</a></li></ul></div>\n",
+ "code": "biber",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2013-02-22 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1944",
+ "firstyearend": null,
+ "id": "366",
+ "lastdate": null,
+ "lastyear": "1945",
+ "lastyearend": null,
+ "lat": "51.8500000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gendt, Waal, Netherlands",
+ "lon": "5.9380000",
+ "modified_on": "2025-06-21 20:06:42",
+ "name": "Biber",
+ "type": "wreck"
+}

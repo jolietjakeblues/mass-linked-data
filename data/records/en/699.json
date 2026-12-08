@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The combined return fleet from Batavia to Holland sailed ('achterom') by Ireland and Norway because of the second English war. The English Chanel was blocked.</p> <p>In the Bay of Bergen (Norway) the VOC fleet was attacked by an English squadron (12-8-1665). The attack was repulsed and the VOC fleet was escorted to Holland by admiral De Ruyter a few days later.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001493.jpg\" alt=\"slag bij Bergen 1665\"> <figcaption class=\"img-description\">The battle in the Bay of Bergen in August 1665.</figcaption> </figure> <p>Not all ships made it home. After the departure from Bergen two ships were taken by the English. The Amstelland returned to Bergen on 16-09-1665. On 25-10-1665, the ship was wrecked east of Terschelling. It's cargo was salvaged.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: VOC yard Amsterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gijsbertsz., Theunis</td></tr><tr><th scope=\"row\">Length</th><td>142 Amsterdam&nbsp;feet (40.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>33 Amsterdam&nbsp;feet (9.3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>700 ton (350 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/237/file/NL-HaNA_1.04.02_237_0503\">NA 1.04.02 (VOC) 237 scan 503 e.v.</a></li><li>Bruijn J.R. de, Gaastra F.S., Schöffer I.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96433\">DAS 5523.1</a></li><li>Dam, Pieter van<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=519&amp;accessor=toc&amp;source=1\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.1  480</a></li></ul></div>\n",
+ "code": "amstelland-1661",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-17 12:30:56",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1661",
+ "firstyearend": null,
+ "id": "699",
+ "lastdate": "1665-10-25",
+ "lastyear": "1665",
+ "lastyearend": null,
+ "lat": "53.4507287",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Terschelling, Netherlands",
+ "lon": "5.6031990",
+ "modified_on": "2025-10-25 12:05:27",
+ "name": "Amstelland",
+ "type": "wreck"
+}

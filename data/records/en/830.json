@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1941 the <em>K XVIII</em> was assigned to the 3rd division of the submarine flotilla in the Dutch East Indies (together with the <em>K XIV</em>, <em>K XV</em> and <em>K XVI</em>). In November 1941, the 3rd submarine division was stationed on the island of Tarakan, off the east coast of Kalimantan (Borneo). Here a Japanese invasion was expected.</p> <p>In January 1942 the <em>K XVIII</em> was assigned to the 5<sup>th</sup> submarine division which was stationed in Makassar street. The <em>K XVIII</em> sunk two Japanese ships here (destroyer and patrol ship the<em> P 37</em>).</p> <p>During the battle of Balikpapan, the <em>K XVIII</em> was severely damaged by depth charges and had to go to Surabaya for repairs.</p> <p>Early March the <em>K XVIII</em> was sunk by its own crew because the fall of Surabaya was unavoidable. The submarine was lifted during the Japanese occupation and used as an anti-aircraft platform.</p> <p>On 15 June 1945 the ship was torpedoed by the British submarine <em>Taciturn</em>.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The <em>K XVIII</em> was a Dutch submarine of the K XIV class. It was built at the Feijenoord shipwright in Rotterdam in 1931. The submarine was put into service on March 23, 1934 and withdrawn from service on March 2, 1942.</p> <ul> <li>Dimensions: 73.6 x 6.5 x 8.3 m</li> <li>Displacement: 865 tons (above water); 1045 tons (under water)</li> <li>Machine power: 2 x 1600 hp (diesel engine), 2 x 430 hp (electric motor)</li> <li>Speed: 17 knots (above water); 9 knots (under water)</li> <li>Armament: 8 x 21-inch torpedo tubes, 1 x 8.8 cm cannon, 2 x 40 mm machine gun</li> </ul> <p><iframe src=\"https://www.youtube-nocookie.com/embed/eaUZuglTSG0\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p> <p class=\"figcaption\">Documentary made during the trip to the Dutch East Indies.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>38</td></tr></tbody></table></div>\n",
+ "code": "hrms-k-xviii",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-25 11:21:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1931",
+ "firstyearend": null,
+ "id": "830",
+ "lastdate": "1945-06-15",
+ "lastyear": "1945",
+ "lastyearend": null,
+ "lat": "-7.1918477",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Javazee, Indonesia",
+ "lon": "112.7201729",
+ "modified_on": "2025-07-16 12:23:45",
+ "name": "Hr.Ms. K XVIII",
+ "type": "wreck"
+}

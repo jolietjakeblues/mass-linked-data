@@ -1,0 +1,27 @@
+{
+ "author": "Charlotte de Hoogd",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>Ravesteyn</em>&nbsp;was built in 1719 in a shipyard in Zeeland and sailed as a merchant vessel for the Dutch East India Company (VOC). During her second voyage to the east,&nbsp;<em>Ravesteyn</em> struck a reef in the Maldives. On the night of either 8 or 9 May 1726, she hit the northern reef of the Ari Atoll, the so-called Gangehi Maavaru reef. The cargo was saved, which included nine chests of silver and one of gold. The captain, Antonie Klink, sent the rest of the crew to Mal&eacute;, while he remained for one month on the island near where the vessel was lost.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004400.png\" alt=\"World map where the Ari Atoll is depicted in the center with De Ravenstein next to it.\"> <div class=\"img-source\">NA_4.VELH_153</div> </figure> <p class=\"figcaption\"><br>The wreck of the Ravestein situated on a VOC map near the et Ari Atol. (Detail of NA VELH 153)</p> <p><br>In the National Archives in The Hague, there is a map of the Ari Atoll region which indicates the <em>Ravesteyn</em>&nbsp;shipwreck (VELH153).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p><em>The Ravesteyn</em>&nbsp;was built in 1719 in Middelburg and sailed as a merchant vessel for the Zeeland Chamber of the Dutch East India Company (VOC). She carried<br>37 cannons.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Antonie Klink</td></tr><tr><th scope=\"row\">People on board</th><td>145</td></tr><tr><th scope=\"row\">Length</th><td>145 Amsterdam&nbsp;feet (41.1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>800 ton (400 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck site was found in 1997 by Dutchman Ruud Paesie. He later wrote a book on the ship and her last voyage (see references). Coral has grown over the wreck site over the years, even reaching a thickness of 3 metres in some places. Due to this growth, excavating the wreck was quite a challenge, as it was completely covered, and only small fragments such as clay pipes and sherds could be seen.</p> <p>The wreck is located between 3 and 5 metres deep on the west coast of Ari Atoll in the Maldives, but is not well preserved due to the coral overgrowth, and is at a very high risk of human impact. The Dutch government is not recognized by the Maledivian government as the owner of the wreck, and it is not presently known whether any efforts are being undertaken to preserve the wreck.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Ruud Paesie<br /><a href=\"http://www.paesie.nl/ravensteyn.html\">VOC-retourschip Ravesteyn</a></li><li>Paesie, R.<br /><em>Het VOC-retourschip Ravesteyn. De laatste reis van een Zeeuwse Oost-indiëvaarder, </em><br />Amsterdam</li></ul></div>\n",
+ "code": "ravestein",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-05-25 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1721",
+ "firstyearend": null,
+ "id": "305",
+ "lastdate": null,
+ "lastyear": "1726",
+ "lastyearend": null,
+ "lat": "4.2811000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gangehi Maavaru, Ari Atoll, Maldives",
+ "lon": "72.7828240",
+ "modified_on": "2026-10-07 18:30:40",
+ "name": "Ravestein",
+ "type": "wreck"
+}

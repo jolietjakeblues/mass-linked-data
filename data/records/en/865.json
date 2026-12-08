@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: kat of fluyt</p> <p>Built: 1685<br>Length: 100 ft.<br>Width: 23 1/2<br>Holte: 11<br>Tonnage 253, 126 last</p> <p>Complement: 50</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>100 Amsterdam&nbsp;feet (28.3 m)</td></tr><tr><th scope=\"row\">Width</th><td>23 &frac12; Amsterdam&nbsp;feet (6.7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>Pieter van Dam's Beschrijvinge van de Oostindische Compagnie 1639-1701. p 482.</em></li><li><em>Dagregister Batavia 1686, 1688 en 1690</em></li><li>Pieter van Dam<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/vandam/#page=803\">Pieter van Dam’s Beschryvinge van de Oostindische Compagnie 1639-1701</a><br />Huygens ING</li></ul></div>\n",
+ "code": "bronstee-1685",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2019-10-24 10:48:35",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1685",
+ "firstyearend": null,
+ "id": "865",
+ "lastdate": "1697-08-21",
+ "lastyear": "1697",
+ "lastyearend": null,
+ "lat": "-6.9196105",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Semarang, Indonesia",
+ "lon": "110.3457184",
+ "modified_on": "2025-07-18 05:15:44",
+ "name": "Bronstee",
+ "type": "wreck"
+}

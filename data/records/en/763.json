@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Barbestein</strong></em> was a Dutch East indiaman built in Amsterdam. The ship made two return voyages before leaving for Batavia on May 12, 1790 for the third voyage. The Barbestein left Batavia on February 28, 1792, bound for the Netherlands. On its way from Batavia to the Cape of Good Hope, the Barbestein never arrived there.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Dutch East Indiaman<br>Built: yard in Amsterdam, 1783<br>VOC chamber of Zeeland<br>Length: 150 ft<br>Tonnage: 1150 tons, 575 last<br>Complement: 109<br>Master: Kornelis van Vlaanderen</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Johannes Koenraad Knot</td></tr><tr><th scope=\"row\">Length</th><td>150 Amsterdam&nbsp;feet (42.5 m)</td></tr></tbody></table></div>\n",
+ "code": "barbestein-1783",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 17:37:38",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1783",
+ "firstyearend": null,
+ "id": "763",
+ "lastdate": null,
+ "lastyear": "1792",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vermist tussen Batavia en de Kaapkolonie",
+ "lon": null,
+ "modified_on": "2025-06-19 19:21:13",
+ "name": "Barbestein",
+ "type": "wreck"
+}

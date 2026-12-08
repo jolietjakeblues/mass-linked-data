@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Armament: 24</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Bisdom, Evert</td></tr><tr><th scope=\"row\">People on board</th><td>150</td></tr><tr><th scope=\"row\">Length</th><td>122 Amsterdam&nbsp;feet (34.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>threedecks.org<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=1507\">Meermin</a></li><li>Vlot, J.D. (2002)<br /><em>Ambitie en lust om wel te dienen</em><br />Zoetermeer, Uitgeverij Protocol BV</li></ul></div>\n",
+ "code": "meermin-1754",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-24 10:59:49",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1754",
+ "firstyearend": null,
+ "id": "2171",
+ "lastdate": "1761-01-29",
+ "lastyear": "1761",
+ "lastyearend": null,
+ "lat": "51.5497510",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Netherlands",
+ "lon": "1.9885254",
+ "modified_on": "2024-05-16 10:27:44",
+ "name": "Meermin",
+ "type": "wreck"
+}

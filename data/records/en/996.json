@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 15.02 hours on 30 September 1940 the unescorted Haulerwijk (Master Jacob Jan Antonie Oepkes), a straggler from station #13 in convoy OB-219 since 26 September due to dense fog, was missed by a torpedo from U-32 that passed underneath the hull without detonating about 660 miles west of Ireland in position 54&deg;28N/26&deg;33W. The U-boat was already chasing the ship for seven hours after a first attack went wrong when a torpedo wasn&rsquo;t fired due to a handling error of a crew member at 08.44 hours. Because the armed ship was now alarmed and zigzagging, Jenisch decided to wait for the night and at 22.51 hours gave the order to open fire with the deck and AA guns from her port side until the target stopped. When the ship moved again after twelve minutes, the U-boat once more shelled her with all weapons until she stopped and then carried out a third attack. The Germans ceased fire as they were low on ammunition and soon thereafter two lifeboats were spotted nearby. They questioned the master, who spoke German, gave him the course to the nearest land and helped some survivors who had been wounded during the attacks. At 10.35 hours on 1 October, U-32 returned to the wreck of Haulerwijk and fired four well aimed rounds with the deck gun into the waterline. Shortly thereafter the ship sank vertically by the bow, causing the round still loaded in her stern gun to be fired high into the sky. The survivors were later picked up by the Rothley and landed at Capetown on 31 Oktober. (Uboat.net)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 39</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li><li><a href=\"https://uboat.net/allies/merchants/ship/572.html\">Uboat net</a></li></ul></div>\n",
+ "code": "haulerwijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-02 13:24:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1924",
+ "firstyearend": null,
+ "id": "996",
+ "lastdate": "1940-10-01",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "53.3400000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "53° 34'N, 27° 28'W , Atlantic Ocean",
+ "lon": "-27.2800000",
+ "modified_on": "2025-06-09 12:34:59",
+ "name": "Haulerwijk",
+ "type": "wreck"
+}

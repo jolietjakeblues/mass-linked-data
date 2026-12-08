@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The&nbsp;<em>K XIX</em>&nbsp;was a submarine built in Schiedam in 1936. During construction it was renamed to&nbsp;<em>O 19</em>&nbsp;and was first commissioned to the Royal Netherlands Navy on July 3,1939.</p> <p>The&nbsp;<em>O 19</em>, together with the&nbsp;<em>O 20</em>&nbsp;were the first two submarines in the world equipped with the '<em>getrimd diesel systeem</em>' or 'snort system'. This system allows the submarine to run its diesels while submerged in order to recharge batteries, ventilate the boat and cover some useful miles underwater.</p> <p>The&nbsp;<em>O 19</em>&nbsp;was mainly used for mine laying operations in de Dutch East Indies during World War II. During her duty the submarine sank eight ships and damaged one.</p> <p>On July 8, 1945 while on her way to the Philippines the&nbsp;<em>O 19</em>&nbsp;stranded on the Ladd Reef (to the southeast of Vietnam). That same day the&nbsp;USS<em> Cod</em>&nbsp;received a message that the&nbsp;<em>O 19</em>&nbsp;was stranded and set course for the Dutch submarine. The next morning the&nbsp;USS<em> Cod</em>&nbsp;attempted to pull the&nbsp;<em>O 19</em>&nbsp;free but without success. After multiple attempts the crew of the&nbsp;<em>O 19&nbsp;</em>was taken aboard the&nbsp;USS<em> Cod</em>&nbsp;and the&nbsp;<em>O 19</em>&nbsp;was shot to prevent the enemy from gaining any usefulness from the stranded submarine.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The <em>O 19</em> was an <em>O 19</em>&nbsp;class submarine built at Wilton Feijenoord shipyard, Schiedam (June 15, 1936). It was launched September 22, 1938. It was scuttled July 10, 1945 and its crew was rescued by the USS<em> Cod</em>.</p> <ul> <li>Length: 80.7 m</li> <li>Beam: 7.4 m</li> <li>Draft: 3.9 m</li> <li>Propulsion: 2 x diesel engine with 2, 650 bhp</li> <li>Electric motors 2 x 500 bhp</li> <li>Speed: 19.5 knots (above water); 9 knots (under water)</li> </ul> <p>Armament</p> <ul> <li>8 x 53 cm torpedo tubes bow and stern</li> <li>20 mine tubes</li> <li>8.8 mm canon</li> </ul><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>40</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://www.dutchsubmarines.com/\">Dutch submarines O 19</a></li></ul></div>\n",
+ "code": "hrms-o-19",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2016-05-26 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1935",
+ "firstyearend": null,
+ "id": "565",
+ "lastdate": "1945-07-10",
+ "lastyear": "1945",
+ "lastyearend": null,
+ "lat": "8.9170000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ladd Reef, South China Sea",
+ "lon": "111.9670000",
+ "modified_on": "2025-06-06 16:02:05",
+ "name": "Hr.Ms. O 19",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Ran aground during a naval battle</h2> <p>The <em>Zwaan </em>was a ship of the Dutch West India Company (WIC), chamber Amsterdam.</p> <p>During the battle at the Rio Grande with a Portuguese fleet, on January 17th, 1640 in Para&iacute;ba in Brazil, the ship ran aground. The crew was saved by the yacht Fazant. A document on this can be found in the notarial archives of Amsterdam (see references).</p> <h2>Battle of Rio Grande</h2> <p>The battle is also known as the Fourth Battle of the Abrolhos or the fourth battle with the Portuguese fleet. Both sides sustained heavy damage, which led to a tactically inconclusive result.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004695.jpg?modifiedon=1779191732\" alt=\"An etching of a naval battle with many ships and a lot of smoke.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">Fourth battle with the Portuguese fleet near the Rio Grande, 1640, Salomon Savery, 1645 - 1647.</figcaption> </figure> <p>A series of 55 plates was made of the voyage to and stay in Brazil of count John Maurice of Nassau in the years 1636-1644. Number 45 depicts the fleet of the WIC under Willem Cornelisz Loos fighting the Portuguese fleet under count de la Torre at the Rio Grande. In the sky, a winged banderole is visible showing the title and the coats of arms of the warring parties.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The ship appears in the <em>Kort Verhaal </em>by De Laet.<a title=\"De Laet\" href=\"https://books.google.nl/books?id=8QJjAAAAcAAJ&amp;printsec=frontcover&amp;hl=nl&amp;source=gbs_ge_summary_r&amp;cad=0#v=onepage&amp;q=Swane&amp;f=false\">*</a></p> <p>Tonnage: 250 <em>last</em></p> <p>Armament:</p> <p>4 bronze cannon</p> <p>18 iron cannon</p> <p>8 cannon firing stone shot</p> <p>Crew: 114 sailors, 95 soldiers</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001397.jpg\" alt=\"An etching of a ship under sail.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">The Dubbele Arend, a West Indiaman, part of an etching by Reinier Nooms, ca. 1650.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck has not been found.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Natioaal Archief, Amsterdams notarieel archief<br /><a href=\"https://htrhub.dekok.xyz/document/amsnotarial/fbe1bb1c?query=Phesandt&amp;page=1&amp;position=2&amp;spelling=1&amp;sensitivities=1&amp;semantic=1&amp;invFrom=56&amp;invTo=16098&amp;periodFrom=1500&amp;periodTo=1900\">ref. no. 1285, pp 178</a></li><li>De Laet, Johannes (1644)<br /><a href=\"https://books.google.nl/books?id=8QJjAAAAcAAJ&amp;printsec=frontcover&amp;hl=nl&amp;source=gbs_ge_summary_r&amp;cad=0#v=onepage&amp;q=Swane&amp;f=false\">Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie.</a></li></ul></div>\n",
+ "code": "zwaan-van-delft",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-04-21 17:34:45",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4381",
+ "lastdate": "1640-01-17",
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "-7.5709032",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Parhaiba, Brazil",
+ "lon": "-34.7959299",
+ "modified_on": "2026-06-16 09:13:56",
+ "name": "Zwaan van Delft",
+ "type": "wreck"
+}

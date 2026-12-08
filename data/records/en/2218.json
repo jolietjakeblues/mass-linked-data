@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Kaapvogel</em></strong>&nbsp;was a jacht (a small, fast sailing vessel) belonging to the Dutch East India Company (VOC). Originally an English vessel named *The Merchant*, it was confiscated in Table Bay at the Cape by Governor van Riebeeck in July 1654. Initially, it was put into service for the newly established Cape Colony; however, the vessel proved ill-suited to the local weather conditions. On September 11, 1654, Van Riebeeck dispatched the <em>Kaapvogel</em>- along with the <em>Goudsbloem</em>, <em>Haas</em>, <em>Boterbloem</em>, and <em>Angelie</em>r -to Batavia.</p> <p><strong>The Ambon War</strong><br>Upon its arrival in the East Indies, the *Kaapvogel* was deployed to the Moluccas (as recorded in a naval register from February 1657). At that time, the region was highly volatile. Since 1650, the VOC had begun strictly monopolizing the production and trade of cloves. The Company mandated that cloves could only be cultivated in specific, controlled locations&mdash;a policy known as extirpation policy . \"Illegal\" cultivation and smuggling outside of these designated areas were met with harsh punishment, which in turn fueled uprisings and further smuggling.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004816.jpg\" alt=\"\"> <div class=\"img-source\">Rijksmuseum RP-P-OB-50.046</div> <figcaption class=\"img-description\">De Amboinese vloot voor Ceram</figcaption> </figure> <p><em>The heads of defeated enemies are depicted on the foremost kor-kora.</em></p> <p>These are illustrations from Wouter Schouten&rsquo;s *Reistogt naar en door Oost-Indi&euml;* (Voyage to and through the East Indies), published in 1676. In Chapter 7, he provides an eyewitness account of a *hongi* expedition that he experienced in 1659.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004817.jpg\" alt=\"\"> <div class=\"img-source\">Rijksmuseum RP-P-OB-50.046</div> <figcaption class=\"img-description\">Detail van de oorlogsvloot der ambonesen</figcaption> </figure> <p><em>This detail from a depiction of a war fleet shows four VOC (Dutch East India Company) vessels&mdash;two ships, a *yacht* (a type of small, fast sailing vessel), and a *fluit*-like ship&mdash;amidst Ambonese *kora-kora* (traditional outrigger) craft.</em></p> <p>The entire region became embroiled in war. Makassar and Tidore supported rebellious sultans who sought to circumvent the VOC&rsquo;s monopoly. The VOC responded ruthlessly, burning down clove plantations and destroying sago groves to strike at the local population. After five years of conflict, the Moluccas were left largely devastated. The VOC had secured its monopoly in the region; Makassar and Spain were driven out of the archipelago, and Tidore and Ternate were placed under strict VOC supervision.</p> <p>All of this took place shortly before the loss of the *Kaapvogel*. Although the primary focus of the conflict was Ambon, the east coast of the island of Halmahera remained a significant smuggling route for the illicit clove trade, with goods being transported to the Philippines and Makassar. In 1657, the *jacht* was deployed on patrol&mdash;part of the *hongi* expeditions&mdash;along the east coast of Halmahera. This territory fell under the jurisdiction of the Sultanate of Tidore.</p> <p>The *Kaapvogel* ran aground in the Bay of Maba (\"Moencko\") and was broken apart by the surf. The crew and the cargo were successfully salvaged. A naval register of ships in the East Indies, dated January 1658, records the loss of the vessel: \"the *jacht* *d' Caepvogel* lost at Moencko.\"</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Amsterdam, ca. 1628<br>Owner: WIC kamer Amsterdam<br>Complement: 87 bemanning, 54 soldaten<br>Armament: 8 bronze,18 iron guns</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>60 ton (30 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>navale macht in indie 15-1-1658<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1221/file/NL-HaNA_1.04.02_1221_0196\">NA_1.04.02_1221_0196</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=0&amp;accessor=search_in_text&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D0%26source%3D1\">Gen. Missiven 17-12-1657. Deel III, 157</a></li><li>Jan van Riebeek<br /><a href=\"https://www.dbnl.org/tekst/rieb001dagv02_01/rieb001dagv02_01_0004.php?q=Caepvogel#hl1\">Dagregister kaap</a></li></ul></div>\n",
+ "code": "kaapvogel",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-09 13:03:48",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1654",
+ "firstyearend": null,
+ "id": "2218",
+ "lastdate": null,
+ "lastyear": "1657",
+ "lastyearend": null,
+ "lat": "0.7179955",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Maba, Halmahera, Indonesia",
+ "lon": "128.2816943",
+ "modified_on": "2026-10-27 09:49:45",
+ "name": "Kaapvogel",
+ "type": "wreck"
+}

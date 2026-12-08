@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>14 men killed at the Cape; the ship stayed in the Indies and was lost in the Pescadores,</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: flute<br>Built: VOC yard Oostenburg, Amsterdam 1637<br>Owner: VOC chamber Amsterdam<br>Tonnage: 100 last<br>Complement: ca. 60</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>60</td></tr><tr><th scope=\"row\">Tonnage</th><td>200 ton (100 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91535\">DAS 0497.1</a></li><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/taiwan/#page=513&amp;accessor=search_in_text&amp;source=1&amp;view=imagePane&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Ftaiwan%2Fsearch_in_text%2Findex_html%3Fpage%3D7%26source%3D2%26id%3Dsea\">De dagregisters van het kasteel Zeelandia, Taiwan 1629-1662, Deel I p.493</a></li></ul></div>\n",
+ "code": "zon-1637",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-04-29 16:12:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1637",
+ "firstyearend": null,
+ "id": "1306",
+ "lastdate": "1639-12-29",
+ "lastyear": "1639",
+ "lastyearend": null,
+ "lat": "23.7673982",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Chi-pei-Tao, Penghu, Taiwan, R.O.C.",
+ "lon": "119.6040251",
+ "modified_on": "2025-06-10 13:19:53",
+ "name": "Zon",
+ "type": "wreck"
+}

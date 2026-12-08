@@ -1,0 +1,27 @@
+{
+ "author": "Leon Derksen",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Originally an English vessel in line of the East India Company, the Hondt was captured near Patina on the 26th of July of the year 1619 by a VOC squadron led by Hendrik Janszoon.</p> <p>Once it was sailing under the flag of the VOC and taken to Jacatra, it turned out to be in bad condition. In 1620, it was therefore sent from Jacatra to Ambon where it was repaired and redoubled (doubling of the hull in order to delay decay by shipworm-infestations). In 1621 it was used to sail to Mindanao. In 1622, it was supposed to sail in the company of the Hondt from the Moluccas to Cabo Spirito Sancto and from there to the coasts of China, though both the Hondt and the Maen never managed to get that far as the ships were leaking to such an extent that the ships had to make a stop at Hirado, Japan.</p> <p>While at their anchors in Kawachi bay, 1 km south of the Dutch trading post at Hirado, the vessels met with a great storm, somewhere between the 9th and the 19th of September that same year. The Maen yet again sprung a leak while the Hondt seemed to have burst entirely (Cocks 1883, p.336; Savenije, n.d.). Both ships were condemned and scrapped at Kawachi (Mulder 1985 p. 276).</p> <h2>Hirado</h2> <p>Hirado is a small fishing village situated in the south west of Japan, in the north western part of Kyushu. In the year 1609 the Dutch had established a trading post in Hirado. The port of Hirado was the centre for foreign trade in Japan until Japan closed most of its borders for the outside world in 1641. All Portuguese merchants, Jesuits and their Japanese following were banned from the country, while only the Dutch and Chinese merchants were allowed to continue their trade with Japan through the port of Nagasaki, until Japan reopened its doors to the the outside world in 1853.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00001736.jpg\" alt=\"VOC ships in battle with a Spanish ship. A yacht is depicted on the bottom left.\"></figure> <p>VOC schepen in gevecht met een Spaans schip links onder is een jacht afgebeeld.(1615)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://www.hendrick-hamel.henny-savenije.pe.kr/Dutch/dehond.htm\">Het schip De Hond</a></li><li>Mulder W.Z. (1985)<br /><em>Hollanders in Hirado, 1597-1641</em><br />Haarlem : Fibula-Van Dishoeck,</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.21/invnr/3/file/NL-HaNA_1.04.21_3_0006?eadID=1.04.21&amp;unitID=3&amp;query=1.04.21\">NL-HaNA_1.04.21_3_0006</a></li></ul></div>\n",
+ "code": "hond-1623",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-04-20 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1615",
+ "firstyearend": null,
+ "id": "507",
+ "lastdate": "1622-09-25",
+ "lastyear": "1622",
+ "lastyearend": null,
+ "lat": "33.3267302",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kawachi-ura, Hirado, Nagasaki, Japan",
+ "lon": "129.5202883",
+ "modified_on": "2025-06-22 13:39:15",
+ "name": "Hond",
+ "type": "wreck"
+}

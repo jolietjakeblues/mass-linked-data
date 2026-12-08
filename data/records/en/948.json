@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De <em><strong>Langewijk</strong></em> werd gebouwd voor de VOC Kamer Enkhuizen.</p> <p>Ze maakte 2 reizen naar Azi&euml;. De tweede uitreis begon 24-10-1737 in Texel.&nbsp;Aankomst in Batavia 5 -8-1738.</p> <p>Vandaar ging ze o.a. naar Kanton om thee te laden.(<a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=503&amp;accessor=search_in_text&amp;source=10&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26id%3Dsearch_in_text&amp;size=1059\">1</a>)</p> <p>De waarde der lading&nbsp;in het schip Langewijk<br>voor reekening der presidiale kamer Amsterdam &fnof; 50.102,13, &mdash;<br>voor reekening van de kamer Delft &fnof; 27.235, - , 8<br>voor reekening van de kamer Rotterdam &fnof; 26.626,15, 8<br>voor reekening van de kamer Hoorn &fnof; 26.678, 2, -<br>voor reekening van de kamer Enkhuysen &fnof; 27.240,19, 8<br>&fnof; 157.883, 5, 8<br><br>Vervolgens via Batavia vertrok ze 2- 4-1740 met bestemming Nederland. De Langewijk is vermist geraakt tussen Batavia en de Kaap.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Lengte: 130</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0107?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 104</a></li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/97995\">DAS  7102.2</a></li></ul></div>\n",
+ "code": "langewijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-23 15:49:46",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1734",
+ "firstyearend": null,
+ "id": "948",
+ "lastdate": null,
+ "lastyear": "1740",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vermist tussen Batavia en de Kaapkolonie",
+ "lon": null,
+ "modified_on": "2025-03-03 16:39:10",
+ "name": "Langewijk",
+ "type": "wreck"
+}

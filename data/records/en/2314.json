@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Drenthe</em> was a newly built ship of the line of 64 cannon. It left for the Mediterranean on December 13, 1783 in the squadron of vice admiral Pieter van Reynst. The squadron arrived at the Malaga roads on January 11th, 1784, where they stayed for ten days.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003519.jpg\" alt=\"An etching of a fleet before a port, with guns firing.\"> <div class=\"img-source\">Rijksmuseum Amsterdam</div> <figcaption class=\"img-description\">The Dutch warfleet under Reynst before Malaga, Frans Anton van Spijck, 1784.</figcaption> </figure> <h2>Heavy Storm</h2> <p>The squadron sailed further into the Gulf of Narbonne, destined for Toulon, when a heavy storm unexpectedly broke out during the night between 2 and 3 February.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003520.jpg?modifiedon=1705654491\" alt=\"An etching of a squadron under sail.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">The aquadron on 28 January 1784, with the Vrijheid, Admiraal de Ruyter, Holland, Drenthe, Prins Willem, Medea and the Hercules, Frans Anton van Spijck, 1784.</figcaption> </figure> <h2>Damage</h2> <p>All ships, except the frigate <em>Medea,</em> were seriously damaged. The flagship <em>Vrijheid</em> was stranded, fortunately temporarily, on the coast of Minorca. The <em>Admiral de Ruyter</em> lost its top rigging. The ship&nbsp;<em>Prins Willem</em> threatened to be shattered several times on the rocks of the island of Minorca. The<em> Noord-Holland</em> lost its masts. The battered ship wandered around directionless for days.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004623.jpg\" alt=\"An etching of a capseized ship.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">The loss of the ship Drenthe, Carel Frederik Bendorp (I), 1784.</figcaption> </figure> <p>The Drenthe was lost on the rocks. De Jonge writes about this (see Zeewezen V., p. 71):</p> <p><em>The ship Drenthe on the other hand was struck by an enormous disaster. This 64-gunner, after having wrestled through the first night of the storm, capseized at 8 'o clock in the morning of February 3rd, and sunk into the depths with all the 450 souls it contained, without the Noord-Holland and Medea, in whose proximity this terrible event took place, being able to offer any kind of assistance or to save one single man.</em></p> <p>In the same book, de Jonge gives as an important cause of the loss of the ships of the line the Unie, Drenthe and Holland the inferior building quality, the green wood and the haste with which they were built (see de Jonge V, p. 5).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: private yard in Amsterdam</p> <p>Armament: 64 - 66 cannon</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Smissaert, B.G.</td></tr><tr><th scope=\"row\">People on board</th><td>450</td></tr><tr><th scope=\"row\">Length</th><td>167 &frac12; Amsterdam&nbsp;feet (47.4 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Jonge, J.C. (1861)<br /><a href=\"https://www.dbnl.org/arch/jong102gesc11_01/pag/jong102gesc11_01.pdf\">Geschiedenis van Het Nederlandsche Zeewezen, V</a><br />pp 71</li><li>Delpher, Amsterdamse Courant<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2220-02-1784%22%29&amp;cql%5B%5D=%28date+_lte_+%2207-03-1784%22%29&amp;cql%5B%5D=ppn+any+%28832797472+OR+431350108+OR+424119803%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtit\">ref. no. 04-03-1784</a></li><li>Delpher, Amsterdamse Courant<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=&amp;cql%5B%5D=%28date+_gte_+%2220-02-1784%22%29&amp;cql%5B%5D=%28date+_lte_+%2207-03-1784%22%29&amp;cql%5B%5D=ppn+any+%28832797472+OR+431350108+OR+424119803%29&amp;redirect=true&amp;sortfield=date&amp;resultscoll=dddtit\">ref. no. 06-03-1784</a></li><li>Nationaal Archief, Den Haag, Admiraliteitsarchief<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/1498/file?eadID=1.01.46&amp;unitID=1498&amp;query=\">ref. no. 1.01.46, nr. 1498, pp 16 maart e.v.</a></li></ul></div>\n",
+ "code": "drenthe",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-11-18 14:54:46",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1782",
+ "firstyearend": null,
+ "id": "2314",
+ "lastdate": "1784-02-04",
+ "lastyear": "1784",
+ "lastyearend": null,
+ "lat": "40.0155475",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bij Menorca, Spain",
+ "lon": "4.5197143",
+ "modified_on": "2026-01-09 10:59:26",
+ "name": "Drenthe",
+ "type": "wreck"
+}

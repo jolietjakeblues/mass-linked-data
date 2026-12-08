@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Wrecked during retour voyage.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Yacht ? Pinas?<br>Built:DEIC yard in Hoorn, 1684<br>Eigenaar: DEIC chamber Hoorn</p> <h2>Dimensions (feet or m)</h2> <p>Length: 134<br>Width: 33<br>Draft: 13.5<br>Tonnage: 300<br>Complement: 180</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Frans Villerius</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/96776\">DAS 5867.1</a></li><li>Dam, Pieter van<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=39&amp;accessor=searchText&amp;view=imagePane&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=2\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.2,30</a></li></ul></div>\n",
+ "code": "pijlswaart-1684",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-10 12:56:33",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1684",
+ "firstyearend": null,
+ "id": "1200",
+ "lastdate": "1690-09-14",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "62.8000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan, United Kingdom",
+ "lon": "-0.6021809",
+ "modified_on": "2024-11-22 12:16:15",
+ "name": "Pijlswaart",
+ "type": "wreck"
+}

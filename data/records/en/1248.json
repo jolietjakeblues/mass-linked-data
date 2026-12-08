@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><strong><em>De Molenaar</em> </strong>vertrok op 6 september 1669 vanuit Holland, aankomst Batavia op 13 juni 1670. De Molenaar werd in het Engels Kanaal aangevallen door twee Turkse kapers, maar wist ze af te schudden. Het schip bleef in Azi&euml; dienst doen en is vergaan bij Tutcorin, de havenstad van Tamil Nadu, op de Coromandel kust.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001756.jpg\" alt=\"Tuticorin\"></figure> <p>Tuticorin</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: VOC werf in Delfshaven, 1669.(Van Dam, 486)<br><br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>80 Amsterdam&nbsp;feet (22.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>20 Amsterdam&nbsp;feet (5.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>90 ton (45 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92228\">DAS 1145.1</a></li><li>Dam, Pieter van<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=527&amp;accessor=toc&amp;source=1&amp;view=\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.1  488</a></li></ul></div>\n",
+ "code": "molenaar",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-24 10:01:42",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1669",
+ "firstyearend": null,
+ "id": "1248",
+ "lastdate": "1682-02-22",
+ "lastyear": "1682",
+ "lastyearend": null,
+ "lat": "8.7823693",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Thoothukudi, India",
+ "lon": "78.1818695",
+ "modified_on": "2025-07-01 19:25:25",
+ "name": "Molenaar",
+ "type": "wreck"
+}

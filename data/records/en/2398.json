@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The SS Prince Maurits was the successor of the Prince Maurits 1 who was wrecked near Venezuela in 1899.</p> <p>The Paketboat was on its way from New York to the Caribbean. Wrecked with all hands during a hurricane 90 miles from Cape Hatteras (USA). There were 49 people on board.</p> <p>The Prince Maurits sailed for the Royal West India Mail Service (KWIM), which was based in Amsterdam. The shipping company existed between 1882 and 1927.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002342.jpg\" alt=\"Postcard from the Royal West Indian Mail Service with a picture of a map with routes\"> <figcaption class=\"img-description\">post Card</figcaption> </figure> <p>Commenced services from Amsterdam to Dutch Guiana and the West Indies in 1883. In 1888 services were extended to New York The Koninklijke West-Indische Maildienst was taken over in 1912 by Koninklijke Nederlandsche Stoomboot Maatschappij (KNSM) but their ships and crews were kept seperate until 1927 when KWIM was officially liquidated.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Passenger-/cargo vessel Steamship<br>Built: Blohm &amp; Voss K.G.a.A., Hamburg, Germany<br>Motor: Steam, Triple Expansion<br>Owner: N.V. Koninklijke West-Indische Maildienst, Amsterdam<br>passenger accomodation 84</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Boer, N.A. de</td></tr><tr><th scope=\"row\">People on board</th><td>47</td></tr><tr><th scope=\"row\">Power</th><td>1300 hp</td></tr><tr><th scope=\"row\">Speed</th><td>10 knots ~ 12 mph (19 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>284 feet (86.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>38 feet (11.6 m)</td></tr><tr><th scope=\"row\">Draft</th><td>19 &frac34; feet (6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2121 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem-Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=5294\">Prins Maurits - ID 5294</a></li></ul></div>\n",
+ "code": "prins-maurits-1900",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-30 12:16:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1900",
+ "firstyearend": null,
+ "id": "2398",
+ "lastdate": "1915-04-03",
+ "lastyear": "1915",
+ "lastyearend": null,
+ "lat": "36.1000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cape Hatteras, United States of America",
+ "lon": "-74.1000000",
+ "modified_on": "2025-10-24 09:53:11",
+ "name": "Prins Maurits",
+ "type": "wreck"
+}

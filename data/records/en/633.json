@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>VOC ship 'De Tijger' wrecked on a reef south of Sulawesi on March 4 1650 when a convoy of five ships (the Tiger, Leopard, Bergen op Zoom, Aagtekerke and the Juffer) set off for Ternate. All ships were lost, but the entire crew and most of the cargo was retained.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Coolhaas, W. Ph.<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=484&amp;accessor=search_in_text&amp;source=2&amp;accessor_href=search_in_text%2Findex_html%3Fsearch_term%253Austring%253Autf-8%3DJuffer%26source_id%3D&amp;view=\">Generale missiven van gouverneurs-generaal en raden aan heren XVII der Verenigde Oostindische Compagnie</a></li><li>Huygens ING<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91826\">DAS 0709.4</a></li><li>Liebner, H, et al<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000304.pdf\">Pra-Survey at Sagori Island, Southeast Sulawesi, Indonesia, the Scene of the Loss of a Dutch East India Company Fleet in 1650</a></li></ul></div>\n",
+ "code": "tijger",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-10 12:06:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1640",
+ "firstyearend": "1641",
+ "id": "633",
+ "lastdate": "1650-03-04",
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "-5.3719895",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sagori A reef near Kabaena, Sulawesi, Indonesia",
+ "lon": "121.7295842",
+ "modified_on": "2025-09-25 11:19:05",
+ "name": "Tijger, De",
+ "type": "wreck"
+}

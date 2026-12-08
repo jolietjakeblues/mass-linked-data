@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Pauw was onderdeel van een smaldeel van drie oorlogsschepen (Grijpskerk, Postiljon en Pauw) die zo'n 80 koopvaarders begeleiden van de Sont naar Texel. Het konvooi werd op de Doggersbank aangevallen door de beruchte Duinkerker kapitein Jean Bart op 15 november 1692. De Pauw werd gedurende het twee daagse treffen in brand geschoten en ging verloren. De kapers wisten ongeveer 10 schepen te veroveren voordat Texel bereikt werd.</p> <p>Du Pont sneuvelde evenals commandant Broeder van de Grijpskerk.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Type: Fregat, konvooier<br>Bewapening: 18</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gilles Jansz. Du Pon</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>De Jonge (1839)<br /><em>Geschiedenis van het Nederlandse Zeewezen,IV p.394</em></li></ul></div>\n",
+ "code": "pauw",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-06 14:37:22",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1676",
+ "firstyearend": null,
+ "id": "1379",
+ "lastdate": "1692-11-16",
+ "lastyear": "1692",
+ "lastyearend": null,
+ "lat": "54.8368465",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Doggersbank",
+ "lon": "3.2218459",
+ "modified_on": "2025-06-10 16:02:09",
+ "name": "Pauw",
+ "type": "wreck"
+}

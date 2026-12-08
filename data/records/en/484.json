@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>Loosdrecht</em> was built in 1714 by the VOC chamber of Amsterdam on a wharf in the city of Amsterdam. She was most likely a Dutch East Indiaman, or spiegelretourschip, a ship type that was commonly used during this time period to make long distance voyages for trade with Asia. <em>Loosdrecht</em> made two round trip voyages to the Dutch colony in present day Sri Lanka, and departed on her third outbound voyage from Texel on 14 January, 1719. A few days later, on 21 January, she ran aground on the Isle of Wight and was lost.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Unknown, but likely a Dutch East Indiaman</p> <p>Built: 1714</p> <p>Chamber: VOC Chamber of Amsterdam</p> <p>Wharf: Amsterdam</p> <p>Tonnage: 805</p> <p>Length: 145 feet</p> <p>Complement: 250</p> <p>Captain on final voyage: Willem Dekker</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The status of the wreck site is unknown, although in 2001 it was rumored that the wreck was being looted by illegal salvagers. Gold coins thought to come from a wreck from this period and location were being sold in England, although it is unknown whether these coins do in fact come from the wreck of <em>Loosdrecht</em>.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0106?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol. 103</a></li></ul></div>\n",
+ "code": "loosdrecht-1719",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-01-08 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1714",
+ "firstyearend": null,
+ "id": "484",
+ "lastdate": "1719-01-21",
+ "lastyear": "1719",
+ "lastyearend": null,
+ "lat": "50.6580000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Isle of Wight, United Kingdom",
+ "lon": "-1.6080000",
+ "modified_on": "2025-04-25 14:55:12",
+ "name": "Loosdrecht 1719",
+ "type": "wreck"
+}

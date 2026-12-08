@@ -1,7 +1,7 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: Linieschip, 2e charter<br>Gebouwd: in Amsterdam, 1692<br>Eigenaar: Admiraliteit Amsterdam<br>Dimensies: 133.5 kiellengte, 41 x 15 vt<br>Bemanning:<br>Kapitein: Stelte , A.<br>Bewapening: 74</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
- "code": "wapen-van-reygersbergh",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Reijgersberg of Wapen van Reijgersbergh werd gebouwd in Amsterdam.</p> <p>Het schip komt voor op schepenlijst ge&euml;quipeerd in 1691. 156 vt 70 stukken 350 koppen onder commando van kapitein Andries Stilte.</p> <p>Het gloed nieuwe schip voer 7-5-1692 uit. Het schip kwam door onkunde van de loods vast te zitten in de Slenk. De bemanning geschut en proviand kon gered worden maar het schip ging verloren.</p> <p><em>Bij het uitloopen uit Texel had een groot ongeluk plaats. Het nagelnienwe schip&nbsp;van 74 stukken het wapen van Beygersbergh, kapitein STILTE , geraakte door de onkunde&nbsp;of nalatigheid van den loods in de Slenk aan den grond, en ging verloren, doch gelukkig werden de manschappen , het meerendeel van het geschut en der behoeften nog&nbsp;gered. Onmiddelijk werd het door een ander schip van gelijke grootte vervangen.</em> <br>(De Jonge III, 287)</p> <p>In 1693 werd de opvolger, een nieuwe Reijgersberg in zee gebracht.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: Linieschip, 2e charter<br>Gebouwd: in Amsterdam, 1690<br>Dimensies:&nbsp;<br>Bewapening: 70</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Stelte, A.</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>121</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/13/file/NL-HaNA_1.01.46_13_010?eadID=1.01.46&amp;unitID=13&amp;query=\">NL-HaNA_1.01.46_13_010</a></li><li><em>Geschiedenis van Het Nederlandsche Zeewezen, III, 287</em></li></ul></div>\n",
+ "code": "reijgersberg",
  "country": "Nederland",
  "countrycode": "NL",
  "created_on": "2020-01-10 11:35:45",
@@ -21,7 +21,7 @@
  },
  "location": "Texel, Nederland",
  "lon": "4.6980286",
- "modified_on": "2025-06-09 13:27:10",
- "name": "Wapen van Reygersbergh",
+ "modified_on": "2025-11-02 13:32:55",
+ "name": "Reijgersberg",
  "type": "wreck"
 }

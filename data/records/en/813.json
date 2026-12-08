@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The loodsboot nr. 1 hit a mine and sank on 15th May 1940.&nbsp;<br><br></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Dimensions: 49.55 x 5.75 x 3.53 m</p> <p>Propulsion: 1 x Diesel engine, single shaft, 1 screw power</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>A. Ruyg</td></tr><tr><th scope=\"row\">Power</th><td>1200 hp</td></tr><tr><th scope=\"row\">Speed</th><td>15 knots ~ 17 mph (28 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>162 &frac34; feet (49.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>28 &frac34; feet (8.8 m)</td></tr><tr><th scope=\"row\">Draft</th><td>11 &frac12; feet (3.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>626 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://wrecksite.eu/wreck.aspx?899\">wrecksite.eu</a></li><li><a href=\"https://www.zeeuwsarchief.nl/onderzoek-het-zelf/archief/?mizig=261&amp;miadt=239&amp;miaet=1&amp;micode=7424&amp;minr=27327553&amp;miview=ldt\">Zeeuws Archief, Zeeuws Archief, Foto Dert, nr 11220</a></li></ul></div>\n",
+ "code": "motorloodsboot-nr-1",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-09 10:18:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1938",
+ "firstyearend": null,
+ "id": "813",
+ "lastdate": "1940-05-15",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "51.4009922",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Breskens, Netherlands",
+ "lon": "3.5695752",
+ "modified_on": "2025-07-06 17:10:53",
+ "name": "Motorloodsboot nr 1",
+ "type": "wreck"
+}

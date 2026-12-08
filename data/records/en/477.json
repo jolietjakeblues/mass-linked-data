@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><strong><em>Bleijenburg</em></strong> had made a successful journey to the Dutch East Indies and was returning to the Netherlands carrying a cargo of porcelain, when she was lost between Batavia and the Cape of Good Hope. She was carrying 105 seamen, 20 soldiers, 4 craftsmen, 10 VOC employees, and 1 passenger. Her captain, Jan Lindeboom, is recorded as going down with his ship, although some of the crew survived and were rescued.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001159.jpg\" alt=\"Bleijenburg\"><div class=\"img-source\">wikicommons</div><figcaption class=\"img-description\">A painting of a Dutch East Indiaman off Hoorn, before 1686</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: DEIC warf Amsterdam</p> <p>Tonnage: 550 last (1100 tons)</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001158.jpg\" alt=\"A full scale replica of the Amsterdam, a&nbsp;Dutch East Indiaman from 1748.\" width=\"2560\" height=\"2304\"><figcaption class=\"img-description\">A full scale replica of the Amsterdam, a&nbsp;Dutch East Indiaman from 1748.</figcaption></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan Lindeboom</td></tr><tr><th scope=\"row\">People on board</th><td>141</td></tr><tr><th scope=\"row\">Length</th><td>160 Amsterdam&nbsp;feet (45.3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1100 ton (550 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000174.jpg\">Lijst van alle zoodanige Schepen</a></li><li>NA 1.04.02 invnr 5756<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/5756/file/NL-HaNA_1.04.02_5756_0001?eadID=1.04.02&amp;unitID=5756&amp;query=\">Grootboek 1721 Bleijenburg</a></li></ul></div>\n",
+ "code": "bleijenburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-10-29 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1719",
+ "firstyearend": null,
+ "id": "477",
+ "lastdate": null,
+ "lastyear": "1722",
+ "lastyearend": null,
+ "lat": "-17.2382232",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indian Ocean",
+ "lon": "61.9951146",
+ "modified_on": "2024-06-11 10:32:24",
+ "name": "Bleijenburg",
+ "type": "wreck"
+}

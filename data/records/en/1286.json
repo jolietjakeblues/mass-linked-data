@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: spiegelretour schip<br>Built: VOC werf Middelburg<br>Owner: VOC kamer Zeeland<br>Length: 150 vt<br>Tonnage: 575 last<br>Complement: 160<br>Master: Marinus de Jong</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>150 Amsterdam&nbsp;feet (42.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/99228\">DAS 7471.3</a></li><li><a href=\"https://dekok.xyz/htrsearch/transcriptie?scan=78188&amp;query=Vijvervreugd&amp;varianten=2&amp;archief=VOC\">VOC-archief, inventarisnummer 7572 (scan 20)</a></li><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/340.1.35/start/450/limit/10/highlight/7\">ref. no. 10154, pp 457-458</a></li></ul></div>\n",
+ "code": "nieuw-vijvervreugd-1748",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-04-06 21:18:54",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1748",
+ "firstyearend": null,
+ "id": "1286",
+ "lastdate": "1756-07-27",
+ "lastyear": "1756",
+ "lastyearend": null,
+ "lat": "59.8708355",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Shetland, United Kingdom",
+ "lon": "-1.5150148",
+ "modified_on": "2026-04-04 10:19:50",
+ "name": "Nieuw Vijvervreugd",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Op 6 augustus 1930 vertrok de D samen met de zusterschepen A, B en C richting Nederlands-Indi&euml;.</p> <p>Tot zinken gebracht door de eigen bemanning op Marine Etablissement te Surabaja. Tot zover bekend is dit schip niet gelicht door de Japanse marine.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Type: mijnenveger, A klasse (naar een Duits ontwerp)<br>Gebouwd: Rijkswerf Willemsoord in Den Helder. 1928-1929<br>Eigenaar: Gouvernement Marine, Divisie Mijnenvegers I<br>Bewapening: 2 x 12,7 mm mitrailleur</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>38</td></tr><tr><th scope=\"row\">Power</th><td>700 hp</td></tr><tr><th scope=\"row\">Speed</th><td>14 knots ~ 16 mph (26 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>140 &frac12; feet (42.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>19 &frac34; feet (6 m)</td></tr><tr><th scope=\"row\">Draft</th><td>5 feet (1.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>179 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Wikiwand<br /><a href=\"https://www.wikiwand.com/nl/Hr.Ms._D_(1930)\">Hr. Ms. D</a></li><li>Münching, L.L. von,  (1978)<br /><em>Schepen van de koninklijke marine in de 2e wereldoorlog. p.76</em></li></ul></div>\n",
+ "code": "hr-ms-d",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-28 15:35:51",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1929",
+ "firstyearend": null,
+ "id": "2394",
+ "lastdate": "1942-03-06",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-7.1879646",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Surabaja, Indonesia",
+ "lon": "112.6991272",
+ "modified_on": "2025-06-12 17:44:54",
+ "name": "Hr. Ms. D",
+ "type": "wreck"
+}

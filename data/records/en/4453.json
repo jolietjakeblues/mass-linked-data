@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Adrichem</em> was a slave ship in the service of the Zeeland Chamber of the Dutch West India Company ( WIC) and it was fitted out for the Transatlantic slave trade.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004826.png\" alt=\"A map in colour with a triangular route from Europe to Africa, America and back again.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">Triangular trade in a map.</figcaption> </figure> <p>The earliest reference to the ship connected to slave trade is a voyage to Suriname in 1708.<a title=\"WIC archives\" href=\"https://www.htrhub.nl/document/wic/YbLeWoAL?query=Adrichem&amp;page=1&amp;position=0&amp;spelling=2&amp;sensitivities=2&amp;semantic=1&amp;invFrom=1&amp;invTo=1382\">*</a></p> <h2>Final voyage</h2> <p>The ship was equipped for a voyage to Western Africa (Elmina) to buy enslaved people. The Adrichem left from Flushing on February 15th 1720. Shortly after departure it got caught in a heavy storm and it was lost with all hands on the North Sea at the height of Goeree in Zeeland.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004808.jpg\" alt=\"A page with old handwriting.\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">The page from the WIC archives that mentions the loss of the Adrichem.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Armament: 24 cannon (1715)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><h2>Slave voyages</h2> <p>Slavevoyages.org mentions a number of voyages with enslaved people.</p> <p>1708: Whydah to Cura&ccedil;ao. Of the 613 people taken on board, 463 survived the voyage.</p> <p>1710: Congo to Suriname. Of the&nbsp;713 people taken on board,&nbsp;705 survived the voyage.</p> <p>1712: Whydah to Cura&ccedil;ao. Of the&nbsp;611 people taken on board,&nbsp;571 survived the voyage.</p> <p>1715: Boary to Cura&ccedil;ao. Of the 601 people taken on board,&nbsp;373 survived the voyage.</p> <p>1717: Whydah to Suriname. Of the 540 people taken on board,&nbsp;530 survived the voyage.</p> <p>1719: Ardra to Suriname. Of the&nbsp;719 people taken on board,&nbsp;611 survived the voyage.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>RAZ L 105,190<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000332.jpg\">Lijst verongelukte schepen WIC 1674-1740</a></li><li>slavevoyages.org<br /><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">Voyage ID 10013,10014 10015</a></li><li>HTR Hub<br /><a href=\"https://www.htrhub.nl/document/wic/YbLeWoAL?query=Adrichem&amp;page=1&amp;position=0&amp;spelling=2&amp;sensitivities=2&amp;semantic=1&amp;invFrom=1&amp;invTo=1382\">West Indische Compagnie</a></li></ul></div>\n",
+ "code": "adrichem",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-10-01 16:37:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1708",
+ "firstyearend": null,
+ "id": "4453",
+ "lastdate": null,
+ "lastyear": "1720",
+ "lastyearend": null,
+ "lat": "51.9492567",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Goeree , Netherlands",
+ "lon": "3.6091808",
+ "modified_on": "2026-11-04 16:58:56",
+ "name": "Adrichem",
+ "type": "wreck"
+}

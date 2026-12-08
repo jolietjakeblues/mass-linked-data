@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The retour fleet&nbsp;of seven ships, consisting of the Wapen van Holland, the Prins Willem, the Vogel Phoenix, Arnhem, Maarsseveen, Princess Royal and the Gekroonde Leeuw (Crowned Lion), broke apart on 11 February due to a storm.</p> <p>Three ships from the fleet (the Wapen van Holland, the Gekroonde Leeuw and the Prins Willem) were lost that same day (at 25/26 &deg; S).</p> <p>The next day, 12 February 1662, the Arnhem perished at St. Brandon (Cargados Carajos shallows), a group of atolls and reefs about 120 miles NE of Mauritius.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Gebouwd: Enkhuizen lijst timmering tussen 22-8-1651 en 14-9-1652)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96403\">DAS 5493.3</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7348/file/NL-HaNA_1.04.02_7348_0022?eadID=1.04.02&amp;unitID=7348&amp;query=7348\">NA_1.04.02_7348_0022</a></li><li><a href=\"https://books.google.nl/books?id=FOFAAQAAMAAJ&amp;pg=PA1&amp;lpg=PA1&amp;dq=aernhem+beschryvinge&amp;source=bl&amp;ots=ZWERhKg17P&amp;sig=ACfU3U2oxYMCsyXmx7qP0ezySZhriUeSGg&amp;hl=nl&amp;sa=X&amp;ved=2ahUKEwiFw8-arPX3AhUei_0HHVwcBZ4Q6AF6BAgdEAM#v=onepage&amp;q=aernhem%20beschryvinge&amp;f=true\">Korte beschrijving van de ongelukkige voyagie van het schip Arnhem, 5</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1262/file/NL-HaNA_1.04.02_1262_0345?eadID=1.04.02&amp;unitID=1262&amp;query=1262\">Journaal van van der Laan NA_1.04.02_1262_034</a></li></ul></div>\n",
+ "code": "gekroonde-leeuw",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-22 18:51:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1652",
+ "firstyearend": null,
+ "id": "717",
+ "lastdate": "1662-02-11",
+ "lastyear": "1662",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": null,
+ "modified_on": "2025-06-27 22:15:20",
+ "name": "Gekroonde Leeuw",
+ "type": "wreck"
+}

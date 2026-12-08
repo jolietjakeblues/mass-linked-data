@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Silvain disappeared without a trace after it left the port of IJmuiden on November 24, 1939.</p> <p>Contemporary sources assumed that the trawler ran on a mine. All eleven people on board are missing.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Name: IJM 116, ex- Ella Ober, ex- Cuxhaven &amp; Saale</p> <p>Type: steam trawler,&nbsp;fishing boat</p> <p>Built: G. Seebeck A.G., Weserm&uuml;nde. 1912</p> <p>Owner: Nationale Stoomvisserij Maatschappij (A.S. Groen)&nbsp;from IJmuiden,</p> <p>Crew: 11 (all eleven missing)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.maritiemdigitaal.nl/index.cfm?event=search.getdetail&amp;id=101090355\">Maritiem Digitaal</a></li><li>Bart FM Droog<br /><a href=\"http://www.droog-mag.nl/koopvaarderij-en-visserij.pdf\">Oorlogsslachtoffers Nederlandse koopvaardij en visserij, 1 september 1939 – 9 mei 1940</a></li></ul></div>\n",
+ "code": "silvain-ijm116",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-18 10:39:42",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "853",
+ "lastdate": null,
+ "lastyear": "1939",
+ "lastyearend": null,
+ "lat": "53.1441337",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Sea",
+ "lon": "2.8322762",
+ "modified_on": "2025-06-07 20:59:30",
+ "name": "Silvain (IJM116)",
+ "type": "wreck"
+}

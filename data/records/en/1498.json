@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Heijink",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Some ship timbers found by chance on the left bank of the River Scheldt in Antwerp. Built in Nordic tradition and with medieval-style wrought iron nails, may belong to a Viking vessel, but C14 dating suggests that they postdate the Viking age.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type of vessel comparable to Norwegion 'Gokstad snek', largest ship type of early Viking era. C14 dating suggest it dates from post Viking era. Source: www.maritieme-archeologie.be</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://www.maritieme-archeologie.be/WK_Ship_GenView.aspx\">AOE</a></li></ul></div>\n",
+ "code": "antwerp-vikingship",
+ "country": "Belgium",
+ "countrycode": "BE",
+ "created_on": "2020-07-31 10:52:42",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1400",
+ "firstyearend": null,
+ "id": "1498",
+ "lastdate": null,
+ "lastyear": "1599",
+ "lastyearend": null,
+ "lat": "51.2222333",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Antwerpen, Belgium",
+ "lon": "4.3955398",
+ "modified_on": "2025-01-07 10:39:28",
+ "name": "Antwerp Vikingship",
+ "type": "wreck"
+}

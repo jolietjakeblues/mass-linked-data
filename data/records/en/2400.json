@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Prince Willem II left Amsterdam for Paramaribo on January 21, 1910 with 15 passengers, 39 crew members and a load of general cargo on board.</p> <p>On January 23, 1910 at 1 pm, the ship passed the island of Ushant off the coast of Brittany. Since then nothing has been heard from the ship or the persons on board. In the course of February and early March 1910, various items of inventory of Prince Willem II washed up on the west coast of France. The ship is believed to have wrecked with all hands on January 24, 1910 between 5-WL and 10-WL in the extremely severe hurricane-force storm that occurred in the area that day. It is suspected that the ship was destroyed as a result of a boiler explosion during storm weather.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002344.jpg\" alt=\"Passenger ship departing from the dock\"></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Some sources state 54 other 74 casualties</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>54</td></tr><tr><th scope=\"row\">Length</th><td>264 feet (80.5 m)</td></tr><tr><th scope=\"row\">Width</th><td>36 feet (11 m)</td></tr><tr><th scope=\"row\">Draft</th><td>20 &frac34; feet (6.3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1621 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Martiem-Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=5304\">Prins Willem II Id 5304</a></li><li>Wikiwand<br /><a href=\"https://www.wikiwand.com/nl/Koninklijke_West-Indische_Maildienst\">Koninklijke West-Indische Maildienst</a></li></ul></div>\n",
+ "code": "prins-willem-ii-1890",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-30 13:12:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1890",
+ "firstyearend": null,
+ "id": "2400",
+ "lastdate": "1910-01-24",
+ "lastyear": "1910",
+ "lastyearend": null,
+ "lat": "48.2656446",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantic Ocean, France",
+ "lon": "-6.4160156",
+ "modified_on": "2025-06-12 17:47:59",
+ "name": "Prins Willem II",
+ "type": "wreck"
+}

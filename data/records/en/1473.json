@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Een boomstamboot van eikenhout met twee verdikkingen als een soort spanten in voor en achterschip.</p> <p>De Kano van Herpt werd ingepakt en in twee kisten naar Leiden verzonden. Hij<br>lijkt in uitstekende bewaringstoestand te verkeren en Pleyte is er verguld mee. Hij eindigt zijn rapport aan de directeur met de volgende constatering: &lsquo;In verband met de laatst ingekomenkano uit Kolderveen mogen wij hierin eene allerbe[lang]rijkste aanwinst onzer verzameling zien&rsquo;.</p> <p><br>De beide &lsquo;kano&rsquo;s&rsquo; figureren in het jaarverslag over 1888/1889. E&eacute;n is er later kennelijk weggegooid. De andere is behouden.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Type: Boomstamboot</p> <p>Lengte bewaard 7,35 m gemeten.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "herpt-1889",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-28 11:41:24",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-300",
+ "firstyearend": null,
+ "id": "1473",
+ "lastdate": null,
+ "lastyear": "-100",
+ "lastyearend": null,
+ "lat": "51.7278433",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Herpt NB, Netherlands",
+ "lon": "5.1572170",
+ "modified_on": "2025-06-10 16:40:42",
+ "name": "Herpt 1889",
+ "type": "wreck"
+}

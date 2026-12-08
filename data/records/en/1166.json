@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Dutch East Indiaman<br>Built: yard Amsterdam, 1667<br>Owner: DEIC chamber Enkhuizen<br>Length: 145 x 34,5 x15 ft<br>Tonnage: 375 last, 750 tns<br>Complement: 184, 91 soldiers<br>Master:</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>145 Amsterdam&nbsp;feet (41.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>34 &frac12; Amsterdam&nbsp;feet (9.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Elias Hesse<br /><em>Reisebeschreibungen Deutschen Beamten  X  Elias Hesse [december 1681], 59</em></li><li>NL-HaNA_1.04.02_4932_0142<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0142?query=\">Uitloopboekje van schepen van 1603 tot en met 1700</a></li><li>Dam van, Pieter (1702)<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/vandam/#page=630&amp;accessor=searchText&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=2\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.2.68 p. 621 ev.</a><br />Huygens ING</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1377/file/NL-HaNA_1.04.02_1377_1252?eadID=1.04.02&amp;unitID=1377&amp;query=1377\">NL-HaNA_1.04.02_1377_1252 dagregister huis te velzen</a></li></ul></div>\n",
+ "code": "huis-te-velsen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-25 11:29:02",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1666",
+ "firstyearend": null,
+ "id": "1166",
+ "lastdate": "1682-05-22",
+ "lastyear": "1682",
+ "lastyearend": null,
+ "lat": "-1.4017208",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Teluk Telukbatung, Indonesia",
+ "lon": "100.5619198",
+ "modified_on": "2025-06-30 11:01:50",
+ "name": "Huis te Velsen",
+ "type": "wreck"
+}

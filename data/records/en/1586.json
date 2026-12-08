@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: ship&nbsp;<br>Built: yard in Zeeland, before 1629, Netherlands<br>Owner: WIC chamber Zeeland<br>Armament: 12 bronze -, 22 iron - , 9 stone canons<br>Complement: 95 sailors, 137</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pieter Jansz Domburgh</td></tr><tr><th scope=\"row\">People on board</th><td>137</td></tr><tr><th scope=\"row\">Tonnage</th><td>660 ton (330 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=Zelandia&amp;coll=ddd&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=0%7C17e_eeuw%7C&amp;resultsidentifier=ddd:010633793:mpeg21:a0012&amp;identifier=ddd:010633793:mpeg21:a0012\">Delpher, Tĳdinghe uyt verscheyde quartieren</a></li><li>Mark Ponte, Stadsarchief Amsterdam<br /><a href=\"https://www.amsterdam.nl/stadsarchief/brazilie/schipbreuk/?reload=true\">Schipbreuk</a></li></ul></div>\n",
+ "code": "zeelandia",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-02 10:21:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1625",
+ "firstyearend": null,
+ "id": "1586",
+ "lastdate": null,
+ "lastyear": "1646",
+ "lastyearend": null,
+ "lat": "50.5971862",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Isle of Wight, United Kingdom",
+ "lon": "-1.1178589",
+ "modified_on": "2025-12-09 14:04:42",
+ "name": "Zeelandia",
+ "type": "wreck"
+}

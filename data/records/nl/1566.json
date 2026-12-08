@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Gehuurd schip.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Twisk, J. Pzn.</td></tr><tr><th scope=\"row\">Tonnage</th><td>1200 ton (600 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><em>NIMH.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De '<strong><em>Grote Sint Joris</em>'</strong> was een 'levantvaarder' die aan het begin van de Tweede Engels-Nederlandse oorlog werd gehuurd door de admiraliteit. Om <em>afbreuk te doen aan de Engelse vijand</em> in de Middellandse Zee en de straat zoals dat toen heette.</p> <p>Op 4 mei 1665 lagen De Drie Koningen en de Grote Sint Joris in de haven van Puerto de Santa Maria (bij Cadiz). Ze zagen een Engelse fregat '<em>The Crown</em>&nbsp;'opdoemen komende van Tanger. De beide gehuurde schepen liepen uit en gingen achter The Crown aan.</p> <p>De Grote Sint Joris probeerde de Brit af te snijden maar liep daarbij op een klip. Het schip zat muurvast en ging zo verloren.</p> <p>De Drie Koningen ging door met de jacht maar de Engelsman wist te ontsnappen. De eer was gered maar daarbij was 1 schip vergaan. (De Jonge, II,54)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Twisk, Jacob Pieterse</td></tr><tr><th scope=\"row\">Tonnage</th><td>1200 ton (600 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><em>NIMH</em></li><li>De Jonge,  J.C.<br /><a href=\"https://archive.org/details/geschiedenisvan02jonggoog/page/54/mode/2up\">Geschiedenis van Het Nederlandsche Zeewezen, II, 54</a></li></ul></div>\n",
  "code": "grote-sint-joris",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Cadiz, Spanje",
  "lon": "-6.3198853",
- "modified_on": "2020-08-25 18:03:20",
+ "modified_on": "2026-08-06 13:25:16",
  "name": "Grote Sint Joris",
  "type": "wreck"
 }

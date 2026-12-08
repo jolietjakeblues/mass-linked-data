@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>VOC flute, built in 1647 for the Company's Zeeland chamber. The ship is named after the country house Noordmunster, located between the towns of Middelburg and Veere. In April 1647, Noordmunster departed for her first voyage to Batavia. On 4 January 1648, she returned at Wielingen roads. In November 1648, she left for her second journey to East Asia, but sank in the Sluise Gat (nowadays called the Zwin).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91814\">DAS 0697.2</a></li><li>Agentschap Onroerend Erfgoed<br /><a href=\"http://www.maritieme-archeologie.be/WK_Ship_GenView.aspx?ObjCId=2858&amp;type=1&amp;utype=guest\">Noordmunster</a></li><li>Jaap van Overbeek<br /><a href=\"https://www.vocsite.nl/schepen/detail.html?id=10747\">Noordmunster (1647)</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0126?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 123</a></li></ul></div>\n",
+ "code": "noordmunster",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-24 14:33:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1647",
+ "firstyearend": null,
+ "id": "1437",
+ "lastdate": "1648-08-07",
+ "lastyear": "1648",
+ "lastyearend": null,
+ "lat": "51.3785030",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sluise Gat, Belgium",
+ "lon": "3.3612537",
+ "modified_on": "2025-07-02 17:48:16",
+ "name": "Noordmunster",
+ "type": "wreck"
+}

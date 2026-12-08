@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 22:13 hours on 19 Oct 1940, U-38 fired a torpedo at convoy HX-79 and missed the intended target but hit a vessel behind it, the Matheran. At 22:19 hours, U-38 fired another torpedo, which struck the Bilderdijk.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=972\">marhisdata id 972</a></li></ul></div>\n",
+ "code": "bilderdijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-06 11:22:26",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1922",
+ "firstyearend": null,
+ "id": "1014",
+ "lastdate": "1940-10-19",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "57.3565588",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Atlantic Ocean",
+ "lon": "-20.3027322",
+ "modified_on": "2025-06-09 12:53:01",
+ "name": "Bilderdijk",
+ "type": "wreck"
+}

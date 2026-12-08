@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 00.37 hours on 29 Nov 1942, U-161 fired a spread of two torpedoes at the Tjileboet (Master J.W. Kroese), dispersed from convoy ON-145, and scored a hit after 72 seconds. The ship exploded in a heavy detonation and debris fell even around the U-boat in a distance of about 1000 metres. At 08.14 hours on 28 November, the Tjileboet had been spotted and she almost escaped as they forced the U-boat to dive at 11.10 hours when turning towards it and firing with artillery, but was finally hit after a difficult hunt in heavy rain squalls and being identified by her distress calls.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Kroese, J.</td></tr><tr><th scope=\"row\">People on board</th><td>61</td></tr><tr><th scope=\"row\">Tonnage</th><td>5760 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=6604\">Tjileboet</a></li><li>Haersolte, J.W.J. van (ed)<br /><em>Scheepsrampen in  oorlogstijd no. 237</em></li></ul></div>\n",
+ "code": "tjileboet",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-12-06 15:03:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1917",
+ "firstyearend": null,
+ "id": "2748",
+ "lastdate": "1942-12-01",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "9.2409324",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": "-27.0703125",
+ "modified_on": "2025-04-15 10:42:18",
+ "name": "Tjileboet",
+ "type": "wreck"
+}

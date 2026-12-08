@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>WIC ship lost near England</h2> <p>The <em>Haas</em> was a yacht of the Dutch West India Company (WIC ) and belonged to the fleet under command of admiral Jol in 1640. After a violent storm on 11 September 1640, it drifted into Old Bahama Channel away from Cuba after a. The fleet was dispersed and de <em>Haas</em> tried to get back to the Netherlands. On the 28th of November it reached the English shore near Lundey island. There the ship sank, yet the crew was saved.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003835.jpg\" alt=\"Photo of the yacht the Duyfken at sea.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">The replica van de yacht the Duyfken under sail.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nationaal Archief, Den Haag, OWIC<br />ref. no. 1.05.01.01, 55-42</li></ul></div>\n",
+ "code": "haas",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-03-29 12:14:40",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "616",
+ "lastdate": "1640-11-28",
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "51.1617773",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lundy island, United Kingdom",
+ "lon": "-4.6899261",
+ "modified_on": "2026-08-10 10:52:53",
+ "name": "Haas",
+ "type": "wreck"
+}

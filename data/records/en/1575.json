@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Missing between Batavia and the Cape town.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Yard in Rotterdam</p> <p>Owner: VOC chamber Enkuizen (1756)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/98168\">DAS 7275.2</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0199?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol. 196</a></li></ul></div>\n",
+ "code": "vrijheid-1740",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-27 10:38:46",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1740",
+ "firstyearend": null,
+ "id": "1575",
+ "lastdate": null,
+ "lastyear": "1748",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vermist tussen Batavia en de Kaapkolonie ",
+ "lon": null,
+ "modified_on": "2025-04-05 14:25:02",
+ "name": "Vrijheid",
+ "type": "wreck"
+}

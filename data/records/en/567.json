@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 2003 the Swedish company Deep Sea Productions searched a DC 3 of the Swedish airforce which was shot 13 June 1952 by the Sovjet Union somewhere in the Baltic Sea. Not only did they manage to find the aircraft but also discovered the site of a wooden shipwreck, remarkably well preserved on a depth of ca. 130 m.</p> <p>It was not before 2007 that more detailed images could be made. It appeared to look like a 17th century Dutch cargo ship a fluyt. The next year (november) an international team of scientist was to examine the wreck in detail with a ROV and to take wood samples for dendrochronological analyses.</p> <p>Institutes involved: Deep Sea Production S&ouml;dert&ouml;rn (S), Swedish Maritime Museums (S), Southampton University (UK), Institute for Nautical Archaeology (USA), Rijksmuseum Amsterdam(NL), Universiteit van Amsterdam (NL), De Bataviawerf (NL), Stichting RING (NL), Rijksdienst voor het Cultureel Erfgoed (NL).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Fluyt (Fluit in Dutch), 3 masts.</p> <p>Built: Probably Dutch built.</p> <p>The extremely well preserved ship stands on the seabed and is one of the best preserved 17th century fluyt ship ever recovered.</p> <p>Although the ship is somewhat small for a fluyt, as we know it from historical sources, it has every characteristic of the type. Maybe it was a smaller version and could have been called galjoot.</p> <p>Ornaments and type specification suggests the ship dates somewhere between 1630-1650.</p> <p>A plank lying on the deck was collected by the ROV. Analysis showed it was spruce (pinus) felled after 1632 and it came from the island Gotland. The plank however was not a part of the ship construction. To find out were it was built a sample of the hull is needed.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck is extremely well preserved lying deep and due to the absence of the <em>teredo navalis</em> or shipworm in this part Baltic Sea. Due to climate change the shipworm is advancing and recently also in the Baltic Sea.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Niklas Eriksson (2014)<br /><a href=\"https://www.academia.edu/8205845/Eriksson_N._2014._Urbanism_under_Sail_An_Archaeology_of_fluit_ships_in_early_modern_everyday_life\">Urbanism under Sail. An Archaeology of fluitship</a><br />Södertörn University</li></ul></div>\n",
+ "code": "ghostship",
+ "country": "Sweden",
+ "countrycode": "SE",
+ "created_on": "2017-07-22 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1630",
+ "firstyearend": null,
+ "id": "567",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "58.3290000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "East of Gotska Sandon island, Sweden",
+ "lon": "19.4940000",
+ "modified_on": "2025-12-13 10:02:20",
+ "name": "Ghostship",
+ "type": "wreck"
+}

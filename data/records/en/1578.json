@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Missing between Batavia and Cape town.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hoorn, Pieter van</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97980\">DAS 7082.2</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0177?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen fol. 179</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2451/file/NL-HaNA_1.04.02_2451_0021?eadID=1.04.02&amp;unitID=2451&amp;query=2451\">Missive van Batavia aan de praesdiale kamer van Compagnie van 12-12-1739</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/90/file/NL-HaNA_1.11.06.18_90_0038?eadID=1.11.06.18&amp;unitID=90&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap 31-3-1740.</a></li></ul></div>\n",
+ "code": "sint-laurens-1734",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-27 10:57:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1734",
+ "firstyearend": null,
+ "id": "1578",
+ "lastdate": "1740-01-23",
+ "lastyear": "1740",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische oceaan",
+ "lon": null,
+ "modified_on": "2025-06-10 19:26:04",
+ "name": "Sint Laurens",
+ "type": "wreck"
+}

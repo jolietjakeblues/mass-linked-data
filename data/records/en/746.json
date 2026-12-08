@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: yacht<br>Built: Middelburg after 1623<br>WIC chamber Zeeland<br>Tonnage: 30 last<br>Complement 25<br>Armament 10, (1635) 4 (1639)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>GAS, Amsterdams notarieel archief, Notaris Hendrik Schaef<br /><a href=\"https://htrhub.dekok.xyz/document/amsnotarial/fbe1bb1c?query=Phesandt&amp;page=1&amp;position=2&amp;spelling=1&amp;sensitivities=1&amp;semantic=1&amp;invFrom=56&amp;invTo=16098&amp;periodFrom=1500&amp;periodTo=1900\">ref. no. 1285, pp 178</a></li></ul></div>\n",
+ "code": "fazant",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-03 14:00:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1625",
+ "firstyearend": null,
+ "id": "746",
+ "lastdate": null,
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "-8.0646973",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Recife, Brazil",
+ "lon": "-34.8644188",
+ "modified_on": "2026-04-21 17:18:46",
+ "name": "Fazant",
+ "type": "wreck"
+}

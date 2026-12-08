@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The s.s. \"Mecklenburg\", from Vlissingen, was moored in the port of Portsmouth. On the night of 11 March 1941 during an air raid, a bomb was dropped near the ship. The quartermaster F. C. Meijer was immediately hit dead by bombshards. The oil man J. Polderman later died of injuries in the hospital in Portsmouth. The ship could be repaired again and remained in service until 1959. It was demolished in 1960 in Vlissingen.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "mecklenburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-22 13:04:26",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1922",
+ "firstyearend": null,
+ "id": "1085",
+ "lastdate": null,
+ "lastyear": "1960",
+ "lastyearend": null,
+ "lat": "51.4435477",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vlissingen, Netherlands",
+ "lon": "3.5999107",
+ "modified_on": "2025-06-09 16:03:30",
+ "name": "Mecklenburg",
+ "type": "wreck"
+}

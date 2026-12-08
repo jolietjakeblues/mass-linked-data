@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Antikythera wreck was discovered in 1900 by sponge divers off point Glyphadia Antikythera. The Roman wreck produced statues dating back to the 4th century BC, as well as the world's oldest known analogue computer, the Antikythera mechanism.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000522.jpg\" alt=\"Antikythera wreck\"> <figcaption class=\"img-description\">The Antikythera mechanism.</figcaption> </figure> <h2>Spoils of war</h2> <p>The most famous statue is the Antikythera Ephebe. Two other Epheboi were retrieved, one Kore, a philosopher's head, two statues of Herakles, four Apollos, one Odysseus, one Achilleus and one Philoktetes. The remains of four horses, one quadriga and many more fragments were also found. The rich cargo suggests that, like the Mahdia wreck off the shore of Tunisia, the Antikythera wreck was used by the Romans to ship spoils of war from Greece to Italy.</p> <p>The date of the sinking suggests a war around 80 BC. Maybe the 1st or 2nd Mithridatic war. Pontus was sacked and numerous statues and other spoils were shipped to Italy after the conquest by Licinius Lucullus.</p> <h2>Mithridates VI of Pontus (120-63 BC)</h2> <p>Mithridates VI was king of Pontus and expanded his kingdom from 88 BC into the Roman sphere of influence. He conquered Asia Minor and even a part of Greece with Athens (88-85 BC 1st Mithridatic war). He was very successful because the Roman occupation was considered very harsh. The first Mithridatic war ended with a Roman victory in 85 BC.</p> <h2>The Ephebe of Antikythera</h2> <p>The Ephebe, dated by its style to about 340 BC, is one of the most brilliant products of Peloponnesan bronze sculpture; the individuality and character it displays have encouraged speculation on its possible sculptor: perhaps it is the work of the famous sculptor Euphranor in the Polycleitan tradition, who made a sculpture of Paris according to Pliny the Elder. It was the first of the series of Greek bronze sculptures that the Aegean and the Mediterranean yielded in the 20th century which fundamentally altered the modern view of Ancient Greek sculpture.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000521.jpg\" alt=\"Antikythera wreck\"> <figcaption class=\"img-description\">The Ephebe of Antikythera.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The Antikythera wreck was a Roman cargo vessel, probably a corbita of ca. 300 tons. The ship yielded remains of the hull planks. The hull was made using mortise and tenon joints and the planks were pinned with copper nails. This proved that the ship had been built by the Romans.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000519.gif\" alt=\"A Roman corbita.\" width=\"700\" height=\"736\"> <figcaption class=\"img-description\">A Roman corbita.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>At least one plank of the ship was dated to 220 BC +/- 43. Whether the ship itself was also built in this period or the sample comes from a reused plank is unclear.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Archeologie online<br /><a href=\"https://archeologieonline.nl/nieuws/marmeren-hoofd-hercules-opgedoken-uit-2000-jaar-oud-scheepswrak-bij-antikythera\">Marmeren hoofd Hercules opgedoken uit 2.000 jaar oud scheepswrak bij Antikythera</a></li><li><a href=\"https://antikythera.org.gr/\">Return to Antikythera</a></li></ul></div>\n",
+ "code": "antikythera-wreck",
+ "country": "Greece",
+ "countrycode": "GR",
+ "created_on": "2011-06-06 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-80",
+ "firstyearend": null,
+ "id": "277",
+ "lastdate": null,
+ "lastyear": "-70",
+ "lastyearend": "-60",
+ "lat": "35.8845899",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Antikythera, Greece",
+ "lon": "23.3147110",
+ "modified_on": "2026-07-14 09:48:40",
+ "name": "Antikythera wreck",
+ "type": "wreck"
+}

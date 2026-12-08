@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The two ships - the Dutch 'Schakerloo', 28 guns, and the British 'Tiger', 46 guns, under the command of Thomas Harman - anchored in the bay within hours of each other on 22 February. It is probable that the Dutch captain, Passchier de Witte, had come into the neutral port to avoid meeting the heavily armed British ship coming from Tangier. Coincidentally, the Dutch flagship of Admiral Cornelis Evertsen was also in port being careened (having her hull cleaned of marine growth) and the he advised de Witte to challenge Harman to fight.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: fregat 5th rate<br>Gebouwd: Veere, Zeeland<br>Eigenaar:/Owner: adm. Zeeland<br>Complement: 105 crew, 30 soldaten<br>Master: Jan Krijnsen (1661-1673), Passchier de Witte<br>Armament: 28</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Passchier de Witte</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Three deck forum<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=12080\">Dutch Fifth Rate ship 'Schakerloo' (1661)</a></li><li>RMG<br /><a href=\"https://www.rmg.co.uk/collections/objects/rmgc-object-11812\">HM Ship 'Tiger' Taking the 'Schakerloo' in the Harbour of Cadiz, 23 February 1674</a></li></ul></div>\n",
+ "code": "schakerloo",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-04-01 13:24:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1661",
+ "firstyearend": null,
+ "id": "1278",
+ "lastdate": "1674-02-23",
+ "lastyear": "1674",
+ "lastyearend": null,
+ "lat": "36.5414832",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cadiz, Spain",
+ "lon": "-6.2567825",
+ "modified_on": "2025-12-19 14:02:04",
+ "name": "Schakerloo",
+ "type": "wreck"
+}

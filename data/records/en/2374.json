@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Battle of Cap de la Roque was a naval battle that took place on May 22, 1703 between a Dutch convoy protected by captain Roemer Vlack and a French squadron under Alain Emmanuel de Co&euml;tlogon, during the War of the Spanish Succession.</p> <p>On board the Vainqueur, Co&euml;tlogon, with four other ships Le Monarque, L'&Eacute;ole, L'Orgueilleux and La Couronne, he defeated five Dutch ships: Muydenberg, Roosenda&euml;l, Rotterdam, Reschermer, and Gaasterlandt. But the victory was not complete, and the Dutch convoy escaped.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Vlacq, Roemer</td></tr><tr><th scope=\"row\">People on board</th><td>210</td></tr><tr><th scope=\"row\">Length</th><td>134 &frac34; feet (41.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>36 &frac12; feet (11.1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://military.wikia.org/wiki/Battle_of_Cap_de_la_Roque\">Battle of Cap de la Roque</a></li><li>De Jonge, J.C.  (1859)<br /><em>Geschiedenis van het  Nederlandsche Zeewezen Deel III. p 616, e.v.</em><br />Keuzeman, Haarlem</li></ul></div>\n",
+ "code": "muiderberg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-16 17:06:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1693",
+ "firstyearend": null,
+ "id": "2374",
+ "lastdate": "1703-05-22",
+ "lastyear": "1703",
+ "lastyearend": null,
+ "lat": "38.7826183",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cabo da Roca, Portugal",
+ "lon": "-9.5064354",
+ "modified_on": "2026-08-06 13:17:34",
+ "name": "Muiderberg",
+ "type": "wreck"
+}

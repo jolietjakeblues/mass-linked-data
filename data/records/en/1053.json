@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: cargo vessel steam<br>Built: Deutsche Werft A.G., Hamburg, Germany<br>Owner: N.V. Scheepvaart Maatschappij 'Millingen', Rotterdam, NL<br>Dimensions: 391.50 x 50.30 x 26.90 Feet (British) Registered<br>Tonnage: 4368<br>Propulsion: Steam, Triple Expansion, Power: 2300<br>Speed: 10<br>Complement:<br>Master: A. Feijes</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>22 crew members were killed.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 71</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=958\">Maritiem Historische Data ID 958</a></li></ul></div>\n",
+ "code": "beursplein",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-14 12:45:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1920",
+ "firstyearend": null,
+ "id": "1053",
+ "lastdate": "1941-02-26",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "54.6717133",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "West of Ireland, Ireland",
+ "lon": "-14.5590815",
+ "modified_on": "2025-06-09 13:39:01",
+ "name": "SS Beursplein",
+ "type": "wreck"
+}

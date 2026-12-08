@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Coaster Safe left Antwerpen on&nbsp;12-10- 1939 for a voyage to Riga.</p> <p>The ship is missing since 19 October 1939 when presumably she sailed into&nbsp;a minefield near Jutland. All seven crew members died.</p> <p>On board were:&nbsp;Captain Jacob Salomons (28)&nbsp;from Groningen,&nbsp;Helmsman&nbsp;L. Wijbrands Azn (27) from Stavoren,&nbsp;1st Machinist G.E. Heynsdijk (26) from Axel, 2nd Machinist L.F. Jetzes (37)&nbsp;from Veendam. Cook H. Merkus (28)&nbsp;from Wijnegem (Belgi&euml;), Sailor&nbsp;F.J.A, Brinkmans&nbsp;from Bruggenhout (Belgi&euml;)&nbsp;and Light&nbsp;sailor J. Lareida&nbsp;(26)&nbsp;from Thalwil (Zwitserland))</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: cargo vessel, coaster</p> <p>Built:&nbsp;N.V. Scheepsbouwbedrijf v/h Th. J. Fikkers, Foxhol, Groningen, 1939<br>Owner: Jacob Salomons</p> <p>Length 1: 44.60 Meters Length overall (Loa)<br>Beam: 7.50 Meters Breadth, moulded<br>Depth: 3.00 Meters Depth, moulded<br>Draught: 2.85 Meters Draught, maximum</p> <p>Gross Tonnage: 376.00</p> <p>Propulsion: Engine, oil, 2-stroke single-acting <br>Cylinders: 5<br>Power: 300 pk<br>Speed: 10</p> <p>Complement 7<br>Master:&nbsp;Jacob Salomons</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jacob Salomons</td></tr><tr><th scope=\"row\">People on board</th><td>7</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>marhisdata.nl<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=5657\">Ship ID 5657</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1930-1939%7C1939%7C&amp;facets%5Btype%5D%5B%5D=artikel&amp;query=%22ms+Safe%22&amp;coll=ddd&amp;sortfield=datedesc&amp;identifier=ddd:010018773:mpeg21:a0241&amp;resultsidentifier=ddd:010018773:m\">Het Vaderland : staat- en letterkundig nieuwsblad</a></li></ul></div>\n",
+ "code": "safe",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-02 11:59:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1939",
+ "firstyearend": null,
+ "id": "838",
+ "lastdate": "1939-10-08",
+ "lastyear": "1939",
+ "lastyearend": null,
+ "lat": "53.6667747",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Sea",
+ "lon": "6.3204347",
+ "modified_on": "2025-12-15 13:05:07",
+ "name": "Safe",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Heijink",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In March 1956, <em>MS Admiralengracht</em> was on her way from Antwerp to London, loaded with construction iron, lead and general cargo. On March 15th, the vessel anchored near Zeebrugge in thick fog. Around 2:25 AM, the English steamship <em>Dewsbury</em> collided with her. The first officer of the<em> Admiralengracht</em> was on deck. When he saw the lights of the British vessel, he realised that a collision could not be avoided and waked up the crew members who were sleeping. As he did so, the collision happened. The <em>Admiralengracht</em> immediately started heeling to starboard. All on board, eleven crew and the pilot, were saved and taken on by the <em>Dewsbury</em>, although they were poorly cared for. The survivors disembarked in Vlissingen. The inspector of the Dutch 'Raad voor de Scheepvaart' was surprised that the <em>Dewsbury</em>, which was equipped with radar, had apparently not noticed the <em>Admiralengracht</em>. The captain of the <em>Dewsbury</em> had seen the echo of the <em>Admiralengracht</em> on the radar screen, but thought this was a buoy.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>J. van Hoven</td></tr><tr><th scope=\"row\">People on board</th><td>12</td></tr><tr><th scope=\"row\">Power</th><td>500 hp</td></tr><tr><th scope=\"row\">Speed</th><td>11 knots ~ 13 mph (20 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>191 feet (58.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>28 &frac34; feet (8.8 m)</td></tr><tr><th scope=\"row\">Draft</th><td>9 &frac34; feet (3 m)</td></tr><tr><th scope=\"row\">Beam</th><td>28 &frac34; feet (8.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>335 ton</td></tr><tr><th scope=\"row\">Displacement</th><td>449 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Between 1956 and 1960, a large part of the wreck was cleared. During a survey in 1988, parts of the Admiralengracht turned out to be in location.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Agentschap Onroerend Erfgoed<br /><a href=\"http://www.maritieme-archeologie.be/WK_Ship_GenView.aspx?ObjCId=1761&amp;type=1&amp;utype=guest\">Admiralengracht MS</a></li><li>Stichting Maritiem-Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=70\">Admiralengracht - ID 70</a></li><li>Dirk Termote en Tomas Termote (2009)<br /><em>Schatten en scheepswrakken: boeiende onderwaterarcheologie in de Noordzee</em><br />z.p., Schuyt</li></ul></div>\n",
+ "code": "ms-admiralengracht",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-31 16:41:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1952",
+ "firstyearend": null,
+ "id": "1523",
+ "lastdate": "1956-03-15",
+ "lastyear": "1956",
+ "lastyearend": null,
+ "lat": "51.3732330",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Belgium",
+ "lon": "3.1990170",
+ "modified_on": "2025-06-10 16:50:25",
+ "name": "MS Admiralengracht",
+ "type": "wreck"
+}

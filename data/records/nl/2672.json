@@ -1,9 +1,9 @@
 {
  "author": "Sergio José López Martín",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In de haven van Porto Cristo (Mallorca) is een schip uit de Romeinse tijd opgegraven in 2016.</p> <p>Het wrak was al 50 jaar eerder ontdekt.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://sketchfab.com/3d-models/underwater-pecio-de-ses-llumetes-porto-cristo-e65690fcb07043c68215ad53dd72cd70\">3D model.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In de haven van Porto Cristo (Mallorca) is een schip uit de Romeinse tijd opgegraven in 2016.</p> <p>Het wrak was al 50 jaar eerder ontdekt.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://sketchfab.com/3d-models/underwater-pecio-de-ses-llumetes-porto-cristo-e65690fcb07043c68215ad53dd72cd70\">3D model</a></li></ul></div>\n",
  "code": "ses-llumetes",
- "country": null,
- "countrycode": null,
+ "country": "Spanje",
+ "countrycode": "ES",
  "created_on": "2021-10-13 16:56:00",
  "deleted_on": null,
  "feet": "feet",
@@ -21,7 +21,7 @@
  },
  "location": "Porto Cristo, Mallorca, Spanje",
  "lon": "3.3505898",
- "modified_on": "2025-06-14 18:46:44",
+ "modified_on": "2026-02-05 13:12:15",
  "name": "Ses Llumetes",
  "type": "wreck"
 }

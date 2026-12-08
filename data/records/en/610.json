@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Cattenbau</em> was a small yacht from a fleet of admiral Cornelis Jol of the Dutch West India Company (WIC). His nickname was 'peg leg' since his leg needed to be removed when he was wounded in battle and was replaced with a wooden leg. The <em>Cattenbau</em> could be used as a fireship.</p> <p>The name Cattenbau can also be spelled as Kattenbou. It could be a reference to Kattenburg (a shipyard in Amsterdam), which is often abbreviated or sloppily noted as Kattenb., Kattenburch, or phonetically as Kattanbau(w).</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004204.png?modifiedon=1718893555\" alt=\"An illustration in black and white of a number of sailing ships engaged in a fight.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">Detail of a print depicting the battle of Agosta in 1767, anonymous, 1687-1699. A small Dutch yacht is shown in the foreground.</figcaption> </figure> <p>Jol made nine voyages across the Atlantic for the WIC. In 1640 his fleet was involved in the Second Battle of Salvador da Bahia in Brazil,in which 27 Portuguese sugar mills were destroyed. After this they went on to plunder Spanish settlements in the Bay of Matanzas in Cuba. It is around this time that his fleet was caught in a violent storm, and on 11 September 1640 the <em>Cattenbau</em> stranded near Havana. The crew was rescued and imprisoned in Havana.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004228.jpg\" alt=\"A print in black and white of a naval battle in a bay.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">The capture of the Silver Fleet by Piet Hein in 1628, anonymous after a print of Claes Jansz. Visscher (II), 1651-1652. This is a different, and more famous, WIC action in the Bay of Matanzas.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: yacht, fitted as a fireship The Cattenbau was designed as a so-called fireship filled with highly combustible material. In battle a fireship was intended to ram enemy ships and set them on fire, sacrificing the ship in the process. It took much courage from the crew, who had to leave the ship at exactly the right time.</p> <p>Tonnage: 25 tons/50 <em>last</em></p> <p>Crew: 15 sailors and 5 soldiers</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003391.jpg?modifiedon=1705654483\" alt=\"Drawing in black and white of a fireship laying a ship aboard to port, viewed from the port bow.\"> <div class=\"img-source\">National Maritime Museum, Greenwich</div> <figcaption class=\"img-description\">Scetch for a painting by Willem van de Velde the Younger, depicting an attack with a fireship, possible date 1692.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Harmansen, Harman</td></tr><tr><th scope=\"row\">Tonnage</th><td>25 ton (13 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck has not been found and possibly remains <em>in situ</em>.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Archivo General de Indias., Audiencia de Santo Domingo.<br /><a href=\"https://www.cultura.gob.es/cultura/areas/archivos/mc/archivos/agi/portada.html\">ref. no. Legajo: 101. No.: 143B., pp Fecha: 11 de septiembre de 1640.</a></li><li>Nationaal Archief, Oude West-indische Compagnie<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.01/invnr/%40A..?query=1.05.01.01&amp;search-type=inventory&amp;start=0&amp;searchAfter=1%2C%40A..\">ref. no. 1.05.01.01, 68, 1567, pp fol. 123</a></li><li>Nationaal Archief, Oude West-indische Compagnie<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.01/invnr/%40A..?query=1.05.01.01&amp;search-type=inventory&amp;start=0&amp;searchAfter=1%2C%40A..\">ref. no. 1.05.01.01, 55,35,134</a></li><li>Wright, I. A.https://www.delpher.nl/nl/boeken/view?coll=boeken&amp;identifier=MMKB05:000038084:00092 (1934)<br /><a href=\"https://www.delpher.nl/nl/boeken/view?coll=boeken&amp;identifier=MMKB05:000038084:00092\">Nederlandsche zeevaarders op de eilanden in de Caraïbische zee en aan de kust van Columbia en Venezuela gedurende de jaren 1621-1648(9)..., II</a><br />pp 45</li></ul></div>\n",
+ "code": "nlwcw03",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-03-28 13:08:25",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1630",
+ "firstyearend": null,
+ "id": "610",
+ "lastdate": "1640-09-13",
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "23.0938334",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "La Habana, Jaimanitas, Cuba",
+ "lon": "-82.4874072",
+ "modified_on": "2026-09-26 10:03:11",
+ "name": "Cattenbau",
+ "type": "wreck"
+}

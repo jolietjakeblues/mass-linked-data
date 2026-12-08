@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship <em>Kampen</em> (or <em>Campen</em>) set sail heading for Batavia in the Dutch East Indies on 12 October 1627. It was her maiden voyage. The ship was lost on the treacherous Needles at the Island of Wight in the UK. The crew of 160 sailors, soldiers and merchants reached the land safely. They had succeeded in taking with them all but two chests of silver coins on board. But still, much of the cargo remained on board, providing us with a view of what the cargo of such a ship contained.</p> <p>In the years 1627 and 1628, a part of the coins on board the wreck was salvaged from the site by Dutchman Jacob Johnson. He was known within the Company as Jacob the Diver, as he was the person who tried to salvage shipwrecks and their artifacts around British coasts.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000760.jpg\" alt=\"See with ice mountains in it.\"> <figcaption class=\"img-description\">Needles of Wight.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000761.jpg\" alt=\"The Needles depicted by Isaac Taylor in 1759\"> <figcaption class=\"img-description\">The Needles as depicted by Isaac Taylor in 1759.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The <em>Kampen .</em>&nbsp;It carried about 30 guns.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>160</td></tr><tr><th scope=\"row\">Tonnage</th><td>300 ton (150 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The <em>Kampen</em> sank just south of the Needles. Shortly after the wreck Dutch salvor Jacob the diver and local merchant Robert Newland began to explore the wreck. They handed five cannons, 6600 kilograms of lead and 2635 coins to the authorities.</p> <p>The vessel was rediscovered in June 1979 at the Needles near the Island of Wight. Not much was left of the ship. However, some of its cargo still remained at the site of the wreck. During the expeditions that followed its discovery in 1979, some of the ship&rsquo;s cargo was found. Lead ingots and about 8000 coins were part of the cargo finds. The coins consisted of Reales and Lion Coins (<em>Leeuwendaalders</em>). Lead was a common item of commerce in the 17th century.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000762.jpg\" alt=\"Needles of isle of Wight\"> <figcaption class=\"img-description\">Needles of the Isle of Wight.</figcaption> </figure> <h2>The lion coin</h2> <p>The <em>Leeuwendaalder</em> is one of the oldest silver 'coins' in the world and has served as a model for many coins in many countries. The <em>Leeuwendaalder</em> is the first coin that was minted autonomously by the Seven Provinces. The <em>Leeuwendaalder</em> represents the independence of the Seven Provinces who oppose the power of their Spanish ruler and is a sign of strength through unity.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000759.jpg\" alt=\"Example of Leeuwendaalder coin\"> <figcaption class=\"img-description\">Example of Leeuwendaalder coin.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/7345/file/NL-HaNA_1.04.02_7345_0377?eadID=1.04.02&amp;unitID=7345&amp;query=7345\">uitreis boek, 1.04.02/invnr/4932</a></li><li>Larn, Richard (ed.) (1985)<br /><em>The wreck of the Dutch East Indiaman Campen on the Needles rocks, Isle of Wight, 1627, part 1,22</em><br />The International Journal of Nautical Archaeology and Underwater Exploration vol. 14, no. 2 (May 1985)<br />pp 1,31-97-118</li></ul></div>\n",
+ "code": "kampen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-10-15 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1624",
+ "firstyearend": null,
+ "id": "340",
+ "lastdate": "1627-10-21",
+ "lastyear": "1627",
+ "lastyearend": null,
+ "lat": "50.6619714",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Needles of Wight, United Kingdom",
+ "lon": "-1.5898007",
+ "modified_on": "2025-06-21 19:41:45",
+ "name": "Kampen",
+ "type": "wreck"
+}

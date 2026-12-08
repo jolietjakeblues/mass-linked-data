@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Na brand te Palermo vergaan.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Armament: 36</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "kleine-eendracht",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-09 10:16:56",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1675",
+ "firstyearend": null,
+ "id": "2209",
+ "lastdate": null,
+ "lastyear": "1676",
+ "lastyearend": null,
+ "lat": "38.1205399",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Palermo, Italy",
+ "lon": "13.4093285",
+ "modified_on": "2025-06-11 19:05:24",
+ "name": "Kleine Eendracht",
+ "type": "wreck"
+}

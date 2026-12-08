@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><figure class=\"img-wrapper mce-content-body mceContentBody\"><img class=\"enlarge\" src=\"/photos/l/00004798.jpg?modifiedon=1790584971\" alt=\"\"> <div class=\"img-source\">RAZ_L105-190</div> <figcaption class=\"img-description\">Detail uit de lijst van verongelukte of genomen schepen van de WIC kamer Zeeland.</figcaption> </figure> <p>The <em><strong>Justitia</strong></em> was purchased by the Zeeland chamber of the WIC in 1707. Originally named <em>De Gouden Eendracht</em>, the ship was outfitted for the triangular trade. It was lost off the coast of Dover during the return voyage in 1708.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004798.jpg?modifiedon=1790584971\" alt=\"\"> <div class=\"img-source\">RAZ_L105-190</div> <figcaption class=\"img-description\">Detail uit de lijst van verongelukte of genomen schepen van de WIC kamer Zeeland.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Nationaal Archief, NWIC 1.05.01.02<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/2/file/NL-HaNA_1.05.01.02_2_0152\">ref. no. 2, pp 132_152</a></li></ul></div>\n",
+ "code": "justitia",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-09-26 17:34:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4451",
+ "lastdate": null,
+ "lastyear": "1708",
+ "lastyearend": null,
+ "lat": "51.1531871",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Goodwin sands, Dover, United Kingdom",
+ "lon": "1.4224632",
+ "modified_on": "2026-09-30 09:16:12",
+ "name": "Justitia",
+ "type": "wreck"
+}

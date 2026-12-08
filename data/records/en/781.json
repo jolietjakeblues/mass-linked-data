@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Wrecked near Pulao Tioman Malaysia, 7- June 1670.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Bought in 1667/68 in Amsterdam</p> <p>VOC Chamber: Amsterdam</p> <p>Tonnage: 160, 80 last</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Not found.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91573\">Details of voyage 1080.1 from Texel to Colombo</a></li><li><a href=\"https://archive.org/details/daghregistergeh00kologoog/page/n191/mode/2up?q=Vredenburg\">Dagregister 26-10-1670</a></li></ul></div>\n",
+ "code": "vredenburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-02 11:30:04",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1666",
+ "firstyearend": null,
+ "id": "781",
+ "lastdate": "1670-06-07",
+ "lastyear": "1670",
+ "lastyearend": null,
+ "lat": "2.9744131",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "16 mijl t.n.v. Pulao Tioman, Malaysia",
+ "lon": "104.1655961",
+ "modified_on": "2024-11-25 11:45:43",
+ "name": "Vredenburg",
+ "type": "wreck"
+}

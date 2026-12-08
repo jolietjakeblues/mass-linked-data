@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Eibergen</strong></em> departed on May 23, 1941 from Newcastle-on-Tyne in convoy OB-327 to West Africa. On June 3, 1941, she - the convoy was scattered 600 miles north-east of the Azores - was torpedoed by the German U-boat <em><strong>U 75</strong></em> and sank. 4 people on the <em><strong>Eibergen</strong></em> lost their lives.</p> <p>The U-boat had chased the ship for more than 9 hours, missed with a first torpedo at 02:37 hours and then a spread of two torpedoes at 02:53 hours before hitting the ship with the fourth.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Cargo vessel<br>Built: Wm. Pickersgill &amp; Sons Ltd, Sunderland<br>Owner: N.V. Zuid Hollandsche Scheepvaart Mij<br>Dimensions: 391 x 52 x 29 voet <br>Tonnage: 4801 <br>Propulsion: Steam, Triple Expansion, 1800 pk<br>Speed: 11<br>Complement: 39, 4 casualties<br>Master: R. Hilbrandie</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=1949\">Maritiem Historische Data ID 1949</a></li><li><a href=\"https://uboat.net/allies/merchants/ship/966.html\">U boat.net</a></li><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 96</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li></ul></div>\n",
+ "code": "eibergen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-04 11:26:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1914",
+ "firstyearend": null,
+ "id": "1114",
+ "lastdate": "1941-06-03",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "47.9232129",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantic Ocean",
+ "lon": "-31.8867145",
+ "modified_on": "2025-06-09 16:29:59",
+ "name": "SS Eibergen",
+ "type": "wreck"
+}

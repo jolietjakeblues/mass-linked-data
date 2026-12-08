@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>he OOSTEREEM flew the Prussian flag. The ship was bound for China; on 21-01-1783, however, it ran aground at Goodwin's Sand and was wrecked. 4406/- Is the second voyage of this ship, which during the preceding voyage (4184/8014) was called VENUS.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: retourschip<br>Built: Amsterdam? 1771<br>Owner: hired by VOC kamer Amsterdam<br>Length: 150<br>Tonnage: 575 last<br>Complement: 331<br>Master: Axel Land</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95457\">DAS 4406.2</a></li></ul></div>\n",
+ "code": "oostereem",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-05-15 09:57:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1771",
+ "firstyearend": null,
+ "id": "1314",
+ "lastdate": "1783-01-21",
+ "lastyear": "1783",
+ "lastyearend": null,
+ "lat": "51.3119449",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Goodwin Sands, United Kingdom",
+ "lon": "1.4625549",
+ "modified_on": "2024-07-26 11:02:24",
+ "name": "Oostereem",
+ "type": "wreck"
+}

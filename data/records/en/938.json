@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>De schepen Nassau, Frederik Hendrik, Nijmegen, Wezel en Galias hebben op de terugreis in april 1632 een hergebruikte Engelse poststeen aan Kaap de Goede Hoop achtergelaten. Onder deze stenen werden brieven gelegd bestemd voor de uitgaande schepen. De tekst op de steen verwees naar de brieven. Deze bijzondere steen bevindt zich nu in het Suid-Afrikaanse Kultuurhistoriese Museum in Kaapstad.</p> <p>In augustus 1632 is de Nijmegen verloren gegaan bij het Borkumer Rif. Een deel van de lading zal geborgen zijn; \" noten uyt 't verongelukte schip Nimwegen geborgen zijnde (Pieter van Dam p. 184).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Amsterdam, 1629<br>Owner: VOC Chamber Amsterdam<br>Tonnage: 550<br>Complement: 225<br>Master: Adamsz., Dirk</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Dirck Adamsz.</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/96049\">Details of voyage 5221.1 from Batavia</a></li><li>Pieter van Dam<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/vandam/#page=193\">Pieter van Dam’s Beschryvinge van de Oostindische Compagnie 1639-1701</a><br />Huygens ING</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/315/file/NL-HaNA_1.04.02_315_0413?eadID=1.04.02&amp;unitID=315&amp;query=315\">NA 1.04.02 315,  Scan 413</a></li></ul></div>\n",
+ "code": "nijmegen-1629",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-20 11:12:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1629",
+ "firstyearend": null,
+ "id": "938",
+ "lastdate": "1632-08-15",
+ "lastyear": "1632",
+ "lastyearend": null,
+ "lat": "53.5672637",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Borkum riff, Germany",
+ "lon": "6.6845416",
+ "modified_on": "2025-05-19 09:32:10",
+ "name": "Nijmegen",
+ "type": "wreck"
+}

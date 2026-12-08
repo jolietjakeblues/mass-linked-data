@@ -1,0 +1,27 @@
+{
+ "author": "Leon Derksen",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Discovery</h2> <p>On the 31st of August 1985, several wooden fragments were found by Dutch fishermen in the IJsselmeer lake near the dike called <em>Afsluitdijk</em>. The location of these fragments were about 180 to 200 meters away from the lunchroom 'het Monument' which is located on this iconic dike. During a diving expedition it was determined that the fragments were that of a medium-sized wooden sailing vessel with a length of approx. 20 meters and a width of 4-6 meters. The fragments protrude about half a metre from the sand and the site has a depth of 7 metres. The site was already known amongst the local fishermen as the <em>Peperwrak</em> ('Pepper wreck'). Whether the name is a direct reference to the possible cargo is not known.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001382.jpg?modifiedon=1705654366\" alt=\"Lunchroom 'Het Monument', near where the wood fragments were found.\"> <div class=\"img-source\">Public Domain</div> <figcaption class=\"img-description\">Lunchroom 'Het Monument', near where the wood fragments were found.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Lenght: approximately 20 m.</p> <p>Width: 4-6 meters.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Akker van den, J., M. Manders, W. van der Wens, A. Zandstra (2007)<br /><em>Bundel Maritieme Vindplaatsen 1, p. 33</em></li></ul></div>\n",
+ "code": "pepper-wreck-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-02-12 15:23:46",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "604",
+ "lastdate": null,
+ "lastyear": "1900",
+ "lastyearend": null,
+ "lat": "52.9421833",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "IJsselmeer, Netherlands",
+ "lon": "5.1622009",
+ "modified_on": "2025-06-06 22:27:26",
+ "name": "Pepper wreck IJsselmeer",
+ "type": "wreck"
+}

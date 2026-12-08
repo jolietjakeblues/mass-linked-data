@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Roasaeus, Hendricus</td></tr><tr><th scope=\"row\">People on board</th><td>14</td></tr><tr><th scope=\"row\">Length</th><td>115 &frac14; feet (35.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>23 feet (7 m)</td></tr></tbody></table></div>\n",
+ "code": "brak-1649",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-13 09:45:41",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1649",
+ "firstyearend": null,
+ "id": "2229",
+ "lastdate": null,
+ "lastyear": "1666",
+ "lastyearend": null,
+ "lat": "51.2206474",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Banc des Flandres, Noordzee",
+ "lon": "1.8182373",
+ "modified_on": "2020-10-13 10:05:04",
+ "name": "Brak",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Cargo vessel<br>Built: N.V. C. van der Giessen &amp; Zonen Scheepswerven, Krimpen aan den IJssel (NL), 1929<br>Owner: N.V. Stoomvaart Maatschappij 'Oostzee', Amsterdam (NL)</p> <p>Tonnage: 5255.00 Gross tonnage<br>Propulsion: Steam, Quadruple Expansion</p> <p>Complement: 9 crew members were killed<br>Master: D. Bakker,</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "britsum",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-10 10:33:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1929",
+ "firstyearend": null,
+ "id": "901",
+ "lastdate": "1940-07-04",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "50.5641073",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "English Channel, Selsey, United Kingdom",
+ "lon": "-0.6201782",
+ "modified_on": "2025-06-08 21:19:16",
+ "name": "Britsum",
+ "type": "wreck"
+}

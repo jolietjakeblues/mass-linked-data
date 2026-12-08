@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Eendracht was the flagship of the admiralty of the Noorderkwartier.</p> <p>In 1622, the Eendracht was part of the so-called Nassau fleet of eleven ships o.l, .v. Jacques l'Hermite. The Nassau fleet was a joint venture of the States General and the VOC. The goal was the conquest of Peru, including the rich silver mines of Potosi (now Bolivia) and Portoviejo in Ecuador. An additional assignment was to catch the treasure fleet. The setup failed; Peru remained firmly in the hands of the Spanish and the treasure fleet was not seen.</p> <p>The Eendracht was lost in 1639 and was replaced that same year by the (Nieuwe) Eendracht.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: man-of-war<br>Built: 's lands werf Enkhuizen, 1619<br>Owner: Admiralty Noorderkwartier&nbsp;<br>Complement: 105 crew, 5 soldiers (1623)<br>Master: Hildebrand Gerbrandsz. Quast (1621)&nbsp;<br>Armament: 22</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan IJsbrandsz.</td></tr><tr><th scope=\"row\">People on board</th><td>110</td></tr><tr><th scope=\"row\">Length</th><td>130 feet (39.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>34 feet (10.4 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Voorbeijtel Cannenburg, W. (1964)<br /><em>De reis om de wereld van De Nassausche Vloot 1623-1626</em><br />Martinus Nijhof</li></ul></div>\n",
+ "code": "eendracht-1619",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-02 12:43:57",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1619",
+ "firstyearend": null,
+ "id": "2181",
+ "lastdate": null,
+ "lastyear": "1639",
+ "lastyearend": null,
+ "lat": "53.4618904",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee",
+ "lon": "3.9331055",
+ "modified_on": "2025-06-11 18:46:03",
+ "name": "Eendracht",
+ "type": "wreck"
+}

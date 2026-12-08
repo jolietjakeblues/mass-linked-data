@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Schonenberg</em></strong> was on a homeward-bound journey from Batavia with a general cargo, including porcelain and peppercorns, when she ran aground on the reef off Northumberland Point.</p> <p>The Schonenberg departed from Batavia for the Netherlands on September 26, 1722. Upon arriving at Cape Agulhas, South Africa, she ran aground on a reef near Northumberland Point.&nbsp;Skipper Van Soest was later suspected of intentionally running his ship aground. An attestation (statement) in the Amsterdam Archives at least supports the suspicion.</p> <p>One of the boys on board was Dirk de Vries (17 years old in 1724). He was Skipper Van Soest's personal servant and witnessed the skipper's actions immediately after the ship ran aground. According to De Vries, the skipper had taken a small package, which had been stored in a lead box (in a lectern) in the skipper's cabin, out of the box and put it in his own pocket.</p> <p><strong>Part of the cargo to the Cape<br></strong>After the grounding, a messenger was sent to the Cape Colony. The cargo was removed from the ship as much as possible. Eighteen men and the skipper stayed behind for this. After two months, three carts arrived from the Cape that took part of the cargo back to the Cape Colony.</p> <p>However, a large amount remained behind in the ship. Subsequently, the skipper returned to the ship three weeks later with five carts and 12 sailors (including the witness, who was still on board), who were also loaded up. One of the five carts was loaded with ammunition. Then, the empty ship was set on fire.</p> <p><strong>Part of the cargo disappeared</strong><br>And so they set off again for the Cape. A halt was made 12 miles before the Cape at the homestead of a certain Jacob van der Heijde. The four carts with valuable cargo were unloaded there. Only the wagon with the ammunition remained untouched. The valuable cargo was taken away and was never seen again.</p> <p>The accident cost no lives, and all one hundred people on board managed to reach land safely. Things did not end well for the cargo and the valuable diamonds on board.</p> <p><strong>Aftermath</strong><br>Skipper van Soest was dismissed from his position as skipper and departed for Europe on an English ship. Part of the cargo and crew also sailed to England.&nbsp;In England, witness de Vries saw a small walnut chest resurface: \"<em>with stones the size of peas</em>.\" These diamonds eventually arrived in Amsterdam with the skipper.</p> <p>This is an example of smuggling, tampering with the cargo, and concealing the valuable secret extra cargo (diamonds) that the skipper was able to pocket due to the disaster, despite the strict rules and controls of the VOC.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Albert van Soest</td></tr><tr><th scope=\"row\">People on board</th><td>100</td></tr><tr><th scope=\"row\">Tonnage</th><td>800 ton (400 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Some of the remains from the <em>Schonenberg</em>, which include ceramics and cannons, are kept at the Shipwreck Museum in Bredasdorp. The site was worked on by J Herbert, who wrote a book on the <em>Schonenberg</em>.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bruijn et al. (eds)<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97406\">DAS 6541.2</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/72/file/NL-HaNA_1.11.06.18_72_0178?eadID=1.11.06.18&amp;unitID=72&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap , 24-11-1722</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives</a><br />SAHRA</li><li>Stadsarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/311.1.3/start/410/limit/10/highlight/10\">ref. no. 9074, pp 420-423</a></li></ul></div>\n",
+ "code": "schonenberg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-13 12:07:51",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1717",
+ "firstyearend": null,
+ "id": "1531",
+ "lastdate": "1722-11-20",
+ "lastyear": "1722",
+ "lastyearend": null,
+ "lat": "-34.8135117",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cape Agulhas, South Africa",
+ "lon": "20.0595861",
+ "modified_on": "2026-04-01 18:51:58",
+ "name": "Schonenberg",
+ "type": "wreck"
+}

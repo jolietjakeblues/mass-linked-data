@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Yacht Nieuwendam, coming from Bima to Makassar, laden with sappanwood, met with an accident on the Postillion Islands. Crew and the cargo were saved&rsquo; (DG 25-10-1670 pg.181).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92093\">DAS 0976.1</a></li><li>Dam, Pieter van<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/vandam/#page=519&amp;accessor=searchText&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=1\">Beschrijvinge van de Oostindische Compagnie 1639-1701</a></li><li><a href=\"https://archive.org/details/daghregistergeh00kologoog/page/362/mode/2up?q=Nieuwendam\">Daghregister 30-12-1670, 363</a></li></ul></div>\n",
+ "code": "nieuwendam",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-04-13 10:54:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1662",
+ "firstyearend": null,
+ "id": "1293",
+ "lastdate": "1670-10-01",
+ "lastyear": "1670",
+ "lastyearend": null,
+ "lat": "-6.6432266",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Sumanga , , Indonesia",
+ "lon": "118.9407640",
+ "modified_on": "2026-01-19 11:08:58",
+ "name": "Nieuwendam",
+ "type": "wreck"
+}

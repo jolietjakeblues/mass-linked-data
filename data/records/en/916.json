@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The DEIC Duinenburg made between 1759- 1773 5 voyages to the East Indies. <br>The Duinenburg left Batavia 30-1-1773 on her last voyage to the Netherlands. She arrived at Capetown 3-5-1773. Duinenburg left the cape 26-5-1773 and was never heard of again.</p> <p>Probably she was wrecked somewhere in the Atlantic Ocean.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Middelburg , Zeeland 1757<br>Master: Thomasz., Pieter (1773)<br>Tonnage: 550 last (<a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/98728\">DAS</a>)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>150 feet (45.7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/98728\">DAS 7883.5</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4935/file/NL-HaNA_1.04.02_4935_0200?eadID=1.04.02&amp;unitID=4935&amp;query=4935\">NL-HaNA_1.04.02_4935_0200</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000244.jpg\">NA 1.04.11.01.01. 551-41, Lijst van alle zoodanige Schepen</a></li></ul></div>\n",
+ "code": "duinenburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-12 08:52:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1770-01-01",
+ "firstyear": "1770",
+ "firstyearend": null,
+ "id": "916",
+ "lastdate": null,
+ "lastyear": "1773",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantic Ocean",
+ "lon": null,
+ "modified_on": "2024-09-26 12:34:10",
+ "name": "Duinenburg",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Eendracht was stranded in de bay of Plymouth in 1690. The ship had been under the command of Johan Snellen since 1689.</p> <h2>The Dutch War</h2> <p>The ship was Michiel de Ruyter's flagship during the expedition to Sicily to aid Spain against the French fleet in 1675-76.</p> <p>Two naval battles were fought off Sicily against the French fleet under Admiral Duquesnes. The first battle took place on January 8, 1676 near Palermo, where the Dutch lost De Essen and The Kleine Eendracht). But the battle remained undecided.</p> <p>The second battle took place on April 22 at Augusta harbor in the shadow of Mount Etna. This battle also ended strangely undecided. Early on during the battle, Admiral De Ruyter was hit by a cannonball that tore off his leg. He died on board hours later. Vice Admiral Duquesnes called off the battle in piety for the deceased admiral.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: ship of the line, 1 rate<br>Built: yard in Rotterdam by Jan Salomonsz. van den Tempel, 1666<br>Master: Aert Janszoon van Nes, Johan Snellen (1689-90)<br>Armament: 76-80</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Snerllen, Johan</td></tr><tr><th scope=\"row\">People on board</th><td>350</td></tr><tr><th scope=\"row\">Length</th><td>160 feet (48.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>42 &frac34; feet (13 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=810\">Three decks forum</a></li><li><em>Nederlands Instituut voor Militaire Historie (NIMH)</em></li></ul></div>\n",
+ "code": "eendracht-1666",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-10 19:04:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1666",
+ "firstyearend": null,
+ "id": "1046",
+ "lastdate": "1690-01-04",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "50.3315386",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Plymouth, United Kingdom",
+ "lon": "-4.1344299",
+ "modified_on": "2025-06-10 11:26:58",
+ "name": "Eendracht",
+ "type": "wreck"
+}

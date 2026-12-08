@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: flute ship<br>Built: DEIC Oostenburg yard in Amsterdam, 1709<br>Owner: VOC chamber van Amsterdam <br>Length 130 voet<br>Tonnage: 304, 608 ton<br>Complement: 70<br>Master:&nbsp;Pieter Bitter</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pieter Bitter</td></tr><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/97377\">DAS 6512.4</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000142.jpg\">NA-1.11.01.01-551, Lijst van alle zoodanige Schepen in soorten als bij de Generale Oostindische Compagnie zijn gemaekt oft gekocht als gehuurt alsmede waer oft de zelfde zijn agter gebleven ofte verongelukt als genoomen en verbrand, vermist of</a></li></ul></div>\n",
+ "code": "rijnestein",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-18 12:09:51",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1709",
+ "firstyearend": null,
+ "id": "1223",
+ "lastdate": null,
+ "lastyear": "1722",
+ "lastyearend": null,
+ "lat": "-20.3003586",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan",
+ "lon": "57.2497559",
+ "modified_on": "2024-08-12 17:00:19",
+ "name": "Rijnestein",
+ "type": "wreck"
+}

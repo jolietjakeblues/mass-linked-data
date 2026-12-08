@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: pilot vessel<br>Built: Machinefabriek &amp; Scheepswerf P. Smit Jr., Rotterdam, 1917<br>Owner Ministerie van Marine<br><br>Dimensions: 42.3 x 7.3 x 4.55 m <br>Tonnage: 460 disp (surf) <br>Propulsion: steam, power: 525 h.p. (rhp) <br>Speed: 10.5 knots</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "stoomloodsvaartuig-14",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-11-22 12:40:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1917",
+ "firstyearend": null,
+ "id": "890",
+ "lastdate": "1918-02-15",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "51.7463829",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Steenbanken near Kop van Schouwen, Netherlands",
+ "lon": "3.6914063",
+ "modified_on": "2025-06-08 21:11:59",
+ "name": "Stoomloodsvaartuig no. 14",
+ "type": "wreck"
+}

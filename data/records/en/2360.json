@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Sunk by gunfire in the battle of Portland.</p> <p>Was involved in the major fights in 1652 at the outbreak of the First Dutch-Anglo war.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Owner: hired, directoraat Amsterdam, 1652<br>Armament: 36, 18 x 12 pds, 10x 8 pds , 4x 6 pds, 4x 4pds.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Sweers, Isaac</td></tr><tr><th scope=\"row\">People on board</th><td>142</td></tr><tr><th scope=\"row\">Length</th><td>130 feet (39.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>29 &frac34; feet (9.1 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender, J. (2014)<br /><em>Dutch warships in the age of sail (1600-1714) p. 192</em><br />Seaforth Publ.</li></ul></div>\n",
+ "code": "engel-gabriel-1652",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-12-04 12:12:51",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1652",
+ "firstyearend": null,
+ "id": "2360",
+ "lastdate": "1653-02-28",
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "50.5176181",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Portland, United Kingdom",
+ "lon": "-2.3922729",
+ "modified_on": "2025-06-12 12:10:50",
+ "name": "Engel Gabriël",
+ "type": "wreck"
+}

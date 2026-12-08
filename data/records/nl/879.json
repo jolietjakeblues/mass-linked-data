@@ -1,14 +1,14 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De<em> <strong>Princesse Amelia</strong></em> vertrok begin 1647 uit Texel en arriveerde in mei 1647 in Nieuw Amsterdam. Petrus Stuyvesant, de nieuwe directeur-generaal van de kolonie was aan boord.</p> <p>De Amelia vertrok op 16 augustus 1647 naar Amsterdam. Geladen met 200.000 pond verfhout uit Cura&ccedil;ao en 14.000 beverhuiden.</p> <p>Er waren 107 mensen aan boord. De voorganger van Stuyvesant, Willem Kieft, was ook aan boord. Andere passagiers waren soldaten van de West-Indische Compagnie die onlangs vanuit Brazili&euml; en het Caribisch gebied in Manhattan waren aangekomen.</p> <p>De Princesse Amelia verging op 27 september 1647 voor de kust van Wales.</p> <p>Van de 107 passagiers werden er slechts 21 gered. Ook oud gouverneur Kieft verdronk. Het grootste deel van de lading ging verloren.</p> <p>Tijdens het bewind van Kieft speelden conflicten over de mate van zelfbestuur van de kolonisten; conflicten met de steeds meer oprukkende Engelsen; en conflicten met de Indianen. De indianen kregen het steeds moeilijker omdat zij door de blanken uit hun jachtgebieden werden verdreven.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>&nbsp;Type: Westindievaarder<br>Gebouwd: werf in Amsterdam, 1634<br>Eigenaar: WIC kamer Amsterdam</p> <p>Laadvermogen: 300 last (x 2 = ton)</p> <p>Bemanning: 102<br>Schipper: Jan Claesen Bol<br>Bewapening: 38</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.olivetreegenealogy.com/ships/nnship64.shtml\">Olive tree genealogie.</a></li><li><a href=\"https://en.wikipedia.org/wiki/Princess_Amelia_(1634_ship)#cite_note-island179-1\">Princess Amelia (wikipedia).</a></li></ul></div>\n",
- "code": "princesse-amelia-1647",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De<em>&nbsp;<strong>Prinses Amalia</strong> (Princesse Aemelia)</em> vertrok begin 1647 uit Texel en arriveerde in mei 1647 in Nieuw Amsterdam (het huidige New York). Peter (offici&euml;le naam Petrus) Stuyvesant, de nieuwe directeur-generaal van de kolonie, was aan boord.</p> <p>De Prinses&nbsp;<em>Amelia</em> vertrok op 16 augustus 1647 weer naar Amsterdam, geladen met 200.000 pond verfhout uit Cura&ccedil;ao en 14.000 beverhuiden.</p> <p>Er waren 107 mensen aan boord. De ontslagen voorganger van Stuyvesant, <a href=\"https://nl.wikipedia.org/wiki/Willem_Kieft\">Willem Kieft</a>, was een van hen. Andere passagiers waren soldaten van de West-Indische Compagnie die onlangs vanuit Brazili&euml; en het Caribisch gebied in Manhattan waren aangekomen.</p> <p>De <em>Prinses Amalia </em>verging op 27 september 1647 voor de kust van Wales. Van de 107 passagiers werden er slechts 21 gered. Ook oud gouverneur Kieft verdronk. Het grootste deel van de lading ging verloren.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Het schip wordt meestal verkort alleen Princesse genoemd in WIC documenten.<br>Bewapening: 38 kanonnen</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001397.jpg?modifiedon=1705654367\" alt=\"Prent van een driemast-zeilschip op zee met Nederlanse vlag.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">De Dubbele Arend, een WIC schip. Deel van een ets van Reinier Nooms, ca. 1650.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Bol, Jan Claesen</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.olivetreegenealogy.com/ships/nnship64.shtml\">Olive tree genealogie</a></li><li><a href=\"https://en.wikipedia.org/wiki/Princess_Amelia_(1634_ship)#cite_note-island179-1\">Princess Amelia (wikipedia)</a></li><li>stadsarchief Rotterdam, Notarissen Rotterdam<br /><a href=\"https://stadsarchief.rotterdam.nl/zoek-alles?mizig=435&amp;miadt=184&amp;miaet=918&amp;micode=18-392&amp;minr=28614229&amp;miview=ldt&amp;mialg=28614229\">ref. no. NL-RtSA_18_392_0101, pp 101</a></li></ul></div>\n",
+ "code": "prinses-amalia",
  "country": "Nederland",
  "countrycode": "NL",
  "created_on": "2019-11-06 10:06:08",
  "deleted_on": null,
  "feet": "feet",
  "firstdate": null,
- "firstyear": "1626",
+ "firstyear": "1634",
  "firstyearend": null,
  "id": "879",
  "lastdate": "1647-09-27",
@@ -21,7 +21,7 @@
  },
  "location": "Mumbles Head, Wales, Verenigd Koninkrijk",
  "lon": "-3.9660301",
- "modified_on": "2025-05-23 10:57:09",
- "name": "Princesse Amelia",
+ "modified_on": "2026-10-12 10:29:17",
+ "name": "Prinses Amalia",
  "type": "wreck"
 }

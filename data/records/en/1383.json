@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: armed merchantman<br>Owner: Brouwer, Cornelis Jansz.<br>Armament: 28</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Meijckes, Jan</td></tr><tr><th scope=\"row\">People on board</th><td>95</td></tr><tr><th scope=\"row\">Length</th><td>131 feet (39.9 m)</td></tr><tr><th scope=\"row\">Width</th><td>27 feet (8.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender, J.A. (2014)<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=1449\">Dutch warships in the age of sail, p. 206</a></li></ul></div>\n",
+ "code": "alexander",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-10 11:55:50",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1651",
+ "firstyearend": null,
+ "id": "1383",
+ "lastdate": "1652-08-05",
+ "lastyear": "1652",
+ "lastyearend": null,
+ "lat": "59.7807340",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Shetland, United Kingdom",
+ "lon": "-1.1425781",
+ "modified_on": "2026-01-22 15:39:00",
+ "name": "Alexander",
+ "type": "wreck"
+}

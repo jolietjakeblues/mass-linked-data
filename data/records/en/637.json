@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On May 22, 1758, the Akerendam, loaded with tea and other cargo, sunk on her home bound voyage, near the Azores as result of leakage.</p> <p>The crew was rescued and transferred to other ships of the return fleet, but the cargo was lost.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Akerendam is the name of an estate in Holland near Beverwijk.</p> <p>Built: 1743 VOC yard Amsterdam<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Graaf, Adriaan de</td></tr><tr><th scope=\"row\">Length</th><td>150 Amsterdam&nbsp;feet (42.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/98350\">Details of voyage 7505.5 from Batavia</a></li><li>het utrechts archief, Grothe familie , brieven J Loten<br /><a href=\"https://hetutrechtsarchief.nl/onderzoek/resultaten/archieven?mivast=39&amp;mizig=210&amp;miadt=39&amp;miview=inv2&amp;milang=nl&amp;misort=last_mod%7C%7Casc&amp;mizk_alle=1422&amp;micode=750#inv3t3\">ref. no. 1422,750, pp 69</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4935/file/NL-HaNA_1.04.02_4935_0177?eadID=1.04.02&amp;unitID=4935&amp;query=\">NA_1.04.02_4935_0177</a></li><li>Stadarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/358.1.51/start/350/limit/10/highlight/4\">ref. no. 11935, pp 354-355</a></li><li>Stadarchief Amsterdam, 5075<br /><a href=\"https://archief.amsterdam/inventarissen/scans/5075/358.1.51/start/410/limit/10/highlight/10\">ref. no. 11935, pp 420-421</a></li></ul></div>\n",
+ "code": "akerendam-sa",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-10 13:21:46",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1743",
+ "firstyearend": null,
+ "id": "637",
+ "lastdate": "1758-05-22",
+ "lastyear": "1758",
+ "lastyearend": null,
+ "lat": "38.2294362",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Azoren, t.h.v., Portugal",
+ "lon": "-24.1903999",
+ "modified_on": "2026-03-26 17:32:15",
+ "name": "Akerendam",
+ "type": "wreck"
+}

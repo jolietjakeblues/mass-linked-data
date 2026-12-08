@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Former passenger ship of the KNSM that was advanced by the Royal Dutch navy in changed into a submarine tender.</p> <p>The Colombia is escorted by HMS Genista and several aircraft of the RAF.<br>At 11h the German U-516 fires a spread of three torpedoes from a distance of 1500 meters and hits the Colombia just before the bridge in hold no. 2. The ship is abandoned immediately with the loss of eight men and sinks after 10 minutes about 45 miles South-East of East London.</p> <p>About 60 survivors in one whaleboat are picked up by an air-sea-rescue launch of the RAF. The remaining survivors are picked up by the Genista, after she has accomplished a counterattack. In the afternoon +/- 317 survivors arrive in East London.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: submarine tender, former passengership</p> <p>Yard: Smit jr, Rotterdam<br>Dimensions: 139.3 m x 18.75 m x 8.10 m<br>Tonnage: 14600 brt</p> <p><br>Propulsion: Two 4 stroke single acting Werkspoor engines, 8000 ipk/apk<br>Propellers 2<br>Speed 15.5 kts</p> <p>Complement: 273<br>Master :&nbsp;J. L. K. Hoeke<br><br>Armament: Guns 4 x 7.6 cm, 8 x 20 mm, 6 x 12.7 mm, 4 x 7.9 mm</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://www.dutchsubmarines.com/\">Dutch submarines</a></li><li><a href=\"https://www.wrecksite.eu/wreck.aspx?17740\">wrakkensite </a></li><li><a href=\"https://www.maritiemdigitaal.nl/\">Maritiem digitaal</a></li></ul></div>\n",
+ "code": "colombia",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-07-08 18:32:44",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1930",
+ "firstyearend": null,
+ "id": "801",
+ "lastdate": "1943-02-27",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "-33.0307719",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "East London SA, United Kingdom",
+ "lon": "28.1788329",
+ "modified_on": "2025-06-07 16:45:56",
+ "name": "Hr.Ms. Colombia",
+ "type": "wreck"
+}

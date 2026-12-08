@@ -1,0 +1,27 @@
+{
+ "author": "Remko van de Peppel",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Service</h2> <p>On April 1st 1910, the last German cruiser with steam engine propulsion - named <em>SMS Emden</em>, after its sponsor city - entered the <em>Kaiserliche Marine&nbsp;</em>(German Imperial Navy). The ship was assigned to the East Asian Station Tsingtao in Germany's Chinese Kiautschou colony, from where it would never return to the homeland.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000952.jpg\" alt=\"The SMS Emden, unknown photographer, 1910. Bundesarchiv, Inventory number DVM 10 Bild-23-61-13 / CC-BY-SA 3.0\"><div class=\"img-source\">Bundesarchiv</div><figcaption class=\"img-description\">SMS Emden in 1910.</figcaption></figure> <p>The ship's career during World War I was short, yet impressive. Under the command of captain Karl von M&uuml;ller, the<em> Emden</em>, disguised as the British <em>HMS Yarmouth</em> by means of a fake fourth smokestack, preyed on unescorted English merchant ships sailing the Indian Ocean. Its success caused a panic among Allied shipping agents in the area. Insurance prices increased dramatically, allowing the <em>Emden</em> to effectively shut down the Indian Ocean shipping on its own almost entirely. Increasing numbers of British, French and Russian cruisers were dispatched to hunt down the <em>Emden</em>, but von M&uuml;ller continually succeeded to elude them.</p> <h2>Demise</h2> <p>By&nbsp;the end of the first year of the war, the <em>Emden </em>had captured 31 mostly British vessels and with as many as 60 Allied cruisers in its trail, it had become the most hunted ship in the world. While legend grew, the <em>Emden'</em>s run finally came to an end on 9 November, when it encountered the much larger and faster British Australian cruiser <em>HMAS Sydney</em>.</p> <p>After being struck by over 100 shells, Von M&uuml;ller beached the <em>Emden</em> on North Keeling island (part of the Australian Cocos Islands) to avoid sinking. The&nbsp;<em>Sydney</em> fired several more salvos on the stranded ship, resulting in the loss of 131 German crewmen. M&uuml;ller and remainder of crew survived as prisoners of war.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000953.png\" alt=\"The wreck of the Emden at North Keeling Island, Source: Green Collection, State Library of Victoria\"><div class=\"img-source\">State Library of Victoria</div><figcaption class=\"img-description\">The wreck of the Emden at North Keeling Island. Source: Green Collection, State Library of Victoria.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Class: <em>Dresden</em>-class light cruiser.</p> <p>Yard: Kaiserliche Werft, Danzig.</p> <p>Armament: 2 rapid fire guns, 2 torpedo-tubes.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004122.jpg\" alt=\"Line drawing of a Dresden class cruiser. Source. Jane, Fred T., ed. (1914). Jane's Fighting Ships. Brown &amp; Co.. ISSN 0075-3025.\"><div class=\"img-source\">Wikimedia Commons</div><figcaption class=\"img-description\">Line drawing of the Dresden-class cruiser. Source: Jane 1914.</figcaption></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Karl von Müller</td></tr><tr><th scope=\"row\">Length</th><td>387 &frac14; feet (118 m)</td></tr><tr><th scope=\"row\">Draft</th><td>17 &frac12; feet (5.3 m)</td></tr><tr><th scope=\"row\">Beam</th><td>44 feet (13.4 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>3364 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Although parts of the ship were salvaged in the years following its demise, a significant part of it has survived in situ, at a depth of around 8 meters. The site is classified as an historical shipwreck and is protected under the Australian Historical Shipwrecks Act from 1976.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000955.jpg\" alt=\"The Emden wreck site, Source: Underwater Australasia\"><div class=\"img-source\">Underwater Australasia</div><figcaption class=\"img-description\">The SMS Emden wreck site.</figcaption></figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000954.jpg\" alt=\"The propeller of the Emden at the wreck site, Source: Underwater Australasia\"><div class=\"img-source\">Underwater Australasia</div><figcaption class=\"img-description\">The propeller of the SMS Emden at the wreck site.</figcaption></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://underwater.com.au/article/id/1438-diving-pulu-keeling-national-park-and-the-emden/\">Underwater Australasia article on the wreck of the SMS Emden</a></li><li><a href=\"https://en.wikipedia.org/wiki/SMS_Emden_(1908)\">Wikipedia article on the SMS Emden</a><br />Wikipedia</li><li>Jane, Fred T., ed.  (1914)<br /><em>Jane's Fighting Ships.</em><br />Brown &amp; Co.</li></ul></div>\n",
+ "code": "sms-emden",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2013-06-10 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1906",
+ "firstyearend": "1908",
+ "id": "407",
+ "lastdate": null,
+ "lastyear": "1914",
+ "lastyearend": null,
+ "lat": "-11.8210000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Keeling Island",
+ "lon": "96.8830000",
+ "modified_on": "2024-03-07 10:53:39",
+ "name": "SMS Emden",
+ "type": "wreck"
+}

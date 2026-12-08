@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Deventer fought in the battle near the Belgium Dutch coast Schooneveld. The Deventer stranded the next day and capsized; The gunports were not closed efficiently.</p> <p>Engel De Ruyter (son of admiral Michiel de Rutyer) was commander on the <em>Deventer</em> during the battle of Solebay (7-6-1673) in the Third Anglo-Dutch War. He was wounded in the chest by a splinter. Later in 1673 he was captain of the <em>Waesdorp</em> in the two battles at the Schooneveld and at the Battle of Texel. His change of command was lucky, since the Deventer went out of service after an accident in the First Battle of the Schooneveld.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: ship of the line<br>Built: 1665<br>Owner: Adm. Amsterdam<br>Dimensions: 148 x 38 x 14 vt<br>Complement: 276<br>Master: Engel de Ruyter<br>Armament: 66</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Kuylenburg, Willem van</td></tr><tr><th scope=\"row\">Length</th><td>148 feet (45.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>38 feet (11.6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender, James (2014)<br /><em>Dutch warships in the age of sail</em><br />Deaforth publishing</li><li>Wikiwand<br /><a href=\"https://www.wikiwand.com/en/Battle_of_Schooneveld\">Battle of Schooneveld</a></li><li>Wikiwand<br /><a href=\"https://www.wikiwand.com/en/Battle_of_Solebay\">Battle of Solebay</a></li><li>Brandt G. (1687)<br /><a href=\"https://www.dbnl.org/tekst/bran002leve01_01/bran002leve01_01_0013.php\">Het leven en het bedrijf van den Heere Michiel de Ruyter</a><br />DBNL</li></ul></div>\n",
+ "code": "deventer-1673",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-09 14:29:26",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1650",
+ "firstyearend": null,
+ "id": "1039",
+ "lastdate": "1673-06-08",
+ "lastyear": "1673",
+ "lastyearend": null,
+ "lat": "51.4372881",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Schooneveld, Netherlands",
+ "lon": "3.2327271",
+ "modified_on": "2025-06-23 12:53:50",
+ "name": "Deventer",
+ "type": "wreck"
+}

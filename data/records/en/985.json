@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>De Brielle was together with De Castor (capt. Pieter Melvill) in the port of Malaga waiting for VOC ships coming from the East Indies. On 16 May a fight broke out with two English frigates, The Flora and the Cresent in the Strait of Gibraltar (Jonge 497 ff).</p> <p>De Castor was attacked by De Flora who was better armed (44). De Castor was dammaged badly and had to surrender. The Brielle was attacked by The Crescent. The fighting lasted about three hours. Then the Crescent, being dammaged badly, surrendered. Although the Crescent surrendered she was then taken in tow by the Flora and escaped. The Brielle set course for Cadiz where the 42 wounded were treated. 12 men were killed. (Jonge p.503)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Armament: 36</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Oorthuys, Gerard</td></tr><tr><th scope=\"row\">Length</th><td>145 feet (44.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>37 feet (11.3 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Jong, J.C. (1861)<br /><em>Geschiedenis van het Nederlandsche zeewezen Deel IV</em></li><li>Glavimans<br /><em>appendix schepen op de admiraliteitswerf gebouwd. p 106</em></li></ul></div>\n",
+ "code": "briele-1775",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-31 13:17:50",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1776",
+ "firstyearend": null,
+ "id": "985",
+ "lastdate": null,
+ "lastyear": "1784",
+ "lastyearend": null,
+ "lat": "51.8505404",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Goeree, Netherlands",
+ "lon": "3.8582611",
+ "modified_on": "2025-12-01 17:39:14",
+ "name": "Brielle",
+ "type": "wreck"
+}

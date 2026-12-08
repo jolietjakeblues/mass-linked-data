@@ -1,0 +1,27 @@
+{
+ "author": "Annaliese Dempsey",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Lost in the Indian Ocean</h2> <p>The&nbsp;<em>Eendracht</em> made a successful first voyage to Asia under skipper Thomas de Beukelaar, arriving in Batavia (present-day Jakarta) in 1774. The ship stayed in Asia for a few years and undertook its return voyage to the Netherlands in February 1778</p> <p>The ship was lost somewhere between Batavia and the Cape of Good Hope, since she never arrived at the Cape after departing from Batavia. The archives of the Governor General of Batavia record skipper de Beukelaar as having gone down with his ship, which could imply that there were survivors to relay this information.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001160.jpg?modifiedon=1705654355\" alt=\"Painting of a Dutch East Indiaman off Hoorn, by Castro Lorenzo, before 1690.\"><div class=\"img-source\">Dulwich Picture Gallery/Wikimedia Commons</div><figcaption class=\"img-description\">Painting of a Dutch East Indiaman off Hoorn, by Castro Lorenzo, before 1690.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>It is most likely that the ship was a so-called <em>spiegelretourschip </em>(a type of East Indiaman) but this is not certain.</p> <p>Yard: VOC yard Delfshaven</p> <p>Tonnage: 850 tons/425 <em>last</em></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001161.jpg?modifiedon=1705654355\" alt=\"The replica of the Amsterdam, a VOC spiegelretourschip from 1748, at the National Maritime Museum in Amsterdam.\"><div class=\"img-source\">Het Scheepvaartmuseum</div></figure><p class=\"figcaption\">The replica of the&nbsp;<em>Amsterdam</em>, a VOC <em>spiegelretourschip</em> from 1748, at the National Maritime Museum in Amsterdam.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Beukelaar, Thomas de</td></tr><tr><th scope=\"row\">People on board</th><td>249</td></tr><tr><th scope=\"row\">Length</th><td>140 Amsterdam&nbsp;feet (39.6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>R. Bruijn, F.S. Gaastra, I. Schöffer<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/98835\">DAS 8015.1</a></li><li>Archive of the Governor-General and Councillors of the Indies (Asia),<br /><a href=\"https://sejarah-nusantara.anri.go.id/pagebrowser/icaatom-dasa-anri-go-id_339-ead-xml-1-2605/#source=1&amp;page=36&amp;accessor=thumbnails&amp;view=imagePane\">Archive File: 2605 1778 January 1 - 1778 December 31</a></li></ul></div>\n",
+ "code": "eendracht-1778",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2014-10-29 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1771",
+ "firstyearend": null,
+ "id": "478",
+ "lastdate": null,
+ "lastyear": "1778",
+ "lastyearend": null,
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vermist tussen Batavia en de Kaapkolonie",
+ "lon": null,
+ "modified_on": "2025-03-01 11:39:50",
+ "name": "Eendracht",
+ "type": "wreck"
+}

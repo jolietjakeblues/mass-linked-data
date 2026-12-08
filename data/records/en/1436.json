@@ -1,0 +1,27 @@
+{
+ "author": "Martijn Heijink",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>MV Neutron was delivered in September 1964. Less than a year later, on 3 Augusts 1965, the vessel hit an unknown reef or wreck, at about 0:15. The captain requested assistance immediately and the seven crew and five passengers were taken on board by the fishing vessel Zeebrugge 555. Afterwards, the cause of the shipwreck was disputed. The captain thought he could not have hit the wreck of the Samsip, as he should already have passed it. The 'Raad voor de Scheepvaart' (Council for Shipping) disagreed with him: the Council supposed that the Neutron must have hit the only known wreck at the location, that of the Samsip. This wreck was marked with a buoy. Due to careless navigation the Council revoked the captain's competence to command seagoing ships for a duration of ten months.</p> <p>In 1970, a wreck was discovered that was probably the Neutron.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Building plans of the ship have been preserved at the Noordelijk Scheepvaartmuseum (Northern Maritime Museum) in Groningen, Netherlands.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Thomas Breider</td></tr><tr><th scope=\"row\">People on board</th><td>12</td></tr><tr><th scope=\"row\">Power</th><td>360 hp</td></tr><tr><th scope=\"row\">Speed</th><td>9 knots ~ 10 mph (17 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>168 feet (51.2 m)</td></tr><tr><th scope=\"row\">Draft</th><td>12 &frac14; feet (3.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>400 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of the Neutron is at a maximum depth of about 12 meters. At the hold, it is torn in two parts. The wreck is largely covered in sand. The rear is turned upside down and shows severe damage.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Agentschap Onroerend Erfgoed<br /><a href=\"http://www.maritieme-archeologie.be/WK_Ship_GenView.aspx?ObjCId=1767&amp;type=1&amp;utype=guest\">Neutron MV/MS</a></li><li>Stichting Maritiem-Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=4608\">Neutron - ID 4608</a></li><li>Dirk Termote en Tomas Termote (2009)<br /><em>Schatten en scheepswrakken: boeiende onderwaterarcheologie in de Noordzee</em><br />z.p., Schuyt</li></ul></div>\n",
+ "code": "ms-neutron",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-24 14:25:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1964-04-17",
+ "firstyear": "1964",
+ "firstyearend": null,
+ "id": "1436",
+ "lastdate": "1965-08-04",
+ "lastyear": "1965",
+ "lastyearend": null,
+ "lat": "51.3844000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Belgium",
+ "lon": "3.0306830",
+ "modified_on": "2025-06-10 16:31:53",
+ "name": "MS Neutron",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Prince Willem made four trips to the Indies. On departure from Texel October 12, 1627 the fleet consisted of the ships Delfshaven, Flying Dragon, Kampen, Nassau, Terschelling, Ter Veere, Vlieland, Vlissingen, Wieringen, Prince Willem and Zeeburg.</p> <p>Stranded Strait Sunda, near Pig island. The cargo was recovered and the crew (102) rescued. The ship broken up.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Verbeek, Laurens Cornelisz.</td></tr><tr><th scope=\"row\">People on board</th><td>102</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://babel.hathitrust.org/cgi/pt?id=mdp.39015020145713&amp;view=1up&amp;seq=26&amp;size=175&amp;q1=prins%20willem\">Dagregister Batavia 1637</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0061?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">NL-HaNA_1.04.02_4932_0061</a></li><li><a href=\"https://www.atlasofmutualheritage.nl/nl/page/8027/kustlijn-van-de-straat-sunda\">atlas of mutual heritage</a></li></ul></div>\n",
+ "code": "prins-willem-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-06-08 12:57:10",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1627",
+ "firstyearend": null,
+ "id": "1340",
+ "lastdate": "1637-01-02",
+ "lastyear": "1637",
+ "lastyearend": null,
+ "lat": "-5.8979881",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bakauheni, Indonesia",
+ "lon": "105.7477113",
+ "modified_on": "2025-06-24 23:50:12",
+ "name": "Prins Willem",
+ "type": "wreck"
+}

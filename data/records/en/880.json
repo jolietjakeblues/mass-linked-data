@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The coaster struck a mine and sank in Poole Bay, Dorset, United Kingdom with the loss of two crew.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: cargo, coaster<br>Built: Vos. j &amp; zn., Groningen, 1929<br>Dimensions: 32,31 x 6,1 x 2,44 m<br>Tonnage: 198 grt<br>Motor: Motor, Oil, 4-stroke single-acting 120 pk<br>Speed: 8 knts</p> <p>Master P.J. Blom<br>Casualties: J. Blom, stuurman T. Hoogenraad</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://en.wikipedia.org/wiki/List_of_shipwrecks_in_June_1940\">List of shipwrecks June 1940</a></li><li><a href=\"https://wrecksite.eu/wreck.aspx?30594\">Wrecksite</a></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=5338\">Maritiem Historische Data ID 5338</a></li></ul></div>\n",
+ "code": "prinses-juliana-1929",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-11-06 17:32:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1920",
+ "firstyearend": null,
+ "id": "880",
+ "lastdate": "1940-06-12",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "50.6740528",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Poole, Dorset, United Kingdom",
+ "lon": "-1.9332848",
+ "modified_on": "2025-06-07 21:23:13",
+ "name": "Prinses Juliana",
+ "type": "wreck"
+}

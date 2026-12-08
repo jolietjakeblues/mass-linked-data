@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>From March to July 1943, the so-called 'Battle of The Ruhr' is held, a campaign of strategic bombing. The Ruhr area in Germany is bombed by the American USAAF during the day and by the British RAF at night. The fourth air raid on Duisburg took place in the night of 12-13 May 1943. A fleet of 572 bombers departs from various bases in England around midnight to bomb Germany's largest Rhine port and important industrial city.</p> <p><strong>Last flight</strong><br>The Lancaster Mk. I W4762 with 8 crew members on board is shot down from the air on its way back to home base at 5600 meters altitude by night fighter (Ltn. Robert Dentzel and Uffz. Rudi Dunger) of the command night fighters 12./NJG1, which is stationed at Leeuwarden.<br>At 1.38 am the aircraft will crash 6 km north-west of Nijkerk into the IJsselmeer. The crew is killed.</p> <p>The Lancaster crew this night flew their 29th operation, the penultimate of their operational tour. After that they would get half a year less dangerous work. They had a passenger on board for this flight. F / O Geoffrey Douglas Priestley, an RAF briefing officer, wanted to experience something firsthand.</p> <p>(Source: G.J. Zwanenburg, Leeuwarder Courant 22)</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002217.jpg\" alt=\"Many planes one after another\"> <figcaption class=\"img-description\">Lancaster bombers on Avro's Woodford assembly line at Cheshire, 1943, (TR 1386 ,collections of the Imperial War Museums)</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Flevoland Erfgoed<br /><a href=\"https://www.flevolanderfgoed.nl/home/erfgoed/zuidelijk-flevoland-2/vliegtuigwrakken/avro-lancaster-i-w4762.html\">Avro Lancaster Mk. I W4762</a></li><li>Wikipedia<br /><a href=\"https://en.wikipedia.org/wiki/Avro_Lancaster\">Avro Lancaster</a></li></ul></div>\n",
+ "code": "avro-lancaster-mk-i-w4762",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2020-10-15 12:43:07",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1942",
+ "firstyearend": null,
+ "id": "2243",
+ "lastdate": "1943-05-13",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "52.2815970",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Slingerweg Zeewolde, Netherlands",
+ "lon": "5.4412462",
+ "modified_on": "2025-07-06 18:57:32",
+ "name": "Avro Lancaster Mk. I W4762",
+ "type": "plane"
+}

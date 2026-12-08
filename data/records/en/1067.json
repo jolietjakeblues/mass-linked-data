@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Built after The Battle of Portland 18&ndash;20 February 1653. <br>Admiral Blake deployed a new tacktic performed line battle order to maximize firepower</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Ship of the line,1th Classe<br>Built: yard in Dordrecht, Jan Salomonszoon van den Tempel, 1654<br>Owner: Admiralty of Rotterdam<br>Dimensions: 150 x 38 x 14.73 ft<br>Tonnage:<br>Complement: 240<br>Master: J. van Brakel<br>Armament: 58-66</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "groot-hollandia",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-17 13:56:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1654",
+ "firstyearend": null,
+ "id": "1067",
+ "lastdate": null,
+ "lastyear": "1672",
+ "lastyearend": null,
+ "lat": "51.8276552",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Hellevoetsluis, Netherlands",
+ "lon": "4.0881157",
+ "modified_on": "2025-06-09 15:47:15",
+ "name": "Groot Hollandia",
+ "type": "wreck"
+}

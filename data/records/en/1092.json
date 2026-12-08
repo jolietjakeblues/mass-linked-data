@@ -1,0 +1,27 @@
+{
+ "author": "Alex bij het Water",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship was built in Rotterdam in 1929 as the luxury Dutch passenger ship MS Baloeran of the Rotterdamsche Lloyd.</p> <p>The Baloeran was laid up in Rotterdam in 1940 due to the threat of war. The ship was unable to leave after the German invasion in May. Following the German invasion of the Netherlands, the ship was requisitioned by the Kriegsmarine in May 1941. The ship was moored near the Waalhaven Sluisjesdijk. This was a strategic industrial and port area. The Baloeran was deployed as a power plant. The Baloeran was a modern passenger ship, equipped with an extensive and powerful electrical installation that the Germans could use directly.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004773.jpg\" alt=\"\"> <div class=\"img-source\">Lazarettschiffe</div> </figure> <p><em>The Strassburg in 1941 in an unknown port.</em></p> <p><strong>Hospital ship<br></strong>The Baloeran was subsequently converted into the Lazarettschiff Strassburg at the Wilton-Fijenoord shipyard. The ship was completed in the summer of 1941 and had capacity for 500 patients and 160 medical personnel.</p> <p>The ship served as a hospital ship from July 20, 1941, to May 30, 1943.</p> <p><strong>Controversy<br></strong>Although hospital ships were protected under the Geneva Convention, the Strassburg was equipped with a strange combination of features at the time: it carried Red Cross markings but simultaneously had military camouflage paintwork. This led the British to regard the ship as a legitimate military target.</p> <p><strong>Last voyage</strong><br>On September 1, 1943, during a voyage from Rotterdam to Hamburg, the ship struck a British acoustic naval mine off the coast of IJmuiden. The ship was severely damaged. To prevent sinking, the Germans grounded the ship 1.3 miles north of the North Pier of IJmuiden.</p> <p>While the ship was stuck on the sandbank, it was torpedoed on September 19 by the British motor torpedo boat MTB 617.<br>The final end came a day later when British fighter planes bombed the wreck once again, after which it burned out completely and sank.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Remnants of the wreck still lie 1.3 miles north of the North Pier in the North Sea near IJmuiden.The Baloeran lies approximately 2 miles north of IJmuiden.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=770\">Baloeran ID 770</a></li></ul></div>\n",
+ "code": "baloeran-1930",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-25 01:16:42",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1930",
+ "firstyearend": null,
+ "id": "1092",
+ "lastdate": "1943-09-01",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "52.4814421",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "IJmuiden, Netherlands",
+ "lon": "4.5462799",
+ "modified_on": "2026-09-01 09:38:44",
+ "name": "Baloeran",
+ "type": "wreck"
+}

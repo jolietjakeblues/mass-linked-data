@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>The Zorg</strong></em> called at Plymouth, 26-12-1794 till 04-11-1795. Three days after the departure from Plymouth the ship ran aground off Boulogne and was wrecked.</p> <p><strong>Pink</strong><br>In the Atlantic Ocean the word pink was used to describe any small ship with a narrow stern, having derived from the Dutch word pincke meaning pinched. They had a large cargo capacity, and were generally square rigged. Their flat bottoms (and resulting shallow draught) made them more useful in shallow waters than some similar classes of ship.(Wiki)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Pink<br>Built: Middelburg, 1792<br>Owner: VOC chamber Zeeland<br>Dimensions: 142 x 36 x 17 ft<br>Tonnage: 450<br>Complement: 99<br>Master: Gerard Olthof</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "zorg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-04-02 11:23:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1792",
+ "firstyearend": null,
+ "id": "1281",
+ "lastdate": "1795-11-07",
+ "lastyear": "1795",
+ "lastyearend": null,
+ "lat": "50.7446533",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Boulogne, France",
+ "lon": "1.5306702",
+ "modified_on": "2025-06-10 12:46:32",
+ "name": "Zorg",
+ "type": "wreck"
+}

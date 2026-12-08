@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Standvastigheid</strong></em> wrecked during the gale of 17 June 1722, which saw 10 vessels being wrecked during a severe north-westerly gale in Table Bay, with 8 of these vessels belonging to Dutch authorities. This event saw one of the highest losses of life in the history of the Cape in a single event, with 660 casualties. Over &pound;250,000 of goods were lost, which is a vast amount in today&rsquo;s figures!</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The <em>Standvastigheid </em>was an outward-bound vessel that broke loose - along with all nine other vessels in the bay - on the night of 16/17 June. This vessel was involved in a collision with the<em> Rotterdam</em> and the <em>Schotsche Lorrendraaier</em> after anchor cables were snapped in the rough seas. The remains of all three vessels washed up on the beach between the Castle and the Salt River mouth.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan Kole</td></tr><tr><th scope=\"row\">People on board</th><td>225</td></tr><tr><th scope=\"row\">Length</th><td>145 feet (44.2 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>444 ton (222 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The <em>Standvastigheid</em> lies beneath reclaimed land and has not yet been found.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93543\">DAS 2495.6</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/72/file/NL-HaNA_1.11.06.18_72_0102?eadID=1.11.06.18&amp;unitID=72&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap 17-6-1722</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li></ul></div>\n",
+ "code": "standvastigheid",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-30 10:56:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1706",
+ "firstyearend": null,
+ "id": "1262",
+ "lastdate": "1722-06-17",
+ "lastyear": "1722",
+ "lastyearend": null,
+ "lat": "-33.9161457",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Woodstock Beach, Cape Town, South Africa",
+ "lon": "18.4639036",
+ "modified_on": "2024-10-15 10:18:37",
+ "name": "Standvastigheid",
+ "type": "wreck"
+}

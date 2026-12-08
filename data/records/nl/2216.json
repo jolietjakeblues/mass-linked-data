@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: west-India man<br>Built: yard, Amsterdam, ca. 623<br>Owner: WIC chamber Amsterdam<br>Dimensions: <br>Tonnage: 140 last<br>Complement: 19 crew<br>Master: <br>Armament: 11 iron</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De <em>Koning van Zweden</em> was een schip in dienst van de WIC en het wordt meerdere malen genoemd in het 17e eeuwse standaardwerk over de WIC, <em>Historie ofte Iaerlijck Verhael </em>door J. de Laet. De laatste vermelding is dat het schip in 1634 in Pernambuco aankwam uit Hoorn. Het is niet duidelijk wat er daarna van het schip geworden is.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001913.jpg?modifiedon=1705654396\" alt=\"Schilderij in zwart-wit van schepen die aankomen bij een strand.\"> <div class=\"img-source\">Teylers Museum</div> <figcaption class=\"img-description\">Gezicht op Recife, door Frans Post, ca. 1636.</figcaption> </figure></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Werf: Amsterdam</p> <p>Eigenaar: WIC kamer Amsterdam</p> <p>Tonnage: 150 last</p> <p>Bemanning: 24 zeelieden, 52 soldaten (op andere momenten 24 zeelieden en 51 soldaten en 19 zeelieden).</p> <p>Bewapening 19 ijzeren kanonnen (op andere momenten 11 en 15)</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/320/mode/2up?q=koningh\">Historie ofte Iaerlijck verhael...</a><br />pp 283, 320, 374, 375</li></ul></div>\n",
  "code": "koning-van-zweden",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Nederland",
  "lon": "5.1168823",
- "modified_on": "2025-06-11 19:09:50",
+ "modified_on": "2026-08-11 10:39:51",
  "name": "Koning van Zweden",
  "type": "wreck"
 }

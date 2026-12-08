@@ -1,0 +1,27 @@
+{
+ "author": "Sergio José López Martín",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Underwater investigations of Porto Cristo harbor, Majorca, Spain reveal a merchant vessel shipwrecked from 50-60 CE. 'Ses Llumete.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://sketchfab.com/3d-models/underwater-pecio-de-ses-llumetes-porto-cristo-e65690fcb07043c68215ad53dd72cd70\">3D model</a></li></ul></div>\n",
+ "code": "ses-llumetes",
+ "country": "Spain",
+ "countrycode": "ES",
+ "created_on": "2021-10-13 16:56:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-60",
+ "firstyearend": "80",
+ "id": "2672",
+ "lastdate": null,
+ "lastyear": "80",
+ "lastyearend": null,
+ "lat": "39.5427859",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Porto Cristo, Mallorca, Spain",
+ "lon": "3.3505898",
+ "modified_on": "2026-02-05 13:12:15",
+ "name": "Ses Llumetes",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Yacht in the service of the WIC</h2> <p>The Vos was a fast yacht in the service of the Dutch West India Company (WIC) and it is mentioned several times in the 17th-century standard work on the WIC, <em>Historie ofte Iaerlijck Verhael</em> by J. de Laet. This type of yacht was often used for reconnaissance, the deployment of news and for military operations.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003835.jpg\" alt=\"A photo of a replica of an old sailing ship at sea.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">The replicaof the yacht the Duyfken at sea.</figcaption> </figure> <p>The Vos, amongst other things, took part in the capture of Bahia in Brazil from the Portugues in May 1624. This was the first big military success of the WIC.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004278.jpg?modifiedon=1727513162\" alt=\"An etching of a naval battle in a bay.\"> <div class=\"img-source\">Rijksmuseum</div> <figcaption class=\"img-description\">The victories of Piet Hein on the Portuguese fleet in the bay of San Salvador, 1627, by Hessel Gerritsz, 1627.</figcaption> </figure> <p>It also formed part of the fleet of Piet Hein during his second voyage to America in 1626-1627. The it took a Spanish ship near Cuba.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: before1623<br>Owner: WIC chamber Stad en Lande<br>Crew: 54 sailors, 23 soldiers (1629)<br>Master: Jan de Braem, after 1628 Claes Hendriksz<br>Armament: 2 bronze cannon, 10 iron cannon, stone shot</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Claes Hendriksz</td></tr><tr><th scope=\"row\">People on board</th><td>74</td></tr><tr><th scope=\"row\">Tonnage</th><td>140 ton (70 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>It is not clear what became of the ship</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Laet, J. de (1644)<br /><a href=\"https://archive.org/details/historieofteiaer00laet/page/214/mode/2up?q=vos\">Historie ofte iaerlijck verhael van de verrichtinghen der geoctroyeerde West-Indische Compagnie, zedert haer begin, tot het eynde van 't jaer sesthien-hondert ses-en-dertich</a><br />pp 8, 19, 22, 23, 64, 67, 72, 83-89, 105-110, 138-144</li></ul></div>\n",
+ "code": "vos",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-08 10:26:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1623",
+ "firstyearend": null,
+ "id": "1606",
+ "lastdate": null,
+ "lastyear": "1632",
+ "lastyearend": null,
+ "lat": "53.3505513",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": "4.8806763",
+ "modified_on": "2026-08-11 10:46:04",
+ "name": "Vos",
+ "type": "wreck"
+}

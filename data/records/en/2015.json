@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Om dit schip, dat op kavel F12 lag in Oostelijk Flevoland ten zuidoosten van de Meerkoetenweg nabij het natuurpark Lelystad, nader te onderzoeken zijn er bij de verkenning drie proefsleuven gegraven. De proefsleuven werden aangelegd ter hoogte van het voorschip, het middenschip en het achterschip. Hieruit werd opgemaakt dat het om een waterschip ging van meer dan 20 meter lang, met een breedte van 6,6 meter en voorzien van een bun. In het voor- en achterschip lagen ballaststenen. Deze dienden om het schip uit te trimmen en de bun met trog voldoende gevuld te houden met water. Verder werd een aantal plavuizen gevonden, die tot de stookplaats van het schip behoren. In deze periode werd aan boord van schepen voedsel bereid op een open vuur. Het vuur werd gestookt op een zogenaamde vuurkist, een kist gevuld met zand waarop plavuizen lagen. Op grond van het type plavuizen kan worden vastgesteld dat het schip rond 1600 moet zijn vergaan. Het schip is beschermd door het in te kuilen.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Een vissersschip (waterschip), vergaan rond 1600, Lelystad</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"nl\"><figure class=\"img-wrapper\"><img src=\"/photos/l/00001970.jpg\" alt=\"Verkenning van het scheepswrak op kavel F12 in Oostelijk Flevoland. De bakboordkant van de middelste proefsleuf ter hoogte van de bun en trog. Bovenaan is de trog te zien, linksboven de bovenkant van &eacute;&eacute;n van de bunschotten.\"> <div class=\"img-source\">Batavialand te Lelystad, Maritiem Archeologisch Depot</div> <figcaption class=\"img-description\">Verkenning van het scheepswrak op kavel F12 in Oostelijk Flevoland. De bakboordkant van de middelste proefsleuf ter hoogte van de bun en trog. Bovenaan is de trog te zien, linksboven de bovenkant van &eacute;&eacute;n van de bunschotten.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-xf5-8h2k\">Opgravingsdocumentatie scheepswrak OF12</a></li></ul></div>\n",
+ "code": "of12",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-14 16:35:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1590",
+ "firstyearend": null,
+ "id": "2015",
+ "lastdate": null,
+ "lastyear": "1625",
+ "lastyearend": null,
+ "lat": "52.4778700",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lelystad, Netherlands",
+ "lon": "5.5237300",
+ "modified_on": "2025-08-19 12:40:57",
+ "name": "OF12",
+ "type": "wreck"
+}

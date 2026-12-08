@@ -1,0 +1,26 @@
+{
+ "author": "Cimberly Symister",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>This chain may be the remains of the steel net that was used during the Second World War to protect the oil installation at Caracasbaai. This steel net is better known as a torpedonet to ward off torpedoes from the German U-boat. Big parts of the torpedonet has been removed by the Dutch Royal Navy. The remains of the torpedonet can be found at number of locations within Caracasbaai.</p></div>\n",
+ "code": "torpedonetten",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-16 15:09:36",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "932",
+ "lastdate": null,
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "12.0689429",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Willemstad, Curaçao",
+ "lon": "-68.8671944",
+ "modified_on": "2026-05-08 18:08:05",
+ "name": "Torpedonetten",
+ "type": "site"
+}

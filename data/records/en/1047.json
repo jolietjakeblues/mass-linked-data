@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Dutch factory at Mouri was burned to the ground in 1610 by the Portugese. Dutch traders then petitioned the States-General of the Dutch Republic to build a fort on the coast. The States-General was receptive of their demands, and sent Jacob Clantius, who was to become the first General to the Gold Coast in 1611. In 1612, the Treaty of Asebu was signed between the Dutch and the chief of Asebu. The Dutch were allowed to built a fort at Moiree.</p> <p>In 1612, Clantius built a reinforced fort at Mouri, which, due to the unfamiliarity of the Dutch with building in the tropics, was notorious for its unhealthy conditions. In 1624, the Dutch considerably expanded the fort. Fort Nassau served as the capital of the Dutch Gold Coast from its establishment until 1637, when the Dutch captured Fort Elmina from the Portuguese.</p> <p>In 1868, the United Kingdom and the Netherlands traded some forts in order to create more geographically contiguous areas of influence.[8] The Netherlands ceded Fort Nassau, Fort Cr&ecirc;vecoeur, Fort Amsterdam, Fort Goede Hoop, and Fort Lijdzaamheid, and in return received Apollonia (renamed Fort Willem III), Fort Dixcove (renamed Fort Metalen Kruis), Fort Komenda (not to be confused with the already Dutch Fort Vredenburgh, also in Komenda), and Fort Sekondi (not to be confused with the already Dutch Fort Orange, also in Sekondi). This arrangement proved short-lived, as the colony was completely ceded to the United Kingdom in 1872.</p></div>\n",
+ "code": "fort-nassau",
+ "country": "Ghana",
+ "countrycode": "GH",
+ "created_on": "2020-01-11 13:43:28",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1612",
+ "firstyearend": null,
+ "id": "1047",
+ "lastdate": null,
+ "lastyear": "1868",
+ "lastyearend": null,
+ "lat": "5.1311015",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Moree, Ghana",
+ "lon": "-1.1989933",
+ "modified_on": "2025-06-09 13:33:02",
+ "name": "Fort Nassau",
+ "type": "structure"
+}

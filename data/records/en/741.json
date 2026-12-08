@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship was wrecked near the Kepulauan Seribu (Thousand Islands) during a voyage to Palembang (01-09-1684).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built in Amsterdam 1674 for the VOC chamber Amsterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jurriaan Agges</td></tr><tr><th scope=\"row\">People on board</th><td>120</td></tr><tr><th scope=\"row\">Length</th><td>130 Amsterdam&nbsp;feet (36.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>564 ton (282 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92369\">DAS 1286.1</a></li><li><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.02/invnr/1404/file/NL-HaNA_1.04.02_1404_1165?query=1404&amp;start=0&amp;search-type=item_code\">NA 1.04.02 (VOC) 1404 . scan 1165</a></li></ul></div>\n",
+ "code": "huis-te-kleef",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-01 20:15:49",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1674",
+ "firstyearend": null,
+ "id": "741",
+ "lastdate": "1684-09-01",
+ "lastyear": "1684",
+ "lastyearend": null,
+ "lat": "-5.6959020",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Peniki, Indonesia",
+ "lon": "106.7097160",
+ "modified_on": "2026-09-01 09:51:49",
+ "name": "Huis te Kleef",
+ "type": "wreck"
+}

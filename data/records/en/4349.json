@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Julia</em> (fishery number <em>IJM 63</em>) was a sailing lugger from the Dutch port of IJmuiden. It departed from IJmuiden to go fishing on Februariy12th, 1918. After that, nothing was heard from the ship nor the crew.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004609.jpg\" alt=\"A black and white photo of a lugger under sail.\"> <div class=\"img-source\">Visserijschepen IJmuiden</div> <figcaption class=\"img-description\">A comparable steel lugger like the Julia. The type was called 'platgat' (flatbottom) because of the flat stern.</figcaption> </figure> <p>The cause of the loss could not be established with certainty, but the Shipping Council thought it likely that it was connected to the wartime circumstances.</p> <p>That means that this sailing lugger possibly collided with a sea mine and was lost because of the explosion.</p> <p>Eight fishermen lost their lives with this. The perished fishermen are skipper Johannes Cornelis Stekelenburg from IJmuiden and from Scheveningen first mate Pieter Tufboer (45 years old) and the sailors Cornelis van der Harst (45), his son Johannes Zier van der Harst (18), Dirk Kuijt (46), Pieter Kuijt ( 41), his son Willem Kuijt (18) and Simon de Mos (16) (see references).</p> <p>On the website <a title=\"Zeillogger IJM 63 Julia vermist Februari 1918 \" href=\"https://www.allesoverscheveningen.nl/verhalen/view-verhaal.php?id=8668\">Allesoverscheveningen.nl</a> the story of the ship and the Kuijt family is told by Mink Kuijt.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: steel sailing lugger</p> <p>Owner: NV Exploitatie en Administratie-Maatschappij 'Shamrock I', IJmuiden</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Stekelenburg, J.C.</td></tr><tr><th scope=\"row\">People on board</th><td>8</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1918%7C&amp;query=%22IJM+63%22&amp;coll=ddd&amp;sortfield=datedesc&amp;identifier=MMKB08:000189657:mpeg21:a0012&amp;resultsidentifier=MMKB08:000189657:mpeg21:a0012&amp;rowid=10\">Uitspraken van den Raad voor de Scheepvaart 27-5-1918</a></li><li><a href=\"https://www.scheveningen-haven.nl/info/schepen/index_ijm.php?nummer=63&amp;lijst=0&amp;af=IJM\">IJmuiden 63</a></li><li>M. Kuijt<br /><a href=\"https://www.allesoverscheveningen.nl/verhalen/view-verhaal.php?id=8668\">Zeillogger IJM 63 Julia vermist Februari 1918</a></li></ul></div>\n",
+ "code": "julia-ijm-63",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-12-09 10:25:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1914",
+ "firstyearend": null,
+ "id": "4349",
+ "lastdate": null,
+ "lastyear": "1918",
+ "lastyearend": "1918",
+ "lat": null,
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee",
+ "lon": null,
+ "modified_on": "2025-12-15 11:40:26",
+ "name": "Julia (IJM 63)",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Travelled from Kanton China to Holland.</p> <p><br>With a cargo manly tea and porcelein</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Uijt, Reindert den</td></tr><tr><th scope=\"row\">People on board</th><td>118</td></tr><tr><th scope=\"row\">Length</th><td>150 feet (45.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1150 ton (575 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bruijn et al. (eds)<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/98854\">DAS 8034.1</a></li><li>Yong, Liu (2007)<br /><em>The Dutch East India Company's tea trade with China 1757 - 1781</em><br />Leiden: TANAP, Brill</li></ul></div>\n",
+ "code": "vredenhof-1776",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-14 11:22:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1776",
+ "firstyearend": null,
+ "id": "1536",
+ "lastdate": null,
+ "lastyear": "1779",
+ "lastyearend": null,
+ "lat": "14.2643831",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantic ocean",
+ "lon": "-26.0156250",
+ "modified_on": "2025-07-03 10:03:21",
+ "name": "Vredenhof",
+ "type": "wreck"
+}

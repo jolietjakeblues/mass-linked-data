@@ -1,0 +1,27 @@
+{
+ "author": "Gijs Gietema",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Burgzand Noord 12 (BZN 12) is the wreck of a 17<sup>th</sup>-century merchantman with a heavy cargo of bricks. The wreck is also known as the '<em>Gele stenenwrak</em>' (Yellow stone wreck).</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck was recorded with multibeam for the first time in October 2012. After three years of monitoring (December 2013, 2014 and 2015), little difference in seabed morphology could be seen.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001310.png\" alt=\"the multibeam recording from december 2015 and october 2012\"></figure></div>\n",
+ "code": "burgzand-noord-12-bzn-12",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2018-01-02 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "572",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "53.0400000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wadden Sea, Netherlands",
+ "lon": "4.9290000",
+ "modified_on": "2025-06-06 16:09:08",
+ "name": "Burgzand Noord 12 (BZN 12)",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>During excavations of the medieval harbour on the river Linge in Tol-Zuid near Tiel in the Netherlands in 1996, wooden parts belonging to ships were found. They were deemed to belong to shipwrecks, one of which received the name Tiel 3. Among the others were Tiel 2 and the Tiel ship fragment of a longboat.</p> <p>These pieces of wood had been reused as a revetment that was built around 1015 AD. It consists of fragments of the bottom and a part of a board. The oldest fragments come from a barge whose timber was felled after around 990 AD.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001451.gif\" alt=\"One of the uncovered revetments.\"><div class=\"img-source\">NAVISone/Creative Commons</div><figcaption class=\"img-description\">One of the uncovered revetments.</figcaption></figure> <p>The revetment in which the wood of the Tiel 3 wreck was used was dated. The timber was felled in the winter of 1013-1014 and the spring of 1014, which shows that the ship could have been in operation for no longer than a decade.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Barge</p><p>These types of river barges were especially built for navigating the rivers and intended to transport heavy goods. They had a roughly rectangular floor plan and were ideally suited for sailing and maneuvering on shallow, slow-flowing rivers. The flat bottom consisted of carvel laid planks which merge into special, often l-shaped, bilge strakes. Cattle, goods and carts could be transported with the boats.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Caulking</p> <p>These ships were caulked with moss between the planks, covered with moss slats, also called cinder rods. These slats were made from long twigs cut along the length. In the Tiel 3 wreck, they were kept in place by special nails. These are forged iron staples that were especially made to attach the moss slats to the boards of the ship. The shape of this type of nail has evolved over the centuries. Those of the Tiel 3 ship belong to the earliest type. The method of caulking with moss, moss slats and nails was used throughout Northwestern Europe in the Middle Ages.</p> <p>10th and 11th century quays made from ship parts have also been excavated in Deventer and Utrecht in the Netherlands. The two Tiel ship fragments show similarities with the Utrecht boats (see Utrecht 1) as well as with the Deventer ship parts.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004156.jpg\" alt=\"The Tiel 3 fragment\"><div class=\"img-source\">NAVISone/Creative Commons</div><figcaption class=\"img-description\">A fragment of Tiel 3 showing the nails.</figcaption></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Navisone<br /><a href=\"https://www2.leiza.de/navis/object.html?id=100036\">Tiel 3</a></li><li>W. Brouwers, E. Jansma, M. Manders (2015)<br /><em>Middeleeuwse scheepsresten in Nederland, de vroege middeleeuwen 500-1050</em><br />Archeobrief 3</li></ul></div>\n",
+ "code": "tiel3",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-09 11:45:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "990",
+ "firstyearend": null,
+ "id": "664",
+ "lastdate": null,
+ "lastyear": "1015",
+ "lastyearend": null,
+ "lat": "51.8845445",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Tiel, Tol Zuid, Netherlands",
+ "lon": "5.4401894",
+ "modified_on": "2024-03-26 11:38:17",
+ "name": "Tiel 3",
+ "type": "wreck"
+}

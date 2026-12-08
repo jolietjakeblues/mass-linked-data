@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Broekerhaven was part of the squadron led by Governor Hans Putmans of Taiwan that had established a blockade for Xiamen (Amoy). The VOC wanted to try by force to force trade concessions with China. It had not been successful so far peacefully.</p> <p>surprise attack<br>On July 7, 1633, Putmans' fleet entered the mouth of the Zhangzhou River and instantly destroyed Zheng Zhilong's newly built fleet that lay there. Part of Zheng's new fleet was armed with several heavy guns in European fashion.</p> <p>Zheng Zhilong's fleet was destroyed but he managed to replace it quickly. Early in the morning on October 22, 50 large and 100 smaller junks filled with combustible material came into view. Putman's squadron was anchored in Liao lo Wan bay south of Kinmen Island. His allied Chinese pirates about 40 junks immediately lifted the anchor and took off.</p> <p>The Dutch lay there, relying on their artillery. The Chinese, on the other hand, had no intention of letting it come to an artillery fight and were on a collision course. Putmans realized too late that each and every one of them were fireships approaching him. The Chinese boarded and once attached to a Dutch ship, they set fire to their own ships with real contempt for death. The Broekerhaven and Brouwershaven were thus lost. Putman lost 4 of his 9 ships and had to flee.</p> <p>The battle in the bay of Liao lo Wan was the biggest clash between Chinese and European fleets until the opium war 2 centuries later.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built:&nbsp;yard in Enkhuizen, 1628</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gerrit dircxsz Smient</td></tr><tr><th scope=\"row\">People on board</th><td>62</td></tr><tr><th scope=\"row\">Tonnage</th><td>100 ton (50 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://en.wikipedia.org/wiki/Battle_of_Liaoluo_Bay\">Battle of Liaoluo Bay</a></li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91418\">DAS 0380.1</a></li><li>Putmans<br /><a href=\"http://resources.huygens.knaw.nl/retroboeken/taiwan/#page=0&amp;accessor=toc&amp;view=imagePane\">Dagregister Zeelandia I p 137</a></li><li>Stadsarchief Rotterdam, 18<br /><a href=\"https://hdl.handle.net/21.12133/BF163B0906864027BF407B074323C186\">ref. no. 150, pp 563</a></li></ul></div>\n",
+ "code": "broekerhaven",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-20 13:59:41",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1628",
+ "firstyearend": null,
+ "id": "1232",
+ "lastdate": "1633-10-22",
+ "lastyear": "1633",
+ "lastyearend": null,
+ "lat": "24.4077007",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Liaolo, China",
+ "lon": "118.3701324",
+ "modified_on": "2026-09-18 15:35:22",
+ "name": "Broekerhaven",
+ "type": "wreck"
+}

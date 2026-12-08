@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Reigersgbergen was a two-decker, with standard dimensions (all in Amsterdam feet) of 156 ft on the upper deck, 133&frac12; ft on the keel, 41 ft in breadth and 15 ft depth in hold. In later ships this standard was stretched to a greater length.</p> <p>A typical armament for one of these ships was 26 x 18 pounders on the lower deck, 26 x 12 pounders on the upper deck, 18 x 6pdrs on the quarterdeck and 4 x 3 pounders on the poop.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: ship of the line, 2nd charter<br>Built: yard in Amsterdam, 1692<br>Dimensions: 133&frac12; on the keel, 41 x 15 ft&nbsp;<br>Complement: 121<br>Armament: 74</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Stelte, A.</td></tr><tr><th scope=\"row\">People on board</th><td>121</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/13/file/NL-HaNA_1.01.46_13_010?eadID=1.01.46&amp;unitID=13&amp;query=\">NL-HaNA_1.01.46_13_010</a></li><li><em>Geschiedenis van Het Nederlandsche Zeewezen, III, 287</em></li></ul></div>\n",
+ "code": "reijgersberg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-10 11:35:45",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1692",
+ "firstyearend": null,
+ "id": "1042",
+ "lastdate": "1692-05-07",
+ "lastyear": "1692",
+ "lastyearend": null,
+ "lat": "52.9822469",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Texel, Netherlands",
+ "lon": "4.6980286",
+ "modified_on": "2025-11-02 13:32:55",
+ "name": "Reijgersberg",
+ "type": "wreck"
+}

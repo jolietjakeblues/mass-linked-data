@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00002360.jpg\" alt=\"De afbeelding toont een vitrine met overblijfselen van een neergestort vliegtuig uit de Tweede Wereldoorlog\"> <div class=\"img-source\">Air musum Daytona</div> </figure> <p>The crew of 42-7638 is commemorated in The National Museum of the US Airforce in Dayton, Ohio. Here are parts that were recovered in 1975 on display, including the 1942-style USAAF marking on the wing.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Wikipedia<br /><a href=\"https://nl.wikipedia.org/wiki/B-24_Liberator\">B24 Liberator</a></li><li>Flevoland erfgoed<br /><a href=\"https://www.flevolanderfgoed.nl/home/erfgoed/zuidelijk-flevoland-2/vliegtuigwrakken/wrak-bommenwerper-b-24.html\">B-24_Liberator Big Banner</a></li><li>American Air Museum<br /><a href=\"https://www.americanairmuseum.com/aircraft/9543\">42-7638  B-24 Liberator</a></li><li>ZZairwar (Zuyder Zee Air War)<br /><a href=\"https://www.zzairwar.nl/dossiers/148.html\">File 148. 1943-12-22/22 B-24 H 42-7638 Miller Lake IJsselmeer south</a></li></ul></div>\n",
+ "code": "b-24-liberator-big-banner",
+ "country": "United States of America",
+ "countrycode": "US",
+ "created_on": "2020-10-21 11:01:18",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1942",
+ "firstyearend": null,
+ "id": "2260",
+ "lastdate": "1943-12-22",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "52.4457569",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Oostvaardersplassen, Netherlands",
+ "lon": "5.2945518",
+ "modified_on": "2025-07-08 14:12:02",
+ "name": "B-24 Liberator, Big Banner",
+ "type": "plane"
+}

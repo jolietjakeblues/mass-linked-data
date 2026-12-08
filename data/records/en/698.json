@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Amstelland</em> was an East India man of the flute type, built for the Chamber of Amsterdam of the Dutch East India Company (VOC). She departed on 7 September 1751 from Texel on a voyage to Batavia, but a gale drove her off course to the east on 18 September and she ran ashore on the island of Sylt on the coast of Germany.</p> <p>The ship was probably heading to <em>K&ouml;nigshafen</em> (literally: king&rsquo;s haven), an anchorage near List, to seek shelter during the storm, but it ran aground at the north-westerly promontory of Sylt. This promontory became known as <em>Ostindienfahrerhuk</em> (literally: East India man's hook), a toponym still used today. According to a local chronicler (Christian Peter Hansen), the wreck was situated in the surf-zone and its massive frames were still visible in his time, a hundred years later. According to the chronicler, the wreck was laden with timber, mill-stones, and prefabricated iron fittings for windmills, but he made no mention of the cargo of silver bars, which must have been on board according to VOC records. Given the islanders&rsquo; fastidious dealings with the law and their disinclination to return the lawful share of salvaged goods to the owner, it would not be surprising if this was a well kept secret amongst the salvagers, as the silver did evidently not find its way into the island&rsquo;s written record</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002774.jpg?modifiedon=1705654445\" alt=\"Hansen 1856, Hansen, Christian Peter: Chronik der friesischen Uthlande\"> <div class=\"img-source\">Bayerische Staatsbibliothek</div> <figcaption class=\"img-description\">Excerpt from Hansen's 1856 published chronicle, in which he reports that the shipwreck was still visible in his time.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Amsterdam<br>Tonnage: 850 tons, 425 <em>last</em><br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hendriksz. Hoek, Hilde</td></tr><tr><th scope=\"row\">People on board</th><td>87</td></tr><tr><th scope=\"row\">Length</th><td>136 Amsterdam&nbsp;feet (38.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>According to - as yet - unconfirmed reports, the site was rediscovered by amateur wreck divers.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Hansen, C. P. (1856)<br /><a href=\"https://www.digitale-sammlungen.de/de/view/bsb10457115?page=5\">Chronik der Friesischen Uthlande</a><br />Altona: Lange</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0009?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen, fol. 7</a></li><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94592\">Details of voyage 3530.1 from Texel</a></li></ul></div>\n",
+ "code": "amstelland-1750",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-05-17 12:20:48",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1750",
+ "firstyearend": null,
+ "id": "698",
+ "lastdate": "1751-09-18",
+ "lastyear": "1751",
+ "lastyearend": null,
+ "lat": "55.0576633",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ostindienfahere huk, Sylt, Germany",
+ "lon": "8.3995993",
+ "modified_on": "2025-04-18 12:23:30",
+ "name": "Amstelland",
+ "type": "wreck"
+}

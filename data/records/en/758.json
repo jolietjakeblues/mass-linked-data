@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On June 15 &lsquo;news were received that the Boterbloem was lost in the bay of Tanette and that her crew, 21 men, by the king [of Makassar]&rsquo;s people were detained there. The Dutch demanded that the king should immediately send to Tanette, not far from Makassar, orders that the crew should be freed. A couple of days later that was fulfilled; 2 young sailors, who had become moors [i.e., embraced Islam], did not return&rsquo;<strong>&nbsp;</strong></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: galjoot<br>Yard: Amsterdam, 1653<br>VOC chamber of Amsterdam<br>Tonnage: 80 tons, 40 last<br>Complement: 21<br>Master: Pieter Berkhout<br>Armament: 2 iron canons</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pieter Berkhout</td></tr><tr><th scope=\"row\">People on board</th><td>21</td></tr><tr><th scope=\"row\">Tonnage</th><td>80 ton (40 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91906\">DAS 0789.1</a></li><li>Ships of the Dutch East-India Company wrecked off Southern Sulawesi, Indonesia<br /><a href=\"https://vocwreckssulawesi.wordpress.com/boterbloem/\">Boterbloem</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=251&amp;accessor=searchText&amp;view=&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=3\">Dam, Pieter van, 1927. Beschrijvinge van de Oostindische Compagnie</a></li></ul></div>\n",
+ "code": "boterbloem",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-06-13 16:44:46",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1653",
+ "firstyearend": null,
+ "id": "758",
+ "lastdate": "1660-02-29",
+ "lastyear": "1660",
+ "lastyearend": null,
+ "lat": "-5.0854328",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Makassar Sulawesi, Indonesia",
+ "lon": "119.4455910",
+ "modified_on": "2025-06-07 14:49:13",
+ "name": "Boterbloem",
+ "type": "wreck"
+}

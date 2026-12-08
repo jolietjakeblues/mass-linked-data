@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The screw-driven steamship SS *Snip* was a flotilla vessel built for service with the Government Navy in the Dutch East Indies. The *Snip* departed from Rotterdam in September 1899 and arrived in Surabaya on January 2, 1900. The vessel was deployed for administrative duties, transport, and hydrographic and cartographic work.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004802.jpg\" alt=\"\"> <div class=\"img-source\">HDC, Bijzondere Collecties Universiteitsbibliotheek VU</div> <figcaption class=\"img-description\">Uit het persoonlijk archief van H. Colijn</figcaption> </figure> <p>Hendrik Colijn took this photograph shortly after the <em>Snip </em>ran aground, shooting it from the <em>Koetei</em>&mdash;a vessel belonging to the same flotilla&mdash;which subsequently transported the shipwreck survivors back to Surabaya. The inscription reads: \"*Snip* ran onto the rocks; final voyage in the Indies, 1909. South coast of Sumbawa.\"</p> <p><strong>Colijn&rsquo;s inspection tour</strong><br>In the late summer of 1909, the ship was on an inspection tour of the Lesser Sunda Islands. On board was Hendrik Colijn (who would later become Prime Minister of the Netherlands); at the time, serving as secretary to the Council of the Netherlands East Indies, he was undertaking an extensive official tour of the Outer Provinces to compile a report for the colonial administration.</p> <p><strong>Running aground</strong><br>The *Snip* struck a submerged rock off the southwest coast of Sumbawa and became stranded. Heavy surf and the rocky seabed caused irreparable damage to the hull. An indigenous sailor swam ashore with a rope, thereby managing to save those on board. The ship was smashed to pieces against the rocks, and goods and personal belongings were lost.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: P. Smit, Rotterdam, 1899</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004801.jpg\" alt=\"\"> <div class=\"img-source\">NL-HaNA_4.MST_5250</div> <figcaption class=\"img-description\">Bouwtekening zijaanzicht</figcaption> </figure> <p><strong>Government Marine</strong><br>The *Snip* belonged to the Government Marine (*Gouvernements Marine* or GM). The GM was the state-run fleet of the colonial administration in the Dutch East Indies (the Indies Government), existing from 1861 to 1962. It primarily carried out civil-administrative, maritime, and policing duties within the East Indies archipelago&mdash;unlike the Royal Netherlands Navy and the Naval Force in the Dutch East Indies, which were responsible for military defense.</p> <p><strong>Function</strong><br>Its role during the intensive colonial expeditions associated with the \"Pacification Policy\" around 1900 (under Governor-General Van Heutsz) was essentially logistical, exploratory, and supportive.<br>A key function of the *Snip* was hydrographic surveying. Around 1900, many bays, river estuaries, and stretches of coastline in the \"Outer Islands\" (territories outside Java and Madura) still required mapping:<br>Before or during military expeditions, the *Snip* would survey unknown coastlines, sandbanks, and channel entrances.<br>Using these soundings, the hydrographers on board mapped out navigable channels and suitable landing sites for heavier transport vessels and gunboats belonging to the Naval Force.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hendrikssen, A.</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De locomotief 11-9-1909<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=snip&amp;coll=ddd&amp;sortfield=date&amp;page=5&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1900-1909%7C1909%7C&amp;facets%5Bspatial%5D%5B%5D=Nederlands-Indi%C3%AB+%7C+Indonesi%C3%AB&amp;identifier=MMKB23:001660029:mpeg21:a00054\">stranding Snip</a></li></ul></div>\n",
+ "code": "snip",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-10-04 10:15:51",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1901",
+ "firstyearend": null,
+ "id": "4456",
+ "lastdate": "1909-08-27",
+ "lastyear": "1909",
+ "lastyearend": null,
+ "lat": "-9.0102054",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Garantah, Indonesia",
+ "lon": "116.7571714",
+ "modified_on": "2026-10-06 15:21:35",
+ "name": "Snip",
+ "type": "wreck"
+}

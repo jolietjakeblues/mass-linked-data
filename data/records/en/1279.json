@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Type: linie schip<br>Gebouwd/Built: Amsterdam<br>Eigenaar/Owner: Admiraliteit Amsterdam<br>Lengte: 131,5<br>Breedte: 32,5*<br>Tonnage:<br>Complement:&nbsp;<br>Armament: 44</p> <p>*Elias p. 64</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Elias, J.E. (1933)<br /><em>De vlootbouw in Nederland 1596-1655</em></li></ul></div>\n",
+ "code": "vrede-1650",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-04-01 15:33:22",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1650",
+ "firstyearend": null,
+ "id": "1279",
+ "lastdate": null,
+ "lastyear": "1667",
+ "lastyearend": null,
+ "lat": "51.5858268",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Sea",
+ "lon": "3.0571940",
+ "modified_on": "2025-06-10 12:43:32",
+ "name": "Vrede",
+ "type": "wreck"
+}

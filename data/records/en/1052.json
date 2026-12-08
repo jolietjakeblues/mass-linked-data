@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>SS Beemsterdijk began her maiden voyage on January 31, 1923 from Rotterdam to New York, sailing on route to the North American East Coast and the Gulf States.</p> <p>The ship had already completed several convoy voyages across the Atlantic Ocean after May 1940 and now had defenses and armaments.</p> <p>Traveling in ballast from Greenock to Cardiff, the SS Beemsterdijk ran into an Allied mine on 26 January 1941 in the Bristol Channel, 2 miles west-north-west of the Smalls. The ship stayed afloat although it was heavily damaged and the crew, who had initially disembarked, went back on board.</p> <p>The ship, which could no longer sail under its own power, was anchored and people waited for tugboat assistance. However, the next day, on January 27, 1941, the ship suddenly sank and was lost, killing 39 people; only 3 people survived the disaster.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: cargo ship, steamship<br>Built: NV Maatsch. v Scheeps- en Werktuigbouw Fijenoord, Rotterdam, 1922<br>Owner:<br>Propulsion: Brown Curtis turbines; 1 schroef 3000 apk<br>Speed: 12</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Wijers</td></tr><tr><th scope=\"row\">People on board</th><td>42</td></tr><tr><th scope=\"row\">Length</th><td>416 &frac14; feet (126.9 m)</td></tr><tr><th scope=\"row\">Width</th><td>54 &frac14; feet (16.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>39 feet (11.9 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>8869 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>39 of the 42 crew members died.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Haersolte, J.W.J. van (1947)<br /><em>Scheepsrampen in oorlogstijd, no. 67</em><br />J.F. Duwaer &amp; Zonen, Amsterdam</li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=873\">Maritiem Historische Data ID 873</a></li><li>J.P. van Kuijk<br /><a href=\"https://www.nederlandsekoopvaardijww2.nl/nl/ondergang\">Ondergang van het ss Beemsterdijk (Holland Amerika Lijn) januari 1941 (chronologie)</a></li></ul></div>\n",
+ "code": "beemsterdijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-14 12:18:03",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1922",
+ "firstyearend": null,
+ "id": "1052",
+ "lastdate": "1941-01-26",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "51.7257664",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bristol Channel, United Kingdom",
+ "lon": "-5.4905548",
+ "modified_on": "2025-06-09 13:38:23",
+ "name": "SS Beemsterdijk",
+ "type": "wreck"
+}

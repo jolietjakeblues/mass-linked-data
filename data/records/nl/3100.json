@@ -1,9 +1,9 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Vergulde Zon, Zon was een Directie-schip van het Noorderkwartier (Edam)</p> <p>Veroverd door de Engelsen in de zeeslag bij Nieuwpoort 12-13 juni 165.3.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Bewapening: 28</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Jacob Klaasz. Duijn</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Vreugdenhil, A.<br /><a href=\"https://nla.gov.au/nla.obj-33239056/view?partId=nla.obj-82155443#page/n14/mode/1up\">Lists of Men-of-War 1650-1700: Part IV Ships Of The United Netherlands 1648-1702,nr.989.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De '<em>Zon</em>' of '<em>Vergulde Zon</em>' was een directie-schip van de stad Enkhuizen.</p> <p>Kapitein was Jacob Klaasz. Duijm (Duym).</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001701.jpg\" alt=\"\"> <div class=\"img-source\">rmg ID BHC0276</div> <figcaption class=\"img-description\">Witmont, Heerman</figcaption> </figure> <p><em>Zeeslag bij Nieuwpoort (battle of the Gabbard)</em></p> <p><br><strong>Eerste Engels-Nederlandse oorlog&nbsp;</strong></p> <p>De Zon was onderdeel van de Nederlandse vloot onder Maarten Harpertsz. Tromp in 1652. Het schip nam deel aan verschillende zeeslagen in de oorlog.</p> <p>Het schip werd op de derde dag van de zeeslag Nieuwpoort 13 juni 1653 veroverd door de Engelsen:&nbsp;<br>n<em>och wert gherraporteerd verovert is 't schip Son Capiteyn Jacob Duym Directie Schip van Enckhuysen</em> (Aitzema, 821)</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Bewapening: 28</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Jacob Klaasz. Duijm</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Vreugdenhil, A.<br /><a href=\"https://nla.gov.au/nla.obj-33239056/view?partId=nla.obj-82155443#page/n14/mode/1up\">Lists of Men-of-War 1650-1700: Part IV Ships Of The United Netherlands 1648-1702,nr.989</a></li></ul></div>\n",
  "code": "zon-2",
- "country": null,
- "countrycode": null,
+ "country": "Nederland",
+ "countrycode": "NL",
  "created_on": "2023-06-29 15:06:34",
  "deleted_on": null,
  "feet": "feet",
@@ -14,14 +14,14 @@
  "lastdate": "1653-06-13",
  "lastyear": "1653",
  "lastyearend": null,
- "lat": "51.2535791",
+ "lat": "51.1235059",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
  "location": "Vlaamse banken, Noordzee",
- "lon": "2.3308307",
- "modified_on": "2025-06-15 21:19:18",
+ "lon": "2.1943408",
+ "modified_on": "2025-11-04 11:22:05",
  "name": "Zon",
  "type": "wreck"
 }

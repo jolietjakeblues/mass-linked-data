@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00002254.jpg\" alt=\"De afbeelding toont de Zeeslag bij Ter Heijde, ook bekend als de Slag bij Scheveningen\"> <div class=\"img-source\">Willem van de Velde de oude</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Fregat<br>Built: Amsterdam, 1633<br>Owner: Admiralty Amsterdam<br>Dimensions: 120 x 28 x10,5<br>Complement: 90, 20 soldiers<br>Master: Gerbrant Schatter<br>Armament: 30</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bender, J., (2014)<br /><em>Dutch warships in the age of sail. p. 151</em></li><li><a href=\"https://en.wikipedia.org/wiki/Battle_of_Scheveningen\">Battle of Scheveningen - Wikipedia</a></li></ul></div>\n",
+ "code": "dolfijn-1633",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-07 15:46:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1633",
+ "firstyearend": null,
+ "id": "1123",
+ "lastdate": "1653-08-10",
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "52.1051205",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ter Heide, Netherlands",
+ "lon": "4.2244492",
+ "modified_on": "2025-06-30 18:00:48",
+ "name": "Dolfijn",
+ "type": "wreck"
+}

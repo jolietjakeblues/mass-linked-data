@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On 16-10-1758 the Erfprins ran aground near Calais and was wrecked.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Welgevaren, Jakob</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94790\">DAS 3739.3</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000254.jpg\">NA 1.04.01.01. 551-49, Lijst van alle zoodanige Schepen</a></li></ul></div>\n",
+ "code": "erfprins-1758",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-11 16:49:02",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1750",
+ "firstyearend": null,
+ "id": "910",
+ "lastdate": "1758-10-16",
+ "lastyear": "1758",
+ "lastyearend": null,
+ "lat": "50.9961765",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Calais, France",
+ "lon": "1.8910904",
+ "modified_on": "2024-11-19 11:26:04",
+ "name": "Erfprins",
+ "type": "wreck"
+}

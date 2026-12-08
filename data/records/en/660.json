@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Between 1967 and 1977 the Dutch Archaeological Service (ROB) carried out research in Wijk bij Duurstede. In 1973 and 1974 the remains of an overnight ship were found in the northern harbour of Dorestad (Hoogstraat ii), where is appears that the ship sank. The site covers an area of about 30 metres, which roughly corresponds to the outline of a shipwreck. Within it, fragments of a ship's hull and a wreck were found. Rivets were also found. Dendrochronological examination yielded a felling date of after circa 739.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The hull fragment, 120 by 70 centimetres in size, consists of four strakes that are connected with Nordic rivets. The gangways are relatively narrow, around 24 to 27 centimetres. Another plank fragment has seven diagonally drilled pin holes for fixing the trusses. One of the oak pins is partly still present. The pin has a rounded head of the Nordic type.</p> <p>The V-shaped wrangle was attached to the edges with wooden pins, except for the keel and the first two passages. This loose construction, in which the wringes / trusses rest loosely on the keel, has previously been observed on Scandinavian ships, such as the Nydam ship, the Oseberg ship and Skudelev II.</p> <p>The caulking found appears to be sheep wool. All construction details of the wreckage found in Dorestad point to a ship built in Scandinavian tradition. It was likely a Scandinavian longboat, presumably a knarr type.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Brouwers, Jansma, Manders (2015)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000086.pdf\">Middeleeuwse scheepsresten in Nederland, de vroege middeleeuwen 500-1050</a><br />Archeo, 2015 (3)</li></ul></div>\n",
+ "code": "dorestad-shipfragment",
+ "country": "Denmark",
+ "countrycode": "DK",
+ "created_on": "2019-05-08 11:41:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "730",
+ "firstyearend": null,
+ "id": "660",
+ "lastdate": null,
+ "lastyear": "740",
+ "lastyearend": null,
+ "lat": "51.9739261",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wijk bij Duurstede, Dorestad haven, Netherlands",
+ "lon": "5.3484364",
+ "modified_on": "2025-10-16 10:25:38",
+ "name": "Dorestad ship fragment",
+ "type": "wreck"
+}

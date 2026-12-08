@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Mentor was part of a VOC fleet of 16 ships that left Batavia on the 22nd of November 1794 for Holland. When the Mentor and just a part of the fleet arrived at James Town, St. Helena, the ships were ambushed and seized by the English navy.</p> <p>For the Dutch Republic this loss was far reaching. This fleet was the last VOC fleet. The VOC could not absorb the financial loss and went bankrupt.</p> <p>The Mentor was taken to Shannon in Ireland.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: England</p> <p>Length: 122 ft</p> <p>Complement: 31</p> <p>Master: Uilke Barends</p> <p>The Mentor was an English ship bought from&nbsp;Citters en Catteau in 1789 for the chamber of&nbsp;Zeeland.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/99168\">Details of voyage 8385.4 from Batavia</a></li><li><a href=\"https://historiek.net/de-kaping-van-de-laatste-voc-vloot/75397/\">The last VOC fleet  captured</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/209/file/NL-HaNA_1.04.02_209_0483?eadID=1.04.02&amp;unitID=209&amp;query=209\">NA_1.04.02_209_0483</a></li></ul></div>\n",
+ "code": "mentor",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-04-19 13:33:03",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1784",
+ "firstyearend": null,
+ "id": "655",
+ "lastdate": null,
+ "lastyear": "1795",
+ "lastyearend": null,
+ "lat": "51.0046615",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": "-7.8563051",
+ "modified_on": "2025-07-02 10:34:24",
+ "name": "Mentor",
+ "type": "other"
+}

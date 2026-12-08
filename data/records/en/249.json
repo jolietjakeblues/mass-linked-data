@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Roman (city) name Ganuenta is only known from an inscription of an altar stone of the ancient goddess Nehallenia. She was worshipped in Roman times in the province of Germania Inferior. She was the patrones of seafarers.</p> <p>In 1970 fishermen discovered more then 160 altar stones dedicated to Nehalennia in the Eastern Scheldt estuary, northwest of Colijnsplaat. It is suggested that Ganuenta was a Roman seaport and possibly the capital of the civitas (region) of the Frisiavoni (tribe). Most alter pieces show a young female figure, sitting on a throne in a templum, holding a basket of apples on her lap. Nearly always, there is a wolf dog at her side. In some cases the goddess is standing next to a ship or a prow.</p> <p>There were at least two temples dedicated to the goddess in the region. One at Ganuenta (Colijnsplaat) and one near Domburg. Several altarstones were discovered there already in 1647.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000427.jpg\" alt=\"a photo of an altar dedicated to Nehalennia\"> <figcaption class=\"img-description\">Nehellenia altar.</figcaption> </figure> <h2>Nehalennia goddess of the seafarer</h2> <p>The goddess Nehalennia was invoced by seamen. Several inscriptions inform us that the votive altar was placed to show gratitude for a safe passage across the North Sea to Brittain. Nehelannia is also depicted with a steering rudder or standing on a ship. A typical inscription: DEAE NEHALENNIAE / VEGISONIVS MAR/TINVS CIVES / SECVANVS NAVTA / V(otum) S(olvit) L(ibens) M(erito). To the goddess Nehalennia Vegisonius Martinus, civlian from the country of the Sequani [Besan&ccedil;on] and seaman has devoted this altar willingly and with reason.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000428.jpg\" alt=\"a photo of an altar dedicated to Nehalennia\"> <figcaption class=\"img-description\">Nehalennia standing on a ship (RMO, Leiden The Netherlands).</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div><br> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000429.jpg\" alt=\"Ganuenta\"> <figcaption class=\"img-description\">Ganuenta port of call between Roman Britain and the Scheld Rhine estuaria. Part of Germania Inferior.</figcaption> </figure> <p>No votive altar can be dated after 227, and archaeologists have discovered almost nothing from Late Antiquity in this part of the Netherlands. This suggests that the site and the area were abandoned at some moment in the mid-third century.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000426.jpg\" alt=\"Modern replica of Gallo-Roman temple in Colijnsplaat.\" height=\"495\"> <figcaption class=\"img-description\">Modern replica of Gallo-Roman temple in Colijnsplaat.</figcaption> </figure> </div></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Nehallenia Archeologische Duikteam</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nehallenia.com/\">Nehallenia Archeologisch Duikteam</a></li><li>P. Stuart and J.E. Bogaers, (2001)<br /><em>Nehalennia. Römische Steindenkmäleraus der Oosterschelde bei Colijnsplaat</em><br />Leiden</li><li><em>To the goddess Nehalennia,on account of goods duly kept safe,Marcus Secundinius Silvanus,trader in pottery with Britain,fulfilled his vow willingly and deservedly.</em></li></ul></div>\n",
+ "code": "ganuenta",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2011-02-15 00:00:00",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "50",
+ "firstyearend": null,
+ "id": "249",
+ "lastdate": null,
+ "lastyear": "275",
+ "lastyearend": null,
+ "lat": "51.6080000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Colijnsplaat, Zeeland, Netherlands",
+ "lon": "3.7920000",
+ "modified_on": "2025-06-19 16:03:51",
+ "name": "Ganuenta",
+ "type": "site"
+}

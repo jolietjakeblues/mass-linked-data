@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Length: 4.8 m<br>Width: 0.73 m.</p> <p>Dated: 490 BC &plusmn; 30 years</p> <p>&nbsp;In 2003 the remains of an iron age logboat was found near the Voorsterbos in the Dutch North-East polder. Dick Velthuisen of the province of Flevoland did the first observations. Due to the extraordinary nature of the boat, NISA (Dutch Institute for Ship Archaeology) was asked to give advice and assistance. The following research concluded that the boat was indeed of prehistoric origin.</p> <p>The logboat is in quite a complete state. It has a total length of 4,8 meters and a total width of 73 cm (of what is still left). Due to fitting-out works in the area, the context of the scenic information is unfortunately lost. Except for the fact that the logboat is in good condition, there are no extraordinary features to it. Nevertheless, the local municipality wanted to display the boat at the Museum of Schokland.</p> <p>After salvaging, the logboat was first temporarily stored at the NISA headquarters in Lelystad. There, the boat was dated to be from around 490 BC through carbon dating. After that, it was moved to Delft for further research and conservation.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>&nbsp;The logboat is now displayed at the museum of Schokland.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-x9p-b6zg\">Opgravingsdocumentatie scheepswrak NT85</a></li><li>Akker van den, J., M. Manders, W. van der Wens, A. Zandstra (2007)<br /><em>Bundel Maritieme Vindplaatsen 1, p. 54/55</em></li><li><a href=\"https://www.flevolanderfgoed.nl/home/erfgoed/noordoostpolder-2/scheepswrakken/boomstamboot.html\">Flevoland Erfgoed - Boomstamboot</a></li><li><a href=\"https://stadvollenhove.nl/index.php/visserij/199-boomstamkano-kadoelerveld\">Boomstamkano Kadoelerveld</a></li></ul></div>\n",
+ "code": "nt85",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-09-14 16:35:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-800",
+ "firstyearend": null,
+ "id": "2103",
+ "lastdate": null,
+ "lastyear": "-400",
+ "lastyearend": null,
+ "lat": "52.6645500",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kraggenburg, Netherlands",
+ "lon": "5.9384600",
+ "modified_on": "2024-11-22 13:47:24",
+ "name": "NT85",
+ "type": "wreck"
+}

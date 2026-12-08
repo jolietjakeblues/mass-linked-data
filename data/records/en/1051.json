@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The SS Van Heemskerk was built in the Netherlands in 1909. At the end of the First World War, she was seized by the British government. She was released again in 1919.</p> <p>The Van Heemskerk ran aground on a reef north of the island of Buton (Celebes, Dutch East Indies) on May 15, 1924. She sprang a leak. The passengers were evacuated from the ship. Subsequently, the ship was refloated (May 21, 1924) and repaired in Surabaya. (Delpher newspaper reports 1924)</p> <p>While traveling with troops and supplies from Milne Bay to Wakka, the Van Heemskerk sank in Milne Bay on April 14, 1943, and was lost due to a Japanese air raid. Four people on board the Van Heemskerk lost their lives in this incident.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Nederlandsche Scheepsbouw-Maatschappij, Amsterdam, NL<br>Owner: Koninklijke Paketvaart-Maatschappij, Batavia, Netherlands East Indies<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Power</th><td>1300 hp</td></tr><tr><th scope=\"row\">Speed</th><td>10 knots ~ 12 mph (19 km/h)</td></tr><tr><th scope=\"row\">Width</th><td>325 &frac12; feet (99.2 m)</td></tr><tr><th scope=\"row\">Draft</th><td>22 &frac34; feet (6.9 m)</td></tr><tr><th scope=\"row\">Beam</th><td>44 feet (13.4 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2996 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=6883\">Maritiem Historische Data ID 6883</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/results?coll=ddd&amp;query=Heemskerk&amp;cql%5B%5D=%28date+_gte_+%2202-01-1924%22%29&amp;cql%5B%5D=%28date+_lte_+%2230-05-1924%22%29&amp;cql%5B%5D=ppn+any+%28424436493%29&amp;redirect=true&amp;sortfield=date&amp;rowid=8\">Delpher.nl</a></li></ul></div>\n",
+ "code": "heemskerk-van",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-14 11:32:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1909",
+ "firstyearend": null,
+ "id": "1051",
+ "lastdate": "1943-04-14",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "-10.1551358",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Milne bay, Papua New Guinea",
+ "lon": "151.3091165",
+ "modified_on": "2026-06-08 07:46:08",
+ "name": "SS Van Heemskerk",
+ "type": "wreck"
+}

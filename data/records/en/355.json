@@ -1,0 +1,27 @@
+{
+ "author": "Charlotte de Hoogd",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The&nbsp;<em>Buytensorg</em>&nbsp;was a Dutch East Indiaman (<em>spiegelretourschip</em>) sailing for the Dutch East India Company (VOC) as a merchant vessel between Patria and the East Indies. In sources, she is also referred to as&nbsp;<em>Buitensorg</em>&nbsp;or&nbsp;<em>Buitenzorg</em>.</p> <p>The <em>Buytensorg</em> was lost after her return voyage from the East. She arrived at Texel and her cargo of items such as peppercorns, sugar and tea was offloaded. When it began to freeze to extreme temperatures in December, the&nbsp;<em>Buytensorg</em>&nbsp;was one of the ships that got into trouble and became stuck in ice.</p> <p>An attempt was done to save the ship and take her to the port in Den Helder. Unfortunately, the ship got stuck on her way, was cracked open by the ice and sank in January 1760 at the Javaruggen. The loss was reported in the Opregte Haarlemsche Courant on 7 February 1760.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div> <p>The <em>Buytensorg </em>was a Dutch East Indiaman (<em>spiegelretourschip</em>) built in Amsterdam. She belonged to the Amsterdam Chamber of the VOC. She had a crew of 181-268.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000835.jpg\" alt=\"Painting of a large dutch sailing ship\"> <figcaption class=\"img-description\">Gerrit Groenewegen, VOC ship, 18th century.</figcaption> </figure> </div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Coenraad Dirk Wolk</td></tr><tr><th scope=\"row\">Length</th><td>140 feet (42.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>880 ton (440 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Since the ship had arrived at its destination the cargo had been taken off the ship prior to the loss. Therefore no salvage attempt was done after the loss of the ship. At present, there have been four periods of research: 1958, 1964, 1985 and 1986.</p> <p>The wreck was discovered by A.C. Slooten in 1958 after some archival research on a wreck lying at the Javaruggen near Texel. Part of the keel of the&nbsp;<em>Buytensorg</em>&nbsp;was lifted from the wreck site and is on display in Lelystad.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>A. den Braven, S. Broekman, M. Huisman, W. Kemme, M. Mostert &amp; R. van 't Veer (2003)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000009.pdf\">De Buytensorgh. Onderzoek, restauratie en presentatie van een 18e eeuws VOC-schip.</a><br />Universiteit van Amsterdam/NISA</li></ul></div>\n",
+ "code": "buitenzorg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-12-14 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1753",
+ "firstyearend": null,
+ "id": "355",
+ "lastdate": null,
+ "lastyear": "1770",
+ "lastyearend": null,
+ "lat": "53.0000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Javaruggen, Netherlands",
+ "lon": "4.8670000",
+ "modified_on": "2025-06-21 19:59:36",
+ "name": "Buitenzorg",
+ "type": "wreck"
+}

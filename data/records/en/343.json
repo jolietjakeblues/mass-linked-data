@@ -1,0 +1,27 @@
+{
+ "author": "Charlotte de Hoogd",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Lastdrager</em>&nbsp;(in English: load carrier) was a merchant ship sailing for the Dutch East India Company (VOC). The ship was not built at the shipyards of the VOC but was purchased in 1648. She had made two voyages to the East before she was wrecked on the Cruss of Ness in the Bluemull Sound, Yell at the Shetland Islands of Scotland. Only 26 people survived the loss of the&nbsp;<em>Lastdrager</em>. The event was documented by one of the survivors, Johannes Camphuys. He was 19 years old at the time. He wrote a dramatic account of the stranding of the ship and his own survival. He finally reached the East and eventually became the Gouverneur-General, the highest function that could be reached within the VOC.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000772.jpg\" alt=\"Portrait of Johannes Camphuys.\"> <figcaption class=\"img-description\">Portrait of Johannes Camphuys.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div> <p>The <em>Lastdrager</em> was purchased for 20,300,- guilders by the Amsterdam Chamber of the VOC. It had a length of 140-145, a width of 27-28 and a draft of 14. The vessel had an armament of 24.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000771.jpg\" alt=\"Painting of a Fluyt ship, ca. 1650.\" width=\"705\" height=\"777\"> <div class=\"img-source\">Jan Theunisz Blankerhoff</div> <figcaption class=\"img-description\">Painting of a Fluyt ship, ca. 1650.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000775.gif\" alt=\"Bluemull sound, Shetland Isles\"> <figcaption class=\"img-description\">Bluemull Sound, Shetland Isles.</figcaption> </figure> </div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>120</td></tr><tr><th scope=\"row\">Tonnage</th><td>640 ton (320 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Several salvage operations were attempted in the years following the loss. However, these were largely unsuccessful and close to nothing of the cargo was recovered.</p> <p>The ship was (re)discovered in 1970 and was partly excavated by Robert Stenuit in the years 1971-'72 to illuminate the 17th-century development of the VOC. There were approximately 2746 complete and fragmentary artefacts such as navigational tools, surgical instruments and everyday artefacts such as spoons, jewellery items and clay pipes. Some remarkable finds were golf clubs and small arms. The majority of the items recovered from the wreck were individually sold at an auction at Sotheby's. This auction took place on 8 November 1973.</p> <p>The site of the&nbsp;<em>Lastdrager</em>&nbsp;is protected under the Protection of Wrecks act of 1978.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000774.jpg\" alt=\"Sotheby's Auction overview: including Lastdrager\"> <figcaption class=\"img-description\">Sotheby's Auction overview: including Lastdrager.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000773.jpg\" alt=\"Golfclubs from wreck the Lastdrager\"> <figcaption class=\"img-description\">Golf clubs from the wreck the Lastdrager.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stenuit, Robert (1974)<br /><em>Early relics of the VOC trade from Shetland.</em><br />The International Journal of Nautical Archaeology and Underwater Exploration</li><li>nationaalarchief, NL-HaNA_1.04.02_234<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/234/file/NL-HaNA_1.04.02_234_0067?eadID=1.04.02&amp;unitID=234&amp;query=234\">ref. no. 234 scan 67</a></li><li>canmore.org<br /><a href=\"https://canmore.org.uk/site/324832/lastdrager\">site 324832 lastdrager</a></li></ul></div>\n",
+ "code": "lastdrager",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-10-16 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1646",
+ "firstyearend": null,
+ "id": "343",
+ "lastdate": "1653-03-02",
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "60.6880000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Blue mull sound, Yell, Shetlands, United Kingdom",
+ "lon": "-0.9920000",
+ "modified_on": "2025-06-21 19:46:33",
+ "name": "Lastdrager",
+ "type": "wreck"
+}

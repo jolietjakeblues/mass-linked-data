@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Type: yacht<br>Built: yard Amsterdam, 1655<br>Owner: DEIC chamber Amsterdam<br>Length:<br>Tonnage:<br>Complement: 75<br>Master:</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>75</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91951\">Details of voyage 0834.1 from Texel to Batavia</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/taiwan/#page=125&amp;accessor=search_in_text&amp;source=4&amp;view=imagePane&amp;accessor_href=search_in_text%2Findex_html%3Fsearch_term%253Austring%253Autf-8%3DMaarsen%26source_id%3D&amp;size=1120\">De dagregisters van het kasteel Zeelandia, Deel IV, 104</a></li></ul></div>\n",
+ "code": "maarssen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-10 16:39:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1655",
+ "firstyearend": null,
+ "id": "1127",
+ "lastdate": "1656-09-11",
+ "lastyear": "1656",
+ "lastyearend": null,
+ "lat": "22.9951139",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "AnPing, Taiwan, R.O.C.",
+ "lon": "120.1679794",
+ "modified_on": "2025-06-24 18:34:40",
+ "name": "Maarssen",
+ "type": "wreck"
+}

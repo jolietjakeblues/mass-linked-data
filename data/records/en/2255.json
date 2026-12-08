@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Zoetendaal</em></strong>&nbsp;was homeward-bound and had left Batavia with a cargo of rice when it wrecked at Struisbaai, near the wetland that now bears its name. Four lives were lost during the incident, but the remaining survivors managed to reach Cape Town. The captain had died during the voyage (30 January 1673) and was succeeded by Willem van der Hop.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan Block</td></tr><tr><th scope=\"row\">Length</th><td>128 Amsterdam&nbsp;feet (36.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>30 Amsterdam&nbsp;feet (8.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>448 ton (224 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck of the <em>Zoetendaal</em> was possibly salvaged, but not much is known about this wreck.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Dagregister Kaap 4 okt 1673<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/23/file/NL-HaNA_1.11.06.18_23_0289?eadID=1.11.06.18&amp;unitID=23&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">NL-HaNA_1.11.06.18_23_0289</a></li><li> La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/152/file/NL-HaNA_1.04.02_152_0406?eadID=1.04.02&amp;unitID=152&amp;query=152\">Egalisatie</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4010/file/NL-HaNA_1.04.02_4010_0262?eadID=1.04.02&amp;unitID=4010&amp;query=4010\">NL-HaNA 1.04.02 4010_0262 e.v.</a></li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/92318\">DAS 1235.2</a></li></ul></div>\n",
+ "code": "zoetendaal",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-20 21:04:34",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1669",
+ "firstyearend": null,
+ "id": "2255",
+ "lastdate": "1673-09-24",
+ "lastyear": "1673",
+ "lastyearend": null,
+ "lat": "-34.7660756",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Near Soetendalsvlei, Struisbaai, South Africa",
+ "lon": "20.0568764",
+ "modified_on": "2025-06-26 09:41:34",
+ "name": "Zoetendaal",
+ "type": "wreck"
+}

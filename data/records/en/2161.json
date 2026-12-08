@@ -1,0 +1,27 @@
+{
+ "author": "Ruud Stelten",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Background</h2> <p>A number of shipwrecks have been identified in the Oranje Bay of Sint Eustatius which have been given names starting with SE.</p> <p>SE-501, located approximately 650 meters from shore, is a popular dive site, also called the Double Wreck (it is unclear what the source of this name is). This site lies in the central area of the historic roadstead of Sint Eustatius. In the eighteenth century, thousands of ships dropped anchor here in order to trade at this free port. The Double Wreck is 45 meters long, 7.5 meters wide, and oriented in a north-south direction along its main axis. It consists of five separate ballast piles which are located on a sandy bottom at a depth of 18 meters. The ballast stones are completely overgrown with a variety of sponges and corals and inhabited by large numbers of fish and invertebrates. Most wood has been completely destroyed by shipworm (<em>Teredo navalis</em>), a species of saltwater clam that is notorious for burrowing through submerged wood. The northern part&rsquo;s narrowing shape may indicate the bow of the ship, while the southern part&rsquo;s rounding in the ballast structure may be indicative of the stern.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002155.jpg?modifiedon=1705654410\" alt=\"Big anchor under water\"> <div class=\"img-source\">The Shipwreck Survey</div> <figcaption class=\"img-description\">Diver lighting up an anchor at the site. Photo source unknown.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Period: late 18th to mid-19th century.</p> <p>Origin: English or Dutch</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>From 1987 to 1988, ten 1 x 2 meter test trenches to depths of around one meter were excavated by East Carolina University, below which a hard layer of rocks and dead coral was found that proved impossible to excavate. 104 artefacts were recovered and these included red, orange, and yellow bricks, clay tobacco pipe fragments, glass bottle fragments, a large variety of ceramics, and several metal objects. Based on the artifact assemblage, these investigators concluded that this vessel dates from the late eighteenth to the mid-nineteenth century and possibly may be of English or Dutch origin (Bequette 1992, p. 136).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002160.jpg?modifiedon=1705654410\" alt=\"Drawing of a ship wreck\"> <div class=\"img-source\">Kathryn Bequette</div> <figcaption class=\"img-description\">Drawing of the SE-501 shipwreck site. Source: Bequette 1992.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Kathryn Bequette (1992)<br /><em>An Archaeological Reconnaissance of the Anchorage, Seawalls, and Shipwrecks within Oranje Bay, St. Eustatius, Netherlands Antilles</em><br />East Carolina University</li><li>Ruud Stelten (2019)<br /><em>From Golden Rock to Historic Gem: A Historical Archaeological Analysis of the Maritime Cultural Landscape of St. Eustatius Dutch Caribbean</em><br />Leiden: Sidestone Press</li></ul></div>\n",
+ "code": "se-501",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2020-09-20 17:17:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2161",
+ "lastdate": null,
+ "lastyear": "1800",
+ "lastyearend": null,
+ "lat": "17.4799946",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Oranje Bay, Caribbean Netherlands",
+ "lon": "-62.9925829",
+ "modified_on": "2026-05-08 18:01:35",
+ "name": "SE-501",
+ "type": "wreck"
+}

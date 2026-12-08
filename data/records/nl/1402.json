@@ -1,12 +1,12 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Nam deel aan de overtocht van Willem III naar Engeland. <br>Vergaan in een storm op de Noordzee.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd admiraliteitswerf Amsterdam, 1686<br>Armament: 50</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Lijnslager,H.</td></tr><tr><th scope=\"row\">Lengte</th><td>136 &frac14; voet (41,5 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>36 voet (11 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><em>Schependocumentatie NIMH.</em></li><li>Bender.J.A. (2014).<br /><em>Dutch ships in the age of sail. p. 290.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De '<em>Beemster'</em> was een linie schip van het 3e Certer gebouwd in 1686 in Amsterdam.</p> <p><br>Het schip was onderdeel van de vloot die Willem III van Nederland naar Engeland begeleide oktober 1688 (Glorieus Revolution).</p> <p>In 1689 was de Beemster terug in Nederland. <br>In 1690 lag de Beemster ter reparatie in Amsterdam bij de admiraliteitswerf.</p> <p><strong>Slag bij Beachy Head</strong><br>10 juli 1690 vond een grote zeeslag plaats bij Beachy Head tussen de Franse vloot en de gecombineerde Brits-Nederlandse vloot. De Fransen behaalden de overwinning. 8 linieschepen gingen verloren. Op &eacute;&eacute;n na (HMS Resolution) waren dit allemaal Nederlandse schepen. De Fransen verloren tijdens de slag geen enkel schip. (<a href=\"https://mass.cultureelerfgoed.nl/slag-bij-beachy-head\">slag bij Beachy Head</a>)</p> <p>&nbsp;<br>De Beemster lag nog steeds ter reparatie in Amsterdam. In allerijl werden zes schepen (Leiden, Zeelandia, Gaasterland, Provincie Utrecht en Gideon) die in Amsterdam lagen ter versterking naar de Thames monding in Engeland gestuurd (20-7-1690).</p> <p>Op 22-12-1690 verongelukte de Beemster daar in een storm <em>op de rivier van London. Van het verongelukte schip Beenster van wier niet 1 man gebleven is. (<a href=\"https://www.delpher.nl/nl/kranten/view?query=Beemster&amp;coll=ddd&amp;sortfield=date&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=1%7C17e_eeuw%7C1690-1699%7C&amp;identifier=ddd:011226479:mpeg21:a0005&amp;resultsidentifier=ddd:011226479:mpeg21:a0005&amp;rowid=2\">Oprechte Haerlemsche courant</a>)</em></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd admiraliteitswerf Amsterdam, 1686 door de scheepsbouwer Jan Lis<br>Bewapening: 50-52 stukken</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Lijnslager, Herman</td></tr><tr><th scope=\"row\">Lengte</th><td>135 Amsterdamse&nbsp;voet (38,2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>adm. Maze, verbalen van de Haagsche besognes<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/13/file/NL-HaNA_1.01.46_13_010?eadID=1.01.46&amp;unitID=13&amp;query=\">NL-HaNA_1.01.46_13_009</a></li><li>Bender.J.A. (2014)<br /><em>Dutch ships in the age of sail. p. 290</em></li></ul></div>\n",
  "code": "beemster",
  "country": "Nederland",
  "countrycode": "NL",
  "created_on": "2020-07-22 10:58:51",
  "deleted_on": null,
- "feet": "feet",
+ "feet": "adam_feet",
  "firstdate": null,
  "firstyear": "1686",
  "firstyearend": null,
@@ -14,14 +14,14 @@
  "lastdate": "1690-12-22",
  "lastyear": "1690",
  "lastyearend": null,
- "lat": "50.7304287",
+ "lat": "51.4703579",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "Noordzee",
- "lon": "0.8342272",
- "modified_on": "2025-06-10 16:16:46",
- "name": "Beemster koe",
+ "location": "Thames monding, Verenigd Koninkrijk",
+ "lon": "1.2978589",
+ "modified_on": "2025-11-02 12:04:12",
+ "name": "Beemster",
  "type": "wreck"
 }

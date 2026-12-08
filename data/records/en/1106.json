@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><em>De Padmos</em> werd gebouwd op de VOC werf te Rotterdam in 1722.<br>Ze maakte tussen 1723 en 1746 acht retourreizen.</p> <p>Op 22 maart 1746 vertrok ze voor de kamer Zeeland voor haar laatste uitreis naar Indi&euml;. Ze kwam aan op de rede van Batavia 9-1-1747. De Padmos bleef vervolgens in Azi&euml; dienst doen.<br><br><strong>Vermist<br></strong>De Padmos vertrok van Batavia naar Malabar 26-9-1750. Een maand later vertrokken de Schellag en Leiden ook naar Malabar:<br><br><em>in een tijd dat men het schip Padmos met verlangen tegemoed zag arriveerden hier na den andere de schepen Schellag en Leijden op den 5e en 9e vande maand Januarij [1751]</em><br><em>Wij wenschten wel dat het schip Padmos mede [scan 19] was komen opdagen, dog van dien Bodem is tot dato geen taal nog teken vernomen dat ons groote bekommering en verlegenheijd veroorsaeckt.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2785/file/NL-HaNA_1.04.02_2785_0017?eadID=1.04.02&amp;unitID=2785&amp;query=2785\">&sup1;</a></em><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2785/file/NL-HaNA_1.04.02_2785_0017?eadID=1.04.02&amp;unitID=2785&amp;query=2785\"> </a><br><br>De Generale Missive van Batavia naar patria van 31-12-1651 vermeld onder Mallabaar het achterblijven van Padmos met f 1400,10 aan stoff goudt en een cargasoen van f 118768,2.<a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=12&amp;page=164&amp;accessor=search_in_text\">&sup2;</a></p> <p><strong>Scheepsmodel</strong></p> <p>In het Maritiem Museum Rotterdam bevindt zich een scheepsmodel van een retourschip met op de spiegel twee namen: Padmos en Blijdorp. Het zijn zusterschepen gebouwd in Rotterdam respectievelijk 1722 en 1723.<a href=\"https://maritiemmuseum.nl/verhalen/topstukken/zeldzaam-scheepsmodel-padmos-en-blijdorp\">&sup3;</a></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Naam: Ook gespeld als Patmos, Waarschijnlijk genoemd naar het landgoed Padmos in Steenbergen in 1722 een buitenplaats van Engelbert van Berckel bewindhebber van de VOC kamer Rotterdam.<br>Gebouwd: de VOC-werf in Rotterdam, in 1722<br>Afmeting: In december 1750 staat de Padmos van 1723 nog op de lijst van de navale macht als categorie C (alleen op zachte vaarwaters), met als afmetingen 145 x 38 x 15 voet en 350 lasten.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2752/file/NL-HaNA_1.04.02_2752_0245?eadID=1.04.02&amp;unitID=2752&amp;query=2752\">4</a><br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2785/file/NL-HaNA_1.04.02_2785_0017?eadID=1.04.02&amp;unitID=2785&amp;query=2785\">missive van Mallabar</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=12&amp;page=165&amp;accessor=search_in_text&amp;size=1010&amp;view=imagePane\">Generale missiven Deel 12, 154, 172</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/2752/file/NL-HaNA_1.04.02_2752_0109?eadID=1.04.02&amp;unitID=2752&amp;query=2752\">navale macht dec 1750</a></li></ul></div>\n",
+ "code": "padmos",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-02-03 11:42:55",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1722",
+ "firstyearend": null,
+ "id": "1106",
+ "lastdate": "1752-10-27",
+ "lastyear": "1752",
+ "lastyearend": null,
+ "lat": "4.7451483",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "",
+ "lon": "80.1726684",
+ "modified_on": "2025-08-04 16:22:11",
+ "name": "Padmos",
+ "type": "wreck"
+}

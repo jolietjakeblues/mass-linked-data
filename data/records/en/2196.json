@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><em><strong>De Keizer Karel</strong></em> was een troepen transportschip in het Middellandse zee eskader van Lt. Admiraal P. van Almonde 1705. Uitgezonden in een gecombineerde Engels-Nederlandse vloot tijdens de Spaanse Successie oorlog om de Spaanse troonpretendent Karel III te steunen. In oktober 1705 werd Barcelona ingenomen.</p> <p>Daarop verliet de gecombineerde vloot de Mediterrane . Als laatste vertrok het eskader van vice-admiraal Wassenaar waaronder de Keizer Karel.</p> <p>Door tegenwind en tegenslag kwam Van Wassenaar pas in februari 1706 aan in Lissabon. Daar moest de vloot worden voorzien van voorraden en schepen gerepareerd. Hierbij ius de Keizer Karel in brand geraakt Op de rivier de Taag voor Lisboa in brand geraakt en vernield.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pieter Sels</td></tr></tbody></table></div>\n",
+ "code": "keizer-karel",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-10-06 11:50:26",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1705",
+ "firstyearend": null,
+ "id": "2196",
+ "lastdate": null,
+ "lastyear": "1706",
+ "lastyearend": null,
+ "lat": "38.7368925",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lisboa, Portugal",
+ "lon": "-9.0826035",
+ "modified_on": "2025-06-11 18:54:25",
+ "name": "Keizer Karel",
+ "type": "wreck"
+}

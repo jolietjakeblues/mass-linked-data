@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Buit: DEIC yard in Middelburg, 1641<br>Complement: ca. 45<br>Master: Couwenburg, Lieven van</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91705\">DAS  0588.1</a></li><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/taiwan/#page=548&amp;accessor=toc&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Ftaiwan%2Ftoc%2Findex_html%3Fpage%3D548%26source%3D1%26id%3Dtoc&amp;source=2&amp;view=\">Dagregister Zeelandia Deel II, p. 524-525</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1160/file/NL-HaNA_1.04.02_1160_0979?query=1160&amp;start=0&amp;search-type=item_code\">NA 1.04.02 1160, fol 454</a></li><li>Wikipedia<br /><a href=\"https://en.wikipedia.org/wiki/Battles_of_La_Naval_de_Manila\">Battles of La Naval de Manila</a></li></ul></div>\n",
+ "code": "breskens",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-12-13 17:31:03",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1641",
+ "firstyearend": null,
+ "id": "922",
+ "lastdate": "1646-08-01",
+ "lastyear": "1646",
+ "lastyearend": null,
+ "lat": "12.9604750",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Concepcion, Philippines",
+ "lon": "121.7036402",
+ "modified_on": "2024-06-11 12:20:38",
+ "name": "Breskens",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Leon Derksen",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Peperbael was a fluyt built in the year 1661 on a shipyard in Zeeland (the Netherlands). On 25 January 1662 she set out on her first voyage towards Batavia (present-day Jakarta, Indonesia), where she arrived on 7 June 1662.</p> <h2>Her demise</h2> <p>According to the daily diaries kept at Casteel Batavia of the year 1663, the Peperbaal was supposed to sail from Formosa (Taiwan) to Nagasaki, Japan, yet the fluyt failed to reach its destination. Another fluyt called the Kluiverskerke was en route towards Nagasaki as well, and reported to have encountered a great storm on the 27th of August. Two days later, while in sight of Meaxima island, the crew of the Kleverskerke saw what appeared to be parts of a ship drifting in the water.</p> <p>The crew managed to salvage a large wooden sculpture of a man, which must have been attached to the stern of the ship, and a red beam thought to belong to the cabin of a ship. Another find fished up from the waters was the lid of a chest featuring under the clasp the coat of arms of the Dutch city Delft and the initials C. d. d. L. The initials gave the crew of the Kleverskerke the idea that it had to belong to the captain of the Peperbaal whom they knew as Cent Dirksz de Lange. Summing up the evidence, the crew of the Kleverskerke figured that the Peperbaal must have wrecked on the cliffs at Meaxima (Chijs 1891, p. 650).</p> <h2>Meaxima Island</h2> <p>Meaxima Island is a Dutch corruption of Me-shima; one the larger islands of the Danjo-Gunto island group. Dutch sailors, and other European sailors alike, used to recognize the Danjo-Gunto as one island rather than a group. The sighting of Meaxima (often Maximaor Meaxuma) was mentioned in quite a lot of captain's logs, as its position roughly marked the border between the deep sea and the more shallow waters surrounding the Japanese Archipelago. The DAS database erroneously states the Peperbaal shipwrecked at the Mishima-Islands, which lie further south near the cape of Kagoshima, though this is too far off from the regular route towards Japan.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div>Tonnage: 510</div> <div>Yard: Zeeland</div> <div>Master: Vincent Dirksz. de Lange</div> <div>Cargo: 150845 : 7 : 4 <figure class=\"img-wrapper\"><img src=\"/photos/l/00001203.jpg\" alt=\"A fluyt at an anchorage (Not the Peperbaal). Source: Scheepvaartmuseum Amsterdam. Painting by Allard, Abraham.\" width=\"241\" height=\"320\"><div class=\"img-source\">Het Scheepvaartmuseum</div> <figcaption class=\"img-description\">A fluyt at an anchorage (Not the Peperbaal). Source: Scheepvaartmuseum Amsterdam. Painting by Allard, Abraham.</figcaption> </figure> </div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Dirksz de Lange, Vincent</td></tr><tr><th scope=\"row\">Length</th><td>135 Amsterdam&nbsp;feet (38.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>29 Amsterdam&nbsp;feet (8.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Chijs, van der, J.A. (1891)<br /><a href=\"https://babel.hathitrust.org/cgi/pt?id=mdp.39015020146059&amp;view=2up&amp;seq=658&amp;skin=2021&amp;ui=embed\">Dagh-Register Batavia 1663</a></li><li>Dam, Pieter van<br /><a href=\"https://resources.huygens.knaw.nl/retroboeken/vandam/#page=524&amp;accessor=searchText&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=1&amp;view=\">Beschrijvinge van de Oostindische Compagnie 1639-1701. Deel I.1.1  485</a></li><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/92081\">DAS 0964.1</a></li></ul></div>\n",
+ "code": "peperbaal",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-05-18 00:00:00",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1661",
+ "firstyearend": null,
+ "id": "516",
+ "lastdate": null,
+ "lastyear": "1663",
+ "lastyearend": null,
+ "lat": "32.0420000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Danjo-Guntō islands, Japan",
+ "lon": "128.3790000",
+ "modified_on": "2025-06-24 11:16:32",
+ "name": "Peperbaal",
+ "type": "wreck"
+}

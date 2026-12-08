@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1653, while sailing to Japan on the ship <em><strong>De Sperwer</strong></em> (The Sparrowhawk), Hendrick Hamel and thirty-five crewmates survived a shipwreck on Jeju Island in South Korea. The wreck of the Sperwer was burnt by the Korean authorities.</p> <p>After spending close to a year on Jeju in the custody of the local prefect, the men were taken to Seoul, in June, 1655, where King Hyojong (r. 1649 to 1659) was on the throne.</p> <p>As was customary treatment of foreigners at the time, the government forbade Hamel and his crew from leaving the country. During their stay, however, they were given freedom to live relatively normal lives in Korean society.</p> <p>Hamel and 7 other men managed to escape after 13 years to Japan.</p> <p>Hendrick Hamel (1630 &ndash; 1692) was the first Westerner to provide a first hand account of Joseon Korea. After spending thirteen years there, he wrote \"Hamel's Journal and a Description of the Kingdom of Korea, 1653-1666,\" which was subsequently published in 1668. (source <a href=\"https://en.wikipedia.org/wiki/Hendrick_Hamel\">wikipedia</a>)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Amsterdam, 1648<br>Complement: 64, 25 soldiers</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Reinier Egbertsz</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91811\">DAS 0694.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1265/file/NL-HaNA_1.04.02_1265_0951\">NL-HaNA_1.04.02_1265_0951</a></li><li>Valentine Wikaart<br /><a href=\"https://www.wiedenis.nl\">Het vergaan van het jacht de Sperwer en het gedwongen verblijf in Korea</a></li></ul></div>\n",
+ "code": "sperwer",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-21 13:06:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1648",
+ "firstyearend": null,
+ "id": "1236",
+ "lastdate": "1653-08-16",
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "33.3365710",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cheju, South Korea",
+ "lon": "126.0950317",
+ "modified_on": "2024-11-12 17:48:39",
+ "name": "Sperwer",
+ "type": "wreck"
+}

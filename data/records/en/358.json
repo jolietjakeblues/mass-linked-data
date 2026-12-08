@@ -1,0 +1,27 @@
+{
+ "author": "Charlotte de Hoogd",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The return fleet of 1661 departed Batavia on December 23 with the destination of Holland. The fleet consisted of seven ships. The <em>Wapen van Holland</em>, the&nbsp;<em>Prins Willem</em>, the <em>Vogel Phoenix</em>,&nbsp;the <em>Arnhem</em>,&nbsp;the <em>Maarsseveen</em>,&nbsp;the <em>Prinses Royaal</em>&nbsp;and the&nbsp;<em>Gekroonde Leeuw</em>.</p> <h2><strong>The disaster</strong></h2> <p>The fleet was hit by a severe storm on 11 February 1662, on the high seas in the Indian Ocean. The sources mention that until that day they sailed together. Four of the seven ships, the <em>Wapen van Holland</em>, the <em>Gekroonde Leeuw</em>, the <em>Prins Willem</em> and the <em>Arnhem</em> were lost. The rudder of the <em>Arnhem</em> became unserviceable. Despite this, the rudderless ship remained afloat for about two days. This is the statement of the surviving <em>ziekentrooster</em> Symen van Kerckhoven:</p> <p><em>Hielden het soo noch ontrent twee [994v] etmalen slepende met pompen en baijlien [...]</em></p> <p>van Kerckhoven travelled with his two sons:</p> <p><em>Alsoo ick twee soontiens bij mij hadde een van 12 ende een van 14 jaren oudt.</em></p> <p>The masts had to be cut down and eventually, they had to abandon the sinking ship. Of the approximately 160 men on board, over a hundred made it in the boat. And another ten to twelve men with the bookkeeper in the barge.</p> <p><em>Omtrent een uijre voor sonne onderganck wesende den 12 feb-1662 de hooghte was op 27 &frac12; graden om de zuijt.</em></p> <h2><strong>Location</strong></h2> <p>It is clear from the various sources that the sinking may have taken place approximately at the longitude of the fictitious island of 'Brandao', but at a much more southerly position of about 26 degrees south latitude. This is the last position known of all four ships.</p> <p>Because the longitude was difficult to determine in the 17th century and its entry took place in a different coordinate system than is used today, it is difficult to pinpoint the longitude at which the <em>Arnhem</em> was sent and the other ships were last seen.</p> <p>From the journal of the <em>Phoenix</em>, which did make it to Holland, it is clear that the disaster site must lie more than 40 degrees west of the Sunda Strait. In our present coordinate system 26 deg Z Br, about 65 deg O L.</p> <p>The survivors, about 80 people aboard managed to save themselves and reached Mauritius. Only months later (May 21) an English ship arrived and took 20 men on board. In October, the remaining 35 survivors were able to travel with the passing Amsterdam privateer <em>De Zwarte Arend</em> towards the Netherlands. One of them was Andries Stockram, who recorded his experiences in \"<em>Korte beschryvinge van de ongeluckige reyse van het schip Aernhem</em>\".</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The <em>Arnhem</em> was built in Amsterdam in 1654.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00000842.jpg\" alt=\"Cover of the book written about the unfortunate loss of the \\'Aernhem\\'.\" height=\"640\"><figcaption class=\"img-description\">Cover of the book written about the unfortunate loss of the 'Aernhem'.</figcaption></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pieter Anthoniszoon</td></tr><tr><th scope=\"row\">People on board</th><td>160</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stokram, A. (1993)<br /><a href=\"https://books.google.nl/books?id=FOFAAQAAMAAJ&amp;pg=PA1&amp;lpg=PA1&amp;dq=aernhem+beschryvinge&amp;source=bl&amp;ots=ZWERhKg17P&amp;sig=ACfU3U2oxYMCsyXmx7qP0ezySZhriUeSGg&amp;hl=nl&amp;sa=X&amp;ved=2ahUKEwiFw8-arPX3AhUei_0HHVwcBZ4Q6AF6BAgdEAM#v=onepage&amp;q=aernhem%20beschryvinge&amp;f=fals\">Korte beschryvinge van de ongeluckige weer-om-reys van het schip Aernhem. - ISBN 90-73853-02-8</a><br />Amsterdam: Terra Incognita</li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1239/file/NL-HaNA_1.04.02_1239_0127?eadID=1.04.02&amp;unitID=1239&amp;query=1239\">NA 1.04.02 (VOC) 1239</a></li><li>Johannes van Kerckhoven (1663)<br /><a href=\"https://play.google.com/books/reader?id=7WRNAAAAcAAJ&amp;pg=GBS.PP8&amp;hl=nl\">Historisch Verhael, der wonderlike ende seer zeldsame voor-vallen, den gene bejegent die met het Retour-schip Aernhem</a></li></ul></div>\n",
+ "code": "arnhem",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2012-12-18 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1654",
+ "firstyearend": null,
+ "id": "358",
+ "lastdate": "1662-02-12",
+ "lastyear": "1662",
+ "lastyearend": null,
+ "lat": "-27.5206908",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan, Mauritius",
+ "lon": "65.1012688",
+ "modified_on": "2024-06-04 16:18:52",
+ "name": "Arnhem",
+ "type": "wreck"
+}

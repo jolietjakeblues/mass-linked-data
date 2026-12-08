@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In action against the second Spanish armada near the Downes exploded. Only one survivor.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Frederik Pietersz.</td></tr><tr><th scope=\"row\">People on board</th><td>120</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>De Boer, M.G. (1941)<br /><em>Tromp en de Armada van 1639</em><br />KNAW</li><li>Waterdrinker<br /><a href=\"https://books.google.nl/books?id=XeRKAAAAcAAJ&amp;pg=PP3&amp;hl=nl&amp;source=gbs_selected_pages&amp;cad=1#v=onepage&amp;q&amp;f=false\">Destructie van de Spaensche vloot, anno 1639. Dienende tot mondt-stoppingh</a></li></ul></div>\n",
+ "code": "grote-christoffel",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-08-26 17:09:24",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1639",
+ "firstyearend": null,
+ "id": "1569",
+ "lastdate": "1639-09-18",
+ "lastyear": "1639",
+ "lastyearend": null,
+ "lat": "50.9136407",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dungeness, United Kingdom",
+ "lon": "1.0016441",
+ "modified_on": "2026-06-29 08:19:18",
+ "name": "Grote Christoffel",
+ "type": "wreck"
+}

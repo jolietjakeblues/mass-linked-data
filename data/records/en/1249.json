@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship departed for Japan on 30-06-1708 and was lost.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=6&amp;page=593&amp;accessor=toc\">Generale missiven Deel 6, 579</a></li></ul></div>\n",
+ "code": "monster",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-24 10:18:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1704",
+ "firstyearend": null,
+ "id": "1249",
+ "lastdate": null,
+ "lastyear": "1708",
+ "lastyearend": null,
+ "lat": "25.8419804",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Chinese Zee",
+ "lon": "120.4034986",
+ "modified_on": "2024-12-16 13:23:47",
+ "name": "Monster",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: DEIC Yard Rotterdam, 1706<br>Length: 150 vt<br>Tonnage: 339<br><br><br></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/93098\">DAS 2038.1</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=822&amp;accessor=search_in_text&amp;source=6&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%26\">Generale missiven Deel 6, 807</a></li></ul></div>\n",
+ "code": "kromstrijen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-03-09 14:02:27",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1706",
+ "firstyearend": null,
+ "id": "1192",
+ "lastdate": null,
+ "lastyear": "1710",
+ "lastyearend": null,
+ "lat": "15.6569172",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gulf of Bengal",
+ "lon": "87.6379394",
+ "modified_on": "2024-11-12 18:40:30",
+ "name": "Kromstrijen",
+ "type": "wreck"
+}

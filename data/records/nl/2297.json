@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Nassau voer in konvooi van Cura&ccedil;ao naar Nederland. Maakte deel uit van konvooi uit Cura&ccedil;ao naar de Republiek. Spoedig na vertrek bleek het schip ernstig te lekken. Het kon nog acht weken drijvende worden gehouden met 24/7 pompen. Uiteindelijk moest het schip verlaten worden en zonk het op de Atlantische Ocean ter hoogte van de 37 e breedtegraad juni 1783.</p> <p>Karel Christiaan Nassau Weilburg was de zwager van stadhouder Willem V.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Bewapening: 54</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Smissaert, G.</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>326</td></tr><tr><th scope=\"row\">Lengte</th><td>153 voet (46,6 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>43 voet (13,1 m)</td></tr></tbody></table></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De '<em>Nassau Weilburg' </em>vertrok 6 april 1783 in konvooi van Cura&ccedil;ao naar Nederland. Het eskader bestond uit 6 oorlogsschepen (Zephyr, Thetis, Valk Beverwijk, Nassau Weilburg, Amphtrite, en de Braken) tien koopvaarders.</p> <p>Spoedig na vertrek werden twee grote lekken op het schip gevonden. Het kon nog acht weken drijvende worden gehouden met 24/7 pompen.</p> <p>Eind mei werd het weer ruw en kwam De Nassau-Weilburg in zulke moeilijkheden dat kapitein Smissaert het raadzaam achtte het schip te verlaten. Het zonk op de Atlantische Ocean ter hoogte van de 37 e breedtegraad. De opvarenden werden verdeeld over de rest van het eskader.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Naam: Karel Christiaan Nassau Weilburg was de zwager van stadhouder Willem V.<br>Bewapening: 54</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Smissaert, G.</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>326</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>De Jonge,  J.C.  (1861)<br /><a href=\"https://www.dbnl.org/arch/jong102gesc11_01/pag/jong102gesc11_01.pdf\">Geschiedenis van Het Nederlandsche Zeewezen, V 67</a></li><li>delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Weilburg&amp;coll=ddd&amp;sortfield=date&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C18e_eeuw%7C1780-1789%7C1783%7C&amp;identifier=ddd:010716700:mpeg21:a0005&amp;resultsidentifier=ddd:010716700:mpeg21:a0005&amp;rowid=4\">Amsterdamse courant 26-06-1783</a></li><li>delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Weilburg&amp;coll=ddd&amp;sortfield=date&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C18e_eeuw%7C1780-1789%7C1783%7C&amp;identifier=ddd:010716709:mpeg21:a0006&amp;resultsidentifier=ddd:010716709:mpeg21:a0006&amp;rowid=9\">Amsterdamse courant 17-07-1783</a></li></ul></div>\n",
  "code": "nassau-weilburg",
  "country": "Nederland",
  "countrycode": "NL",
@@ -14,14 +14,14 @@
  "lastdate": null,
  "lastyear": "1783",
  "lastyearend": null,
- "lat": "37.0000000",
+ "lat": "37.7975861",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
  "location": "Atlantic Ocean",
- "lon": "-51.5039063",
- "modified_on": "2025-06-11 23:49:08",
+ "lon": "-32.8702430",
+ "modified_on": "2025-10-27 15:09:46",
  "name": "Nassau-Weilburg",
  "type": "wreck"
 }

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>In Alblasserdam is tijdens opgravingen in 1973 een fragment van een boomstamboot aangetroffen. Er is een fragment van 3 meter bewaard gebleven. In de huid van de boot is een aantal houten pennetjes van gelijke lengte aangetroffen, die gebruikt zijn om de dikte van de huid gelijk te maken. Op grond van nederzettings sporen uit de Romeinse tijd is het scheepsfragment grofweg in de Romeinse tijd gedateerd.</p> <p>(<a href=\"https://archis.cultureelerfgoed.nl/zoekenenvinden//4FGN-CRZG-BCHQ-Z2YX#/cho/search/(cho:(fields:('*':boomstamboot),page:2))\">Archis 1035301</a>)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Brouwers,W.,  Jansma, E.,  Manders, M. (2013)<br /><a href=\"https://docplayer.nl/14735693-Romeinse-scheepsresten-in-nederland.html\">Romeinse scheepsresten in Nederland</a><br />Archeobrief 4 2013</li></ul></div>\n",
+ "code": "alblasserdam-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-07-24 12:59:06",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-12",
+ "firstyearend": null,
+ "id": "1432",
+ "lastdate": null,
+ "lastyear": "100",
+ "lastyearend": "200",
+ "lat": "51.8609742",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Alblasserdam, Netherlands",
+ "lon": "4.6554279",
+ "modified_on": "2025-06-10 16:30:04",
+ "name": "Alblasserdam",
+ "type": "wreck"
+}

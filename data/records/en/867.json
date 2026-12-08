@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Zwarte Vos wrecked on the river of Cambodia on the first of January 1657.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001592.jpg\" alt=\"VOC kaart cambodja detail\"> <figcaption class=\"img-description\">Part of DEIC map of Campodia and Vietnam. Left is Phnom Pen with 'the Dutch lodge' (Source: AMH, British library).</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>60 ton (30 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://archive.org/details/daghregistergeh00rijkgoog/page/n106/mode/2up\">Dagregister Batavia, 29-12-1656</a></li></ul></div>\n",
+ "code": "zwarte-vos",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-10-25 14:45:26",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1652",
+ "firstyearend": null,
+ "id": "867",
+ "lastdate": null,
+ "lastyear": "1657",
+ "lastyearend": null,
+ "lat": "9.9385521",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cambodia",
+ "lon": "106.7184448",
+ "modified_on": "2025-06-07 21:13:22",
+ "name": "Zwarte Vos",
+ "type": "wreck"
+}

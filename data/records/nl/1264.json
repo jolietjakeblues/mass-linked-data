@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em>De Triton </em>maakte vier retourreizen sinds 1776. Ze moest op haar derde retourreis naar Nederland uitwijken naar Trondheim in Noorwegen tijdens de Vierde Engelse Oorlog (1780-1784). Ze heeft daar bijna anderhalf jaar gelegen voor ze verder kon naar Nederland.</p> <p>Vanaf 1787 bleef de Triton in Azi&euml;. Zij is in 1792 in Indi&euml; vergaan.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: Spiegelretour/Homeward bound<br>Gebouwd/Built: Oosterburg VOC werf, Amsterdam, 1773<br>Eigenaar/Owner: VOC kamer Amsterdam, VOC kamer Zeeland (v.a. 1785)<br>Tonnage: 575</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p><em>De Triton </em>maakte vier retourreizen sinds 1776. Ze moest op haar derde retourreis naar Nederland uitwijken naar Trondheim in Noorwegen tijdens de Vierde Engelse Oorlog (1780-1784). Ze heeft daar bijna anderhalf jaar gelegen voor ze verder kon naar Nederland.</p> <p>Vanaf 1787 bleef de Triton in Azi&euml;.</p> <p>Het schip is op 12 maart 1791 op de rede van Batavia gezonken in de modder.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: Spiegelretour/Homeward bound<br>Gebouwd/Built: Oosterburg VOC werf, Amsterdam, 1773<br>Eigenaar/Owner: VOC kamer Amsterdam, VOC kamer Zeeland (v.a. 1785)<br>Tonnage: 575</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://htrhub.dekok.xyz/document/voc/NWyyWGxY?query=Tritoon&amp;page=3&amp;position=7&amp;spelling=1&amp;sensitivities=1&amp;semantic=1&amp;invFrom=1053&amp;invTo=11024&amp;periodFrom=1793&amp;periodTo=1800\">Lijst van de scheepen welke in 1790. 1791. en 1792. verongelukt en ter sloop verkogt zijn.</a></li></ul></div>\n",
  "code": "triton",
  "country": "Nederland",
  "countrycode": "NL",
@@ -11,17 +11,17 @@
  "firstyear": "1773",
  "firstyearend": null,
  "id": "1264",
- "lastdate": null,
- "lastyear": "1792",
+ "lastdate": "1791-03-12",
+ "lastyear": "1791",
  "lastyearend": null,
- "lat": "-6.0305825",
+ "lat": "-6.0476472",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "Java Zee, Indonesië",
- "lon": "113.5678716",
- "modified_on": "2024-12-17 10:00:38",
+ "location": "Rede van Djakarta, Indonesië",
+ "lon": "106.8136685",
+ "modified_on": "2026-05-20 15:33:20",
  "name": "Triton",
  "type": "wreck"
 }

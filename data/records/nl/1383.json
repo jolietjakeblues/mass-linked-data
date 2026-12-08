@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Alexander werd door het Directoraat van Amsterdam gehuurd van Cornelis Jansz. Brouwer om toegevoegd te worden aan de parate vloot.</p> <p>De Alexander verging met man en muis in een storm bij de Shetland eilanden in augustus 1652.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Type: bewapende koopvaarder, gehuurd<br>Eigenaar: Brouwer, Cornelis Jansz.<br>Bewapening: 28</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Meijckes, Jan</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>95</td></tr><tr><th scope=\"row\">Lengte</th><td>131 voet (39,9 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>27 voet (8,2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Bender, J.A. (2014).<br /><em>Dutch warships in the age of sail, p. 206.</em></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Alexander werd door het Directoraat van Amsterdam gehuurd van Cornelis Jansz. Brouwer om toegevoegd te worden aan de parate vloot.</p> <p>De Alexander verging met man en muis in een storm bij de Shetland eilanden in augustus 1652.</p> <p><a href=\"https://archive.org/details/gri_33125010266480/page/n287/mode/2up?q=Tromp\">De storm in de Hollandse Mercurius aug 1652</a></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Eigenaar: Brouwer, Cornelis Jansz.<br>Bewapening: 28</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Meijckes, Jan</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>95</td></tr><tr><th scope=\"row\">Lengte</th><td>131 voet (39,9 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>27 voet (8,2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Bender, J.A. (2014)<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=1449\">Dutch warships in the age of sail, p. 206</a></li></ul></div>\n",
  "code": "alexander",
  "country": "Nederland",
  "countrycode": "NL",
@@ -11,7 +11,7 @@
  "firstyear": "1651",
  "firstyearend": null,
  "id": "1383",
- "lastdate": null,
+ "lastdate": "1652-08-05",
  "lastyear": "1652",
  "lastyearend": null,
  "lat": "59.7807340",
@@ -21,7 +21,7 @@
  },
  "location": "Shetland, Verenigd Koninkrijk",
  "lon": "-1.1425781",
- "modified_on": "2025-06-10 16:04:38",
+ "modified_on": "2026-01-22 15:39:00",
  "name": "Alexander",
  "type": "wreck"
 }

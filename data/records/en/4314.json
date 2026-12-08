@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Prins Maurits </em>was a steamer of the Dutch line Koninklijke West-Indische Maildienst.</p> <h2>Unknown cliff</h2> <p>In 1899, the ship was en route from Amsterdam via the Dutch Antilles to New York. On May 28th, with poor visibility out of the coast of Venezuela between Cumana and Guanta, the ship ran onto an uncharted cliff with the name <em>Caracas del Este</em>.</p> <p>The ship was torn open due to the collision. The commander had the ship grounded near the island Caraca del Oeste near Cumana to avoid sinking. The 50 crew members and 58 passengers were able to save themselves with the sloops of the ship on a small island near the wreck. After 36 hours, they were taken to the town of Guanto.</p> <p>The survivors of the disaster were quite discontent about the local authorities. It appears that corruption ran rampant and the passengers felt \"treated like criminals\". In the end, the all were evacuated to Cura&ccedil;ao on June 3rd (see the newspaper article under references).</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004564.jpg\" alt=\"A black and white photo of the ship in a port.\"> <div class=\"img-source\">Marhisdata</div> <figcaption class=\"img-description\">The Prins Maurits in a port, photographer and date unknown.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Koninklijke Fabriek van Stoom- en andere Werktuigen, Amsterdam</p> <p>Propulsion: compound steam engine, 2 cylinders, 1 screw</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Duif, J.</td></tr><tr><th scope=\"row\">People on board</th><td>120</td></tr><tr><th scope=\"row\">Power</th><td>750 hp</td></tr><tr><th scope=\"row\">Speed</th><td>10 knots ~ 12 mph (19 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>235 feet (71.6 m)</td></tr><tr><th scope=\"row\">Draft</th><td>19 feet (5.8 m)</td></tr><tr><th scope=\"row\">Beam</th><td>32 &frac34; feet (10 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1310 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>After being grounded, the ship slowly sank into the sand.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://web.archive.org/web/20071011185323/http://www.theshipslist.com/ships/lines/kwim.htm\">Koninklijke West-Indische Maildienst vloot</a></li><li>marhisdata.nl<br /><a href=\"https://www.marhisdata.nl/schip?id=5293\">schip id 5293</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=Prins+Maurits&amp;coll=ddd&amp;sortfield=date&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C19e_eeuw%7C1890-1899%7C1899%7C&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bspatial%5D%5B%5D=Nederlandse+Antillen&amp;identifier=ddd:011212\">Amigoe di Curacao : weekblad voor de Curacaosche eilanden 10-06-1899</a></li></ul></div>\n",
+ "code": "prins-maurits-4",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-10-24 09:57:47",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1883",
+ "firstyearend": "1884",
+ "id": "4314",
+ "lastdate": "1899-05-28",
+ "lastyear": "1899",
+ "lastyearend": null,
+ "lat": "10.2969311",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Guanta, Caracas del este, Venezuela",
+ "lon": "-64.5286945",
+ "modified_on": "2025-12-18 09:50:56",
+ "name": "Prins Maurits",
+ "type": "wreck"
+}

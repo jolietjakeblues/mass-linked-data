@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 19.13 hours on 26 February 1942 the unescorted Mamura was hit on starboard side by two G7e torpedoes from U-504 about 230 miles east-northeast of Cape Canaveral, Florida.</p> <p>One torpedo struck the engine room and the other detonated in the bow. The tanker was immediately ablaze and broke in two when the cargo exploded.</p> <p>The U-boat had fired the torpedoes from a distance of only 400 meters and had to avoid the burning gasoline and debris falling close to the periscope by diving deeper. After surfacing eight minutes later, the Germans observed the stern section to sink about 30 minutes after the hits, while smoke from the still burning bow section was visible for about two hours.</p> <p>None of the crew of 52 and four gunners, 34 of them Chinese, survived.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><div>Type: Motor tanker, Dutch<br>Class: Twin screw 12.000 tons<br>Tonnage 8.245<br>Built: 1932 Wiltons machinefabriek&amp;&nbsp;<em>scheepswerf Rotterdam&nbsp;</em> <p>Owner: NV Petroleum Mij. La Coruna, Den Haag</p> <p>26 feb 1942 torpedoed by German U boat U-504, 230 miles east of Florida.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001238.jpg\" alt=\"MV Mamura.\" width=\"550\" height=\"366\"> <figcaption class=\"img-description\">MV Mamura.</figcaption> </figure> </div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Dobbenga, Ring</td></tr><tr><th scope=\"row\">Speed</th><td>12 knots ~ 14 mph (22 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>468 feet (142.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>62 feet (18.9 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>8251 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.helderline.com/tanker/mamura\">mamura</a></li><li>Uboat.net<br /><a href=\"https://www.uboat.net/allies/merchants/ship/1382.html\">Mamura</a></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=3945\">marhisdata id 3945</a></li></ul></div>\n",
+ "code": "mamura",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2015-09-15 00:00:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1932",
+ "firstyearend": null,
+ "id": "544",
+ "lastdate": "1942-02-26",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "28.9670000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "230 miles East Florida, United States of America",
+ "lon": "-79.0670000",
+ "modified_on": "2025-10-11 18:35:55",
+ "name": "Mamura",
+ "type": "wreck"
+}

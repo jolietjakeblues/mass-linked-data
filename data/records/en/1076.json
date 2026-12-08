@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In June 1652, Blake was to intercept the Dutch East Indies convoy. The convoy was expected to make its way home to the Netherlands around the northern coast of Scotland in order to avoid English warships in the Channel. Blake sailed north with most of his fleet on 27 June, leaving Sir George Ayscue to guard the Channel.<br>While there, he also took aggressive action in breaking up the North Sea fishing fleet&mdash;a pride of the Dutch. While on patrol near Fair Isle on July 24, Lieutenant-Admiral Tromp spotted Captain Blake and his fleet.</p> <p>In another turn of extraordinary events, another fierce storm took hold in their location that lasted for three days. It seems it was another disaster, as the Dutch squadron was smashed apart on the rocks of Sumburgh Head.</p> <p>Captain Blake ended up ducking into Bressay Sound to avoid the winds and waves. Most of his fleet was damaged to some degree, but all of his ships managed to stay afloat. On July 27, the fierce storm began to subside and both the English and the Dutch fleets set a course to their own home ports. Both sides limped back; however, Tromp&rsquo;s fleet had halved in size.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Armed merchant<br>Owner: Hired by the Admiralty Amsterdam<br>Dimensions: 127 x 27 x 12.5 ft<br>Complement: 110<br>Master: Maarten de Graeff<br>Armament: 36</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "prinses-royaal",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-01-21 14:27:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1645",
+ "firstyearend": null,
+ "id": "1076",
+ "lastdate": "1652-07-10",
+ "lastyear": "1652",
+ "lastyearend": null,
+ "lat": "59.8191880",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sumburgh head, Scotland, United Kingdom",
+ "lon": "-1.2843017",
+ "modified_on": "2025-06-09 15:56:05",
+ "name": "Prinses Royaal",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De <strong><em>Salamander</em></strong> is waarschijnlijk na het failliet van de OWIC overgegaan in de boedel van de NWIC.</p> <p>De Salamander kwam in 1675 van El Mina (Ghana) naar Europa via de Route achterom. Het schip is nooit aangekomen. <br>Er waren wel geruchten dat de Salamander was verongelukt op de kust van Noorwegen:<br>\"<em>Ter vergadering zijnde voorgebragt. en bekent gemaekt seeker Loopent gerugt, hoe dat op de noordsche Cust. geschrant ende gevonden zoude zijn, eenige Packetten Brieven, ende twee a drie beusjens gout ende dat men was vermoedende 't schip de Salamander, nu bij na een Iaer geleeden van Elmina vertrocken aldaer te weesen verongelukt</em>\" (<a href=\"https://www.htrhub.nl/document/wic/65O-JPCW?query=Salamander&amp;page=1&amp;position=9&amp;spelling=1&amp;sensitivities=1&amp;semantic=1&amp;invFrom=1&amp;invTo=1382\">NWIC inv. 331, 204</a>)</p> <p>De weduwen van de verongelukte zeelieden verzoeken aan de directie alsnog de maandgelden van hun omgekomen mannen te mogen ontvangen in 1677.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.05.01.02/invnr/332/file/NL-HaNA_1.05.01.02_332_0130\">*</a></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "salamander-3",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2026-09-07 19:05:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4434",
+ "lastdate": null,
+ "lastyear": "1675",
+ "lastyearend": null,
+ "lat": "59.8596305",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noorse kust, Norway",
+ "lon": "3.9757472",
+ "modified_on": "2026-09-18 20:07:40",
+ "name": "Salamander",
+ "type": "wreck"
+}

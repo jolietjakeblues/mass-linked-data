@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><em><strong>De Reiger</strong></em> was een fluitschip in dienst van de VOC kamer Amsterdam. Ze heeft twee retour reizen naar Indie gemaakt.&nbsp;Na haar tweede uitreis 24-12-1651 bleef ze in Azi&euml; dienst doen.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0158?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">&sup1;</a></p> <p>De Reiger kwam in gezelschap van De Zalm en de koning van Polen op 18 oktober 1653 op de rede van Paliacatta in India aan.</p> <p>In de nacht van 19 okt sloeg het schip door storm van de ankers en raakte op drift. Kort daarop is het schip ontploft op volle zee door eigen kruit. Daags mna rde ramp spoelden rondhout en andere wrakstukken aan.<a href=\"https://htrhub.dekok.xyz/document/voc/ALcdsJoG?query=Reiger&amp;page=1&amp;position=0&amp;spelling=1&amp;sensitivities=1&amp;semantic=1&amp;invFrom=1054&amp;invTo=11024&amp;periodFrom=1655&amp;periodTo=1656\">&sup2;</a></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li> Ottow, W.M. (1954)<br /><em>Rijckloff Volckertsz van Goens : de carrière van een diplomaat 1619-1655</em><br />Utrecht: Stichting Pressa Trajectina</li><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/91857\">DAS 0704.2</a></li><li>Gerhard de Kok, HTR Hub<br /><a href=\"https://htrhub.dekok.xyz/document/voc/ALcdsJoG?query=Reiger&amp;page=1&amp;position=0&amp;spelling=1&amp;sensitivities=1&amp;semantic=1&amp;invFrom=1054&amp;invTo=11024&amp;periodFrom=1655&amp;periodTo=1656\">NA 1.04.02 1202 [scan 223]</a></li></ul></div>\n",
+ "code": "reiger",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2020-05-26 08:19:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1648",
+ "firstyearend": null,
+ "id": "1326",
+ "lastdate": "1653-10-19",
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "13.4182576",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulicat, India",
+ "lon": "80.3210020",
+ "modified_on": "2026-05-07 11:09:02",
+ "name": "Reiger",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The DEI ship <strong><em>Batavier</em></strong> was delivered on July 2, 1783. This festive event is recorded in a copper engraving made by Cornelis Brouwer in 1783.<br><br></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004128.png\" alt=\"Sailing ships together on the water with houses in the background.\"> <div class=\"img-source\">RP-P-OB-85.266</div> </figure> <p class=\"figcaption\">Copper engraving by Cornelis Brouwer commemorating the launching of three VOC ships Batavier, Doggersbank and Meermin on July 2, 1783. (<a title=\"RP-P-OB-85.266\" href=\"https://cultureelerfgoed.info/mass/?file=00000219.jpg\" target=\"_blank\" rel=\"noopener\">view the engraving with text</a>)</p> <p>The ship was then laid up for 2 years (from 1782/83 to 1783/84) due to the Fourth English War (1780-1784), before it could embark on its maiden voyage. (1-6-1784) .</p> <p>The second and last journey started on June 13, 1790. She arrived in Batavia on February 8, 1791.*<br><br>In 1793 the 'Batavier' ran aground near Bima on the island of Sumbawa and sank. There was a VOC office in Bims. Mainly Sappan wood was loaded here.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pieter Volkwart jr. van Amsterdam</td></tr><tr><th scope=\"row\">Length</th><td>150 Amsterdam&nbsp;feet (42.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>900 ton (450 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/95710\">DAS 4672.2</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/6810/file/NL-HaNA_1.04.02_6810_0009?eadID=1.04.02&amp;unitID=6810&amp;query=Batavier\">6810 Batavier: Grootboek en journaal, 1790 - 1791 1790 - 1791</a></li></ul></div>\n",
+ "code": "batavier-1793",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2019-09-30 13:51:17",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": "1783-07-02",
+ "firstyear": "1783",
+ "firstyearend": null,
+ "id": "834",
+ "lastdate": null,
+ "lastyear": "1793",
+ "lastyearend": null,
+ "lat": "-8.2548696",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bima, Sumbawa, Indonesia",
+ "lon": "118.7520072",
+ "modified_on": "2025-06-30 13:08:38",
+ "name": "Batavier",
+ "type": "wreck"
+}

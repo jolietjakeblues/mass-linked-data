@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div lang=\"en\"><p>Hired by the VOC from 1690.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div lang=\"en\"><p>Type Galliot, Galjoot</p> <p>Built in Amsterdam.</p> <p>Master: Jan Nobel</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div lang=\"en\"><ul><li>Dutch-Asiatic Shipping.<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92664\">Details of voyage 1604.1 from Texel to The Cape.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Alida was een gehuurde galjoot. Een snelle kleine zeiler. Ze vertrok 5-1-1690 uit Texel en kwam 6-5-1691 in de Kaap kolonie aan.<a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0160?eadID=1.04.02&amp;unitID=4932&amp;query=4932\">&sup1;</a></p> <p>4-7-1691 vertrok ze met de retour vloot naar Nederland.</p> <p>De retourvloot bestond uit de schepen Bantam, Goudestein, Faam, Krab, Belois, het jachtje de Engel Michiel, het galjoot Alida en de China. onder admiraal Jan Barnard de Rue</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>Dutch-Asiatic Shipping<br /><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92664\">Details of voyage 1604.1 from Texel to The Cape</a></li></ul></div>\n",
  "code": "alida",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Batavia, Indonesië",
  "lon": "106.8256989",
- "modified_on": "2025-06-07 13:45:18",
+ "modified_on": "2026-01-27 17:38:28",
  "name": "Alida",
  "type": "wreck"
 }
