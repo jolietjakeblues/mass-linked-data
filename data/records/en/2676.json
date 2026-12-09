@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Montfoort</strong></em>&nbsp;was purchased in Amsterdam in 1682 or 1683. The ship departed for Asia in July 1684, where it served on various routes, including those between China, Ceylon, and Batavia.</p> <p>On June 27, 1690, the<em> Montfoort </em>set sail from Batavia, bound for Bengal via Ceylon. By July 30, the ship was anchored in the Bay of Niewelle, east of the VOC fort at Matara, when six ships entered the bay. They proved to be a French squadron under the command of Admiral Duquesne-Guitton. The captain ordered a small boat&mdash;carrying the ship&rsquo;s money chests&mdash;to be sent ashore. The French managed to reach the boat.</p> <p>The VOC source states that the ship&rsquo;s boat carried the bookkeeper, another Dutchman with his wife, and two so-called mestizo women (a mother and daughter). They fled into the woods, pursued by French sailors and soldiers. The Montfoort, crew, passengers, cargo and money, was seized.</p> <p>The <em>Montfoort</em>, along with its cargo and the money, was seized. Thirty-one men, including the captain, remained on board.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004341.png?modifiedon=1734346290\" alt=\"Bij de x op de zuidkust van Ceylon ligt de baai Nywielle waar de Montfoort is geconfisqueerd\"> <div class=\"img-source\">NL-HaNA_4.VEL_23</div> <figcaption class=\"img-description\">Bij de x op de zuidkust van Ceylon ligt de baai Nywielle waar de Montfoort is geconfisqueerd</figcaption> </figure> <p><em>Marked with an 'x' on the southern coast of Ceylon is the Bay of Niewelle, where the *Montfoort* was confiscated.</em></p> <p>The capture of <em>the Montfoort </em>is recounted from a French perspective by Robert Challe (1659&ndash;1721), who kept a detailed record of the voyage to the East Indies. He relates that among the fleeing crew was a young Dutch woman. She was overtaken by a French sailor, who stripped her of her jewels and nearly violated her honor. She fought back and screamed so loudly that another Frenchman father de la Chass&eacute;e came to her aid. The latter proved to be a true gentleman; he returned her jewels and let her go, declaring that the French were far too honorable a people to wage war against women and girls. <em>(Challe 273)</em></p> <p><em>Unfortunately, we do not (yet) know her name. De Montfoort entered French service.</em></p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/92543\">DAS 1483.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1470/file/NL-HaNA_1.04.02_1470_0014?eadID=1.04.02&amp;unitID=1470&amp;query=1470\">NA 1.04.02 (VOC) 1469  scan 1456  [30-7-1690 in Mature]</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/8816/file/NL-HaNA_1.04.02_8816_0455?eadID=1.04.02&amp;unitID=8816&amp;query=8816\">verhaal Vincent Willemsz.</a></li><li>Robert Challe (1659–1721) ed. Jules Sottas (1905)<br /><a href=\"https://frenchbooksonindia.com/wp-content/uploads/2017/09/1905_Une-Escadre-fran%C3%A7aise-aux-Indes-en-1690.-Histoire-de-la-Compagnie-royale-des-Indes-Orientales-...-_12148.pdf\">Journal d'un voyage fait aux Indes Orientales, in</a><br />pp 273 e.v.<br />Paris</li></ul></div>\n",
+ "code": "montfoort",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-10-22 10:31:57",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1683",
+ "firstyearend": null,
+ "id": "2676",
+ "lastdate": "1690-07-30",
+ "lastyear": "1690",
+ "lastyearend": null,
+ "lat": "5.9696478",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nilwella, baai van, Sri Lanka",
+ "lon": "80.7218029",
+ "modified_on": "2026-11-30 13:33:09",
+ "name": "Montfoort",
+ "type": "other"
+}

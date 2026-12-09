@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Lost with a cargo of granite</h2> <p>The <em>Arnold</em> was a small wooden cargo vessel built in 1878 at the A&amp;H Klassen shipyard in Halte and was owned by the brothers Strenge from Rhaudermoor. In November 1896 granite stones were loaded in Karlshamn (Sweden). The cargo was destined for Altona (Hamburg), but the vessel was caught in a storm. The vessel sailed close to the coastline to seek some shelter from the south-easterly winds , but hit a shoal of the Puttgarden Reef on the German island of Fehmarn in the night of the 15th November. The crew was rescued by a fisherman.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002675.jpg?modifiedon=1705654439\" alt=\"A diver visits the Puttgarden reef.\"> <div class=\"img-source\">Erhard Schulz</div> </figure> <p>A diver visiting the Puttgarden reef.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The length of the wreck is 18 meters and it lies at a depth of 4 meters. Little information about the ship (type, original size, etc.) is known.</p> <p><iframe src=\"https://www.youtube-nocookie.com/embed/JYbI9s2BRJ4\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>U. Hagedorn</td></tr><tr><th scope=\"row\">People on board</th><td>4</td></tr><tr><th scope=\"row\">Length</th><td>59 feet (18 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>73 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck is situated at a depth of 4 metres and thus a popular destination for recreational wreck divers. The bottom section of the hull is fairly well preserved. Due to currents the sedimentation varies greatly from being covered by sands and gravel to being uncovered as if brushed clean.</p> <p>The granite blocks are still stacked as they were originally taken on board. All frames as well as parts of the outer planking and ceiling planking is visible, with the remains of a deckhouse abaft and of a mast in the front of the ships.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002933.jpg\" alt=\"A drawing of the wreck in situ with it's cargo.\"> <div class=\"img-source\">Oleksiy Konovalov</div> <figcaption class=\"img-description\">A drawing of the wreck in situ with it's cargo.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Oppelt, I.  (2019)<br /><em>Wracktauchen: Die schönsten Tauchplätze der Ostsee</em><br />Wetnotes</li></ul></div>\n",
+ "code": "arnold",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2021-11-26 19:34:40",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1878",
+ "firstyearend": null,
+ "id": "2711",
+ "lastdate": "1896-11-15",
+ "lastyear": "1896",
+ "lastyearend": null,
+ "lat": "54.5243330",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Puttgarden Riff, Germany",
+ "lon": "11.1953330",
+ "modified_on": "2025-07-17 10:37:07",
+ "name": "Arnold",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Sergio José López Martín",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>A shipwreck known as&nbsp;<em>Cap del Vol</em>, is located in the municipality of Port de la Selva, in Alt Empord&agrave; in Catalonia. It was looted by German divers at the end of 1960's. They extracted a considerable number of amphorae which are supposed to be in the hands of private collections.</p> <p>At the end of the 1970's, X. Nieto and F. Foerster partially excavated the shipwreck. During these works, various characteristics of the ship were documented, such as several ways to join the frames to the hull. In 2011, CASC (the Underwater Archaeology Center of Catalonia) decided to restart the excavation of&nbsp;<em>Cap del Vol</em>, which only had been partially excavated, to gain more knowledge about its building characteristics.</p> <p>The ship carried wine stocked in Pascual 1 amphorae which were produced in Baetulo (near present day Barcelona), and was probably sailing to Narbonne in France.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The wreck has inside and outside planking. The ship had specific building features, probably related its construction near Conventus Tarraconensis (the Roman part of eastern Spain). The excavation works documented unique characteristics to join the frames to the hull, with no parallels in other sites. From 1991 onward a group of shipwrecks were restudied in France and these showed a particular technique to assemble frames to the hull using the so-called 'internal laced technique'. This group of shipwrecks were defined by Pomey to have a specific architectural signature and in the <em>Cap del Vol </em>was included in it.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002771.png?modifiedon=1705654445\" alt=\"frames on the seabed\"><div class=\"img-source\">MAC-CASC</div><figcaption class=\"img-description\">Frames on the seabed.</figcaption></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>39 &frac14; feet (12 m)</td></tr><tr><th scope=\"row\">Beam</th><td>13 feet (4 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Vivar Lombarte, Gustau; De Juan Fuertes, Carlos; Geli Mauri, Rut. (2013)<br /><a href=\"https://www.academia.edu/11300698/Cap_del_Vol_Un_producto_un_barco_y_un_comercio_del_Conventus_Tarraconensis_en_%C3%A9poca_de_Augusto\">Cap del Vol. Un producto, un barco y un comercio del Conventus Tarraconensis en época de Augusto</a><br />I Congreso de Arqueología Náutica y Subacuática Española, I:  97-108. Ministerio de educación, cultura y deporte</li></ul></div>\n",
+ "code": "cap-del-vol",
+ "country": "Spain",
+ "countrycode": "ES",
+ "created_on": "2021-06-29 13:43:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-15",
+ "firstyearend": null,
+ "id": "2611",
+ "lastdate": null,
+ "lastyear": "-10",
+ "lastyearend": null,
+ "lat": "42.3614222",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Port de la Selva (Cataluña), Spain",
+ "lon": "3.1753917",
+ "modified_on": "2024-12-03 13:26:54",
+ "name": "Cap del Vol",
+ "type": "wreck"
+}

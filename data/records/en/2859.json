@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>Poseidon I</strong></em>, was a Dutch fishing sailing vessel. On May 6th, 1917, Poseidon I was sunk by gunfire by the German submarine UC 31, 9 miles north of the Dogger Bank North lightvessel. There were no casualties.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>98 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22Poseidon+I%22&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;page=1&amp;sortfield=date&amp;coll=ddd&amp;identifier=ddd:010035470:mpeg21:a0006&amp;resultsidentifier=ddd:010035470:mpeg21:a0006&amp;rowid=10\">Nieuwe Rotterdamsche Courant    08-05-1917</a></li></ul></div>\n",
+ "code": "poseidon-i-vl-98",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-05-27 14:36:08",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1902",
+ "firstyearend": null,
+ "id": "2859",
+ "lastdate": "1917-05-06",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "55.2782288",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dogger bank",
+ "lon": "3.2801512",
+ "modified_on": "2025-06-15 11:55:44",
+ "name": "Poseidon I (VL 98)",
+ "type": "wreck"
+}

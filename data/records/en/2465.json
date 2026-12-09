@@ -1,0 +1,27 @@
+{
+ "author": "David Rafael Ruiz Blanco",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Buried in sand</p></div>\n",
+ "code": "barreiros",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-02-25 11:10:57",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1350",
+ "firstyearend": null,
+ "id": "2465",
+ "lastdate": null,
+ "lastyear": "1550",
+ "lastyearend": null,
+ "lat": "43.5665170",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Playa de Barreiro, Lugo, Spain",
+ "lon": "-7.2166670",
+ "modified_on": "2025-06-14 15:26:07",
+ "name": "Barreiros",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>&nbsp;<br>Op reis in ballast van Amsterdam naar Swansea is de <em><strong>Flora</strong></em> op 3 april 1915 om 21.15 uur op de rotsen gelopen ten 6 mijl ten westen van Hartland Point.</p> <p>Men probeerde vlot te komen maar het schip zat muurvast. Men peilde het water in de ruimen. De Flora bleek zwaar lek. Om 1.00 uur 's nachts van 4 april 1915 verlieten alle leden van de bemanning het schip en kwamen veilig aan land. De Flora ging verloren.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Fooij, J.</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=2239\">Flora ID 2239</a></li></ul></div>\n",
+ "code": "flora-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-05-11 10:23:38",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1894",
+ "firstyearend": null,
+ "id": "2845",
+ "lastdate": "1915-04-04",
+ "lastyear": "1915",
+ "lastyearend": null,
+ "lat": "50.9937923",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Hartland quay, United Kingdom",
+ "lon": "-4.5352503",
+ "modified_on": "2025-06-15 11:46:54",
+ "name": "Flora",
+ "type": "wreck"
+}

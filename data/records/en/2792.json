@@ -1,0 +1,27 @@
+{
+ "author": "Luke Tandy",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The&nbsp;<em>HMS</em><em> Guardian</em>&nbsp;set off from Spithead for Australia carrying convicts and consumer goods under Captain Edward Riou. She rounded the Cape in November heading 44 degrees south far from land, during which the crew spotted an iceberg. Riou sent boats to collect ice to replenish his water supplies. Before he could complete the reprovisioning, a sudden change in the weather obscured the iceberg, and the&nbsp;<em>Guardian</em>&nbsp;collided with it while trying to pull away. She was badly damaged and in immediate danger of sinking.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003062.jpg\" alt=\"Painting depicting the accident\"> <div class=\"img-source\">The National Maritime Museum</div> <figcaption class=\"img-description\">The distressing situation of the Guardian sloop, Captain Riou, after striking a floating Island of ice (Thomas Tegg, 25 March 1809).</figcaption> </figure> <p>Water poured into the ship but, by pumping and throwing cargo and livestock overboard, she remained afloat. During the night sails were torn to shreds in the gale which had sprung up. Many of the officers, seamen and convicts, believing the ship would sink at any moment, broke into the liquor store and became hopelessly drunk.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003063.jpg\" alt=\"Captain Edward Riou\"> <div class=\"img-source\">The National Maritime Museum</div> <figcaption class=\"img-description\">Captain Edward Riou.</figcaption> </figure> <p>The water rushed in through the night and Riou ordered, after the convicts and officers begged, to let the boats go. Riou stayed behind with a few convicts and others. One boat was saved by a French ship with the others never being heard of again.</p> <p>The water eventually stopped coming through; seeing they had achieved flotation Riou and the crew set off for Cape town battling high seas and a ship that was extremely fragile. For nine weeks Riou and his small crew navigated&nbsp;<em>Guardian</em>, by now little more than a raft, 1900 kilometres to the Cape of Good Hope. The Cape was sighted on 21 February 1790, and whalers in Table Bay dispatched seven boats to help the&nbsp;<em>Guardian</em>&nbsp;to safety.</p> <p>Riou sent a letter explaining he wanted to beach the&nbsp;<em>Guardian</em>&nbsp;at Saldanha and retrieve what he could. He also explained he wanted to give a few convicts a pardon as they helped along the journey. Eventually, a gale beached her in Table Bay where she was dismantled and sold off.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Edward Riou</td></tr><tr><th scope=\"row\">People on board</th><td>300</td></tr><tr><th scope=\"row\">Length</th><td>140 feet (42.7 m)</td></tr><tr><th scope=\"row\">Beam</th><td>38 feet (11.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>910 ton (455 last)</td></tr></tbody></table></div>\n",
+ "code": "hms-guardian",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2022-01-27 12:55:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1784-03-23",
+ "firstyear": "1784",
+ "firstyearend": null,
+ "id": "2792",
+ "lastdate": "1790-04-12",
+ "lastyear": "1790",
+ "lastyearend": null,
+ "lat": "-33.8278168",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "South Africa",
+ "lon": "18.4398651",
+ "modified_on": "2025-06-14 22:00:27",
+ "name": "HMS Guardian",
+ "type": "wreck"
+}

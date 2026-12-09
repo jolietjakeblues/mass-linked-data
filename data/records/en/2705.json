@@ -1,0 +1,27 @@
+{
+ "author": "Luke Tandy",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The HMS <em>Birkenhead</em> gave way to the idea of &lsquo;Women and children first&rsquo; rule used in maritime law. As the <em>Birkenhead</em> had struck a rock on a stormy night. Soldiers on the ship were ordered by a senior officer, with sword, drawn to stand on deck and wait for women and children to leave first. Once they left for shore the troops were told to jump and save themselves. Many died swimming for shore or from the vacuum from the ship. All women and children were saved.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003052.jpg\" alt=\"Painting of the soldiers waiting calmly for the women and children to get off.\"> <div class=\"img-source\">Thomas Hemy/Williamson Art Gallery &amp; Museum</div> <figcaption class=\"img-description\">A scene depicting the sinking of Birkenhead.</figcaption> </figure> <p>Today many South Africans today commemorate the bravery of the soldiers and strict discipline on that fateful night.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003053.jpg\" alt=\"Captain of the Birkenhead Robert Salmond\"> <figcaption class=\"img-description\">Captain Robert Salmond is credited with setting the precedence of 'Women and Children First' on sinking vessels during this disaster.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Captain Robert Salmond</td></tr><tr><th scope=\"row\">People on board</th><td>643</td></tr><tr><th scope=\"row\">Power</th><td>564 hp</td></tr><tr><th scope=\"row\">Speed</th><td>10 knots ~ 12 mph (19 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>210 feet (64 m)</td></tr><tr><th scope=\"row\">Draft</th><td>15 feet (4.6 m)</td></tr><tr><th scope=\"row\">Beam</th><td>37 feet (11.3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1400 ton</td></tr><tr><th scope=\"row\">Displacement</th><td>1918 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The site has been excavated and examined numerous times. The site is divided into sites with boilers and port paddles together while the engine and anchor are isolated.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003054.png\" alt=\"Wreckage site of the HMS Birkenhead\"> <figcaption class=\"img-description\">The location of the wreck of HMS Birkenhead.</figcaption> </figure></div>\n",
+ "code": "hms-birkenhead",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2021-11-26 12:49:50",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1845-12-30",
+ "firstyear": "1845",
+ "firstyearend": null,
+ "id": "2705",
+ "lastdate": "1852-02-26",
+ "lastyear": "1852",
+ "lastyearend": null,
+ "lat": "-34.6523944",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gansbaai, South Africa",
+ "lon": "19.2979016",
+ "modified_on": "2025-06-14 20:41:03",
+ "name": "HMS Birkenhead",
+ "type": "wreck"
+}

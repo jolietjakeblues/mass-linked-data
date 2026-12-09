@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Lauwerzee</em> (fishing boat registry SCH 165) was a steam trawler with Scheveningen as its home port. During World War I, on June 28th 1917, it sailed out for coastal fishing. After this, nothing was heard from it again. It was suspected that the ship perished with all hands during a storm that raged on the North Sea from the Friday after her departure. The perished crew consisted of the skipper named Vrolijk, his son and his brother in law with his son and asides from that three men from Rotterdam that operated the engine.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003306.jpg?modifiedon=1705654477\" alt=\"stuk uit de Arnhemse courant over het vergaan van de Lauwerzee\"> <div class=\"img-source\">Delpher.nl</div> </figure> <p class=\"figcaption\">A report from the <em>Arnhemse Courant</em> newspaper of 8-7-1917 on the disappearance of the <em>Lauwerzee</em>.</p> <p>Newspaper '<em>De Courant</em>' of August 10th reports that a judicial investigation had been opened into the demise. The ship had last been seen southeast of the <em>Nieuwe Waterweg</em> waterway on June 29th. Fishers from Scheveningen thought they had seen the ship under a heavy list and surrounded by three other vessels but this testimony was put aside as untrustworthy by the newspaper.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: steam trawler/tugboat</p> <p>Owner: NV Lauwerzee, Scheveningen, H.P. van der Boom</p> <p>The database <a title=\"MarHisData Lauwerzee\" href=\"https://www.marhisdata.nl/schip&amp;id=3630\">MarHisData</a> mentions a sea tugboat called Lauwerzee owned by L. Smit &amp; Co. from Rotterdam which was refitted as a fishing vessel in 1916. This ship received fishing boat registration MA 139 yet it had Ijmuiden as its home port. The information on this ship seems to be confused in this database though and is likely to point at several ships. Furthermore, this ship appears to be too large to be the SCH 165.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003294.jpg\" alt=\"Een ansichtkaart van de visserijhaven in Ijmuiden met stoomtrawlers, oa.a de HVH2 en de IJM151\"> <div class=\"img-source\">Public Domain</div> <figcaption class=\"img-description\">Steam trawlers in the port of Ijmuiden with in the foreground the HVH 2 and the IJM 151.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>7</td></tr><tr><th scope=\"row\">Tonnage</th><td>47 ton (24 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck has not been found.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=Lauwerzee&amp;cql%5B%5D=%28date+_gte_+%2229-06-1917%22%29&amp;cql%5B%5D=%28date+_lte_+%2210-07-1917%22%29&amp;facets%5Btype%5D%5B%5D=artikel&amp;redirect=true&amp;sortfield=datedesc&amp;identifier=MMNHA03:179001012:mpeg2\">Arnhemse Courant  (8-7-1917)</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=Lauwerzee&amp;cql%5B%5D=%28date+_gte_+%2201-07-1917%22%29&amp;cql%5B%5D=%28date+_lte_+%2201-09-1917%22%29&amp;redirect=true&amp;page=2&amp;identifier=MMKB19:003540184:mpeg21:a00056&amp;resultsidentifier=MMKB19:003540184:\">De Courant (10-08-1917)</a></li></ul></div>\n",
+ "code": "lauwerzee-sch-165",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-08-14 11:39:02",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2971",
+ "lastdate": "1917-06-29",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "52.4040882",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Netherlands",
+ "lon": "3.3902565",
+ "modified_on": "2025-07-18 16:54:10",
+ "name": "Lauwerzee (SCH 165)",
+ "type": "wreck"
+}

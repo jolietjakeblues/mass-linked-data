@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>During the preparations of a planned port development in 2016, three medieval shipwrecks were discovered in the Bay of Wismar in Northern Germany which were later investigated within the framework of a rescue excavation.</p> <p>The wreck called the Wismar 'Big Ship' is the largest of the three, excavated in 26 days in November and December 2017 by maritime archaeologists under the direction of Dr. Jens Auer of the State Department for Archaeology in Mecklenburg -Vorpommern (<em>Landesamt f&uuml;r Kurtlur und Denkmalpflege Mecklenburg-Vorpommern</em>, LAKD).</p> <p>The wreck was dismantled under water and the individual ship timbers were subsequently raised to the surface and transported to the LAKD conservation facility for waterlogged timber. The timbers were 3D recorded <em>ex situ</em> by using an Artec scanner, which also prompted the development of an innovative methodology for swift timber-recording with a great cost-benefit factor, which was called '3D annotated scans method'.</p> <p>The wreck has some diagnostic features of the Nordic clinker shipbuilding tradition, most notably the presence of <em>bitis</em> (a type of cross beam on which rowers could sit typical for Viking ships). The results of the dendrochronological analysis show that the vessel was built from oak and pine cut in western Sweden between 1184 and 1190. The construction shows striking similarities with a number of other large 12th century cargo vessels, like the wreck from Karschau (Northern Germany), the Lyn&aelig;s 1 wreck (Denmark), and the 'the Big Ship of Bergen' (Norway).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002812.png?modifiedon=1705654447\" alt=\"Composition drawing by M. Ditta of how the wreck was found.\"><div class=\"img-source\">M. Ditta</div><figcaption class=\"img-description\">Composition drawing by M. Ditta of how the wreck was found.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p><iframe src=\"https://sketchfab.com/models/b5fed783ac59405ea632be614398ebbc/embed\" width=\"440\" height=\"248\" frameborder=\"0\" webkitallowfullscreen=\"true\" mozallowfullscreen=\"true\" allowfullscreen=\"allowfullscreen\"></iframe></p> <p class=\"figcaption\">A 3D model of the wreck created by M. Ditta for the LAKD.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The ship timbers are conserved at the LAKD waterlogged timber storage and research is still ongoing.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Auer, J., Ditta, M. (2019)<br /><em>Bergung und Dokumentation des Bodendenkmals Wismar, Ostsee II, Fpl. 32 im Rahmen des Projektes „Seehafen Wismar, Fpl. 32” (3544-5504)</em><br />Schwerin: Landesamt für Kultur und Denkmalpflege</li><li>Ditta, M., Auer, J. (2021)<br /><em>The 'Big Ship' of Wismar: A well-preserved 12th century cargo vessel from the harbour of Wismar</em><br />Open Sea … Closed Sea. Local and inter-regional traditions in shipbuilding (= Proceedings of the 15th International Symposium on Boat &amp; Ship Archaeology, Marseille 22-27 October 2018)<br />pp 191;195;209</li><li>Van Damme, T., Auer, J., Ditta, M., Grabowski, M., Couwenberg, M. (2020)<br /><em>The 3D annotated scans method: a new approach to ship timber recording</em><br />Heritage Science 8:75<br />pp 1-18</li></ul></div>\n",
+ "code": "wismar-big-ship",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-09-02 20:38:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1184",
+ "firstyearend": null,
+ "id": "2638",
+ "lastdate": null,
+ "lastyear": "1200",
+ "lastyearend": null,
+ "lat": "53.9111337",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wismar, Germany",
+ "lon": "11.4422607",
+ "modified_on": "2024-06-06 08:53:52",
+ "name": "Wismar 'Big Ship'",
+ "type": "wreck"
+}

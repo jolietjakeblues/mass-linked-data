@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Discovery by a fisherman</h2> <p>In 2014, a floor timber of a wreck was accidentally brought to the surface by a fisherman in de Schlei Fjord in Northern Germany, who reported the find to the State Archaeology Department of Schleswig-Holstein (ALSH). A wreck was located, situated in close proximity to the village of Fahrdorf (from which it got its name) near Schleswig at a shallow depth of ca. two metres. It was investigated between 2015-2017 under the auspices of the ALSH by students and divers of the Maritime Archaeology Programme at the University of Southern Denmark (SDU) and the Working Group for Maritime and Limnic Archaeology (<em>Arbeitsgruppe f&uuml;r Maritime und Limnische</em> <em>Arch&auml;ologie</em>, AMLA)&nbsp;at the University of Kiel.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004393.jpg\" alt=\"The floor timber that was raised in 2014 by a fisherman which led to the discovery of the Fahrdorf wreck\"><div class=\"img-source\">ALSH/Jonas Enzmann</div><figcaption class=\"img-description\">The floor timber that led to the discovery of the wreck.</figcaption></figure> <p>Due to the almost non-existent visibility in the Schlei fjord, the wreck was initially haptically assessed by divers. In later campaigns, carried out by AMLA, the wreck was surveyed by constructing a frame along which an underwater camera was moved over the wreck in very close distance to the wreck at a visibility of only 30-40 cm. The exercise was repeated in winter at a slightly better visibility. The underwater footage was converted into images, which were processed with a Structure-from-Motion (SfM) software to create a 3D-model of the wreck. Through this ground-breaking method, a model of the wreck was generated that was detailed enough to infer even details on a constructional level.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002506.jpg?modifiedon=1705654430\" alt=\"A d3-image that was created of the wreck\"><div class=\"img-source\">Enzmann et al 2019</div><figcaption class=\"img-description\">The model created of the wreck.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The dendrochronological analysis indicates a cutting date between 1106 and 1121. The timber seems to be of local provenance.</p> <p>The wreck has several characteristics diagnostic for the Nordic clinker-building tradition, like a <em>bite</em>-stanchion.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck shows signs of degredation caused by shipworm (<em>teredo navalis</em>)<em>&nbsp;</em>and other marine borers. Normally, the shipworm cannot survive in the Schlei Fjord due to the low salinity, but in the later summer months the salinity rises to higher levels, so there can be an influx of marine borers in rare occurrences, which are not necessarily recent.</p> <p>The site is also subject to a change due to erosion and sedimentation, so the state of preservation is monitored by the ALSH in cooperation with AMLA divers at regular intervals.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Enzmann, J., Jürgens, F., Wilkes, F. (2019)<br /><em>Der letzte Wikinger? Ein Wrack aus dem 12. Jh. bei Fahrdorf, Kr. Schleswig-Flensburg</em><br />Archäologie in Schleswig 17<br />pp 133–152</li><li>D. Wilken, T. Wunderlich, H. Hollmann, M. Schwardt, W. Rabbel, C. Mohr, D. Schulte-Kortnack, O. Nakoinz, J. Enzmann, F. Jürgens, F. Wilkes (2019)<br /><a href=\"https://onlinelibrary.wiley.com/doi/abs/10.1002/arp.1735\">Imaging a medieval shipwreck with the new PingPong 3D marine reflection seismic system</a><br />Archaeological Prospection 26.3<br />pp 211-223</li><li>Enzmann, J., Jürgens, F., Wilkes, F. (forthcoming)<br /><a href=\"https://journals.openedition.org/archaeonautica/1468\">The Fahrdorf wreck: another large 12th-century cargo ship in the Schlei, northern Germany</a><br />pp 211-216<br />Marseille</li><li>Christian-Albrechts-Universität zu Kiel<br /><a href=\"https://www.ufg.uni-kiel.de/de/mitarbeiterinnen/ehemalige-mitarbeiter/fritz-juergens/projekte/fahrdorf\">Das hochmittelalterliche Wrack bei Fahrdorf</a></li></ul></div>\n",
+ "code": "fahrdorf-1",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-03-26 19:17:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1121",
+ "firstyearend": null,
+ "id": "2529",
+ "lastdate": null,
+ "lastyear": "1150",
+ "lastyearend": null,
+ "lat": "54.5042575",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Fahrdorf, Germany",
+ "lon": "9.5869875",
+ "modified_on": "2025-03-08 16:27:23",
+ "name": "Fahrdorf",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On 27. September 1899, the steam-tug Hendricka from Emden ran aground on S&uuml;deroogsand. The crew of 6 men was reportedly evacuated to the save-room in the S&uuml;deroogsand beacon.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wrecksite was hitherto situated close to an edge subject to coastal erosion and in 2007 no longer visible at low tide. Thus, the wrecksite appears to have been reclaimed by the sea.</p></div>\n",
+ "code": "hendrika-1899",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2021-03-09 17:34:55",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2501",
+ "lastdate": "1899-09-27",
+ "lastyear": "1899",
+ "lastyearend": null,
+ "lat": "54.4327780",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Süderoogsand, Germany",
+ "lon": "8.4713890",
+ "modified_on": "2025-06-14 15:54:00",
+ "name": "Hendricka",
+ "type": "wreck"
+}

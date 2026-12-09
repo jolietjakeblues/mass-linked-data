@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Op 27 juli werd op de Noordzee zo'n 19 mijl uit de kust ter hoogte van Zandvoort 6 visserschepen uit Scheveningen tot zinken gebracht door een Duitse U boot.</p> <p>Het waren: Van den Berg (SCH 134), SCH 136, Dirk SCH 382, Majoor Thomson SCH 23, SCH 170.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Visser, Gijsbert</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40017783\">Centraal Visserij register 40017783</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=%22SCH+254%22&amp;cql%5B%5D=%28date+_gte_+%2211-07-1917%22%29&amp;cql%5B%5D=%28date+_lte_+%2224-08-1917%22%29&amp;redirect=true&amp;sortfield=date&amp;identifier=MMCODA01:000153852:mpeg21:a0038&amp;resultsidentifier=MMCO\">Nieuwe Apeldoornsche courant (28-7-1917)</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=%28%22SCH+134%22+%29&amp;cql%5B%5D=%28date+_gte_+%2226-07-1917%22%29&amp;cql%5B%5D=%28date+_lte_+%2210-08-1917%22%29&amp;redirect=true&amp;sortfield=date&amp;page=2&amp;identifier=ddd:110549568:mpeg21:a0075&amp;resultsidenti\">De Telegraaf (29-07-1917)</a></li></ul></div>\n",
+ "code": "president-commisaris-van-den-berg-sch-134",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-08-11 15:22:45",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1914",
+ "firstyearend": null,
+ "id": "2957",
+ "lastdate": "1917-07-27",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "52.3920120",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, t.h.v. Zandvoort, Netherlands",
+ "lon": "4.3429947",
+ "modified_on": "2025-06-15 14:21:38",
+ "name": "President commisaris van den Berg (SCH 134)",
+ "type": "wreck"
+}

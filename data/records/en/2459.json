@@ -1,0 +1,27 @@
+{
+ "author": "David Rafael Ruiz Blanco",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "galeazza-ii",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-02-25 10:30:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1575",
+ "firstyearend": null,
+ "id": "2459",
+ "lastdate": null,
+ "lastyear": "1600",
+ "lastyearend": null,
+ "lat": "42.0994440",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cabo Silleiro, Galicia, Spain",
+ "lon": "-8.8980560",
+ "modified_on": "2025-06-14 15:21:12",
+ "name": "Galeazza II",
+ "type": "wreck"
+}

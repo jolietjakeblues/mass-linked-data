@@ -1,0 +1,27 @@
+{
+ "author": "Ruud Stelten",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Built in 1918 by Frye Flinn Co. in Harrington, Maine, the Constellation was a 58-meter-long four-masted, wooden-hulled schooner. Originally dubbed the Sally Persis Noyes, she worked as a cargo vessel until 1932 when the ship was sold to Robert L. Royall. The renamed &lsquo;Constellation&rsquo; was refurbished with the purpose of hosting a nautical school. Unfortunately, due to low demand of cruise ships at the time, the Constellation turned to hauling cargo such as coal and lumber along the United States eastern seaboard. As World War II began, the Constellation was put into service for the merchant navy as a cargo vessel owned by Intercontinental Steamship Lines of New York. On July 19, 1943, the Constellation sailed from New York with a course to Venezuela. She carried 2,000 tons of cargo, including cement bags, antique furniture, and 700 cases of Johnny Walker whiskey. Three days into the journey, the ship began taking on water due to a broken steam pumping gear and diverted to Bermuda for repairs. Captain Neavers charted a course straight for the Gibbs Hill Lighthouse beacon. As the captain was unfamiliar with Bermuda waters, when the Constellation reached the Western Blue Cut reef, located northwest of Bermuda, she hit the reef and sank on July 31, 1943. All crew survived and were rescued. A salvage company with the assistance of the U.S. Navy retrieved some of the ship&rsquo;s cargo, primarily focused on the cases of Johnny Walker whiskey.</p> <p><iframe src=\"https://www.youtube-nocookie.com/embed/hBodOrcVdwI\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>190 &frac14; feet (58 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1034 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The Constellation and its cargo now lie in 3 to 9 meters of water within 15 meters of the Montana wreck. In the early 1990s, the Constellation wreck site was recorded by archaeologists from the Bermuda Maritime Museum with the help of the Maritime Archaeology and Historical Society. This wreck became more well-known when writer Peter Benchley, author of &ldquo;Jaws&rdquo;, took inspiration from the Constellation to write the novel &ldquo;The Deep&rdquo;. This was later adapted into a film in 1977. Today, divers can visit the wreck, seeing thousands of cement bags, glass bottles, tennis racquets, and a large variety of marine life.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002896.jpg\" alt=\"Glass bottles and cement bags resting on the seafloor.\"> <figcaption class=\"img-description\">Glass bottles and cement bags resting on the seafloor. Source: www.bermuda100.ucsd.edu</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://bermuda100.ucsd.edu/constellation/index.php\">Bermuda 100</a></li></ul></div>\n",
+ "code": "the-constellation",
+ "country": "United States of America",
+ "countrycode": "US",
+ "created_on": "2023-02-03 09:46:22",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1918",
+ "firstyearend": null,
+ "id": "2694",
+ "lastdate": "1943-07-31",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "32.3616890",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bermuda",
+ "lon": "-64.9141000",
+ "modified_on": "2025-07-12 12:58:15",
+ "name": "The Constellation",
+ "type": "wreck"
+}

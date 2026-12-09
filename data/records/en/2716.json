@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 16.40 hours on 24 May 1942 the unescorted Hector was hit by one stern torpedo from the German U-103. It took the U-boat almost four hours to get into a favorable attack position because the ship had received a U-boat warning, stopped zigzagging and tried to pass the area at full speed.</p> <p>The 7e torpedo struck on the starboard side aft between #3 and #4 holds, blew the hatch covers high into the air and caused the ship to sink in less than four minutes. She sank so fast that the crew of 29 and two gunners (the ship was armed with one 3 inch gun) could only launch one of the four lifeboats and a raft to abandon ship in moderate sea after sending distress signals. However, the radio operator and the cook failed to leave the vessel and were lost</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Lodewijk, J.</td></tr><tr><th scope=\"row\">People on board</th><td>31</td></tr><tr><th scope=\"row\">Length</th><td>292 &frac34; feet (89.2 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1828 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=9182\">HECTOR - ID 9182</a></li><li>Haersolte, J.W.J. van (ed) (1947)<br /><em>Scheepsrampen in oorlogstijd, nr. 183</em></li><li>Uboat.net<br /><a href=\"https://uboat.net/allies/merchants/ship/1700.html\">Hector</a></li></ul></div>\n",
+ "code": "hector",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-11-29 15:40:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1939",
+ "firstyearend": null,
+ "id": "2716",
+ "lastdate": "1942-05-24",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "19.9051859",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "NW of Cayman Islands, Cuba",
+ "lon": "-82.1228027",
+ "modified_on": "2025-06-14 20:48:34",
+ "name": "Hector",
+ "type": "wreck"
+}

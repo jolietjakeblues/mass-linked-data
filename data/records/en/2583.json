@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>According to a local legend, the wreck originated from the era of the Napoleonic Wars when French troops made a hasty retreat and embarked on coastal vessels. The wreck lies bottom up and has been addressed as one of the transport ships that could not escape her pursuers when it capsized.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The wreck is situated in the tidal mudflats of the Pirolatal on the beach of the island of Langeoog. The hull shape indicates a flat-bottomed vessel with a rounded stern. A few floor-timbers with integrated limber-holes, top-timbers in parallel alignment to the latter, and massive stem- and sternposts were observed. The dendrochronological analysis of a sample taken from a floor-timber yielded a felling date of around/after 1798.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002642.png?modifiedon=1622544237\" alt=\"Photo of the remains of a sunken barge, with people around it.\"> <div class=\"img-source\">Jana Fries</div> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>61 &frac34; feet (18.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>12 &frac12; feet (3.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wrecksite has been known for some time, but it was not until October 2012 when it was officially reported.</p> <p>The responsible regional branch in Oldenburg of the Lower Saxony State Office for Monument Preservation (NLD: <em>Nieders&auml;chsisches Landesamt f&uuml;r Denkmalpflege</em>) carried out a survey in July 2013 before the wrecksite became subject to a beach nourishment measure, carried out by the State Agency for Water Management, and Coastal and Environmental Protection of Lower Saxony (NLWKN: <em>Landesbetrieb f&uuml;r Wasserwirtschaft, K&uuml;sten- und Naturschutz</em>). Local guides were instructed to notify the NLD in case the wreck becomes unearthed again.</p> <p>In February 2016, a tidal creek has formed in close proximity to the wreck, becoming subject to further erosion and destruction. Most of the wreckage was reported missing in April.</p> <p>The wrecksite was a local sightseeing attraction and the condition of the wreck was frequently reported in the local news.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Fries, J. E. (2014)<br /><em>Bericht der archäologischen Denkmalpflege 2013</em><br />Oldenburger Jahrbuch 114<br />pp 219-232</li><li>Klaus Kremer (Langeoog News)<br /><a href=\"https://www.langeoognews.de/langeoog-aktuell/news-archiv/nachrichten-archiv/nachricht/pirolatal-wrack-ist-geschichte/\">Pirolatal-Wrack ist Geschichte</a></li></ul></div>\n",
+ "code": "langeoog-9",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-06-01 11:32:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1798",
+ "firstyearend": null,
+ "id": "2583",
+ "lastdate": null,
+ "lastyear": "1815",
+ "lastyearend": null,
+ "lat": "53.7569470",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Langeoog, Germany",
+ "lon": "7.5105500",
+ "modified_on": "2025-08-14 13:31:42",
+ "name": "Langeoog 9",
+ "type": "wreck"
+}

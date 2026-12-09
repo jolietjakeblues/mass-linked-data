@@ -1,0 +1,27 @@
+{
+ "author": "Frank Maas",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Damco was geladen met fosfaat, gesleept door mslb. Denze op weg van Rotterdam naar Vlissingen.</p> <p>De luiken waren niet geborgd met kleden en vastgezet.</p> <p>In het Engels Vaarwater sloegen de golven de luiken los, waarna het schip is gezonken.</p> <p>Alle opvarenden zijn gered.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>5</td></tr><tr><th scope=\"row\">Length</th><td>362 feet (110.3 m)</td></tr><tr><th scope=\"row\">Width</th><td>43 feet (13.1 m)</td></tr><tr><th scope=\"row\">Draft</th><td>9 &frac34; feet (3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2965 ton</td></tr></tbody></table></div>\n",
+ "code": "damco-136",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-06-24 23:57:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1927",
+ "firstyearend": null,
+ "id": "2607",
+ "lastdate": "1968-11-03",
+ "lastyear": "1968",
+ "lastyearend": null,
+ "lat": "51.5866700",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Oosterschelde, Engels Vaarwater, Netherlands",
+ "lon": "3.9111111",
+ "modified_on": "2025-06-14 17:05:30",
+ "name": "Damco 136",
+ "type": "wreck"
+}

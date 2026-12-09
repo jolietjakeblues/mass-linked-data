@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>ca. 18 mijl buiten Ijmuiden aan het vissen werd de <em><strong>Neptunus I</strong></em> door de <a href=\"https://uboat.net/wwi/boats/successes/uc16.html\"><em><strong>UC 16</strong></em></a> aangehouden en met kanonvuur tot zinken gebracht. Een dag eerder werden 6 Scheveningse loggers tot zinken gebracht in hetzelfde gebied en door dezelfe U boot.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Eigenaar: N.V. Rederij Neptunus, (F. Vrolijk, Scheveningen)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Klaas Klein</td></tr><tr><th scope=\"row\">Tonnage</th><td>80 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22SCH+479%22&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;page=4&amp;sortfield=date&amp;coll=ddd&amp;identifier=MMSAVL02:000444057:mpeg21:a00002&amp;resultsidentifier=MMSAVL02:000444057:mpeg21:a00002&amp;rowi\">Vlaardingsche courant  01-08-1917</a></li></ul></div>\n",
+ "code": "neptunus-i-sch-479",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-08-15 14:08:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1902",
+ "firstyearend": null,
+ "id": "2981",
+ "lastdate": "1917-07-28",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "52.4848106",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Buiten Ijmuiden, Netherlands",
+ "lon": "4.2795639",
+ "modified_on": "2025-06-15 14:34:49",
+ "name": "Neptunus I (SCH 479)",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The wreck remains of a larger vessel became visible in 1972-73 due to erosion by a tidal creek.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The wreck was sampled for a dendrochronological analysis, which was carried out by Sigrid Wrobel (University of Hamburg) and yielded a date of around/after 1665.</p> <p>On the basis of Dr. Hans-Joachim K&uuml;hn's privately compiled register of wrecks, he tentatively associates this wreck with \"De Kistemaker\", which ran aground in 1711.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck was swiftly covered by sediments when the tidal creek changed its course again and \"passed\" over the wrecksite. It can be surmised that the wreck is still <em>in situ</em>.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Kühn, H.-J. (1999)<br /><em>Gestrandet bei Uelvesbüll - Wrackarchäologie in Nordfriesland</em><br />Husum</li></ul></div>\n",
+ "code": "norderheverkoog-1665",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-03-08 17:46:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1665",
+ "firstyearend": null,
+ "id": "2498",
+ "lastdate": null,
+ "lastyear": "1711",
+ "lastyearend": null,
+ "lat": "54.4034254",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Norderheverkoog, Germany",
+ "lon": "8.7420273",
+ "modified_on": "2025-06-14 15:53:11",
+ "name": "De Kistemaker",
+ "type": "wreck"
+}

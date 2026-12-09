@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The HMS Apollo was commisioned during the the French Revolutionary Wars. In 1799 she was cruising before the Dutch coast to capture enemy ships in Dutch waters. Holland was at that time allied with France as The Batavian Republic. And as such in war with Brittain.</p> <p><strong>Final Fate</strong><br>On 6th January a possible prey came to view and the Apollo gave chase. In the process she ran aground the next morning on thge the Noorderhaaks adjacent to the island Texel (NH).<br>Captaint ordered that the stores and guns be thrown overboard in order to lighten the vessel. but despite these efforts she remained stuck in the sandbank.</p> <p>In the afternoon, a Prussian galliot came at the wreckscene. After some negotiation, the Prussian captain agreed to jettison the bulk of his cargo and take 250 of Apollo's crew on board and bring them to England.</p> <p>The remaining crew members went aboard Apollo's cutter with plans to make their own way to the UK. By 9pm all crew members had left the ship, which sank in to the sand.</p> <p>The Prussian ship reached Yarmouth on 11 January, followed three days later by the cutter.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Fregat Artois classe 5th rate</p> <p>Built: Perry &amp; Hankey, Blackwall, UK 1793 - 1794</p> <p>Armament: <br><br>Upper Gun Deck 28 x 18 Pounder<br>Quarterdeck 12 x 32 Pound Carronade*<br>Quarterdeck 2 x9 Pounder<br>Forecastle 2 x 32 Pound Carronade<br>Forecastle 2 x 9 Pounder</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002545.jpg\" alt=\"Nelson on the deck of HMS Victory at the Battle of Trafalgar \"> <figcaption class=\"img-description\">Nelson on the deck of HMS Victory at the Battle of Trafalgar on 21st October 1805 during the Napoleonic Wars (picture by William Heysham Overend)</figcaption> </figure> <p>*For carronade see <a href=\"/ttps://mass.cultureelerfgoed.nl/braak\">HMS Braak</a></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Halkett, P.</td></tr><tr><th scope=\"row\">People on board</th><td>270</td></tr><tr><th scope=\"row\">Length</th><td>146 &frac14; feet (44.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>39 feet (11.9 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Due to erosion, the HMS Apollo has become free in recent years. Last summer (2020), the wreck, which is located at a depth of 7 meters, and the seabed around the wreck were studied using sonar images and diving research. Periplus Archeomare carried out the sonar research on behalf of the Cultural Heritage Agency of the Netherlands.</p> <p>The diving work was carried out by the NorthSeaDivers from Breezand, supported by the municipality of Texel, museum Kaap Skil and the province of Noord-Holland. (source: province of North Holland)</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002541.jpg\" alt=\"Cartridge box \"> <figcaption class=\"img-description\">Cartridge box (picture Province of North Holland)</figcaption> </figure> <p>Special find Many of the cannons that were thrown overboard have been recovered and military equipment belonging to the Marines has emerged, including 2 leather cartridge box.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002544.jpg\" alt=\"A musket&rsquo;s cartridge box filled with paper cartridges\"> <div class=\"img-source\">wikiwand</div> <figcaption class=\"img-description\">A musket&rsquo;s cartridge box filled with paper cartridges. It was common for 18th century soldiers to use the pages of books and pamphlets when making their ammunition. (foto wikiwand)</figcaption> </figure> <p>These boxes hung from the hip with a belt. The bag had room for a hardwood cartridge holder for 18 cartridges. The cartridges consisted of a roll of paper filled with gunpowder and a round lead musket bullet.</p> <p>The leather sheath of the bags has a flip flap with the coat of arms of the English king George III () in gold print.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.ad.nl/noord-holland/duikers-vinden-kanonnen-van-gezonken-brits-oorlogsschip-uit-1799~a26d58d2/?referrer=https%3A%2F%2Fduckduckgo.com%2F\">Duikers vinden kanonnen van gezonken Brits oorlogsschip uit 1799</a></li><li>Three decks.org<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=3088\">HMS Apollo</a></li><li>Wikipedia<br /><a href=\"https://www.wikiwand.com/en/HMS_Apollo_(1794)\">HMS Apollo</a></li></ul></div>\n",
+ "code": "hms-apollo",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2021-04-01 11:10:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1793",
+ "firstyearend": null,
+ "id": "2537",
+ "lastdate": "1799-01-07",
+ "lastyear": "1799",
+ "lastyearend": null,
+ "lat": "52.5860000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Razende Bol, Netherlands",
+ "lon": "4.0370000",
+ "modified_on": "2025-07-11 13:59:50",
+ "name": "HMS Apollo",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Wreck in the mudflats</h2> <p>In 1997, the discovery of a shipwreck west of the island of F&ouml;hr in Germany was reported to the State Archaeology Department of Schleswig-Holstein. Deteriorated frames were jutting out from the sediment at a length of almost 18 metres.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002444.jpg?modifiedon=1705654426\" alt=\"K&uuml;hn, H.-J. (1999). Gestrandet bei Uelvesb&uuml;ll - Wrackarch&auml;ologie in Nordfriesland. Husum.\"><div class=\"img-source\">H. J. K&uuml;hn</div><figcaption class=\"img-description\">Photo of the frames from K&uuml;hn (1999).</figcaption></figure> <p>This wreck has been tentatively associated with the British schooner&nbsp;<em>City of Bedford</em>, which - according to local oral tradition - was en route to Esbjerg in Denmark with a cargo of saltpeter and drifted past the island of Amrum in a storm, where she capsized in the tidal mudflads on February 2nd, 1825. The crew drowned and their bodies were buried at the cemetary of S&uuml;derende on the island of F&ouml;hr. Some of the loose ship's timbers drifted onto F&ouml;hr's beach and were re-used in house constructions in Utersum.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The wreck remains are of pine, thus samples taken for dendrochronological analysis could not be dated.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002457.jpg?modifiedon=1705654427\" alt=\"A British topsail schooner, painting by William Clark, 1833.\"><div class=\"img-source\">Wikimedia Commons</div><figcaption class=\"img-description\">A British topsail schooner, painting by William Clark, 1833.</figcaption></figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck is still <em>in situ</em> and regularly visited by hikers on guided tours through the mudflats at low tide.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Kühn, H.-J. (1999)<br /><em>Gestrandet bei Uelvesbüll - Wrackarchäologie in Nordfriesland</em><br />Husum</li><li><a href=\"https://www.wissen.de/nordsee-urlaub-mal-anders-auf-den-spuren-alter-schiffswracks\">Nordsee-Urlaub mal anders: Auf den Spuren alter Schiffswracks</a></li></ul></div>\n",
+ "code": "city-of-bedford-1825",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2021-03-04 19:48:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2483",
+ "lastdate": "1825-02-02",
+ "lastyear": "1825",
+ "lastyearend": null,
+ "lat": "54.7216857",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Föhr, Germany",
+ "lon": "8.3779335",
+ "modified_on": "2024-12-05 13:38:48",
+ "name": "City of Bedford",
+ "type": "wreck"
+}

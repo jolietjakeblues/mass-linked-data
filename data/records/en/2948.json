@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Vermist.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>10</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22Zaanstroom+III%22&amp;coll=ddd&amp;sortfield=date&amp;page=5&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1916%7C&amp;identifier=ddd:010653102:mpeg21:a0069&amp;resultsidentifier=ddd:0\">Algemeen Handelsblad   (29-12-1916)</a></li><li><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40031748\">Centraal_Visserijregister-40031748</a></li></ul></div>\n",
+ "code": "nicolaas-ijm-166",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-08-09 18:15:05",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1910",
+ "firstyearend": null,
+ "id": "2948",
+ "lastdate": null,
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "52.6881037",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee",
+ "lon": "3.9787771",
+ "modified_on": "2022-08-11 16:24:02",
+ "name": "Nicolaas (IJM 166)",
+ "type": "wreck"
+}

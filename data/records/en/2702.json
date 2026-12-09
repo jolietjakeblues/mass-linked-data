@@ -1,0 +1,27 @@
+{
+ "author": "Ruud Stelten",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Unidentified wreck</h2> <p>Off the northwestern tip of Salt Cay (an island belonging to the Turks and Caicos islands in the Caribbean) lies a wooden wreck that is as of yet unidentified. It could be the remains of the brig <em>Gustavus</em>, which sank in this area in 1855. She planned to visit the island of Grand Turk on January 8 of that year to collect salt. The <em>Gustavus</em> was set adrift during a heavy gale and drifted to the north coast of Salt Cay where she crashed into the shallow reef and sank. (Information found in in <em>The Sailor's Magazine, and Naval Journal</em>, 1855, p. 279).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002891.jpg?modifiedon=1705654452\" alt=\"Aerial view of Salt Cay's northern reef. The wreck is the elongated narrow dark spot in the middle of the foreground.\"><div class=\"img-source\">The Shipwreck Survey</div><figcaption class=\"img-description\">Aerial view of Salt Cay's northern reef. The wreck is the elongated narrow dark spot in the middle of the foreground.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>In 2019, archaeologists Ruud Stelten (The Shipwreck Survey) and Joost Morsink (SEARCH, Inc.) conducted a survey of the wreck site. The site, located at a depth of six metres, was found to be partially buried, but the exposed wooden part measured 10.2 metres in length. The wood was found to be in a relatively good state of preservation, with little damage done by shipworms. This suggests that the site has been covered by sand for a long time. Part of the site is covered in fishing nets. While most of the wooden structure is fairly intact, on the northern end of the site, several pieces of fragmented wood were visible, further highlighting the fragile nature of the wreck site. No artefacts were encountered. Several measurements were taken and a 3D photogrammetric model was created of the site. This model will serve as a three-dimensional baseline against which future site formation processes can be monitored.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002890.jpg\" alt=\"Ruud Stelten documenting the North Point Wreck.\"><div class=\"img-source\">Joost Morsink</div><figcaption class=\"img-description\">Ruud Stelten documenting the remains of the wreck.</figcaption></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Ruud Stelten<br /><a href=\"https://www.theshipwrecksurvey.com/research-detail/turks-caicos-islands-2/\">The Shipwreck Survey</a></li><li>Leiden University<br /><a href=\"https://www.universiteitleiden.nl/nexus1492/news/an-interview-with-dr.-ruud-stelten\">Interview with Dr. Ruud Stelten</a></li><li><em>The Sailor's Magazine, and Naval Journal, p. 279</em></li></ul></div>\n",
+ "code": "north-point-wreck",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2021-11-24 19:03:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2702",
+ "lastdate": null,
+ "lastyear": "1855",
+ "lastyearend": null,
+ "lat": "21.3439414",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Salt Cay, Turks and Caicos Islands",
+ "lon": "-71.2098648",
+ "modified_on": "2024-02-23 11:31:12",
+ "name": "North Point Wreck",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Het vrachtschip <em><strong>SS Eemdijk</strong></em> werd tijdens de Eerst Wereldoorlog tweemaal door Duitse onderzeeers getorpedeerd.</p> <p>Op weg van Baltimore naar Rotterdam met een lading mais, werd ze op 6 april 1916 door de Duitse onderzeeboot UB 8 getorpedeerd. Ondanks de schade bleef de Eemdijk drijven. Ze werd door Britse sleepboten naar Southampton gesleept en daar hersteld.</p> <p><strong>Eemdijk laatste reis</strong><br>&nbsp;Op reis met een lading graan van Boston via Halifax naar Rotterdam is de <em><strong>Eemdijk</strong></em> op 6 juni 1917 op de Atlantische Oceaan bij de Shetland eilanden door de Duitse onderzeeer <strong>U88</strong> aangehouden.</p> <p>Nadat de 23 opvarenden gelegenheid was gegeven het schip te verlaten, werd de &lsquo;EEMDIJK&rsquo; om 14.30 uur op 6 juni 1917 tot zinken gebracht. Alle opvarenden werden gered. De onderzeeboot had eerst een torpedo afgevuurd en bracht ten slotte de <strong><em>Eemdijk</em></strong> met kanonvuur tot zinken. De lading bestond uit rogge, haver en ma&iuml;s.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Rederij: Van Solleveld, van der Meer &amp; van Hattum's Scheepvaatbedrijf, Rotterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Swart, T.</td></tr><tr><th scope=\"row\">People on board</th><td>23</td></tr><tr><th scope=\"row\">Length</th><td>325 &frac12; feet (99.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>47 &frac14; feet (14.4 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>3048 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=1899\">ID 1899</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22SS+Eemdijk%22&amp;coll=ddd&amp;sortfield=date&amp;page=1&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;identifier=MMRHCE01:000040036:mpeg21:a0007&amp;resultsidentifier=MMRH\">De Zuid-Willemsvaart, 12-06-1917</a></li></ul></div>\n",
+ "code": "eemdijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-05-15 11:40:40",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1910-12-31",
+ "firstyear": "1910",
+ "firstyearend": null,
+ "id": "2847",
+ "lastdate": "1917-06-06",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "61.3120997",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, United Kingdom",
+ "lon": "1.4165026",
+ "modified_on": "2025-06-15 11:48:09",
+ "name": "Eemdijk",
+ "type": "wreck"
+}

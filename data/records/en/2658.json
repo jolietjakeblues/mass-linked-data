@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Gouden Monnik was een victualieschip. Het vervoerde soldaten en voorraden voor de vloot van Binckes die in 1676 naar West Indi&euml; voer om de Zeeuwse bezittingen aldaar te versterken. (Zie de <a href=\"/battle-of-scarborough\">Battle of Scarborough</a>)</p> <p>Aan boord van de Gouden Monnik waren 150 soldaten en bemanningsleden.</p> <p>De Gouden Monnik raakte in brand doordat de Gouden ster op haar beurt in rand geschoten door het Franse schip Glorieux stuurloos tegen de Gouden Monnik aan dreef. De Gouden Monnik raakte vervolgens ook in brand. Schipper Carstens sneuvelde bij deze actie.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00000885.png\" alt=\"Map of the Battle of Scarborough, 1677. The French fleet is approaching from the East.\"></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Bewapening: 31 stukken</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003398.jpg\" alt=\"De afbeelding toont een duiker onder water, waarschijnlijk bezig met een onderwateractiviteit zoals duiken of onderwateronderzoek\"> <div class=\"img-source\">Rockley Bay Researxch Project</div> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Carstens, H.</td></tr><tr><th scope=\"row\">People on board</th><td>150</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"nl\"><p><strong>Rockley Bay Research Project</strong></p> <p>The primary objective of the RBRP is to locate and survey 17th century shipwrecks associated with the Franco-Dutch naval battle of 1677. The next stage of the Rockley Bay Research Project will be to conduct a thorough survey Scarborough Harbour, assess Site TRB-4, and relocate sites along both the ferry jetties and the Navy station jetty where construction cut through ship remains.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Goslinga, C. C.  (1971)<br /><em>The Dutch in The Caribbean and on the Wild Coast: 1580 - 1680</em><br />Florida: University of Florida Press.</li><li>Institute of Nautical Archaeology<br /><a href=\"https://nauticalarch.org/projects/rockley-bay-research-project/\">Rockley Bay Research Project</a></li></ul></div>\n",
+ "code": "gouden-monnik",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-10-06 09:40:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2658",
+ "lastdate": "1676-03-03",
+ "lastyear": "1676",
+ "lastyearend": null,
+ "lat": "11.1738212",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Rockly bay, Trinidad and Tobago",
+ "lon": "-60.7468414",
+ "modified_on": "2025-07-11 17:57:36",
+ "name": "Gouden Monnik",
+ "type": "wreck"
+}

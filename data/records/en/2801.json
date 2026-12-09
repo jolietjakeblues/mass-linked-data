@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Amsterdam</em></strong> was an 80-gun warship built in <em>Amsterdam</em> in 1806. It was originally called <em>Leeuw</em> but was refit in 1814 and renamed <em>Amsterdam</em>. The <em>Amsterdam</em> was on a return journey from Batavia to the Netherlands in 1817 when its sails were ripped apart and its masts broken in a violent storm. This resulted in damage to the hull and the <em>Amsterdam</em> started to leak badly. On reaching Algoa Bay, a small boat was used to land the women and children on board, as well as the ship&rsquo;s papers.</p> <p>To prevent foundering, the captain ran the ship ashore just before nightfall. Only three men were lost, and 217 reached the shore safely. The vessel subsequently broke up during the night of 19-20 December. The survivors were then assisted by the Uitenhage magistrate and officers from Fort Frederick.</p> <p>The nearby region of Amsterdam Hoek was named after the wrecking of the <em>Amsterdam</em>. It is also reported that a table made from the wood of the <em>Amsterdam</em> is housed at Cuyler Manor Museum in Uitenhage. Sources also identify the captain as the son of the founder of the Hofmeyr family in the Cape, and an uncle of \"Onze Jan\" Hofmeyr, the famous Cape Statesman.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The ship was initially given the name <em>Leeuw</em>, then <em>Commerce van Amsterdam</em> under the Kingdom of Holland; then <em>Commerce d' Amsterdam</em> after its annexation to France; before it was given the name <em>Amsterdam</em> in 1814.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hermanus Hofmeijer</td></tr><tr><th scope=\"row\">People on board</th><td>220</td></tr><tr><th scope=\"row\">Length</th><td>195 feet (59.4 m)</td></tr><tr><th scope=\"row\">Width</th><td>50 &frac34; feet (15.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>In May 1985, a large wreck washed open at Bluewater Bay in Algoa Bay after a high spring tide and strong winds. The Port Elizabeth Museum (now the Bayworld Museum), along with local divers. Due to the instability of the site and rapid site vandalization, the wreckage was excavated and transported to the museum. Further remains were noted further up in the sand dunes, but these have not been seen since.</p> <p>The hull section was lifted by crane onto a truck where it was covered in foam to keep it wet. The wreck was initially stored and sprayed with water for seven years but eventually was allowed to gradually dry out and was put on display at the museum.</p> <p>Jenny Bennie, who oversaw the excavation and conservation of the wreck, suspects that most of the ship was salvaged at the time of wreckage. Some flotsams, including porcelain sherds, occasionally still washes up from the beach. An octant was also found on the beach around 2012 in the area where the Amsterdam washed open. Research shows that it is of the same time period of the Amsterdam so it might be associated with the wreck.</p> <p>Three iron cannons were recovered at the time of the <em>Amsterdam</em> excavation. One is in Uitenhage and was nearly stolen in 2016. The other two came up on auction in Port Elizabeth (now Gqeberha) in the 1990s. The museum tried to buy the cannons for R1 000 but the cannons sold for R69 000 to a buyer who apparently intended to put them on the gate at his house in Johannesburg.</p> <p>Teak on the outer hull indicates that the section on display in the Bayworld Museum was indeed from the <em>Amsterdam</em>, as the records show that the ship was fitted out with a layer of teak planking to help protect the hull from marine boring worms common to warmer waters.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003805.jpg\" alt=\"Section of the hull of a boat\"> <figcaption class=\"img-description\">Section of the hull of the Amsterdam</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Koek, F.B. (KNMI); KNM<br /><a href=\"https://www.narcis.nl/dataset/RecordID/oai%3Aeasy.dans.knaw.nl%3Aeasy-dataset%3A101172\">Amsterdam 1817 : Reis van Indonesie naar Nederland</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li></ul></div>\n",
+ "code": "amsterdam-1808",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-03-02 09:23:50",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1806",
+ "firstyearend": "1808",
+ "id": "2801",
+ "lastdate": "1817-12-16",
+ "lastyear": "1817",
+ "lastyearend": null,
+ "lat": "-33.8650000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Amsterdamse Hoek, Algoa bay, South Africa",
+ "lon": "25.6350000",
+ "modified_on": "2025-07-17 10:47:30",
+ "name": "Amsterdam",
+ "type": "wreck"
+}

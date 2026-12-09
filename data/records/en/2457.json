@@ -1,0 +1,27 @@
+{
+ "author": "David Rafael Ruiz Blanco",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Massive presence of ship's structure. Cast iron guns, ammo, personal possesions and ships fittings.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Partially destroyed by dredging and buried in sand</p></div>\n",
+ "code": "san-anton",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-02-25 10:19:21",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1500",
+ "firstyearend": null,
+ "id": "2457",
+ "lastdate": null,
+ "lastyear": "1600",
+ "lastyearend": null,
+ "lat": "43.3653200",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "San Anton Castle, La Coruña, Spain",
+ "lon": "-8.3876580",
+ "modified_on": "2025-06-14 15:20:25",
+ "name": "San Anton",
+ "type": "wreck"
+}

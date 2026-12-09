@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Gruno, on a voyage from Rotterdam to London with a general cargo, was sunk by the German submarine UC-63 (Karsten von Heydebreck), some 8 miles SSW from the Noord Hinder lightvessel.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Kruizinga</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=2600\">Marhisdata ID 2600</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=Gruno&amp;coll=ddd&amp;sortfield=date&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;page=33&amp;identifier=ddd:110549446:mpeg21:a0107&amp;resultsidentifier=ddd:110549446:mpeg21:a0107&amp;rowid=2\">Telegraaf (11-5-1917)</a></li></ul></div>\n",
+ "code": "gruno-1916",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-08-11 11:24:31",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1916",
+ "firstyearend": null,
+ "id": "2952",
+ "lastdate": "1917-05-10",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "51.5903459",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Netherlands",
+ "lon": "2.8320377",
+ "modified_on": "2025-06-15 14:18:05",
+ "name": "Gruno",
+ "type": "wreck"
+}

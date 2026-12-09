@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On March 28th, 1917, Martchiena departed Le Havre via Valerie-en-Caux to Rotterdam with stone and lime. She arrived at Val&eacute;rie-en-Caux and continued to Rotterdam on May 5th. Since then she was reported missing.</p> <p>After the war, her fate was known: on May 9th, 1917, Marchiena was sunk by the German submarine UC-17 off Beachy Head.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Veninga, C.</td></tr><tr><th scope=\"row\">People on board</th><td>5</td></tr><tr><th scope=\"row\">Length</th><td>101 &frac12; feet (30.9 m)</td></tr><tr><th scope=\"row\">Width</th><td>22 feet (6.7 m)</td></tr><tr><th scope=\"row\">Draft</th><td>2 &frac12; feet (0.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>169 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=3970\">marhisdata ID 3970</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=Marchiena&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1918%7C&amp;page=1&amp;coll=ddd&amp;identifier=MMKB08:000189628:mpeg21:a0004&amp;resultsidentifier=MMKB08:000189628:mpeg21:a000\">Uitspraken van den Raad voor de Scheepvaart (24-4-1918)</a></li><li><a href=\"https://uboat.net/wwi/ships_hit/3891.html\">uboat.net UC 17</a></li></ul></div>\n",
+ "code": "marchiena",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-09-10 11:22:41",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1912",
+ "firstyearend": null,
+ "id": "2987",
+ "lastdate": "1917-05-09",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "50.6477474",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Engelse kanaal ter hoogte van Beachy Head, United Kingdom",
+ "lon": "0.4511874",
+ "modified_on": "2025-06-15 14:38:03",
+ "name": "Marchiena",
+ "type": "wreck"
+}

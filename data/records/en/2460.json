@@ -1,0 +1,27 @@
+{
+ "author": "David Rafael Ruiz Blanco",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Some pottery and metalic remains</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Remains are scattered on a rocky bottom.</p></div>\n",
+ "code": "victoria-2",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-02-25 10:40:01",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1500",
+ "firstyearend": null,
+ "id": "2460",
+ "lastdate": null,
+ "lastyear": "1600",
+ "lastyearend": null,
+ "lat": "43.1954280",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Punta o Boi, Galicia, Spain",
+ "lon": "-9.1740360",
+ "modified_on": "2025-06-14 15:21:58",
+ "name": "Victoria",
+ "type": "wreck"
+}

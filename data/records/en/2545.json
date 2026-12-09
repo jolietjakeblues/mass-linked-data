@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Verloren gegaan tijdens de Vierdaagse zeeslag (11-14 juni 1666).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Ingericht als brander met 2 stukken.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Engel Adriaansz.</td></tr><tr><th scope=\"row\">People on board</th><td>14</td></tr></tbody></table></div>\n",
+ "code": "vrijheid-1666",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-04-24 16:51:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1666",
+ "firstyearend": null,
+ "id": "2545",
+ "lastdate": "1666-06-14",
+ "lastyear": "1666",
+ "lastyearend": null,
+ "lat": "51.2479913",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vlaamse bank, Belgium",
+ "lon": "2.3291016",
+ "modified_on": "2021-04-24 16:53:34",
+ "name": "Vrijheid",
+ "type": "wreck"
+}

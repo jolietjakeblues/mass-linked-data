@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Dolfijn left Ijmuiden harbour on 9th of July 1917 for a fishing trip. She was not heard of ever since.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003165.jpg\" alt=\"photo of a current trawler in the water\"> <div class=\"img-source\">scheveningen-haven.nl</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Smith's Dock Co. Ltd. (South Bank), Middlesbrough</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Goedendorp</td></tr><tr><th scope=\"row\">People on board</th><td>11</td></tr><tr><th scope=\"row\">Tonnage</th><td>162 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>visserijschepen van Vlissingen<br /><a href=\"https://www.scheveningen-haven.nl/info/schepen/index_ijm.php?nummer=112&amp;lijst=75&amp;af=IJM\">IJM 112</a></li><li>Delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22stoomtrawler+Dolfijn%22&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;page=1&amp;sortfield=date&amp;coll=ddd&amp;identifier=ddd:010651838:mpeg21:a0093&amp;resultsidentifier=ddd:010651838:mpeg21:a0093&amp;row\">Algemeen Handelsblad      24-07-1917</a></li></ul></div>\n",
+ "code": "dolfijn-ijm112",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-05-15 11:15:25",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1905",
+ "firstyearend": null,
+ "id": "2846",
+ "lastdate": "1917-07-09",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "52.6157625",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Netherlands",
+ "lon": "4.0918112",
+ "modified_on": "2025-07-17 10:49:36",
+ "name": "Dolfijn (IJM 112)",
+ "type": "wreck"
+}

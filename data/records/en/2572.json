@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Brage</em> was an ore carrier built by the Nordseewerke yard in Emden and launched in October 1937 for the Frigga shipping company.</p> <p>On May 6th, 1940, during World War II, the vessel entered the Bay of Kiel with a cargo of iron ore from occupied Norway and struck a mine, which had been previously laid by an Allied airplane. The ship became unmaneuverable and started to sink. All crew members were saved before the ship went under.</p> <p>As the 9000 tons of iron ore were essential for Nazi Germany's war economy, the cargo and the superstructure above the waterline were scrapped and salvaged during the war.</p> <p>In the postwar period, the British occupying force agreed on concessions for further salvage operations, which also involved demolishing the hull with explosives under water and helmet divers to collect the scrap metal.</p> <p>In recent times, wreck diver Peter Klink researched the history of the ship and wreck site and contacted the owner of a salvage company involved in the operation, who confirmed the identity of the wreck.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: Nordseewerke, Emden</p> <p>The vessel was fitted with a compound steam engine (i.e. a double-expansion marine engine) and an exhaust steam turbine built by Rheinmetall AG in Berlin.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002624.jpg?modifiedon=1705654436\" alt=\"picture of The Brage, probably before WWII.\"> <div class=\"img-source\">bubblewatcher.de</div> <figcaption class=\"img-description\">The Brage, probably before WWII. Photographer unknown.</figcaption> </figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Speed</th><td>12 knots ~ 14 mph (22 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>433 feet (132 m)</td></tr><tr><th scope=\"row\">Beam</th><td>59 feet (18 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>9300 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Not much of the wreck survived the salvage operations. It lies at a depth of 19 metres. Today the wreck is preserved up to a length of 40 metres, with both the bow and stern sections gone, and a preserved height of up to four metres. All engines, the deck, and superstructure has been salvaged. Only some frames and bulkheads are still discernible.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Peter Klink (bubblewatcher.de)<br /><a href=\"http://www.bubblewatcher.de/der-erzfrachter-brage/\">Der Erzfrachter Brage</a></li><li>Morgner, F. D.  (1924)<br /><a href=\"https://link.springer.com/chapter/10.1007%2F978-3-662-28968-6_11\">Die Zwei- und Dreifachexpansionsmaschinen</a><br />pp 85-90<br />Berlin/Heidelberg: Springer</li></ul></div>\n",
+ "code": "brage",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2021-05-26 13:07:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1937-10-20",
+ "firstyear": "1937",
+ "firstyearend": null,
+ "id": "2572",
+ "lastdate": "1940-05-06",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "54.4780000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kieler Bucht, Germany",
+ "lon": "10.2393330",
+ "modified_on": "2025-08-19 15:53:58",
+ "name": "Brage (1937-1940)",
+ "type": "wreck"
+}

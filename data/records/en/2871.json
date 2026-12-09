@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On August 24th, 1918, Maria Johanna was scuttled by the German submarine UB-111 (Egon von Werner), east of Smith's Knoll. There were no casualties.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>103 ton</td></tr></tbody></table></div>\n",
+ "code": "maria-johanna-kw-125",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-05-31 16:06:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1913",
+ "firstyearend": null,
+ "id": "2871",
+ "lastdate": "1918-08-24",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "52.8764240",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Smith Knoll Buoy, United Kingdom",
+ "lon": "2.2042233",
+ "modified_on": "2025-07-17 10:57:06",
+ "name": "Maria Johanna (KW 125)",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The wreck was discovered in 1994 during excavation works at a dyke separating the <em>Uelvesb&uuml;ller Koog</em> and <em>Adolfskoog</em> (polders). The wreck was not damaged by the excavator and it protruded 4 metres into the excavation pit. Owing to a low ground-water level during the sommer months, the stratigraphy of the dyke's building phases could be documented <em>in situ</em>.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002448.jpg\" alt=\"This is probably an archaeological excavation of a shipwreck.\"> <div class=\"img-source\">K&uuml;hn, H.-J. (1999). Gestrandet bei Uelvesb&uuml;ll - Wrackarch&auml;ologie in Nordfriesland. Husum.</div> </figure> <p>The flood-control necessitated a swift recovery, however, so the wreck was excavated and removed as a block after only 9 weeks. For the removal, tunnels had to be dug beneath the wreck, into which steel girders were laid, which were connected to a corset. This was lifted from the excavation pit by a crane.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002449.jpg\" alt=\"The image shows an archaeological excavation of a ship or boat, with two people busy working in the excavated pit.\"> <div class=\"img-source\">K&uuml;hn, H.-J. (1999). Gestrandet bei Uelvesb&uuml;ll - Wrackarch&auml;ologie in Nordfriesland. Husum.</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>According to the dendrochronological analysis, the vessel was built around/after 1600. The way of construction shows the influence of the 'Dutch flush' method, as the vessel was built as shell-first carvel construction with massive planks, and frames that were later inserted and which components were not interconnected.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>2</td></tr><tr><th scope=\"row\">Length</th><td>39 &frac14; feet (12 m)</td></tr><tr><th scope=\"row\">Beam</th><td>12 &frac14; feet (3.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>20 ton (10 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The Uelvesb&uuml;ll wreck has been conserved with sugar and is on display in the <em>Schiffahrtsmuseum Nordfriesland</em>, the small regional maritime museum of North Frisia in Husum.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002450.jpg\" alt=\"photo of a wooden shipwreck in a museum\"> <div class=\"img-source\">K&uuml;hn, H.-J. (1999). Gestrandet bei Uelvesb&uuml;ll - Wrackarch&auml;ologie in Nordfriesland. Husum.</div> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Kühn, H.-J. (1999)<br /><em>Gestrandet bei Uelvesbüll - Wrackarchäologie in Nordfriesland</em><br />Husum</li><li><a href=\"https://www.schiffahrtsmuseum-nf.de/index.php?id=uelvesbueller_wrack\">Schiffahrtsmuseum Nordfriesland (Maritime Museum of North Frisia)</a></li><li><a href=\" https://skfb.ly/oxqnA\">3D model Scheepswrak Uelvesbull</a></li></ul></div>\n",
+ "code": "uelvesbull-1600",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2021-03-03 13:41:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "2480",
+ "lastdate": null,
+ "lastyear": "1630",
+ "lastyearend": null,
+ "lat": "54.4188900",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Uelvesbüller Koog, Germany",
+ "lon": "8.9140320",
+ "modified_on": "2025-07-08 14:39:52",
+ "name": "Uelvesbüll",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Medieval wreck discovered during dredging works</h2> <p>A medieval wreck was discovered in the spring of 1988 during dredging works of the drainage canals in B&oslash;t&oslash; Nor in Denmark. This area formed an inlet in the past, but it was closed off from the sea and the land was reclaimed around 1860. The wreck was called after the nearby village of Gedesby. The wreck was excavated under the direction of Dr. Ole Crumlin-Pedersen, while Jan Bill acted as site manager and published the findings in his doctoral thesis.</p> <p>He placed the wreck into the wider context of the coastal maritime trade network of regional shipping operators, linking it to the economic activities of St. Peter&rsquo;s monastery in N&aelig;stved to which the village of Gedesby belonged.</p> <p>As the dendrochronological analysis yielded no match, the wreck was C14-dated into the last quarter of the 13th century or the first quarter of the 14th century. A macro-botanical analysis sheds light on the general area in which the ship once operated, i.e. the local southern Danish waters around the island of Falster.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>In his conclusion, Jan Bill pointed out a paradox in the vessel's construction. On the one hand, the vessel had certain features that indicate a rural and local origin, for instance residues of dung from local cattle in the hold, and the general hull shape, which was adapted to the shallow inlet (a natural harbour) in which the vessel was apparently moored when it sank. On the other hand, the vessel incorporated some 'innovative' Bremen-type features associated with cogs. And cogs are indeed perceived as the embodiment of professionalised maritime trade in that period, frequently used on long-distance trading routes.</p> <p>While the vessel is entirely clinker built, it marks one of the earliest instances in northern European shipbuilding where saws were to make planks. Up to this point, planks were either cleft or hewn with adzes.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>41 &frac14; feet (12.6 m)</td></tr><tr><th scope=\"row\">Beam</th><td>17 feet (5.2 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>13 ton (7 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The timbers of the Gedesby wreck were conserved with polyethylenglycol (PEG) at the conservation facility of the Danish National Museum.</p> <p>Based on the wreck documentation, a historical reconstruction named <em>Agnete</em> was built , which is operated and sailed by the <em>Middelaldercentret</em> in Nyk&oslash;bing - an open air museum on the Middle Ages.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002943.jpg?modifiedon=1705654455\" alt=\"A reconstruction of the ship at the Medieval Center in Nyk&oslash;bing\"><div class=\"img-source\">Middelaldercentret Nykøbing</div><figcaption class=\"img-description\">The replica of the ship, called Agnete.</figcaption></figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Bill, J. (1991)<br /><em>Gedesbyskibet. Middelalderlig skude- og færgefart fra Falster</em><br />pp 188-198<br />Copenhagen:  Nationalmuseet og Poul Kristensens Forlag</li><li>Bill, J. (1997)<br /><em>Small Scale Seafaring in Danish Waters AD 1000-1600 (= doctoral dissertation)</em><br />University of Copenhagen</li><li>Bill, J. &amp; Vinner, M. (1995)<br /><em>The Gedesby ship under sail</em><br />Maritime Archaeology Newsletter from Roskilde, Denmark 5<br />pp 3-8</li><li>Crumlin-Pedersen, O. (1989)<br /><em>Skibet i Bøtøminde - en falstersk middelalderskude</em><br />Lolland-Falsters Historske Samfunds Årbog  1989<br />pp 33-44</li><li>Robinson, D., Aaby, B. (1994)<br /><em>Pollen and plant macrofossil analyses from the Gedesby ship - a medieval shipwreck from Falster, Denmark</em><br />Vegetation History and Archaeobotany 1994<br />pp 167-182</li><li>Middelaldercentret Nykøbing<br /><a href=\"https://www.middelaldercentret.dk/?lang=en\">Sejlads med middelalderskibet Agnete</a></li></ul></div>\n",
+ "code": "gedesby",
+ "country": "Denmark",
+ "countrycode": "DK",
+ "created_on": "2021-11-30 02:08:21",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1275",
+ "firstyearend": "1325",
+ "id": "2718",
+ "lastdate": null,
+ "lastyear": "1350",
+ "lastyearend": null,
+ "lat": "54.6229185",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gedesby, Denmark",
+ "lon": "11.9568157",
+ "modified_on": "2025-03-10 18:06:43",
+ "name": "Gedesby",
+ "type": "wreck"
+}

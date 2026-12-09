@@ -1,0 +1,27 @@
+{
+ "author": "Ruud Stelten",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>The Darlington</em>, built 1881 at the Swan &amp; Hunter Shipyard in Newcastle, England, was an iron-hulled steamer 87 meters in length. The ship was run by a 250-horsepower compound inverted engine, a representation of the change from sail to steam during that time. The Darlington worked as a cargo ship until her sinking in 1886. The vessel was carrying 5,000 bales of cotton and 15,000 bushels of grain from New Orleans to Bremen, Germany, during which she passed through Bermuda&rsquo;s waters. Captain Richard Ward, unfamiliar with the area, failed to assign a lookout while in Bermuda&rsquo;s proximity. This negligence caused the Darlington to crash on Bermuda&rsquo;s Western Reef on February 22. All crew were rescued, and an attempt was made to refloat the vessel which failed.</p> <p>During an investigation of this event, the Marine Board of Inquiry found Captain Ward guilty of negligence that had led to the crash and sinking of the Darlington.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002899.jpg\" alt=\"A diver explores the Darlington, showcasing the vibrant marine life that covers this wreck\"> <figcaption class=\"img-description\">A diver explores the Darlington, showcasing the vibrant marine life that covers this wreck. Source: www.bermuda100.ucsd.edu.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Power</th><td>250 hp</td></tr><tr><th scope=\"row\">Length</th><td>285 &frac12; feet (87 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1990 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Now resting in 4 to 9 meters of water, the Darlington lies on her port side, remaining fairly intact with most of the damage on her forward section. Time has caused the ship to collapse in on herself. However, steam boilers, the propeller shaft, deck winches, and other features are still prominent and can be seen while diving the wreck. During low tide, the ship&rsquo;s two boilers are often seen as well as the rudder. Large amounts of marine life exist around the ship such as slipper lobsters and sea hares.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"http://bermuda100.ucsd.edu/darlington/index.php\">Bermuda 100</a></li></ul></div>\n",
+ "code": "darlington",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2023-02-03 09:46:37",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1881",
+ "firstyearend": null,
+ "id": "2695",
+ "lastdate": "1886-02-22",
+ "lastyear": "1886",
+ "lastyearend": null,
+ "lat": "32.2873190",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Western Reef, Bermuda",
+ "lon": "-64.9841000",
+ "modified_on": "2025-07-12 12:58:40",
+ "name": "Darlington",
+ "type": "wreck"
+}

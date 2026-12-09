@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1994 during excavation work for the closing of a river near Sundsvall in Sweden, pieces of a shipwreck were found. C-14 dating showed that these remains were from the first half of the 15th century. It was given a protected status to be researched later. The wreck was named after its finding place.</p> <p>The wreck was discovered in the Sel&aring;ngers&aring;n council at a shallow depth of between 0.3 to 2 metres. This site once formed a natural harbour until the 17th century, but has been subject to post-glacial land-rise, which explains the shallowness of the site today.</p> <p>The wreck was first surveyed in 2000 under M. Holmqvist of the L&auml;nsmuseet V&auml;sternorrland and monitored by local divers, who reported the ongoing destruction of the wreck as a consequence of currents and ice floes.</p> <p>In October 2006, divers of the National Maritime Museum carried out a survey under the lead of Niklas Eriksson.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The bottom portion of the wreck has survived intact with the keel, floor-timbers and stringers present, preserved up to the fifth strake. The planks are fastened in the clinker-technique. Several top-timbers from the site, however, indicate that the characteristic joggled recesses indicative for lapstrake/clinker-fastened planks are absent in the upper part of the hull, evidently completed by flush-laid (carvel) planks above the waterline. Thus, the vessel would have appeared like a carvel-vessel when it was afloat.</p> <p>Such a type has been addressed as h<em>alvkravell</em> ('half-carvel') by the Swedish ethnographer Olof Hassl&ouml;f, who interviewed a boat builder who built a similar vessel in the 1930's.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002785.png\" alt=\"A photo of the \\'half-carvel\\' from the work of Hasslöf.\"> <div class=\"img-source\">Hassl&ouml;f 1972</div> <figcaption class=\"img-description\">A photo of the 'half-carvel' from the work of Hassl&ouml;f.</figcaption> </figure> <p>The term 'half-carvel' is slightly misleading though, as the vessel is essentially a shell-first, clinker-built construction and only a carvel by its appearance.</p> <p>The 'half-carvel' phenomenon is mostly associated with northern Sweden between the 16th-20th century, but comparable finds are also known from Norway, Denmark, Germany and the Netherlands.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>55 &frac34; feet (17 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The site is subject to further deterioration caused by currents and ice floes, as well as the post-glacial landrise, through which the upper portion of the wreck could protrude above the water-line in a matter of several years.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Eriksson, N. (2008)<br /><em>An early “half-carvel” in the Northern Baltic</em><br />Maritime Archaeology Newsletter from Denmark 23<br />pp 4-9</li><li>Eriksson, N. (2008)<br /><a href=\"https://www.vrak.se/globalassets/dokument/marinarkeologi/rapporter/2008/t_vrak_rapport_2008_6_en-fartygslamning-fran-slutet-av-1500-talet-i-selangersan.pdf\">En fartygslämning från slutet av 1500-talet i Selångersån, Arkeologisk förundersökning.</a><br />Statens Maritima museer: Arkeologisk Rapport 2008<br />pp 6</li><li>Eriksson, N. (2010)<br /><em>Between Clinker and Carvel: Aspects of hulls built with mixed planking in Scandinavia between 1550 and 1990</em><br />Archaeologia Baltica, 14.2<br />pp 77-84</li><li>Hasslöf. O.  (1970)<br /><em>Huvudlinjer I skeppsbyggnadskonstens teknologi</em><br />pp 28–73<br />København</li></ul></div>\n",
+ "code": "aakroken",
+ "country": "Sweden",
+ "countrycode": "SE",
+ "created_on": "2021-08-23 17:29:22",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1577",
+ "firstyearend": null,
+ "id": "2624",
+ "lastdate": null,
+ "lastyear": "1600",
+ "lastyearend": null,
+ "lat": "62.3926128",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sundsvall, Sweden",
+ "lon": "17.2792625",
+ "modified_on": "2025-06-14 17:09:56",
+ "name": "Åkroken",
+ "type": "wreck"
+}

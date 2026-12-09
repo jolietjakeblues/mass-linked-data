@@ -1,0 +1,27 @@
+{
+ "author": "Sergio José López Martín",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>A wreck from a Spanish Armada</h2> <p>In 1986 a few razor shell fishermen discovered a wreck in the vicinity of Finisterre in Galicia, Spain. The Navy Diving Unit from Ferrol carried out three surveys in 1986 and subsequently archive research was done, by which this wreck was identified as the <em>Capitana de Ivella</em>.<br>The following year, a group of archaeologists under the direction of Dr. Manuel Mart&iacute;n Bueno excavated the site within the framework of the Finisterrae 87 project.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004334.jpg?modifiedon=1733331113\" alt=\"Inventarisnummer MC464. 'Pascaarte van Portugal, Van C. de Finisterre tot aen C. de S. Vincente': kaart van de Atlantische kust van het Iberisch Schiereiland, van 43&deg;50' tot 36&deg;40' noorderbreedt. Vervaardigd te Amsterdam door Johannes van Loon en Johannes Janssonius van Waesberge.\"><div class=\"img-source\">Nationaal Archief</div><figcaption class=\"img-description\">Chart of Portugal with Cape Finisterre, J. van Loon en J. J. van Waesberge, 18th century.</figcaption></figure> <h2>Historical background</h2> <p>The <em>Capitana de Ivella</em>, also called <em>San Jeronimo</em>, was the flagship of general Pedro de Ivella, a naval commander from Slano, in Ragusa, who led a squadron of twelve ships, the so-called Ragusa squadron. This squadron was part of the Armada under the command of captain general Mart&iacute;n de Padilla. The Armada had departed from Lisbon to occupy the port of Brest in France, consisting of about 80 large ships including Spanish, Portuguese, and Mediterranean galleons, northern hulks (urcas), Cantabrian naos, galizabras, and other types of vessels. They were at anchor off Cape Finisterre on the night of October 28th 1596, when they were caught in a violent storm. Written sources reveal that 25 ships, including some large galleons, sank that night off Cape Finisterre and 2,000 men drowned. The <em>Capitana de Ivella</em> was one of them and Pedro de Ivella died in the incident.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004215.jpg\" alt=\"Rijksmuseum, SK-A-1629. De Spaanse Armada voor de Engelse kust, Cornelis Claesz. van Wieringen, ca. 1620 - ca. 1625\"><div class=\"img-source\">Rijksmuseum</div><figcaption class=\"img-description\">The Spanish Armada before the English coast, by Cornelis Claesz. van Wieringen, ca. 1620-1625.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>1200 ton (600 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>After the excavation in 1987, the recovered artifacts were transferred to the&nbsp;<a href=\"http://museodomar.xunta.gal/en\">Museo do Mar de Galicia</a> in Vigo. Between 2012 and 2015, further research on wrecks from this fleet was done within the framework of the Finisterre Project, a co-operation between the Institute of Nautical Archaeology (INA), Associate Professor Filipe Castro of the Center for Maritime Archaeology and Conservation (CMAC), and the Regional Government of Galicia.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Abilleira Crespo, Yago (2016)<br /><em>El Galeón San Jerónimo (octubre de 1576) y su polémica excavación</em><br />Revista general de marina, 271 (1)<br />pp 29-36</li><li>Hormaechea, Cayetano; Rivera, Isidro; Derquí, Manuel (2018)<br /><em>Los barcos oceánicos del Atlántico ibérico en los siglos XVI y XVII</em><br />Vol II, 378-385</li><li> Tânia Manuel Casimiro et al. (2023)<br /><a href=\"https://www.mdpi.com/2571-9408/6/2/92\">The “San Giacomo di Galizia” Warship Galleon (1597)—Building Narratives through an Archaeological and Historical Reading of the Ribadeo I Shipwreck</a><br />Heritage 2023 6(2)</li><li>Institute of Nautical Archaeology<br /><a href=\"https://nauticalarch.org/projects/finisterre-shipwreck-survey/\">Finisterre Project</a></li></ul></div>\n",
+ "code": "capitana-de-ivella",
+ "country": "Italy",
+ "countrycode": "IT",
+ "created_on": "2021-10-14 09:57:05",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1593",
+ "firstyearend": null,
+ "id": "2673",
+ "lastdate": "1596-10-28",
+ "lastyear": "1596",
+ "lastyearend": null,
+ "lat": "42.9172670",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Punta do Diñeiro, Concurbión, Spain",
+ "lon": "-9.1943830",
+ "modified_on": "2024-12-04 17:57:18",
+ "name": "Capitana de Ivella",
+ "type": "wreck"
+}

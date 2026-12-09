@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>20th century wooden wreck</h2> <p>In 2013, a wreck was reported in the estuary of the Ems river at the German island of Borkum. Tidal actions had washed parts of it free. With the aid of ships of the Waterways and Shipping Office (WSA: <em>Wasserstra&szlig;en- und Schifffahrtsamt</em>) of Emden, the wreck could be recorded before it was damaged more due to tidal flows and work done in the area.</p> <p>The wreck was covered almost entirely by sediment and only the eroded frames of the port side were visible. Test trenches were dug, which revealed more of the construction, with very heavy closely spaced frames, and thick 2 inch outer and inner planks.</p> <p>It turned out to be the remains of a 20th century wooden vessel and due to certain building elements, the type of the vessel could be tentatively determind.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The very close spacing of the thick frames stood out, as did the unusually thick inner planking. These things point at a type of ship only built in Esbjerg in Denmark between about 1904 an 1925. This was a very effective kind of fishing cutter named a Haikutter, which was a gaff cutter suited for deep-sea fishing. This identification has to remain hypothetical though.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>53 &frac14; feet (16.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>12 &frac12; feet (3.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wrecksite was surveyed within the framework of a rescue archaeology measure, as it was situated in an area subject to erosion and sea-cable installation.</p> <p>The regional branch in Oldenburg of the Lower Saxony State Office for Monument Preservation (<em>Nieders&auml;chsisches Landesamt f&uuml;r Denkmalpflege</em>) carried out this survey in August 2013 with the logistical support of the WSA.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Fries, J. E. (2014)<br /><em>Bericht der archäologischen Denkmalpflege 2013</em><br />Oldenburger Jahrbuch 114<br />pp 219-232</li></ul></div>\n",
+ "code": "borkum",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-06-01 13:07:39",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1900",
+ "firstyearend": null,
+ "id": "2584",
+ "lastdate": null,
+ "lastyear": "1925",
+ "lastyearend": null,
+ "lat": "53.5626940",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Borkum, Emsmündung, Germany",
+ "lon": "6.7734440",
+ "modified_on": "2024-11-28 13:08:02",
+ "name": "Borkum 13",
+ "type": "wreck"
+}

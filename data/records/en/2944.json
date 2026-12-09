@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De <em><strong>Heenvliet</strong></em> was reis met een lading papier, manden, hoepels en overig stukgoed van Rotterdam naar Leith werd het schip op 15 mijl ten zuidwesten van het Lichtschip Swarte Bank zonder voorafgaande waarschuwing aangevallen door de Duitse onderzeeboot UB 31.</p> <p>De bemanning verliet de Heenvliet in de twee reddingboten. Ondertussen ging de onderzeeboot door met vuren. Na ongeveer 20 kanonschoten zonk het schip. Een van de sloepen met 7 opvarenden werd vermist, de andere ook met 7 opvarenden werd pas op 3 maart gered door het Britse ss Collingwood.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>151 feet (46 m)</td></tr><tr><th scope=\"row\">Width</th><td>25 feet (7.6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=2719\">marhisdata</a></li></ul></div>\n",
+ "code": "heenvliet-1916",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-08-08 13:25:46",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1916",
+ "firstyearend": null,
+ "id": "2944",
+ "lastdate": "1918-02-28",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "52.5797232",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Swarte bank, United Kingdom",
+ "lon": "1.9316688",
+ "modified_on": "2025-06-15 14:12:42",
+ "name": "Heenvliet",
+ "type": "wreck"
+}

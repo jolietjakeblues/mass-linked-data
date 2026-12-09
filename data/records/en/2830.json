@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Noorderdijk</strong></em> was traveling from Newe York to Rotterdam via Falmouth with a cargo of flour destined for the Dutch government. She departed Falmouth on 22 February 1917 in convoy with six other Dutch ships under German government guarantee. Notwithstanding this guarantee, the Falmouth convoy was stopped the same day on the Atlantic Ocean west of Bishop Rock by the U 21 commanded by Otto Hersing.</p> <p>The so called Falmouth convoy consisted of the ships: Jacatra, Noorderdijk, Eemland, Gaasterland, Bandoeng, Zaandijk and the Menado.</p> <p><strong>Final fate Lot Falmouth convoy</strong><br>The captain of the <em><strong>Bandoeng</strong></em> negotiated with Hersing but to no avail. Six of the 7 Dutch ships were sunk. The Menado was the only ship that remained afloat, although badly damaged.</p> <p>All 61 persons on board landed safely in Falmouth. After negotiations, Germany acknowledged the wrongfulness of the act and as compensation a German steamship lying in the Dutch East Indies was handed over to The Dutch owner.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Koning, J. de</td></tr><tr><th scope=\"row\">People on board</th><td>61</td></tr><tr><th scope=\"row\">Length</th><td>133 &frac12; feet (40.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>16 &frac12; feet (5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>11 &frac34; feet (3.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>7166 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=4706#event11670\">Noorderdijk  ID 4706</a></li><li>Delpher<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Bishop+rock&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;page=2&amp;sortfield=date&amp;coll=ddd&amp;identifier=ddd:110549478:mpeg21:a0053&amp;resultsidentifier=ddd:110549478:\">De Telegraaf  02-06-1917</a></li></ul></div>\n",
+ "code": "noorderdijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-04-08 11:18:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1913",
+ "firstyearend": null,
+ "id": "2830",
+ "lastdate": "1917-02-22",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "49.8678215",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bishop Rock, United Kingdom",
+ "lon": "-6.4431381",
+ "modified_on": "2025-06-14 21:28:17",
+ "name": "Noorderdijk",
+ "type": "wreck"
+}

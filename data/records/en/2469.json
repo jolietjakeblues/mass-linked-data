@@ -1,0 +1,27 @@
+{
+ "author": "David Rafael Ruiz Blanco",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Cargo ship with remains of ship structure visible over the sand . Massive presence of armament, ordnance, cargo consist in textils and pewter elements.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Partially destroyed by dredging and buried in sand</p></div>\n",
+ "code": "honor",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-02-25 11:40:44",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1550",
+ "firstyearend": null,
+ "id": "2469",
+ "lastdate": null,
+ "lastyear": "1600",
+ "lastyearend": null,
+ "lat": "43.7095330",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lugo, Spain",
+ "lon": "-7.4776000",
+ "modified_on": "2025-06-14 15:28:56",
+ "name": "Honor",
+ "type": "wreck"
+}

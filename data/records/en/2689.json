@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De tanker Ocana van Shell, op weg van Cura&ccedil;ao naar Halifax, werd op de Atlantische Oceaan door de Duitse onderzeeboot U 522 getorpedeerd. 54 doden, onder wie 10 Nederlanders. Er waren slecht 4 overlevenden die werden opgepikt door de USS Mayo. Ook de kapitein werd gered maar stierf aan boord van de USS Mayo.</p> <p>De verlaten Ocana bleef lang drijven. Er werden vanuit Canada verschillende pogingen gedaan om de tanker te redden. Ze werd op sleeptouw genomen met bestemming Shelburne op Nova Scotia. 28 mijl uit de kust bij kaap Roseway begon de Ocana ineens weer zwaar water te maken. De lijnen moesten worden losgemaakt. Alle moeite was voor niets. Op 15 april werd het nog drijvende wrak door de Canadese mijnenveger HMCS 'Burlington' tot zinken gebracht.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Eigenaar: N.V. Petroleum Maatschappij 'La Corona' in Den Haag,</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Besier, J.</td></tr><tr><th scope=\"row\">People on board</th><td>56</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"nl\"><p>Op de site van de <a href=\"https://www.oorlogsgravenstichting.nl/zoeken?q=Ocana\">oorlogsgravenstichting</a> staan 10 Nederlanders vermeld. De overige, buitenlandse namen zijn ook te vinden op <a href=\"https://uboat.net/allies/merchants/crews/ship1470.html\">Uboat net</a></p></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Uboat.net<br /><a href=\"https://uboat.net/allies/merchants/ship/1470.html\">Ocana</a></li><li>Haersolte, J.W.J. van (ed)<br /><em>Scheepsrampen in  oorlogstijd, nr. 169</em></li></ul></div>\n",
+ "code": "ocana",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-11-23 11:20:59",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1938",
+ "firstyearend": null,
+ "id": "2689",
+ "lastdate": "1942-04-19",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "42.5919154",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nova Scotia, Canada",
+ "lon": "-65.3247070",
+ "modified_on": "2025-06-14 20:30:02",
+ "name": "Ocana",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "David Rafael Ruiz Blanco",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Partially in situ and partially in the Archaeological Museum of Cadiz</p></div>\n",
+ "code": "el-portal",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-02-25 10:52:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1275",
+ "firstyearend": null,
+ "id": "2462",
+ "lastdate": null,
+ "lastyear": "1325",
+ "lastyearend": null,
+ "lat": "36.6312140",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "El Portal, Cádiz, Spain",
+ "lon": "-6.1348170",
+ "modified_on": "2024-02-22 11:06:04",
+ "name": "El Portal",
+ "type": "wreck"
+}

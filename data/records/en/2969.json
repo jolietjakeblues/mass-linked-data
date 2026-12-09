@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><em><strong>De Kediri</strong></em> was op reis van Batavia via Kaapstad naar Marseille en Rotterdam.</p> <p>De lading bestond uit Copra, Rijst, Spiritus, Tin, Rubber, en diverse stukgoederen.</p> <p><em><strong>De Kediri</strong></em> bevond zich op 30 november 1916 om 7.00 uur bij het eiland Gran Canaria. Ze werd aangehouden door de Duitse onderzeeboot &lsquo;U 52. Een deel van de lading werd wegens de bestemming Marseille als Contrabande beschouwd. <em><strong>De Kediri</strong></em> zou derhalve tot zinken worden gebracht.</p> <p>De 43 opvarenden het schip met de sloepen, die door de &lsquo;U.52&rsquo; naar Maspalomas werden gesleept en veilig aan land kwamen.</p> <p>De Duitsers hadden springlading aan boord van de &lsquo;Kediri&rsquo; geplaatst, maar het schip zonk niet. De volgende dag werd ze door een tweede Duitse onderzeeboot, de &lsquo;U 47&rsquo;, met een torpedo tot zinken gebracht.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: Blohm &amp; Voss K.G.a.A., Hamburg,</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Klaas T. Smith</td></tr><tr><th scope=\"row\">People on board</th><td>43</td></tr><tr><th scope=\"row\">Length</th><td>346 &frac12; feet (105.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>44 &frac12; feet (13.6 m)</td></tr><tr><th scope=\"row\">Draft</th><td>28 &frac12; feet (8.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>3781 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=3404\">marhisdata id 3404</a></li><li>uboat.net<br /><a href=\"https://uboat.net/wwi/ships_hit/3281.html\">Kediri</a></li></ul></div>\n",
+ "code": "kediri",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-08-13 12:10:28",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1901",
+ "firstyearend": null,
+ "id": "2969",
+ "lastdate": "1916-12-01",
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "27.6018471",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Maspalomas, Spain",
+ "lon": "-15.4906686",
+ "modified_on": "2026-09-25 13:54:59",
+ "name": "Kediri",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Voorheen de Francina II (<a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40013094\">KW 36</a>). Werd 28-2-1916 ingeschreven als Hendrika YM 302.</p> <p>Vertrok 19 juni uit Ijmuiden om te gaan vissen lqanbgs de Noord Hollandse kust. Ze werd bij Calantsoog tot zinken gebracht door de Duitse UC 64.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003301.jpg\" alt=\"tekst: Te 9 uur voormiddags hoorde men schieten en liet de schipper de zeilen strijken. Hij loodde en verkreeg 14 vadem zandgrond. Toen het schieten aanhield, liet men de boot te water en begaf zich de geheele bemanning daarin, waarop men naar een inmiddels te voorschijn gekomen duikboot roeide, welke bleek van Duitsche nationaliteit te zijn. Langszij gekomen toonde de schipper zijn papieren en pro-testeerde hij tegen het voornemen van den commandant van de duikboot om zijn schip tot zinken te brengen, zeggende dat hij slechts 16 mijl uit den wal was, dat men te 2 uur Jmuiden nog had gezien en dat juist 14 vadem was gelood. Het protest mocht den schipper niet baten, men kreeg 10 minuten tijd om proviand van boord te halen en daarna sou de Hendrika tot sinken worden gebracht.\"> <div class=\"img-source\">Delpher.nl</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Typoe: stalen zeillogger<br>Gebouwd: Gebr. van der Windt, Vlaardingen<br>Eigenaar 2: N.V. Kenemerland II</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Plas, Jacob van der</td></tr><tr><th scope=\"row\">People on board</th><td>3</td></tr><tr><th scope=\"row\">Tonnage</th><td>109 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40032304\">Centraal Visserijregister 40032304</a></li><li><a href=\"https://uboat.net/wwi/ships_hit/2802.html\">uboat.net UC 64</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22IJM+302%22&amp;coll=ddd&amp;sortfield=datedesc&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;identifier=MMKB08:000189506:mpeg21:a0003&amp;resultsidentifier=MMKB08:000189506:mpeg21:a0003&amp;rowid=\">Uitspraken van den Raad voor de Scheepvaart 9-8-1917</a></li></ul></div>\n",
+ "code": "hendrika-ijm-302",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-08-13 09:50:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1911",
+ "firstyearend": null,
+ "id": "2967",
+ "lastdate": "1917-06-21",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "52.8352095",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Callantsoog, Netherlands",
+ "lon": "4.5664020",
+ "modified_on": "2025-07-18 16:53:39",
+ "name": "Hendrika (IJM 302)",
+ "type": "wreck"
+}

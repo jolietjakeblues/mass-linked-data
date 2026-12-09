@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Vermist tussen Batavia en de Kaap.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pleen, Johan</td></tr><tr><th scope=\"row\">People on board</th><td>350</td></tr><tr><th scope=\"row\">Tonnage</th><td>1150 ton (575 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"http://resources.huygens.knaw.nl/das/detailVoyage/94398\">DAS 4523.8</a></li></ul></div>\n",
+ "code": "t-loo-1768",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-02-08 15:31:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1768",
+ "firstyearend": null,
+ "id": "2428",
+ "lastdate": null,
+ "lastyear": "1790",
+ "lastyearend": null,
+ "lat": "-6.0007099",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan",
+ "lon": "64.8632812",
+ "modified_on": "2022-02-10 15:05:30",
+ "name": "'T Loo",
+ "type": "wreck"
+}

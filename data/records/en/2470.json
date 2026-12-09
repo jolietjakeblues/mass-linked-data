@@ -1,0 +1,27 @@
+{
+ "author": "David Rafael Ruiz Blanco",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>References to pottery recovered by sports divers</p></div>\n",
+ "code": "isla-de-rua",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-02-25 11:46:52",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1500",
+ "firstyearend": null,
+ "id": "2470",
+ "lastdate": null,
+ "lastyear": "1600",
+ "lastyearend": null,
+ "lat": "42.5464800",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Isla de Rua, Ria de Arosa, Spain",
+ "lon": "-8.9384570",
+ "modified_on": "2025-06-14 15:29:17",
+ "name": "Isla de Rua",
+ "type": "wreck"
+}

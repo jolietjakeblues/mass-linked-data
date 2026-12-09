@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The wreck was discovered in the 1970's by sport divers, but it was not until the early 2000's that the wreck was identified as the Danish carrack GRIBSHUNDEN, which headed the Danish royal fleet bound for Kalmar on a diplomatic mission in 1495. The ship caught fire and was lost. One of the decisive cues that led to the wreck's identification was the dog-like stem sculpture, which relates to the vessel's name (literally: \"griffin-hound\").</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002813.png\" alt=\"The image shows a dragon-headed galleon figure\"> <div class=\"img-source\">Niklas Eriksson</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The wrecksite has been also noted for the great quantities of weaponry, especially early gun carriages.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>114 &frac34; feet (35 m)</td></tr><tr><th scope=\"row\">Beam</th><td>24 &frac12; feet (7.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck is subject to ongoing maritime archaeological research.</p> <p><iframe src=\"https://www.youtube-nocookie.com/embed/h0kh5nOe0I0\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Riksantikvarieämbetet (Swedish National Heritage Authority)<br /><a href=\"https://app.raa.se/open/fornsok/lamning/a3f68202-0b57-4931-9e11-0aa0e065b947\">L1978:2168 Fartygs-/båtlämning</a></li><li>Rolf Warming (Combat Archaeology)<br /><a href=\"http://combatarchaeology.org/gribshunden-significance-and-preliminary-investigations/\">Gribshunden: Significance and Preliminary Investigations</a></li><li>Eriksson, N. (2016)<br /><em>Gribshunden (1495): vraket efter ett medeltida kravellskepp</em><br />Marinarkeologisk tidskrift 1<br />pp 4-10</li><li>Eriksson, N. (2019)<br /><em>Vraket efter Gribshunden (c. 1483-1495) – ett unikt exempel på medeltida skeppsarkitektur</em><br />Forum Navale 75<br />pp 80-91</li><li>Eriksson, N. (2019)<br /><a href=\"https://journals.lub.lu.se/grl/article/view/20334\">Gribshunden – det sista drakskeppet?</a><br />Gränsløs, 10<br />pp 11-27</li><li>Eriksson, N. (2020)<br /><em>Figureheads and Symbolism Between the Medieval and the Modern: The ship Griffin or Gribshunden, one of the last Sea Serpents?</em><br />The Mariner's Mirror 106.3<br />pp 262-276</li><li>Rönnby, J. (2015)<br /><em>Gribshunden (1495): Skeppsvrak vid Stora Ekön, Ronneby, Blekinge. Marinarkologiska undersökningar 2013–2015</em><br />Blekinge Museum &amp; Södertörns University</li></ul></div>\n",
+ "code": "gribshunden-1483-1495",
+ "country": "Denmark",
+ "countrycode": "DK",
+ "created_on": "2021-09-14 20:47:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1483",
+ "firstyearend": null,
+ "id": "2639",
+ "lastdate": null,
+ "lastyear": "1495",
+ "lastyearend": null,
+ "lat": "56.1445788",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Stora Ekön, Sweden",
+ "lon": "15.2208066",
+ "modified_on": "2025-07-12 13:04:13",
+ "name": "Gribshunden (1483-1495)",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Service</h2> <p><em>HMS E5</em> was a submarine that served in World War I. In December 1913, the <em>E5</em> was part of the 8th Submarine Flotilla, based in Portsmouth as part of the Home Fleet. She was laid up for a refit when the war broke out, ending it prematurely to rejoin the flotilla.</p> <p>During the war, she was engaged in many actions on the North Sea, mainly focused at blocking German shipping. In April 1915 the E5 engaged and damaged the German steamer <em>Schwarzwald</em>, but this ship managed to get away.</p> <p>On 25 September 1915, the <em>E5</em> torpedoed the German <em>Sperrbrecher</em> (an auxiliary minesweeper engaged in breaking the Allied blockade of German shipping) <em>SP11</em>, causing it to be beached. Attempts were made by the Germans to salvage her, but without success.</p> <h2>Final Fate</h2> <p>There are different theories about the reason for the loss of the <em>E5</em>. One is that she struck a mine on 7 march 1916, possibly after straying into a minefield upon being sighted by the German light cruiser <em>Regensburg</em>. Another theory attributed her loss to depth charge attack by torpedo boats escorting the battle cruiser <em>Seydlitz</em>. Recent archaeological finds seem to contradict both theories.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002539.jpg\" alt=\"photo of a ship on the bottom of the sea, covered with algae and a diver swimming above it\"> <div class=\"img-source\">Duik de Noordzee Schoon, Cor Kuyvenhoven.</div> <figcaption class=\"img-description\">HMS E5 in situ.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: British <a href=\"https://www.wikiwand.com/en/British_E-class_submarine\">E-class submarine</a></p> <p>Yard: HM Dockyard, Chatham, Vickers, Barrow (laid down 1911, commissioned 1913).<br>Crew: 3 officers and 28 men.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>31</td></tr><tr><th scope=\"row\">Speed</th><td>15 knots ~ 17 mph (28 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>177 &frac14; feet (54 m)</td></tr><tr><th scope=\"row\">Width</th><td>15 &frac12; feet (4.7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>In 2016 divers found the wreck of the <em>E5 </em>off the Dutch island of Schiermonnikoog. Her hatches were open, which suggests that the crew had tried to escape. There was no sign of damage to her hull, indicating that she had not sunk as a result of enemy action. The wreck was located as part of the Subident01 project, which aimed to identify possible submarines wrecks above the Dutch Islands in the North Sea. An expedition was organised in collaboration with the Cultural Heritage Agency of the Netherlands, the Department of Waterways and Public Works, the Dutch Navy and Coastguard, the foundations <em>Nabestaanden Onderzeeboten</em> and <em>Noordzeewrakken</em> and the dive teams <em>Zeester </em>and <em>Duik de Noordzee Schoon</em>. The dive teams were able to identify one of the wrecks as the HMS E5. This model was made from the video footage of diver and cameraman Peter van Rodijnen:</p> <p><iframe src=\"https://sketchfab.com/models/3aa4b1e992af4fe0b0f628aa5296aeed/embed\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>wikiwand<br /><a href=\"https://www.wikiwand.com/en/HMS_E5\">HMS E5</a></li><li><a href=\"https://sketchfab.com/3d-models/submarine-hms-e5-3aa4b1e992af4fe0b0f628aa5296aeed\">Photogrammetry model of the E5</a></li><li><a href=\"https://www.corkuyvenhoven.nl/\">Onderwaterfotograaf Cor Kuyvenhoven</a></li><li><a href=\"https://www.duikdenoordzeeschoon.nl/\">Duik de Noordzee Schoon</a></li></ul></div>\n",
+ "code": "hms-e5-1911",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2021-04-01 12:19:48",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1913",
+ "firstyearend": null,
+ "id": "2538",
+ "lastdate": "1916-03-07",
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "53.5654355",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Schiermonnikoog, Netherlands",
+ "lon": "6.1303711",
+ "modified_on": "2025-07-17 10:18:32",
+ "name": "HMS E5",
+ "type": "wreck"
+}

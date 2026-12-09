@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On May 7th, 1917, Martha Maria was sunk by the German submarine UB-20 (Hermann Glimpf), off Hoofden, the Netherlands. There were no casualties. Read more at wrecksite:&nbsp;https://www.wrecksite.eu/wreck.aspx?157111</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>176 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.wrecksite.eu/wreck.aspx?157111\">Wrecksite.eu</a></li></ul></div>\n",
+ "code": "martha-maria-vl-199",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-06-01 05:58:01",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1902",
+ "firstyearend": null,
+ "id": "2874",
+ "lastdate": "1917-05-07",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "52.8899043",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Netherlands",
+ "lon": "4.3075561",
+ "modified_on": "2025-07-17 10:58:51",
+ "name": "Martha Maria (VL 199)",
+ "type": "wreck"
+}

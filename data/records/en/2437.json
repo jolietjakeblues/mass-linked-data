@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Het jacht bleef in Indi&euml; en is volgens de lijst van schepen <em>met al zijn ladinge verongeluckt in 1638</em>.</p> <p>Volgens DAS afgelegd in 1649 in Batavia..</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Roeleman, Kornelis</td></tr><tr><th scope=\"row\">People on board</th><td>40</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\" http://resources.huygens.knaw.nl/das/detailVoyage/91622\">DAS 0505.1</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4934/file/NL-HaNA_1.04.02_4934_0093?query=\">4934 lijst VOC schepen</a></li></ul></div>\n",
+ "code": "welsingen",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-02-10 11:28:30",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1638",
+ "firstyearend": null,
+ "id": "2437",
+ "lastdate": null,
+ "lastyear": "1638",
+ "lastyearend": null,
+ "lat": "-6.0479492",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Teluk Jakarta, Indonesia",
+ "lon": "106.7924087",
+ "modified_on": "2025-01-10 14:40:45",
+ "name": "Welsingen",
+ "type": "wreck"
+}

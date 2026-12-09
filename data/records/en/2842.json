@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On June 21st, 1916, Otis Tarda, on a voyage from Rotterdam to Goole with general cargo, was sunk by a mine from the German submarine UC-6 (Otto Ehrentraut), 11 miles southwest of Newarp lightvessel. There were no casualties.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Nederlandsche Stoomboot Maatschappij, Rotterdam, NL</p> <p>Owner 1: Firma Smith &amp; Co, Rotterdam (1884-1908)<br>Owner 2: N.V. Scheepvaart-Maatschappij v/h Smith &amp; Co. (1908-1915)<br>Owner 3: N.V. Hudig &amp; Pieters' Algemeene Scheepvaart-Maatschappij, Rotterdam, NL (1915-1916)</p> <p>Motor Type: Steam, Compound</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Karssies, A.</td></tr><tr><th scope=\"row\">Power</th><td>320 hp</td></tr><tr><th scope=\"row\">Speed</th><td>8 knots ~ 9 mph (15 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>201 feet (61.3 m)</td></tr><tr><th scope=\"row\">Width</th><td>28 feet (8.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>15 &frac34; feet (4.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>759 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=2872\">ID 2872</a></li><li><a href=\"https://www.wrecksite.eu/wreck.aspx?11237\">wrecksite.eu</a></li></ul></div>\n",
+ "code": "otis-tarda",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2022-04-30 10:46:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1884",
+ "firstyearend": null,
+ "id": "2842",
+ "lastdate": "1916-06-21",
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "52.7285302",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Newarp banks, United Kingdom",
+ "lon": "1.9400939",
+ "modified_on": "2025-07-14 14:01:21",
+ "name": "Otis Tarda",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Op reis met een lading steenkolen van Methil naar Rouen is de <em><strong>Westland</strong></em> op 6 mijl ten zuiden van het lichtschip Cromer op een mijn gelopen. De Westland zonk om 03.00 uur in de vroege ochtend van 25 mei 1917.</p> <p>Alle 18 opvarenden konden aan land komen, ofschoon &eacute;&eacute;n man zwaargewond en vijf man lichtgewond waren. De mijn was op 19 mei 1917 gelegd door de Duitse onderzeeboot UC 4.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: Werf v/h Rijkee &amp; Co., Rotterdam/Katendrecht<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>16</td></tr><tr><th scope=\"row\">Length</th><td>231 feet (70.4 m)</td></tr><tr><th scope=\"row\">Width</th><td>34 feet (10.4 m)</td></tr><tr><th scope=\"row\">Draft</th><td>15 feet (4.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1283 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=7255\">marhisdata</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22SS+Westland%22&amp;coll=ddd&amp;sortfield=datedesc&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;identifier=ddd:010882891:mpeg21:a0005&amp;resultsidentifier=ddd:010882891:mpeg21:a0005&amp;rowid=4\">Nieuwsblad van het Noorden  02-06-1917</a></li></ul></div>\n",
+ "code": "westland-1906",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-05-27 13:54:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1906",
+ "firstyearend": null,
+ "id": "2857",
+ "lastdate": "1917-05-25",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "53.3691279",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "United Kingdom",
+ "lon": "1.6651605",
+ "modified_on": "2025-06-15 11:54:46",
+ "name": "Westland",
+ "type": "wreck"
+}

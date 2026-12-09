@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On August 24th, 1918, Secunda, a Dutch fishing vessel of 30 tons, was sunk by the German submarine UB-111 (Egon von Werner), east of Smith Knoll. Read more at wrecksite:&nbsp;https://www.wrecksite.eu/wreck.aspx?164651</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>30 ton (15 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>wrecksite.eu<br /><a href=\"https://www.wrecksite.eu/wreck.aspx?164651\">Secunda 1918</a></li></ul></div>\n",
+ "code": "secunda-kw-175",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-05-31 16:18:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2872",
+ "lastdate": "1918-08-24",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "52.9119938",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee , Smith Knoll, United Kingdom",
+ "lon": "2.1251214",
+ "modified_on": "2025-07-17 10:57:36",
+ "name": "Secunda (KW 175)",
+ "type": "wreck"
+}

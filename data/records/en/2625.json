@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Discovery of a possible cog in Finland</h2> <p>A marine biologists working near the island of Egelsk&auml;r in Finland spotted a Romanesque church bell and pottery remains and concluded these must be the remains of a shipwreck.&nbsp;The site was initially mapped by a sports diver group called Rannikkosukeltajat ry in 1998, 2000, and 2001, followed by fieldwork carried out by the National Board of Antiquities of Finland led by Riikka Alvik in 2001 and 2003, and Stefan Wessman in 2005 and 2006. While the first campaigns were focussed on the cargo assemblage scattered across the seabed, the 2006 campaign focused on the structural remains of the wreck.</p> <p>The wrecksite is scattered over a steep slope of bedrock at a depth of between 4-15 metres in depth. Much of the cargo has been discovered at a distance from the structural remains of the wreck, so the loss of the ship has been interpreted as full capsize.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002788.jpg\" alt=\"The bell found by the biologist.\"><div class=\"img-source\">Kai Enholm</div><figcaption class=\"img-description\">The bell found by the biologist.</figcaption></figure> <p>As a dendrochronological analysis has not been carried out, the interpretation of the wreck's presumed origin and route focused mainly on the cargo, especially the ceramics. In her Master's thesis, Riikka Tevali re-examined the entire ceramic assemblage lifted from the wrecksite between 1996 and 2007 and was able to associate the stoneware with the Fredelsloh-Bengerode production centre in Lower Saxony, with a production date between 1250 and 1270.</p> <p>Based on the cargo assemblage, which included also whetstone schists most probably from Norway, limestone ballast, bronze cauldrons and Osmund iron, a hypothesis on the sailing route was presented in Daniel Zwick's doctoral thesis, who suggested Rostock as port of transshipment and departure, and Tallinn as likely destination. This puts the ship and the route firmly into the Hanseatic trade network.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Although the constructional characteristics of the shipwreck itself have not been studied in depth due to the nature of the site, it was confirmed by Stefan Wessman that some of the observed characteristics point to a type of construction related to the Bremen cog, also referred to as the 'bottom-based' type, which is commonly associated with the cog' ship type.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The site is protected <em>in situ</em> by Finnish law, and the National Board of Antiquities of Finland cooperates with sport diver groups who carry out site monitorings. Nontheless, the first campaigns concentrated on lifting all visible artefacts for fears of looting.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Alvik, R. &amp; Haggrén, G. (2003)<br /><em>Keskiaikainen haaksirikkopaikka Nauvon ulkosaaristossa</em><br />Suomen keskiajan arkeologian seura (SKAS) 2, 2003<br />pp 18-27</li><li>Tevali, R. (2010)<br /><em>Fancy jugs for everyone! Stoneware from the Egelskär wreck 1996-2007 (=unpublished Master's Thesis)</em><br />Helsinki</li><li>Wessman, S. (2007)<br /><em>Ship Fragments on the Seafloor – What Do We Know about Medieval Seafaring in Finland?</em><br />pp 140-150<br />Turku</li><li>Zwick, D.  (2017)<br /><em>Maritime Logistics in the Age of the Northern Crusades (=doctoral thesis)</em><br />University of Kiel</li></ul></div>\n",
+ "code": "egelskar",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-08-24 18:39:08",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1250",
+ "firstyearend": null,
+ "id": "2625",
+ "lastdate": null,
+ "lastyear": "1270",
+ "lastyearend": null,
+ "lat": "59.8270806",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Egelskär (Jurmo), Finland",
+ "lon": "21.8075180",
+ "modified_on": "2025-03-01 18:18:28",
+ "name": "Egelskär",
+ "type": "wreck"
+}

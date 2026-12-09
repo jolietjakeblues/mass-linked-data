@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Gerechtigheid was een galjoot als konvooier ingezet om de visserijvloot te beschermen.</p> <p>In de Tweede Engels-Nederlandse Oorlog verbrand.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Swart, Evert Pietersz.</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Vreugdenhil, A.<br /><em>Lists of Men-of-War 1650-1700: Part IV Ships Of The United Netherlands 1648-1702, nr 1177</em></li><li><em>NIMH scheepsdocumentatie nr 280</em></li></ul></div>\n",
+ "code": "gerechtigheid-1652-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-11-02 15:15:02",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1652",
+ "firstyearend": null,
+ "id": "2679",
+ "lastdate": null,
+ "lastyear": "1665",
+ "lastyearend": null,
+ "lat": "52.4265427",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lowestoft, United Kingdom",
+ "lon": "2.1450806",
+ "modified_on": "2025-06-14 18:49:41",
+ "name": "Gerechtigheid",
+ "type": "wreck"
+}

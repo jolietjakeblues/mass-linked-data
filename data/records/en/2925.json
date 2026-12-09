@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On July 25th, 1917, Spes Mea, a Dutch sailing vessel of 75 tons, was sunk by the German submarine UB-18 (Ulrich Meier) off the Noord Hinder lightvessel. The crew (3) wa s saved.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Stienstra, T.</td></tr><tr><th scope=\"row\">People on board</th><td>3</td></tr><tr><th scope=\"row\">Tonnage</th><td>75 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=150\">marhisdata ID 150</a></li><li>Delpher<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22Spes+Mea%22&amp;coll=ddd&amp;sortfield=datedesc&amp;page=5&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;identifier=MMKB23:001529048:mpeg21:a00071&amp;resultsidentifier=MMK\">Het Vaderland 28-7-1917</a></li><li><a href=\"https://uboat.net/wwi/ships_hit/5690.html\">uboat.net U 46</a></li></ul></div>\n",
+ "code": "spes-mea",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-07-31 10:43:11",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1897",
+ "firstyearend": null,
+ "id": "2925",
+ "lastdate": "1917-07-25",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "51.6595044",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noord Hinder lichtschip, Noordzee",
+ "lon": "2.5220336",
+ "modified_on": "2025-07-18 16:51:00",
+ "name": "Spes mea",
+ "type": "wreck"
+}

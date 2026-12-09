@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship went to Madagascar for slave trade (arr. on 16-02-1686) but was taken in the same month by an English pirate in the river of Mamegare on Madagascar.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type : slavetrader</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Michiel Jansz. de Vries van Flensburg</td></tr><tr><th scope=\"row\">Length</th><td>115 &frac14; feet (35.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>28 &frac34; feet (8.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/5334/file/NL-HaNA_1.04.02_5334_0016?eadID=1.04.02&amp;unitID=5334&amp;query=\">Grootboek en Journaal Westerwijk</a></li><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=76&amp;accessor=search_in_text&amp;source=5&amp;view=imagePane&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26s\">Generale missiven Deel V, 61</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0154\">NL-HaNA_1.04.02_4932_0154</a></li><li><a href=\"http://resources.huygens.knaw.nl/retroboeken/vandam/#page=670&amp;accessor=searchText&amp;view=imagePane&amp;accessor_href=http%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fvandam%2FsearchText%2Findex_html%3Fpage%3D0%26source%3D1%26id%3DsearchText&amp;source=2&amp;\">Dam, Pieter van, 1927. Beschrijvinge van de Oostindische Compagnie</a></li><li><a href=\"https://www.nationaalarchief.nl/en/research/archive/1.04.02/invnr/8814/file/NL-HaNA_1.04.02_8814_0078?query=8814&amp;start=0&amp;search-type=item_code\">NL-HaNA_1.04.02_8814_0078</a></li></ul></div>\n",
+ "code": "westerwijk-1683",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-02-17 16:52:55",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1683",
+ "firstyearend": null,
+ "id": "2452",
+ "lastdate": null,
+ "lastyear": "1686",
+ "lastyearend": null,
+ "lat": "22.1549481",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Little ragged island, Bahamas",
+ "lon": "-75.7032700",
+ "modified_on": "2025-06-14 15:17:20",
+ "name": "Westerwijk",
+ "type": "wreck"
+}

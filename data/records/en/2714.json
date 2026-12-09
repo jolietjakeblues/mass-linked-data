@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Het stoomschip Fauna vertrok 6 Mei 1942 uit New York met een lading stukgoederen. De reis werd gedeeltelijk met en gedeeltelijk <br>zonder escorte gemaakt. Op 17 Mei toen geen escorte aanwezig was, werd de Fauna in het achterschip getorpedeerd door de U558. Onmiddellijk maakte het schip 30 &agrave; 40 graden slagzij en begon te zinken. De bemanning nam plaats in de bakboord reddingboot. Na ongeveer 10 minuten verdween de Fauna in de diepte. <br>De duikboot was intussen bovengekomen en gevraagd werd naar naam, nationaliteit en grootte van het schip. Nadat deze gegevens verstrekt waren verdween de duikboot weer.</p> <p>Twee opvarenden werden vermist n.l. de tremmer G. Baardwijk <br>en de bediende W. Kervezee.</p> <p>&nbsp;18e Mei landden de schipbreukelingen op Providence Island. Het ongeval vond plaats op 22&deg; 10' N. en <br>72&deg; 30' W.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: N.V. Werf v/h Rijkee &amp; Co., Rotterdam/Katendrecht<br><br>bronnen: Scheepsrampen in oorlogstijd. nr. 182<br><a href=\"https://www.marhisdata.nl/schip&amp;id=2170\">Stichting Maritieme databank</a></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Den Heyer, J.</td></tr><tr><th scope=\"row\">People on board</th><td>29</td></tr><tr><th scope=\"row\">Length</th><td>251 feet (76.5 m)</td></tr><tr><th scope=\"row\">Width</th><td>36 feet (11 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1254 ton</td></tr></tbody></table></div>\n",
+ "code": "fauna",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-11-29 10:49:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1912",
+ "firstyearend": null,
+ "id": "2714",
+ "lastdate": "1942-05-17",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "22.1000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Caicos Passage",
+ "lon": "-72.3000000",
+ "modified_on": "2025-06-14 20:48:03",
+ "name": "Fauna",
+ "type": "wreck"
+}

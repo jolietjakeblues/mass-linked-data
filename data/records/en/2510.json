@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Service and demise</h2> <p><em>SMS Mainz </em>was launched as one of four Kolberg-class light cruisers on 23rd January 1909 at the AG Vulcan shipyard in Stettin. At the outbreak of World War I the vessel was assigned to patrols off the island of Heligoland in the II Scouting group (II. <em>Aufkl&auml;rungsgruppe</em>).</p> <p>At the Second Battle of Heligoland Bight on 28 August 1914, the German patrol forces were attacked by superior British forces, receiving several damaging hits with gunfire and a torpedo that disabled the <em>Mainz</em> and prompted her commander to abandon ship. 89 crew members died in the battle, while 348 men were rescued by the British before the ship rolled over and sank.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002488.jpg\" alt=\"A Remarkable Camera Record of the Sinking of the German Cruiser Mainz off Heligoland August 28th 1914. Source: Alexander Hammerton. The Great War: The Standard History of the All-Europe Conflict.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">A remarkable photograph of the sinking of the German Cruiser SMS Mainz, taken from a British ship. Source: Hammerton 1914.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002486.jpg\" alt=\"The German light cruiser SMS Mainz sinking at the battle of Heligoland bight on August 28 1914. Unknown, main editor of the book Major General C.O. Nordensvan. - Halftone print from Det stora v&auml;rldskriget vol. II, p. 339. Printed in Stockholm 1915.\"> <div class=\"img-source\">Wikimedia Commons</div> <figcaption class=\"img-description\">SMS Mainz&nbsp;sinking. Source: Nordensvan 1915.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Class: <em>Kollberg</em>-class cruiser.</p> <p>Yard: AG Vulkan, Stettin.</p> <p>Propulsion: 2 steam turbines.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002484.jpg?modifiedon=1705654428\" alt=\"photo of the side of a light cruiser\"> <div class=\"img-source\">Wikimedia Commons</div> </figure> <p><em>SMS Mainz</em>.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Wilhelm Paschen</td></tr><tr><th scope=\"row\">People on board</th><td>437</td></tr><tr><th scope=\"row\">Speed</th><td>27 knots ~ 31 mph (50 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>426 &frac12; feet (130 m)</td></tr><tr><th scope=\"row\">Draft</th><td>18 &frac14; feet (5.6 m)</td></tr><tr><th scope=\"row\">Beam</th><td>46 feet (14 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>4889 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck is situated in the German Exclusive Economic Zone (EEZ). Due to the sovereignty of federal states in cultural politics ('<em>Kulturhoheit der L&auml;nder'</em>), the power of the state agencies responsible for heritage protection extends only into territorial waters (the 12 nautical mile zone), and thus heritage protection is not regulated in the German EEZ. However, naval shipwrecks are granted sovereign immunity under international law and remain the property of their state of origin, and as such the German Federal Republic is the inheritor of war wrecks of the Imperial German Navy.</p> <p>In the years 2011, 2015 and 2016 artefacts were salvaged from the wreck site by members of a Dutch sports diving club. This incident prompted a criminal investigation for the violation of a war grave. Eventually, the divers agreed to return the artefacts, which are now exhibited in the Bundeswehr Museum of Military History in Dresden.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Wikipedia<br /><a href=\"https://en.wikipedia.org/wiki/SMS_Mainz\">SMS Mainz</a></li><li><a href=\"https://www.mhmbw.de/\">Bundeswehr Military History Museum</a></li><li>&quot;Das Seegefecht bei Helgoland&quot; (Historical-Archaeological Research Project)<br /><a href=\"http://www.seegefecht-helgoland.de/\">www.seegefecht-helgoland.de</a></li><li>SPIEGEL (Newspaper)<br /><a href=\"https://www.spiegel.de/wissenschaft/mensch/sms-mainz-bundespolizei-ermittelt-gegen-pluenderer-a-1051969.html\">Bundespolizei ermittelt gegen Wrackplünderer (Federal police investigates wreck looters)</a></li><li>Welt (Newspaper)<br /><a href=\"https://www.welt.de/regionales/hamburg/article146156689/Wrack-der-SMS-Mainz-vor-Helgoland-gepluendert.html\">Wrack der „SMS Mainz“ vor Helgoland geplündert (Wreck of &quot;SMS Mainz&quot; near Heligoland looted)</a></li><li>Alexander Hammerton. T (1914)<br /><em>he Great War: The Standard History of the All-Europe Conflict</em></li><li> C.O. Nordensvan, ed. (1915)<br /><em>Det stora världskriget</em><br />Det stora världskriget vol. II<br />pp 339</li></ul></div>\n",
+ "code": "sms-mainz-1914",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2021-03-15 16:30:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1909-10-01",
+ "firstyear": "1909",
+ "firstyearend": null,
+ "id": "2510",
+ "lastdate": "1914-08-28",
+ "lastyear": "1914",
+ "lastyearend": null,
+ "lat": "54.0166670",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "North Sea (EEZ), Germany",
+ "lon": "6.7166670",
+ "modified_on": "2025-06-14 15:59:36",
+ "name": "SMS Mainz",
+ "type": "wreck"
+}

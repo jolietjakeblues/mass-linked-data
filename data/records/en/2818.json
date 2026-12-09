@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The SS Palembang departed on 17 March with a general cargo from Rotterdam destined for Batavia. She headed for London where more cargo was to be taken in.<br>At 11:30 am on 18 March 1916, 1&frac12; miles north of the Galloper Buoy, they were approached by an English destroyer, which berthed half a mile from the Palembang to detonate a detected seamine.</p> <p>Immediately afterwards, a second explosion took place, after which the stern began to sink. As the 55 members of the crew and the 2 passengers were leaving the ship, a third explosion occurred amidships.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003110.png\" alt=\"photo of the side of a cargo ship\"> <div class=\"img-source\">Stichting Maritiem historische databank</div> </figure> <p>The ship sank very quickly. Everything happened in just seven minutes. The passengers were rescued by the British destroyer H.M.S. Mansfield rescued and landed at Harwich. one person on board, a Javanese servant, was found missing.</p> <p>The other 56 people made it to land safely. The Palembang had run on two mines laid by the German submarine UC 10 on March 17, 1916.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type : steamer, three decks <br>Built: Bonn &amp; Mees, Rotterdam/Katendrecht (NL)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Visser, C.W.</td></tr><tr><th scope=\"row\">People on board</th><td>57</td></tr><tr><th scope=\"row\">Length</th><td>432 feet (131.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>54 &frac12; feet (16.6 m)</td></tr><tr><th scope=\"row\">Draft</th><td>34 feet (10.4 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>6674 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22SS+Palembang%22&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bspatial%5D%5B%5D=Landelijk&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1916%7C&amp;page=1&amp;sortfield=date&amp;coll=ddd&amp;identifier=MMKB23:001514102\">Het torpederen van de SS Palembang</a><br />Het Vaderland, 7-4-1916</li></ul></div>\n",
+ "code": "palembang-1911",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-03-31 13:28:06",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1911",
+ "firstyearend": null,
+ "id": "2818",
+ "lastdate": "1916-03-18",
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "51.5886750",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Galloper Shoal, United Kingdom",
+ "lon": "1.7413330",
+ "modified_on": "2025-06-15 11:27:23",
+ "name": "Palembang",
+ "type": "wreck"
+}

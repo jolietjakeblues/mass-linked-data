@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>In ballast op reis van Rotterdam naar New Castle (Schotland) om steenkolen voor de Nederlandse regering te halen en in convooi varend werd <em><strong>de Megrez</strong></em> op 21 november 1917 om 13.15 uur op 10 mijl ten westen van het lichtschip Noord-Hinder door de Duitse onderzeeboot U.53 met geschutvuur tot zinken gebracht. De 23 opvarenden van de Megrez kwamen veilig met de sloepen op de Noord-Hinder en werden vandaar naar Vlissingen gebracht.</p> <p>Op de zelfde dag werd ook de <em><strong><a href=\"https://mass.cultureelerfgoed.nl/nederland-1913\">Nederland</a></strong></em> door de U 53 tot zinken gebracht</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>&nbsp;Gebouwed: De Rotterdamsche Droogdok Maatschappij N.V., Rotterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>23</td></tr><tr><th scope=\"row\">Length</th><td>308 &frac12; feet (94 m)</td></tr><tr><th scope=\"row\">Width</th><td>45 feet (13.7 m)</td></tr><tr><th scope=\"row\">Draft</th><td>23 &frac12; feet (7.2 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2695 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=4188\">Stichting Maritieme Historische Data</a></li></ul></div>\n",
+ "code": "megrez",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-06-23 11:20:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1909",
+ "firstyearend": null,
+ "id": "2894",
+ "lastdate": "1917-11-21",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "51.5471650",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Noord Hinder LS",
+ "lon": "2.5601758",
+ "modified_on": "2025-06-15 11:59:46",
+ "name": "Megrez",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De stoomtraweler Elisabeth IJM 181 is op 14 juli 1917 15 mijl NNW van Terschelling op een zeemijn gelopen en gezonken.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Eigenaar: Viss. Mij. 'Elisabeth',dir. M.B. Osendarp en G.F. Haack</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Cramer, J.</td></tr><tr><th scope=\"row\">People on board</th><td>11</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.scheveningen-haven.nl/info/schepen/index_ijm.php?nummer=181&amp;lijst=75&amp;af=IJM\">Scheveningen schepen</a></li></ul></div>\n",
+ "code": "elisabeth-ijm-181",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2022-03-10 10:40:51",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1900",
+ "firstyearend": null,
+ "id": "2808",
+ "lastdate": "1917-07-11",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "53.5353017",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Terschelling 15 mijl NNW van, Netherlands",
+ "lon": "4.7356568",
+ "modified_on": "2025-12-09 12:50:43",
+ "name": "Elisabeth (IJM 181)",
+ "type": "wreck"
+}

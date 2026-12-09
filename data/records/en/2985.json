@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Maasdijk was op weg van Rotterdam naar Portland (USA) naar Londen liep in de Theems op 7 Nm ten O van de Elbuoy op een mijn.</p> <p><em>Om 11.00 uur des morgens op 30 januari 1916 hoorde men een hevige ontploffing onder de machinekamer, bij welke ontploffing twee leden der bemanning van de MAASDIJK om het leven kwamen.</em></p> <p>De Maasdijk bleef drijven. Het zwaar beschadigde schip werd op sleeptouw genomen naar de Thames monding. De bemanning was nog aan boord. Het slepen ging langzaam en het weer verslechterde. Men besloot tegen de avond om het schip op de Girdler zandbank aan de grond te zetten te zetten.</p> <p>De 24 opvarenden verlieten het schip. De laatste op 4 februari. De Maasdijk was toen al; gebroken en sloeg later geheel wrak. (De mijn was op 24 januari 1916 door de UC 1 gelegd).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: Rotterdam Droogdok Mij., Rotterdam<br>Eigenaar: Solleveld, van der Meer &amp; T. H. Van Hattum&rsquo;s Stoomv. Mij., Rotterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>345 &frac14; feet (105.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>48 &frac12; feet (14.8 m)</td></tr><tr><th scope=\"row\">Draft</th><td>25 &frac12; feet (7.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://uboat.net/wwi/ships_hit/3792.html\">uboat UC 1</a></li></ul></div>\n",
+ "code": "maasdijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-09-09 10:39:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2985",
+ "lastdate": "1916-01-30",
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "51.4074841",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": " Girdler sand bank , United Kingdom",
+ "lon": "1.5615398",
+ "modified_on": "2025-06-15 14:37:42",
+ "name": "Maasdijk",
+ "type": "wreck"
+}

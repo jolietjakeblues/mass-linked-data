@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship was built originally for tourist cruises in the Arctic by a partnership between Lars Christensen, a Norwegian ship owner and the Belgian Adrien de Gerlache, leader of the Belgian Antarctic expedition in 1897-99, and called the Polaris. When the Arctic tour scheme she had been built for collapsed as Adrien de Gerlache was unable to pay his share on the completion of the ship in summer 1913. At the same time Shackleton was in search of an expedition ship for the Imperial Trans-Antarctic Expedition. The Polaris was purchased for &pound;11,600 (225,000 Kroner) and renamed The Endurance.</p> <p>The Endurance sailed for Antarctica from Plymouth on the 8th of August 1914. Shackleton was not on board as he still had matters to attend to at home. He left from Liverpool on a mail boat the Urugayo around the 26th of September to join the Endurance in Buenos Aires, from where she departed with Shackleton on the 26th of October.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003094.jpg\" alt=\"Men clearing the way in an icy landscape for a large ship\"> <div class=\"img-source\">cool antartica</div> <figcaption class=\"img-description\">For two days and nights every endeavour was made to cut the ship free</figcaption> </figure> <p>Ernest Shackleton's ship the Endurance is most famous for not making it to the edge of the Antarctic continent in the Weddell Sea and instead being caught in the sea-ice and eventually being crushed, sinking hundreds of miles from land, the outside world knew nothing of these events until Shackleton himself escaped and brought about rescue of his companions.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Framnaes Mek, Verstad, Sandefjord, Norway 1912.<br>Owner: Imperial Trans-Antarctic Expedition</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003095.jpg\" alt=\"Black and white photo of a large wooden ship in the snow \"></figure> <p>The Endurance in the Antartic winter darkness</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Shackleton</td></tr><tr><th scope=\"row\">People on board</th><td>28</td></tr><tr><th scope=\"row\">Length</th><td>144 feet (43.9 m)</td></tr><tr><th scope=\"row\">Width</th><td>24 &frac12; feet (7.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>300 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p><strong>Discovery of the wreck</strong><br>On the south western side of Elephant Island at Stinker Point, is a place called Wreck Bay, where there is some wreckage from a ship. In 1998 these remains were recognized as being probable flotsam from Shackleton's Endurance.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003093.jpg\" alt=\"The front of a wooden shipwreck underwater\"> <div class=\"img-source\">national Geografic</div> </figure> <p>In 2022 the wreck of The Endurance is discovered by a team of researchers from the Falklands Maritime Heritage Trust / National Geographic.</p> <p>The first images of the ship were transmitted via autonomous underwater vehicles (AUVs) from nearly two miles down on March 5. As the camera glides over the wooden deck of the ship, video captures century-old ropes, tools, portholes, railings&mdash;even the masts and helm&mdash;all in nearly pristine condition due to cold temperatures, the absence of light, and low oxygen in the watery resting place. <a href=\"https://www.nationalgeographic.com/magazine/article/endurance-shackleton-ship-found-off-antarctic-coast\"><strong>See more</strong></a></p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nrc.nl/nieuws/2022/03/09/beroemd-scheepswrak-endurance-na-honderd-jaar-in-goede-staat-teruggevonden-a4099937#/handelsblad/2022/03/10/#102\">NRC</a></li><li>Cool Antartica<br /><a href=\"https://www.coolantarctica.com/Antarctica%20fact%20file/History/antarctic_ships/endurance.php\">The Endurance - Ships of the Polar Explorers</a></li><li>National Geographic<br /><a href=\"https://www.nationalgeographic.com/magazine/article/endurance-shackleton-ship-found-off-antarctic-coast\">hackleton’s legendary ship is finally found off the Antarctic Coast, a century later</a></li></ul></div>\n",
+ "code": "endurance",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2022-03-10 17:19:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1912",
+ "firstyearend": null,
+ "id": "2811",
+ "lastdate": null,
+ "lastyear": "1915",
+ "lastyearend": null,
+ "lat": "-68.3900000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Wedell zee, Antarctica",
+ "lon": "-52.2600000",
+ "modified_on": "2025-07-14 12:57:25",
+ "name": "Endurance",
+ "type": "wreck"
+}

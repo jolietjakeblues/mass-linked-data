@@ -1,0 +1,27 @@
+{
+ "author": "David Rafael Ruiz Blanco",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Remains of ceramic and metal items on an exposed rocky bottom</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Very impacted by diving activity.</p></div>\n",
+ "code": "pecio-de-canabal",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-02-25 11:53:29",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1600",
+ "firstyearend": null,
+ "id": "2472",
+ "lastdate": null,
+ "lastyear": "1700",
+ "lastyearend": null,
+ "lat": "43.3892770",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Serantes, A Coruña, Spain",
+ "lon": "-8.3540320",
+ "modified_on": "2025-06-14 15:30:39",
+ "name": "Pecio de Canabal",
+ "type": "wreck"
+}

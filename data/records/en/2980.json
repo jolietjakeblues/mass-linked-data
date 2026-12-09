@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><em><strong>De Westland</strong></em> (IJM 132) was een gloednieuw schip. Ze werd op haar eerste reis beschoten en daarna aangehouden door de U 71.</p> <p>Schipper Pronk probeerde zijn schip te redden. Hij vertelde de U boot commandant dat zijn schip voor het eerst in de vaart was. Deze antwoorde dat het hem juist ging om nieuwe schepen. De bemanning moest het schip verlaten waarop het tot zinken werd gebracht.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Eigenaar: Maatschappij Westland, Ijmuiden</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Pronk, G.</td></tr><tr><th scope=\"row\">People on board</th><td>11</td></tr><tr><th scope=\"row\">Tonnage</th><td>108 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22Ijm+132%22&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;page=1&amp;sortfield=date&amp;coll=ddd&amp;identifier=ddd:010653955:mpeg21:a0121&amp;resultsidentifier=ddd:01065395\">Delpher, Algemeen Handelsblad  (16-05-1917)</a></li></ul></div>\n",
+ "code": "westland-ijm-132",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-08-15 13:33:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1916",
+ "firstyearend": null,
+ "id": "2980",
+ "lastdate": "1917-05-02",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "53.7182158",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Terschelling Bank, Netherlands",
+ "lon": "5.4543425",
+ "modified_on": "2025-06-15 14:34:27",
+ "name": "Westland (IJM 132)",
+ "type": "wreck"
+}

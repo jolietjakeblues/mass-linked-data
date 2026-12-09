@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Hr.Ms. Van Meerlant</em> was a Dutch minelayer that was built between 1919 and 1920 in Schiedam, the Netherlands. After the mobilisation before WWII, the ship was active in the Wadden Sea area and along the coast of Holland. Amongst other places, the ship laid mine barriers in the Terschelling inlet, near IJmuiden and near Hook of Holland. The ship was later stationed in the southern frontier under the Naval Commander of Zeeland.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004413.jpg\" alt=\"A mine laying drill on board the Douwe Aukes.\"><div class=\"img-source\">STIWOT</div></figure><p class=\"figcaption\">A mine laying drill on the <em>Hr.Ms. Douwe Aukes</em>, the sister ship of the <em>Hr.MS.&nbsp;Van Meerlant</em>, 1934, photographer unknown.</p> <p>On May 15th, 1940, after the German invasion of the Netherlands, the ship diverted to Falmouth together with the gunboat&nbsp;<em>Flores</em>. On Juli 12th, the Van Meerlant was put into the Thames Local Defence Flotilla with Sheerness as its base.</p> <h2>In British service</h2> <p>On March 14th, 1941, the <em>van Meerlant </em>was decommissioned and handed over to the Royal Navy to free up crew members for other ships. A few months later, on June 4th, the Van Meerland ran into a mine in the Thames estuary and sank. Of the British crew, 42 went missing.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002828.jpg\" alt=\"The Van Meerlant during the Interbellum.\"><div class=\"img-source\">NIMH</div><figcaption class=\"img-description\">The Hr.Ms. Van Meerlant during the interbellum, 1920, photographer unknown.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: Douwe Aukes class (only 2 ships were built in this class)</p> <p>Yard: Gusto (formerly H. Smulders), Schiedam</p> <p>Armament: 3 x 7,5cm cannon, 2 x 12,7mm and 1 x 6,5mm machine guns, 87 mines</p> <p>Propulsion: 2 triple expansie steam engines, 2 coal fired Yarrow boilers</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>60</td></tr><tr><th scope=\"row\">Power</th><td>1170 hp</td></tr><tr><th scope=\"row\">Speed</th><td>13 knots ~ 15 mph (24 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>179 &frac34; feet (54.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>29 &frac12; feet (9 m)</td></tr><tr><th scope=\"row\">Draft</th><td>10 &frac12; feet (3.2 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>687 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Kimenai P.<br /><a href=\"https://www.tracesofwar.nl/articles/2080/Nederlandse-mijnenleggers.htm\">Traces of War</a></li></ul></div>\n",
+ "code": "hr-ms-van-meerlant",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-09-29 15:57:25",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": "1920-11-23",
+ "firstyear": "1920",
+ "firstyearend": null,
+ "id": "2649",
+ "lastdate": "1941-06-04",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "51.5196817",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Thames monding, United Kingdom",
+ "lon": "0.9942627",
+ "modified_on": "2025-03-27 11:07:10",
+ "name": "Hr.Ms. Van Meerlant",
+ "type": "wreck"
+}

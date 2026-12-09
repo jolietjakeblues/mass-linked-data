@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In June 1994, the Waterways and Shipping Office of Cuxhaven notified the responsible district archaeologist in Lower Saxony (Germany) about the discovery of a new shipwreck at Belum-Sand in the Elbe River. The district archaeologist requested assistance from the State Archaeology Department of Schleswig-Holstein (ALSH) for the investigation of the wrecksite. The ALSH conducted a four-day survey of the site in July 1994, which was only accessible at low tide. The survey was carried out with tape measures, a total-station and a levelling instrument, through which the frames and hull dimension could be recorded. Only the bottom section of the shipwreck was preserved.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004317.jpg?modifiedon=1732107043\" alt=\"J. B&ouml;ttger, three mast barque Caroline Amali. The ship was shown off Cuxhaven. The Caroline Amalie was a three masted barque, built by Andersen of Abenraa in 1840 for Nicolai Richelsen of Aabenraa. She was presumed lost in 1852. Source: http://www.jmarcussen.dk/maritim/skibsliste/side.php?id=16373\"><div class=\"img-source\">Wikimedia Commons</div><figcaption class=\"img-description\">The three-masted barque Caroline Amalie off Cuxhaven. This ship was lost in 1852. Painting by Jacob B&ouml;ttger, 1844.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The ship was entirely built of oak timber and the planks were fastened with oak treenails to the frames in the carvel-built fashion. The general state of preservation and tool marks indicated that the wreck had been demolished after its loss.</p> <p>Only every second frame comprised a floor timber. These regular frames were alternating with half-frames at regular intervals, leaving small gaps of five cm between all frames.</p> <p>Although five samples were taken from the frames, none could be dated through a dendrochronological analysis. Small finds like glazed stoneware and bricks roughly indicate a date in the 18th century.</p> <p>Based on the reconstructed deadrise and the general dimensions, no ship-type could be conclusively inferred, although a medium-sized merchant vessel like a brig was suggested as possibility.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002346.jpg?modifiedon=1705654421\" alt=\"Een Zuid-Amerikaanse brik, Pieter le Comte, 183. signatuur RP-P-1909-1808\"><div class=\"img-source\">Rijksmuseum</div><figcaption class=\"img-description\">A South American brig, by Pieter le Comte, 1831.</figcaption></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>98 &frac12; feet (30 m)</td></tr><tr><th scope=\"row\">Width</th><td>18 &frac14; feet (5.6 m)</td></tr><tr><th scope=\"row\">Beam</th><td>26 &frac14; feet (8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Situated in the embankment foreland of the Elbe River in close proximity to a major shipping channel, the wrecksite is subject to erosion, which could be aggravated by general decomposition and ice-floes. The foreland forms part of a natural reserve, so a direct anthropogenic impact was ruled out.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Englert, A., Feiler, A., Kramer, W., Nakoinz, O. (1996)<br /><em>Ein frühneuzeitliches Wrack von Belum-Sand, Kreis Cuxhaven</em><br />Archäologische Nachrichten aus Schleswig-Holstein 7, 1996<br />pp 147-155</li></ul></div>\n",
+ "code": "belum-sand",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-03-09 16:21:52",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1700",
+ "firstyearend": null,
+ "id": "2500",
+ "lastdate": null,
+ "lastyear": "1800",
+ "lastyearend": null,
+ "lat": "53.8402119",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Belum-Sand, Germany",
+ "lon": "8.9552307",
+ "modified_on": "2024-11-21 10:02:57",
+ "name": "Belum-Sand",
+ "type": "wreck"
+}

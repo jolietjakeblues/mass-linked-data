@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Rescue excavation</h2> <p>During works at the Rhine dike in the German city of D&uuml;sseldorf, remnants of a ship were found in 2009.&nbsp;Within the framework of a rescue excavation of these remains, that were in close proximity to the fortification remains of Kaiserwerth, a flat-bottomed river craft was discovered at the northern corner of the fortification's <em>batardeau</em> (a dam with a sluice gate in a fortification). As substantial masonry remains of the <em>batardeau</em> (see the plan below), a<em>&nbsp;terminus ante quem</em> of 1702 was inferred, associated with the siege of the fortress by allied troops from the Netherlands, Brandenburg and England in the War of the Spanish Succession.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002473.png?modifiedon=1705654428\" alt=\"This adjusted historic map of D&uuml;sseldorf shows the fortification (red line in the blue rectangle) that had collapsed onto the wreck (green line). The underlying map is a part of the 'Plan des Attaque de Kaiserswerth'\"> <div class=\"img-source\">Schletter 2012</div> <figcaption class=\"img-description\">This adjusted historic map of D&uuml;sseldorf shows the fortification (red line in the blue rectangle) that had collapsed onto the wreck (green line). The underlying map is a part of the 'Plan des Attaque de Kaiserswerth', from the Hessisches Staatsarchiv in Marburg.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The wreck's cross-section is typical for a type of pram known as <em>nachen</em> in Southern Germany, or more specifically as <em>schnieke</em> in the upper Rhine area.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>60 &frac14; feet (18.4 m)</td></tr><tr><th scope=\"row\">Beam</th><td>11 &frac12; feet (3.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The works on the flood control necessitated a swift recovery of the wreck remains, so that an extensive&nbsp;<em>in situ</em> documentation was impossible.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002474.png\" alt=\"The excavation site of the Kaiserwerth barge.\"> <div class=\"img-source\">Schletter 2012</div> <figcaption class=\"img-description\">The excavations at the wrecksite.</figcaption> </figure> <p>The ship timbers were transported to a conservation facility at Gottorf Castle in Schleswig for PEG-conservation. In March 2021, the conservation was finalised and the wreck will be re-assembled in the near future at an exhibition area in D&uuml;sseldorf (the location of which is to be determined).</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Schletter, H.-P. (2009)<br /><em>Batardeau, Uferbefestigung und ein Plattbodenschiff der frühen Neuzeit in Kaiserwerth</em><br />Archäologie im Rheinland 2009<br />pp 173-175</li><li>Schletter, H.-P. (2012)<br /><em>Der Kaiserswerther Nachen. Ein archäologischer Beitrag zur Rheinschifffahrt der frühen Neuzeit</em><br />Deutsches Schiffahrtsarchiv 35, 2012<br />pp 13-72</li></ul></div>\n",
+ "code": "dusseldorf-kaiserswerth",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-03-11 15:05:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2506",
+ "lastdate": null,
+ "lastyear": "1702",
+ "lastyearend": null,
+ "lat": "51.3031667",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Düsseldorf-Kaiserwerth, Germany",
+ "lon": "6.7339325",
+ "modified_on": "2025-07-08 17:59:35",
+ "name": "Düsseldorf-Kaiserswerth",
+ "type": "wreck"
+}

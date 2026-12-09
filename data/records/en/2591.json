@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Wreck fragment</h2> <p>During a rescue excavation in Barcelona's medieval port quarter, a wreck fragment was discovered in 2008. It was dubbed 'Barceloneta I' after its location. Although the Barceloneta I fragment is not visually impressive, it is nevertheless a unique and important find, as it originated from a clinker-built hull. With its overlapping planks rivetted together, inlaid caulking (also called luting - caulking in lapstrake construction that was added after fastening the planks) material of moss, and joggled futtocks, the wreck fulfills all criteria of a clinker-vessel normally associated with a northern European origin.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002683.png\" alt=\"The fragment.\"><div class=\"img-source\">Mikel Sober&oacute;n Rodr&iacute;guez</div><figcaption class=\"img-description\">The fragment.</figcaption></figure> <p>And indeed, a paleontological analysis of the caulking material confirmed that the vessel must have been built outside of the Mediterranean, namely in the Bay of Biscay and the Cantabrian coast. Basque or Cantabrian shipbuilders were known for their clinker-built vessels, and their ships were often referred to with the epithet <em>tinclat </em>(meaning 'clinker') in contemporary sources.</p> <p>Basque and Cantabrian cogs and other ships were also known to have operated in the Mediterranean, often hired or owned by Catalans. This aspect is also well reflected in the wreck fragment, as the hull was later treated with pitch, which included Mediterranean pollen species.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck was C14-dated to ca. 1410. The ship may have been lost in one of the squalls that occured in 1420 and 1426, respectively, in which several ships anchoring in Barcelona's port were lost.</p> <p>The wreck was broken up no later than 1439, as could be established by stratigraphy of the the construction of a wharf and a breakwater.</p> <p>The wreck fragment was stored in a fresh water tank for desalination. The water was gradually replaced with polyethylene glycol (PEG), an artificial wax, which stabilises the cell structure of the waterlogged wood. The conservation was carried out by the Maritime Museum of Barcelona over a period of 4 years and the wreck fragment was recently relocated to the History Museum of Barcelona (MUHBA), where it will be displayed alongside a model of a clinker-built vessel from the 15th century.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://ajuntament.barcelona.cat/museuhistoria/en/\">Museu d'Història de Barcelona (History Museum of Barcelona)</a></li><li>Pujol i Hamelink, M., Soberón Rodriguez, M., Dominguez Delmás, M., Llergo López, Y., Riera Mora, S., Juliá Brugues, R. (2017)<br /><em>Barceloneta I. An Atlantic 15th-century ship in Barcelona (Catalonia, Spain) and the evolution of naval technology in the Mediterranean</em><br />pp 283-289<br />Eelde: Barkhuis Publishing</li><li>Soberón Rodríguez, M. (2010)<br /><em>El port baixmedieval de la ciutat de Barcelona: una visió des de l’arqueologia. L’ Escullera de 1477 i la troballa d’un vaixell tinglat</em><br />Quarhis 6<br />pp 134-163</li><li>Soberón Rodríguez, M., Pujol i Hamelink, M., Llergo López, Y., Riera Mora, S., Juliá Brugues, R., Domínguez Delmás, M. (2012)<br /><a href=\"https://itsasmuseoa.eus/es/investigacion/publicaciones/revista-itsas-memoria/218-no-7-historia-portuaria\">El Barceloneta I. Una embarcación medieval a tingladillo en Barcelona</a><br />Itsas Memoria. Revista de Estudios Marítimos del País Vasco 7<br />pp 411-422</li><li>Soberón Rodríguez, M., Pujades i Bataller, R. J. (2021)<br /><em>Barcelona, a Mediterranean port between oceans: The testimony of the Barceloneta I ship</em><br />Ajuntament de Barcelona</li><li>Zwick, D. (2016)<br /><a href=\"https://itsasmuseoa.eus/es/investigacion/publicaciones/revista-itsas-memoria/776-no-8-patrimonio-inmaterial-memorias-y-fuentes-orales\">Bayonese cogs, Genoese carracks, English dromons and Iberian carvels: Tracing technology transfer in medieval Atlantic shipbuilding</a><br />Itsas Memoria. Revista de Estudios Marítimos del País Vasco 8<br />pp 647-680</li></ul></div>\n",
+ "code": "barceloneta-i",
+ "country": "Spain",
+ "countrycode": "ES",
+ "created_on": "2021-06-03 15:57:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1410",
+ "firstyearend": null,
+ "id": "2591",
+ "lastdate": null,
+ "lastyear": "1439",
+ "lastyearend": null,
+ "lat": "41.3831715",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Barcelona, Spain",
+ "lon": "2.1842194",
+ "modified_on": "2024-10-03 10:23:31",
+ "name": "Barceloneta I",
+ "type": "wreck"
+}

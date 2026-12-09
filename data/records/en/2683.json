@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The wreck is situated in an anchorage bay at the island of Krogen that was used historically as natural harbour due to its sheltered nature, being accessibly only from the south-east. The wreck was identified as the Swedish brig MARGARETA, which sunk in 1898 in a storm. The wreck was known to the Swedish authorities at least since the 1990's and was used as training site for several campaigns of the \"Krogen Project\" for students of the Centre for Maritime Archaeology at the University of Southampton under the lead of Prof. Jon Adams in collaboration with Prof. Johan R&ouml;nnby (S&ouml;dert&ouml;rns University).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002856.jpg\" alt=\"The image shows a group of people preparing to dive or having just dived, as seen from the diving equipment scattered on the rocky shore.\"> <div class=\"img-source\">Daniel Zwick</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The hull is substantially intact, with much of the deck planking still in place, the anchor cable coiled up on the windlass, and parts of the rigging (like the cross-trees, cf. photo) and spars lying around in the wreck's vicinity.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002859.jpg\" alt=\"a photo of parts of a shipwreck\"> <div class=\"img-source\">Ian William Barefoot</div> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002860.jpg\" alt=\"The image shows the remains of a shipwreck underwater.\"> <div class=\"img-source\">Ian William Barefoot</div> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002857.jpg\" alt=\"The image shows a sketch of a shipwreck\"> <div class=\"img-source\">Daniel Zwick</div> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>In general, the wreck is extremely well preserved due to the absence of marine borers like <em>teredo navalis</em>. Nevertheless, long-term observations on the wrecksite formation made possible by the abovementioned fieldschool indicate a gradual decay. For instance, in 2003 it was noted that the bowsprit has come off, which was still in place in previous campaigns.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Adams, Jon (2013)<br /><em>Experiencing Shipwrecks and the Primacy of Vision</em><br />In: J. Adams &amp; J. Rönnby (eds.), Interpreting Shipwrecks - Maritime Archaeological Approaches<br />pp 85-96</li><li>Roque, J.  (1996)<br /><em>Hellre ett vrak i hamnen än tio i havet</em><br />Stockholm</li><li>Riksantikvarieämbetet (Swedish National Heritage Authority)<br /><a href=\"https://app.raa.se/open/fornsok/lamning/d24d01a7-a403-415c-974a-df2983f8e153\">Historic anchorage bay of the island of Krogen with MARGARETA and other shipwrecks</a></li></ul></div>\n",
+ "code": "margareta-1898",
+ "country": "Sweden",
+ "countrycode": "SE",
+ "created_on": "2021-11-14 18:06:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2683",
+ "lastdate": null,
+ "lastyear": "1898",
+ "lastyearend": null,
+ "lat": "58.7948886",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Krogen, Sweden",
+ "lon": "17.8462815",
+ "modified_on": "2025-07-11 18:03:37",
+ "name": "Margareta",
+ "type": "wreck"
+}

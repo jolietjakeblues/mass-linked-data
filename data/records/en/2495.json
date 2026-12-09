@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>The wreck has not been dated and could be prehistoric or medieval</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Hinz, H. (1954)<br /><em>Vorgeschichte des nordfriesischen Festlandes</em><br />Neumünster</li></ul></div>\n",
+ "code": "schardebull",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-03-08 13:27:20",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2495",
+ "lastdate": null,
+ "lastyear": "-1",
+ "lastyearend": null,
+ "lat": "54.7090926",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Schardebüll, Germany",
+ "lon": "9.0055275",
+ "modified_on": "2025-06-14 15:49:52",
+ "name": "Schardebüll",
+ "type": "wreck"
+}

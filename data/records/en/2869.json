@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On August 24th, 1918, Majoor Thomson was scuttled by the German submarine UB-111</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Gebouwd: De Nieuwe Maas, Vlaardingen<br>Owner: P. van Duyvenbode</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Duyvenbode, P. van</td></tr><tr><th scope=\"row\">People on board</th><td>6</td></tr><tr><th scope=\"row\">Tonnage</th><td>113 ton (57 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Uboat.net<br /><a href=\"https://uboat.net/wwi/ships_hit/3840.html\">Majoor Thomson</a></li><li>Delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Majoor+Thomson&amp;coll=ddd&amp;sortfield=date&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1918%7C&amp;page=18&amp;identifier=MMRAZ02:000389050:mpeg21:a00008&amp;resultsidentifier=MMRAZ02:000389050:mpeg21:a00008&amp;rowi\">Zutphensche courant  27-08-1918</a></li></ul></div>\n",
+ "code": "majoor-thomson",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-05-31 14:15:25",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2869",
+ "lastdate": "1918-08-24",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "52.8666670",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Smith Knoll Buoy, United Kingdom",
+ "lon": "2.2166670",
+ "modified_on": "2025-07-17 10:55:19",
+ "name": "Majoor Thomson (KW 26)",
+ "type": "wreck"
+}

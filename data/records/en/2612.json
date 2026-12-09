@@ -1,0 +1,27 @@
+{
+ "author": "Sergio José López Martín",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Excavated by M. Izaguirre. Cargo of iron ingots, no hull remains.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "orio-3",
+ "country": "Spain",
+ "countrycode": "ES",
+ "created_on": "2021-06-29 14:55:16",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1475",
+ "firstyearend": null,
+ "id": "2612",
+ "lastdate": null,
+ "lastyear": "1525",
+ "lastyearend": null,
+ "lat": "43.2891670",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ria del Oria (Guipúzcoa), Spain",
+ "lon": "-2.1313030",
+ "modified_on": "2021-06-29 14:55:16",
+ "name": "Orio 3",
+ "type": "wreck"
+}

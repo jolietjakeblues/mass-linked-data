@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>River barges from the Berlin area</h2> <p>From 2007 onwards, wrecks of a specific ship type that were found in the Werbellinsee in Germany have been studied by an association founded specially for this purpose (the Kaffenkahn Association). The wreck called&nbsp;<em>Dornbuschwrack</em> is one of the these wrecks of a local type of pram, known as&nbsp;<em>Kaffenkahn</em> (literally: prow pram), named after the characteristic shape of the rising prow. These type of prams operated on the lakes, rivers and canals in the hinterland of Berlin, supplying the metropolis with rural commodities.</p> <p>The wreck has been linked to a local newspaper article in <em>Teltower Kreisblatt</em> (29 August 1886), which reports the loss of the vessel and its skipper with his wife and son, who supposedly rushed into the deckhouse to recover valuables when the vessel started to sink and then went down with the vessel and drowned. A deckhand was reportedly the sole survivor, who could swim to the shore.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002623.jpg?modifiedon=1705654436\" alt=\"via kaffenkahn-ev.de, source Teltower Kreisblatt, 29-08-1886\"><div class=\"img-source\">Staatsbibliothek zu Berlin</div><figcaption class=\"img-description\">The newspaper article.</figcaption></figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00002622.jpg\" alt=\"A sketch of the wreck.\"><div class=\"img-source\">Oleksiy Konovalov</div><figcaption class=\"img-description\">A sketch of the wreck.</figcaption></figure><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>4</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck has been (and still is) studied and monitored by a diving association of professional and amateur archaeologists called the <em>Kaffenkahn e.V. </em></p> <p>The wreck still features the rudder and a mast-step. The cargo (which is still present in the wreck) consisted of bricks. Unfortunately, all the other loose items in and around the wreck have been removed by divers in the past.<em><br></em></p> <p>A few members of the association created a model of the wreck which gives a good idea of its appearance and functionality.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004350.jpg?modifiedon=1736855592\" alt=\"model of the wreck\"><div class=\"img-source\">Kaffenkahn e.V.</div><figcaption class=\"img-description\">The model of the wreck.</figcaption></figure> <p>The association also busies itself with public education and dive training.</p> <p>Especially the long-term monitoring sheds a light on the state of preservation and decay, influenced by both natural and anthropogenic impacts. Due to the depth and the low water temperatures (even in summer), the preservation of the wreck is quite good.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Kaffenkahn e.V.<br /><a href=\"http://kaffenkahn-ev.de/kaffenkaehne/Dornbuschwrack/index.php\">Dornbuschwrack</a></li><li>Deutsche Welle<br /><a href=\"https://www.dw.com/en/exploring-the-history-of-sunken-kaffenkahn-barges/av-57101241\">Exploring the history of sunken “Kaffenkahn” barges</a></li><li>Reinfeld, M. (2010)<br /><em>Neue Untersuchungen an den brandenburgischen Kaffenkähnen</em><br />Nachrichtenblatt Arbeitskreis Unterwasserarchäologie 16<br />pp 72-76</li><li>Reinfeld, M. (2018)<br /><em>Forschung vor der Haustür. Die Pfahlbauten und Kaffenkähne im Werbellinsee</em><br />In: B. Schiller, K. Müller (eds.), Von Kreta nach Kuba. Gedenkschrift zu Ehren von Veit Stürmer (Berlin: Logos)<br />pp 469-482</li></ul></div>\n",
+ "code": "dornbuschwrack-1886",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2021-05-25 18:33:38",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2571",
+ "lastdate": null,
+ "lastyear": "1886",
+ "lastyearend": null,
+ "lat": "52.9178872",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Werbellinsee, Germany",
+ "lon": "13.7040710",
+ "modified_on": "2025-02-10 10:37:10",
+ "name": "Dornbuschwrack",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In the vicinity of a marine traffic separation scheme near Kiel lighthouse, the Federal Maritime and Hydrographic Agency of Germany (BSH: <em>Bundesamt f&uuml;r Seeschifffahrt und Hydrographie</em>) discovered an unknown wreck in 1984 at a depth of 17-20 metres. The wreck was later visited by wreck-divers and scientific divers of the University of Kiel.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002607.png\" alt=\"photo of a shipwreck covered with algae, with greenish light\"> <div class=\"img-source\">Huber 2014, Unterwasserarch&auml;ologische, nicht-invasive Prospektionsund Dokumentationsverfahren in schwierigen maritimen und limnischen Gew&auml;ssern (Dissertation, Univ. Kiel)</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The wreck is a typical Dutch tjalk, propulsed by an engine and sails, as indicated by the finding of the ship's propeller and the rudiment of a mast between the cargo hatches. It was built of iron plates rivetted together, thus providing a rough date between the late 19th- and early 20th-century. Its starboard leeboard is still preserved. The two hatchways of 8,40 x 3,50 and 1,7 x 1,7 metres are protected by a coaming measuring half a metre in height. Three windlasses are placed on the deck and the rudiment of a deckhouse has been observed on the poop.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002614.jpg?modifiedon=1621610773\" alt=\"sketch of the top of a boat\"> <div class=\"img-source\">Oleksiy Konovalov</div> </figure> <p>In 1990 the ship's bell was recovered by professional divers, but there was no engraving of the ship's name on the bell, so the identity of the wreck still remains unknown.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>78 &frac34; feet (24 m)</td></tr><tr><th scope=\"row\">Width</th><td>16 &frac12; feet (5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>As one of the world's most frequented waterways, diving is very restricted in this area, which may explain the good state of preservation. The wreck is covered by barnacles.</p> <p>Starting at 1:43 in below video, some footage of the wreck can be viewed.</p> <p><iframe src=\"https://www.youtube-nocookie.com/embed/RZ3iyP-N9X4\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Huber, F. (2014)<br /><em>Unterwasserarchäologische, nicht-invasive Prospektions- und Dokumentationsverfahren in schwierigen maritimen und limnischen Gewässern (=Dissertation)</em><br />Christian-Albrechts-Universität zu Kiel</li><li>Oppelt, I. (2019)<br /><em>Wracktauchen: Die schönsten Tauchplätze der Ostsee</em><br />Wetnotes</li></ul></div>\n",
+ "code": "tjalk-unidentified",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-05-21 17:22:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1880",
+ "firstyearend": null,
+ "id": "2568",
+ "lastdate": null,
+ "lastyear": "1930",
+ "lastyearend": null,
+ "lat": "54.4833330",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kieler Bucht, Germany",
+ "lon": "10.2833330",
+ "modified_on": "2025-07-11 14:24:03",
+ "name": "Tjalk (unidentified)",
+ "type": "wreck"
+}

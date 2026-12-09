@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Gekocht in 1652 van particulier Jan Sandersz.</p> <p>Staat van dienst:</p> <p>Slag bij Plymouth 25-8-1652<br>Brander in eskader van De Ruyter om de Nederlandse handelsvloot veilig door het Engels Kanaal te escorteren. Kapitein Leendert de Jager.</p> <p>Zeeslag bij Nieuwpoort (battle at the Gabbard) 12 -13 juni 1653<br>Onder kapitein Dirk Jansz. Stroo. Daar ingezet en verbrand.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Stroo, Dirk</td></tr><tr><th scope=\"row\">People on board</th><td>23</td></tr><tr><th scope=\"row\">Length</th><td>108 feet (32.9 m)</td></tr><tr><th scope=\"row\">Width</th><td>23 feet (7 m)</td></tr></tbody></table></div>\n",
+ "code": "oranjeboom-1652",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-08-30 11:00:39",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1652",
+ "firstyearend": null,
+ "id": "2630",
+ "lastdate": null,
+ "lastyear": "1653",
+ "lastyearend": null,
+ "lat": "51.2866576",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Vlaamse banken, Belgium",
+ "lon": "2.4032593",
+ "modified_on": "2025-06-14 17:56:13",
+ "name": "Oranjeboom",
+ "type": "wreck"
+}

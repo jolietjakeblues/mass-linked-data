@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De <em><strong>Sieka</strong></em> vertrok 13.12.1916 met pitprops (mijnhout) van Cristiania naar West Hartlepool. Op 18 december in de Noordzee door de Duits U-boot U 71 tot zinken gebracht. De bemanning werd door de U-boot meegenomen en op 23.12.1916 te Wilhelmshaven aan land gebracht. Daarna reisde men per spoor terug naar Groningen.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Eigenaar H. Mulder</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Schothorst, H</td></tr><tr><th scope=\"row\">Tonnage</th><td>119 ton (60 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=5873\">marhisdata ID 5873</a></li></ul></div>\n",
+ "code": "sieka",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-08-15 13:22:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2979",
+ "lastdate": "1916-12-18",
+ "lastyear": "1916",
+ "lastyearend": null,
+ "lat": "57.0266903",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Skagerrak",
+ "lon": "4.9172629",
+ "modified_on": "2022-08-15 13:27:27",
+ "name": "Sieka",
+ "type": "wreck"
+}

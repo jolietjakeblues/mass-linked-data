@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Op weg van Suez naar Rouen op de Atlantische Oceaan voor de Portugese kust ter hoogte van de Taag door de Duitse onderzeeboot UC-74 met kanonvuur tot zinken gebracht.</p> <p>De 44 opvarenden zetten met vier boten koers naar de wal. Bij het aan land gaan bij Cabo Roca sloeg een dezer boten in hoge deining om, waarbij twee Chinese schepelingen van de Ares om het leven kwamen.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: N.V. Nederlandsche Scheepsbouw-Maatschappij, Amsterdam, Noord-Holland, Netherlands <br>Eigenaar: N.V. Petroleum Maatschappij 'La Corona', The Hague, Zuid-Holland, Netherlands</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>44</td></tr><tr><th scope=\"row\">Length</th><td>346 &frac12; feet (105.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>47 feet (14.3 m)</td></tr><tr><th scope=\"row\">Draft</th><td>25 &frac12; feet (7.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>3783 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Stichting Maritiem Historische Databank<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=590\">Ares ID 590</a></li></ul></div>\n",
+ "code": "ares-1914",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-04-06 12:23:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1914",
+ "firstyearend": null,
+ "id": "2823",
+ "lastdate": "1917-03-08",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "38.1200000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan, Portugal",
+ "lon": "-10.1900000",
+ "modified_on": "2025-06-15 11:31:08",
+ "name": "Ares",
+ "type": "wreck"
+}

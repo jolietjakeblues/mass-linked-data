@@ -1,0 +1,27 @@
+{
+ "author": "Sergio José López Martín",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Wreck found during construction</h2> <p>In 2006, during dredging operations prior to the construction of a jetty in Ciutadella on the island of Menorca, an archaeological survey discovered archaeological remains on the seabed. Archaeologists carried out an underwater survey that recovered almost 2,000 artefacts. They turned out to be from Roman, Medieval and modern vessels. The site with the Roman-era finds was called Cala en Busquets 1. The discovery of the remains caused the building site of the jetty to be moved so as not to affect the wrecks.</p> <h2>Artefacts</h2> <p>Among the 25 intact pieces that have been recovered and restored, a set of 20 amphorae from the Baetica region (Andalucia) from the 1st century CE stand out (style possibly Dressel 20A), with the hypothesis that these were containers used for the commercial transport of oil and wine carried by one of the Roman-era vessels that sunk in the port of Ciutadella.</p> <p>Another of the objects that has been restored is a Roman lamp with the depiction of a male character that looks like a gladiator with a shield in his right hand.</p> <p>Several examples of so-called 'terra sigillata', also called Samian ware, pottery stand out, such as a plate decorated with the initials 'S.M.F.'. In addition, vases, clay pots, amphora stoppers and a glass bottle, among other things, have been recovered.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004332.jpg\" alt=\"One of the amphora found at the site\"> <div class=\"img-source\">Menorca.info</div> <figcaption class=\"img-description\">One of the amphora found.</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>From the finds it is clear that a Roman-era ship was wrecked on this site, but no finds have been made that can tell us anything about the type of vessel.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>From 2023 onwards, research is again being done in the area within the framework of archaeological field schools in the Menorca Shipwreck Project.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Menorca.info<br /><a href=\"https://www.menorca.info/menorca/english-pages/2010/01/20/1357734/remains-three-ships-and-pottery-cala-busquets.html\">Remains of three ships and pottery in Cala en Busquets</a></li><li>Menorca Shipwreck Project<br /><a href=\"https://www.menorcashipwreckproject.com/\">Menorca Shipwreck Project</a></li></ul></div>\n",
+ "code": "cala-en-busquets-1",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-10-13 14:41:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "100",
+ "firstyearend": null,
+ "id": "2670",
+ "lastdate": null,
+ "lastyear": "200",
+ "lastyearend": null,
+ "lat": "39.9997822",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ciutadella, Menorca, Spain",
+ "lon": "3.8278620",
+ "modified_on": "2025-07-16 08:31:33",
+ "name": "Cala en Busquets 1",
+ "type": "wreck"
+}

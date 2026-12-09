@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>This unidentified wreck was visited by wreck-divers who recovered a bearing plate with a <em>Kriegsmarine</em> stamp, thus indicating that it must have been a German navy vessel sunk in World War II.</p> <p>In the midship section, one and another partially destroyed hatchway was observed. Behind the hatchways are the fuel tanks. The broad transom stern is a very notable feature.</p> <p>The uncommonly narrow length-to-beam ratio and the wooden construction point to an E-boat (<em>Schnellboot</em>) or minelayer. The remains of the collapsed deckhouse are situated near the stern section, which would have been unusual for an E-boat.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002615.jpg\" alt=\"The image shows a drawing of a shipwreck.\"> <div class=\"img-source\">Oleksiy Konovalov</div> </figure> <p>The stempost of the vessel is well visible.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002645.jpg\" alt=\"photo of a shipwreck with a diver next to it\"> <div class=\"img-source\">Erhard Schulz</div> </figure> <p>Among the scattered remains of the wreck are also several single finds, like a K98 rifle, one of the most common rifles of the <em>Wehrmacht</em>.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>65 &frac12; feet (20 m)</td></tr><tr><th scope=\"row\">Width</th><td>13 feet (4 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>This wreck was discovered at a depth of 19 metres during a survey routinely carried out in 1981 by the Federal Maritime and Hydrographic Agency of Germany (BSH: <em>Bundesamt f&uuml;r Seeschifffahrt und Hydrographie</em>).</p> <p>The wreck is overgrown by anemones and is reasonably well preserved. However, the bow suffered considerable damage through trawling gear.</p> <p>Some footage of the wreck can be viewed in the video below.</p> <p><iframe src=\"https://www.youtube-nocookie.com/embed/RZ3iyP-N9X4\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Oppelt, I. (2019)<br /><em>Wracktauchen: Die schönsten Tauchplätze der Ostsee</em><br />Wetnotes</li></ul></div>\n",
+ "code": "navy-vessel-unidentified",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2021-05-28 13:30:50",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2580",
+ "lastdate": null,
+ "lastyear": "1945",
+ "lastyearend": null,
+ "lat": "54.5666670",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kieler Bucht, Germany",
+ "lon": "10.2333330",
+ "modified_on": "2025-07-11 14:31:48",
+ "name": "navy vessel (unidentified)",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Herderin was hired by Two Dutch ships, the Faisant and Harderinne, had fought on May 17th 1667 a brisk action with the English ship Princess (52), near Marstrand on the Swedish coast; both sides had suffered considerable losses both in men and gear, and they had parted by mutual consent after about three hours' fighting. Dawes, captain of the Princess, and Van Dort, captain of the Faisant, were among those killed.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Armament: 34</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Three Decks - Warships in the Age of Sail<br /><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=12125\">Harderinne</a></li><li>Vreugdenhil, A.<br /><a href=\"https://nla.gov.au/nla.obj-33239056/view?partId=nla.obj-82155573#page/n15/mode/1up\">Harderin 249</a></li></ul></div>\n",
+ "code": "herderin",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-03-23 10:05:47",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1653",
+ "firstyearend": null,
+ "id": "2816",
+ "lastdate": null,
+ "lastyear": "1667",
+ "lastyearend": null,
+ "lat": "55.6850922",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "[Christianshavn], Denmark",
+ "lon": "12.6000782",
+ "modified_on": "2025-06-14 22:20:35",
+ "name": "Herderin",
+ "type": "wreck"
+}

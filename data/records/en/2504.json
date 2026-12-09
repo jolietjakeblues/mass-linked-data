@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Danish yacht Catharina Maria was built 1839 in Aar&oslash;, Denmark, rebuilt in 1872, and foundered on its passage to L&uuml;beck on June 19th 1893 west of Fehmarn with a cargo of chalk from Faxe. The archival records indicates that the vessel was owned by C. P. Norsk from Rudk&oslash;bing in Denmark who was renowned for his smuggling activities and thus under strict observation by the customs office. Not surprisingly, uncleared commodities like 'Norsk coffee' became very popular in Rudk&oslash;bing as an unofficial brand, praised for its low price.</p> <p>The wreck was investigated between 2008-2012 by AMLA divers (<em>Arbeitsgruppe f&uuml;r maritime und limnische Arch&auml;ologie</em>), i.e. mostly archaeology students at the University of Kiel, led by Dr. Florian Huber.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Owner: C. P. Norsk</p> <p>The wreck reflects the small-scale coastal trade and smuggling activity between Denmark and Germany by locals in the 19th century with common commodities like chalk from Faxe. The personal belongings found in the wreck reflect consumer goods used in everyday life. Parts of the structure of the vessel were also discovered, like a pulley block. It was found that the vessel was fitted with leeboards, indicating its use in coastal and shallow waters.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002469.jpg\" alt=\"The pulley block found at the wreck.\"> <div class=\"img-source\">Uli Kunz</div> <figcaption class=\"img-description\">The pulley block found at the wreck.</figcaption> </figure> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002604.png?modifiedon=1705654435\" alt=\"Huber 2014, Unterwasserarch&auml;ologische, nicht-invasive Prospektionsund Dokumentationsverfahren in schwierigen maritimen und limnischen Gew&auml;ssern (Dissertation, Univ. Kiel)\"> <div class=\"img-source\">F. Huber</div> <figcaption class=\"img-description\">One of the leeboards.</figcaption> </figure> <p>The combination of underwater archaeological investigations and archival research &ndash; through which the vessel could be identified &ndash; highlights the potential of historical archaeology in a maritime setting.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>C. P. Norsk</td></tr><tr><th scope=\"row\">People on board</th><td>2</td></tr><tr><th scope=\"row\">Length</th><td>49 &frac14; feet (15 m)</td></tr><tr><th scope=\"row\">Displacement</th><td>19 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck itself is not well preserved. Only the portion of the hull beneath the pile of ballast stones has survived, whereas exposed parts are covered by anemones and are affected by shipworm (<em>teredo</em> navalis).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002468.jpg\" alt=\"One of the divers at the wreck site.\"> <div class=\"img-source\">Uli Kunz</div> <figcaption class=\"img-description\">One of the divers at the wreck site.</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Huber, F. (2014)<br /><em>Faxekalk und Schießpulver – Das Schicksal der dänischen Jacht »Catharina Maria«</em><br />Neumünster</li><li>Huber, F. (2013)<br /><em>Von Kaffee, Kalk und Schießpulver – Das Schmugglerschiff »Catharina Maria«, LA8, Ostseegebiet 1527</em><br />Archäologische Nachrichten aus Schleswig-Holstein 19<br />pp 106-109</li><li>AMLA (Arbeitsgruppe für maritime und limnische Archäologie)<br /><a href=\"http://www.amla-kiel.de/cms2/index.php/projekte/109\">Das Schmugglerschiff „Catharina Maria“ – eine dänische Jacht aus dem 19. Jahrhundert</a></li><li>Dr. Florian Huber (http://florian-huber.info)<br /><a href=\"http://florian-huber.info/home/projekte/catharina-maria-%E2%80%93-eine-d%C3%A4nische-jacht-aus-dem-19.-jahrhundert.html\">Catharina Maria – eine dänische Jacht aus dem 19. Jahrhundert</a></li></ul></div>\n",
+ "code": "catharina-maria-1893",
+ "country": "Denmark",
+ "countrycode": "DK",
+ "created_on": "2021-03-10 18:48:23",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1839",
+ "firstyearend": null,
+ "id": "2504",
+ "lastdate": "1893-06-19",
+ "lastyear": "1893",
+ "lastyearend": null,
+ "lat": "54.4641780",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kieler Bucht, Germany",
+ "lon": "10.4201570",
+ "modified_on": "2026-03-21 10:36:03",
+ "name": "Catharina Maria",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Daniel Zwick",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Wreck beneath a brewery</h2> <p>During excavation works on the premises of the Beck's Brewery In Bremen, Germany in 1989, a bow-section of a wooden river barge was discovered at a distance of 150 metres from the present river embankment. The wreck was located on a gravel bank in what had been a tributary of the Weser River called the Balge.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002559.jpg\" alt=\"The image shows a map of the Hanseatic city of Bremen in Germany.\"> <div class=\"img-source\">Daniel Zwick + Geoinformation Bremen</div> <figcaption class=\"img-description\">Location of the wreck.</figcaption> </figure> <p>The excavation documents (unpublished) reveal that the wreck must have changed its position on the river bed, as is indicated by the altered stratigraphy inside the wreck, as well as the coarseness of the sediments, indicating a high-energy current that must have existed at the time of the sinking. The local geologist Dr. Dieter Ortlam reconstructed the medieval river course on the basis of core samples and the distribution of shipwrecks.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002558.jpg?modifiedon=1705654433\" alt=\"photo of a wooden shipwreck with three men next to it\"> <div class=\"img-source\">Landesarch&auml;ologie Bremen</div> <figcaption class=\"img-description\">Photo taken during the excavation (see Zwick 2012).</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The bow section measures 3.7 metres in length. At the time of discovery a single sample from a plank was dated by dendrochronology to 1489. Another sample was taken from the keel-plank in 2009 and revealed an earlier date of 1444. Thus the plank may indicate a later repair. Indeed, the wreck features signs of repairs: the stem rabbet was re-cut to insert a new scantling, indicating that the hood-ends must have come loose.</p> <p>The vessel was platform based, i.e. the bottom was built with very wide, tangentially sawn flush-laid planks, whereas the side planks were joined in the lapstrake fashion. Half-frames (asymmetric floor timbers) [no. 1] and futtocks [no. 6]) were added in an alternating fashion.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00002557.jpg\" alt=\"drawing of the cross section of a frame.\"> <div class=\"img-source\">Zwick 2012</div> <figcaption class=\"img-description\">Cross section of a frame.</figcaption> </figure> <p>Barely worked compass timber was used for the frames with plenty of sapwood inclusions [no. 3]. Only the connecting surfaces were levelled off. This wreck features an L-shaped chine [no. 5], a feature known also in river barges from the Rhine area since Roman times. In Bremen, this particular feature was also observed in the <em>Karl </em>wreck of 808 and thus marks 650 years of local continuity. It has also been observed in high and late medieval wrecks in the Vistula river.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck fragment was salvaged and conserved, and is exhibited in the Focke Museum (Bremen's municipal history and art museum).</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.focke-museum.de/\">Focke Museum</a></li><li>Ortlam, D. (1996)<br /><em>Das mittelalterliche Flusssystem der Weser im Bremer Becken. Die Balge als Hauptstrom der Werra/Weser</em><br />Der Aufbau 51<br />pp 28-32</li><li>Rech, M. (2004)<br /><em>Gefundene Vergangenheit. Archäologie des Mittelalters in Bremen (= Bremer Archäologische Blätter, Beiheft 3</em><br />Bremen</li><li>Zwick, D. (2012)<br /><em>Variationen in der mittelalterlichen Schiffbautechnik anhand von Wrackfunden in Bremen</em><br />Holzbau in Mittelalter und Neuzeit (= Mitteilungen der Deutschen Gesellschaft für Archäologie des Mittelalters und der Neuzeit 24)<br />pp 283-298</li></ul></div>\n",
+ "code": "becks",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2021-04-29 19:17:55",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1444",
+ "firstyearend": null,
+ "id": "2551",
+ "lastdate": null,
+ "lastyear": "1500",
+ "lastyearend": null,
+ "lat": "53.0772388",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bremen, Germany",
+ "lon": "8.7900925",
+ "modified_on": "2025-07-17 10:22:21",
+ "name": "Becks",
+ "type": "wreck"
+}

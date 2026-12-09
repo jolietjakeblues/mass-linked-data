@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Toen Nederland bezet wordt door de Duitsers in mei 1940, was de Siantar in de Indische archipel. Het schip bleef daar en werd ingezet om troepen en materieel voor de geallieerden te vervoeren.</p> <p>Tijdens de invasie van Ned. Indi&euml; door Japan kreeg de Siantar op 27 februari 1942 het bevel de haven van Tjilatjap verlaten richting Australi&euml;. Op 3 maart was ze al zo'n 800 mijl ten zuiden van Java. Er dook een Japanse onderzee&euml;r op die haar met boordkanon bestookte. De Siantar had een boordkanon en kon 1 schot terug vuren. Daarna raakte het kanon defect en was de Siantar reddeloos. Het schip raakte in brand en de bakboord sloepen werden verwoest. De bemanning moest het schip verlaten. Het drijvende wrak werd daarna getorpedeerd door de Japanse onderzee&euml;r. 21 opvarenden komen om. De overlevenden werden opgepikt door het K.P.M. schip De Spilbergen en naar Australi&euml; gebracht.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Voorduin, A.S.</td></tr><tr><th scope=\"row\">People on board</th><td>58</td></tr><tr><th scope=\"row\">Speed</th><td>11 knots ~ 13 mph (20 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>448 &frac14; feet (136.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>57 &frac12; feet (17.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>84390 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Haersolte, J.W.J. van, (ed.) (1947)<br /><em>Scheepsrampen in  oorlogstijd, nr. 158</em></li></ul></div>\n",
+ "code": "siantar",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-11-23 10:31:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1921",
+ "firstyearend": null,
+ "id": "2688",
+ "lastdate": "1942-03-03",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-20.5669635",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Indische Oceaan",
+ "lon": "107.7539063",
+ "modified_on": "2025-06-14 20:29:23",
+ "name": "Siantar",
+ "type": "wreck"
+}

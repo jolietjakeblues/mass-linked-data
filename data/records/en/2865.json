@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Lands Welvaren, Vlaardingen <br>Owner: Visscherij Maatschappij Bestevaer, IJmuiden</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Bal, Floor</td></tr><tr><th scope=\"row\">Tonnage</th><td>105 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Stella&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1918%7C&amp;page=32&amp;sortfield=datedesc&amp;coll=ddd&amp;identifier=MMKB04:000187969:mpeg21:a0013&amp;resultsidentifier=MMKB04:000187969:mpeg21:a0013&amp;rowid=3\">De Maasbode  26-08-1918</a></li><li><a href=\"https://uboat.net/wwi/boats/successes/ub111.html\">Uboat net</a></li></ul></div>\n",
+ "code": "stella-ijm237",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-05-29 12:55:10",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1915",
+ "firstyearend": null,
+ "id": "2865",
+ "lastdate": "1918-08-24",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "52.8466588",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Smith Knoll Buoy, United Kingdom",
+ "lon": "2.1993026",
+ "modified_on": "2026-08-24 21:30:51",
+ "name": "Stella (IJM 237)",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Vossail",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De grootste vloot van Spakenburg ligt niet in de Oude Haven, maar ten oosten en westen van de pieren in het Eemmeer en Nijkerkernauw. Bij een telling in 2005 waren aan de oostkant nog 25 wrakken zichtbaar. Aannemelijk is dat een gedeelte van de 209 tellende vloot hier is terecht gekomen, andere zijn verkocht of gesloopt op de wal.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>13 feet (4 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.dedarp.nl/wvs/\">wrakken van Spakenburg</a></li></ul></div>\n",
+ "code": "botter-wrak",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2021-06-22 11:18:55",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1880",
+ "firstyearend": null,
+ "id": "2600",
+ "lastdate": null,
+ "lastyear": "1950",
+ "lastyearend": null,
+ "lat": "52.2534320",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nijkerkernauw, Netherlands",
+ "lon": "5.3894310",
+ "modified_on": "2025-06-14 17:04:09",
+ "name": "Botter wrak",
+ "type": "wreck"
+}

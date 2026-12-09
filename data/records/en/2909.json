@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The fishing vessel <em><strong>Amsteldijk</strong></em> was sunk by the German submarine UC-63 near the Haaks Lightvessel.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>10</td></tr><tr><th scope=\"row\">Tonnage</th><td>186 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40014246\">Centraal Visserijregister</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=%22Amsteldijk+MA+122%22&amp;sortfield=date&amp;identifier=ddd:010224015:mpeg21:a0014&amp;resultsidentifier=ddd:010224015:mpeg21:a0014&amp;rowid=4\">Nieuwe Tilburgsche Courant 27-04-1917</a></li></ul></div>\n",
+ "code": "amsteldijk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-07-05 13:49:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1916",
+ "firstyearend": null,
+ "id": "2909",
+ "lastdate": "1917-04-26",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "52.9722368",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Haaksgronden, Netherlands",
+ "lon": "4.5791369",
+ "modified_on": "2025-06-15 12:30:17",
+ "name": "Amsteldijk (MA 122)",
+ "type": "wreck"
+}

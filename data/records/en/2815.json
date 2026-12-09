@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On July 6, 1917, the Handel en Visscherij and Piet Hein from Maassluis were apprehended and sunk by the German submarine UC 33.</p> <p>The German captain claimed that they were sailing outside territorial waters and were therefore in violation. The crew floated in the boats for three days before being picked up.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>100 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Uboat.net<br /><a href=\"https://uboat.net/wwi/ships_hit/4796.html\">Piet Hein</a></li><li>Het Vaderland<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22Handel+en+Visscherij%22+1917&amp;coll=ddd&amp;sortfield=date&amp;identifier=MMKB23:001529052:mpeg21:a00031&amp;resultsidentifier=MMKB23:001529052:mpeg21:a00031&amp;rowid=6\">Het terorisme der Duitsche Duikboten</a></li><li>Apeldoornsche Courant<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22Handel+en+Visscherij%22&amp;coll=ddd&amp;sortfield=date&amp;page=1&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1917%7C&amp;identifier=MMCODA01:000153818:mpeg21:a0010&amp;resultsidentifier=MMCODA01:000153818:mpeg21\">Per telegraaf 10-7-1917</a></li></ul></div>\n",
+ "code": "piet-hein-ma16",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-03-22 11:11:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1915",
+ "firstyearend": null,
+ "id": "2815",
+ "lastdate": "1917-07-06",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "57.0980656",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee",
+ "lon": "2.8784180",
+ "modified_on": "2025-06-14 22:20:10",
+ "name": "Piet Hein (MA16)",
+ "type": "wreck"
+}
