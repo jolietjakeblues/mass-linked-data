@@ -1,13 +1,14 @@
 #!/usr/bin/env node
-// Zet een TriG-bestand in de dataset rce/mass op de Linked Data Voorziening van de RCE.
+// Zet een of meer TriG-bestanden in de dataset rce/mass op de Linked Data Voorziening van de RCE.
 //
-// Elke graph die in het bestand voorkomt, wordt in de dataset vervangen: eerst
+// Elke graph die in de bestanden voorkomt, wordt in de dataset vervangen: eerst
 // verwijderd, daarna opnieuw geladen. Andere graphs blijven staan, tenzij ze met
 // --remove-graph worden genoemd.
 //
 // Gebruik:
 //   node upload_ldv.mjs out/mass.trig --dry-run      (laat zien wat er zou gebeuren)
 //   node upload_ldv.mjs out/mass.trig                (token in TRIPLYDB_TOKEN)
+//   node upload_ldv.mjs out/mass.trig out/batavia.trig
 //   node upload_ldv.mjs out/mass.trig --remove-graph <IRI> [--remove-graph <IRI>]
 //
 // Nodig: Node.js en het pakket @triply/triplydb (npm install).
@@ -26,19 +27,30 @@ const args = process.argv.slice(2);
 const dryRun = args.includes("--dry-run");
 const allowPartial = args.includes("--ook-onvolledig");
 const remove = [];
-let file = null;
+const files = [];
 for (let i = 0; i < args.length; i++) {
   if (args[i] === "--remove-graph") remove.push(args[++i]);
-  else if (!args[i].startsWith("--")) file = args[i];
+  else if (!args[i].startsWith("--")) files.push(args[i]);
 }
-if (!file || !fs.existsSync(file)) {
-  console.error("Geef het TriG-bestand op, bijvoorbeeld: node upload_ldv.mjs out/mass.trig");
+const absent = files.filter((f) => !fs.existsSync(f));
+if (files.length === 0 || absent.length) {
+  console.error(absent.length ? `Bestand niet gevonden: ${absent.join(", ")}`
+    : "Geef het TriG-bestand op, bijvoorbeeld: node upload_ldv.mjs out/mass.trig");
   process.exit(2);
 }
+const file = files.join(", ");
 
-// Welke graphs staan er in het bestand?
-const text = fs.readFileSync(file, "utf8");
-const inFile = [...new Set([...text.matchAll(/^\s*<([^>\s]+)>\s*\{/gm)].map((m) => m[1]))];
+// Welke graphs staan er in de bestanden? Een bestand zonder graph is een fout: dan zou er niets vervangen worden.
+const inFile = [];
+for (const f of files) {
+  const text = fs.readFileSync(f, "utf8");
+  const found = [...new Set([...text.matchAll(/^\s*<([^>\s]+)>\s*\{/gm)].map((m) => m[1]))];
+  if (found.length === 0) {
+    console.error(`Geen graphs gevonden in ${f}; er wordt niets geüpload.`);
+    process.exit(2);
+  }
+  for (const g of found) if (!inFile.includes(g)) inFile.push(g);
+}
 if (inFile.length === 0) {
   console.error(`Geen graphs gevonden in ${file}; er wordt niets geüpload.`);
   process.exit(2);
@@ -106,7 +118,7 @@ for (const g of toDelete) {
   await dataset.deleteGraph(g);
 }
 console.log(`Uploaden: ${file}`);
-await dataset.importFromFiles([file]);
+await dataset.importFromFiles(files);
 
 const after = await graphs(dataset);
 show(`Dataset ${ACCOUNT}/${DATASET} na het uploaden:`, after);

@@ -81,7 +81,8 @@ betekenen (bouw en ondergang); bij een slagveld of ankerplaats is dat niet gedoc
 |---|---|
 | `https://linkeddata.cultureelerfgoed.nl/rce/mass/graphs/sites` | Vindplaatsen en alles wat eraan hangt |
 | `…/rce/mass/graphs/typen` | Typenlijst met koppeling naar de thesaurus |
-| `…/rce/mass/graphs/beeldbank` | Koppeling met de beeldbank, uit de koppeltabel |
+| `…/rce/mass/graphs/batavialand` | Foto's en tekeningen van Museum Batavialand bij een vindplaats, en de kavelcodes als alternatieve naam |
+| `…/rce/mass/graphs/beeldbank` | Koppeling met de beeldbank, uit de koppeltabel (wordt nog niet gepubliceerd) |
 
 De namen volgen de conventie van de Linked Data Voorziening, waar de dataset `rce/mass` heet.
 
@@ -99,8 +100,38 @@ in de kolom `beoordeling`.
 | `cho_vondstlocatie_uri` | `rdfs:seeAlso` | Geen `sameAs`: niet bevestigd dat wraklocatie en vondstlocatie hetzelfde zijn. |
 
 Eén vindplaats kan meerdere Memorix-records hebben (dubbelen in Memorix). De koppeling van
-een foto aan een wrak hoort in de afbeeldingen-dataset: `<foto> schema:about <…/id/{id}>`.
-Daarvoor is de export van de afbeeldingsrelaties uit Memorix nodig.
+een foto aan een wrak staat niet in de openbare gegevens van de beeldbank; die komt uit de
+gegevens van Museum Batavialand (zie hieronder).
+
+## Beeldmateriaal van Museum Batavialand
+
+Museum Batavialand beheert de maritieme archeologische rijkscollectie en levert de foto's en
+tekeningen aan Collectie Nederland. Elk record noemt het wrak in `dcterms:isPartOf`, als
+tekst: `kogge A57NOP / NA57 tweede helft 13de eeuw Rutten Flevoland`. `convert_batavia.py`
+zoekt daar de MaSS-vindplaats bij; de uitkomst per aanduiding staat in
+[batavia_wrakken.csv](batavia_wrakken.csv) en is daar te corrigeren. Alleen koppelingen met
+zekerheid `hoog` (of met `ja` in de kolom `beoordeling`) komen in de graph.
+
+De uitspraken komen niet uit MaSS en staan daarom in een eigen graph, `…/graphs/batavialand`.
+
+| Knoop | URI | Eigenschappen |
+|---|---|---|
+| Foto (`schema:Photograph`) of tekening (`schema:VisualArtwork`) | de URI van het object op Collectie Nederland (`http://data.collectienederland.nl/resource/document/…`) | `schema:about` → vindplaats, `schema:name` (de beschrijving), `schema:identifier` (inventarisnummer), `schema:url` (pagina op Collectie Nederland), `schema:image`, `schema:license` (Creative Commons) of `schema:usageInfo` (andere rechtenverklaring), `schema:dateCreated` als de bron een nette datum geeft |
+| Vindplaats | `…/id/{id}` | `schema:alternateName` met de kavelcode (`A57NOP`), zodat het wrak ook onder die naam te vinden is |
+| Foto in de beeldbank van de RCE | de URI uit de dataset `rce/afbeeldingen` | `schema:about` → vindplaats, als het inventarisnummer gelijk is aan dat van een gekoppelde foto van Batavialand |
+
+Stand 9 december 2026: 17.712 van de 27.368 foto's en 5.428 van de 7.801 tekeningen wijzen
+naar een van 225 vindplaatsen; 211 vindplaatsen hebben een kavelcode als alternatieve naam;
+1.742 foto's in de beeldbank van de RCE zijn op inventarisnummer herkend.
+
+Kanttekeningen:
+
+- De URI van het object op Collectie Nederland is zelf niet opvraagbaar (404). De pagina in
+  `schema:url` en het beeld in `schema:image` zijn dat wel.
+- De namen van fotografen en tekenaars worden niet overgenomen.
+- De foto of tekening wordt hier niet opnieuw beschreven: alleen wat nodig is om hem te tonen
+  en terug te vinden. De volledige beschrijving staat op Collectie Nederland.
+- De tekeningen hebben de rechtenverklaring "In Copyright"; de foto's CC BY-SA 3.0.
 
 ## Typen
 
@@ -127,6 +158,13 @@ vliegtuigwrakken heeft de thesaurus geen term.
 - **Aliassen.** Die geeft de API alleen via de zoekfunctie, niet per record.
 - **Gebeurtenissen en personen uit de tekst**, zoals in de proefgraph voor 3061.
 - **Bijschriften en makers van afbeeldingen.**
+- **De vondsten van Museum Batavialand** (ruim 41.000 op Collectie Nederland). Ze noemen het
+  wrak op dezelfde manier als de foto's, maar een vondst gaat niet "over" een vindplaats: hij
+  komt ervandaan. schema.org heeft daar geen passende eigenschap voor; zie de open punten.
+  `fetch_batavia.py --sets vondsten` haalt ze al wel op.
+- **Wrakken die niet in MaSS staan.** Ruim 230 wrakaanduidingen van Batavialand (ongeveer
+  5.300 verwijzingen van foto's en tekeningen) hebben geen vindplaats in MaSS, zoals W13ZFL,
+  Oostvoornse Meer en Arnhem 3 Meinerswijk. Hun beeldmateriaal zit dus niet in de graph.
 - **Het veld `stories`.** Het staat niet in de API-documentatie en komt bij 12 records voor:
   een stukje HTML met links naar verhalen van Wij en Water.
 
@@ -137,9 +175,25 @@ vliegtuigwrakken heeft de thesaurus geen term.
   `id/{id}/ship`. De koppeling met de beeldbank wijst naar `id/{id}` en blijft geldig: een
   foto van een opgraving gaat over de vindplaats.
 
+- **Foto's en tekeningen van Batavialand in een eigen graph** (9 december 2026), gekoppeld
+  via de wrakaanduiding op Collectie Nederland. De kavelcode komt als alternatieve naam op de
+  vindplaats. De identificaties uit Memorix (uuid, priref) worden niet gepubliceerd zolang
+  onzeker is of die registratie bij de vernieuwing van de beeldbank blijft bestaan.
+
 ## Open punten
 
-Voor jou:
+Voor jou, over het beeldmateriaal van Batavialand:
+
+- **[batavia_wrakken.csv](batavia_wrakken.csv) beoordelen.** Vooral de rijen met zekerheid
+  `middel` (54, ongeveer 1.600 verwijzingen): de Zwammerdam-schepen en De Meern 1 kloppen,
+  maar "Texelstroom IV" koppelt daar aan een vindplaats die "Noord Holland" heet. Zet `ja`
+  of `nee` in de kolom `beoordeling`.
+- **De vondsten.** Voorstel: de vondst als `schema:Thing` met `dcterms:spatial` naar de
+  vindplaats, of wachten tot MaSS of Batavialand zelf de relatie als gegeven aanbiedt.
+- **Wrakken die niet in MaSS staan**: laten invoeren in MaSS (de wens van Batavialand), of
+  een eigen graph met wrakken buiten MaSS.
+
+Voor jou, over MaSS zelf:
 
 1. **De datering van de ondergang** staat als `startDate` en `endDate`. Dat is gangbaar, maar
    leest ook als duur. Het alternatief is één tekstwaarde `1500/1600`.

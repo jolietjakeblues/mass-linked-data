@@ -1,0 +1,56 @@
+name: Batavialand ophalen
+
+# Haalt wekelijks de foto's en tekeningen van de maritieme archeologische
+# rijkscollectie (Museum Batavialand) op bij Collectie Nederland en legt ze vast
+# in data/batavia/. Omzetten naar RDF en uploaden gebeurt in mass-ophalen.yml,
+# de eerstvolgende keer dat die draait.
+#
+# De workflow legt zelf de map data/batavia/ vast in de repository, net als
+# mass-ophalen.yml dat met data/ doet. Een set die onvolledig binnenkomt of sterk
+# is gekrompen wordt niet overschreven; de run eindigt dan als mislukt.
+
+on:
+  schedule:
+    - cron: "11 2 * * 0"   # elke zondag om 02:11 UTC
+  workflow_dispatch:
+    inputs:
+      sets:
+        description: "Sets (fotos, tekeningen, vondsten), kommagescheiden"
+        default: "fotos,tekeningen"
+
+permissions:
+  contents: write
+
+# Dezelfde groep als mass-ophalen.yml: de twee workflows schrijven nooit tegelijk naar de repository.
+concurrency:
+  group: mass-ophalen
+  cancel-in-progress: false
+
+jobs:
+  ophalen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gegevens ophalen
+        env:
+          SETS: ${{ inputs.sets || 'fotos,tekeningen' }}
+        run: python fetch_batavia.py --sets "$SETS"
+
+      - name: Wijzigingen vastleggen
+        if: success() || failure()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/batavia
+          if git diff --cached --quiet; then
+            echo "Geen wijzigingen."
+          else
+            git commit -m "Batavialand-gegevens bijgewerkt ($(date -u +%F))"
+            git push
+          fi

@@ -92,3 +92,19 @@ ms:Type a sh:NodeShape ;
     sh:property
         [ sh:path skos:prefLabel ; sh:minCount 1 ; sh:languageIn ( "nl" "en" ) ; sh:uniqueLang true ] ,
         [ sh:path skos:inScheme ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+# Foto of tekening van Museum Batavialand (graph batavialand, zie convert_batavia.py):
+# wijst naar minstens één vindplaats en is op Collectie Nederland terug te vinden.
+ms:Beeldmateriaal a sh:NodeShape ;
+    sh:targetClass schema:Photograph , schema:VisualArtwork ;
+    sh:property
+        [ sh:path schema:name ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ,
+        [ sh:path schema:identifier ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ,
+        [ sh:path schema:about ; sh:minCount 1 ; sh:class schema:Place ;
+          sh:pattern "^https://mass[.]cultureelerfgoed[.]nl/id/[0-9]+$" ] ,
+        [ sh:path schema:url ; sh:minCount 1 ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ,
+        [ sh:path schema:image ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ,
+        [ sh:path schema:license ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ,
+        [ sh:path schema:usageInfo ; sh:maxCount 1 ; sh:nodeKind sh:IRI ] ,
+        [ sh:path schema:dateCreated ; sh:maxCount 1 ;
+          sh:or ( [ sh:datatype xsd:date ] [ sh:datatype xsd:gYearMonth ] [ sh:datatype xsd:gYear ] ) ] .

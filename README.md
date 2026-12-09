@@ -12,6 +12,8 @@ de Rijksdienst voor het Cultureel Erfgoed.
 | `convert_mass.py` | Zet `data/` om naar `out/mass.trig` volgens [model/MODEL.md](model/MODEL.md). |
 | `validate_mass.py` | Controleert de uitvoer tegen [model/shapes.ttl](model/shapes.ttl). |
 | `upload_ldv.mjs` | Zet de uitvoer in de dataset `rce/mass`. |
+| `fetch_batavia.py` | Haalt de foto's en tekeningen van Museum Batavialand op bij Collectie Nederland en bewaart ze in `data/batavia/`. |
+| `convert_batavia.py` | Koppelt die foto's en tekeningen aan MaSS-vindplaatsen en zet ze om naar `out/batavia.trig`. |
 | `convert_beeldbank.py` | Zet de koppeltabel Memorix → MaSS om naar de koppelgraph met de beeldbank. Draait niet in de workflow. |
 
 Het ophalen heeft alleen Python nodig (3.9 of nieuwer). Omzetten en controleren vragen
@@ -55,6 +57,8 @@ stand. Een afgebroken run gaat de volgende keer verder waar hij was.
 | `references.json` | Alle literatuur- en bronverwijzingen. |
 | `state.json` | Per record: wanneer gecontroleerd, `modified_on`, en wat nog opgehaald moet worden. |
 | `changelog.jsonl` | Eén regel per run waarin iets is veranderd. |
+| `batavia/fotos.jsonl`, `batavia/tekeningen.jsonl` | De foto's en tekeningen van Museum Batavialand, één regel per record. |
+| `batavia/rce_beeldbank.jsonl` | Inventarisnummer en URI van de maritieme foto's in de beeldbank van de RCE. |
 
 ### Startvulling
 
@@ -68,17 +72,49 @@ De startvulling bespaart geen aanroepen: elk record wordt nog één keer nagelop
 dan zijn Engelse versie. Dat zijn ongeveer 5.300 aanroepen: twee handmatige runs met
 `max_calls` op 3400, of ongeveer elf dagelijkse runs.
 
+## Foto's en tekeningen van Museum Batavialand
+
+Museum Batavialand beheert de maritieme archeologische rijkscollectie en levert de foto's en
+tekeningen daarvan aan [Collectie Nederland](https://www.collectienederland.nl/). Elk record
+noemt het wrak in `dcterms:isPartOf`, bijvoorbeeld:
+
+> Naam schip: -, Type schip: kogge A57NOP / NA57 tweede helft 13de eeuw Rutten Flevoland
+
+`A57NOP` is de kavelcode zoals de beeldbank van de RCE die gebruikt, `NA57` de naam in MaSS.
+
+```
+python fetch_batavia.py                         # OAI-PMH van Collectie Nederland -> data/batavia/
+python convert_batavia.py                       # data/batavia/ -> out/batavia.trig
+python convert_batavia.py --tabel-bijwerken     # nieuwe wrakaanduidingen in de tabel zetten
+```
+
+`fetch_batavia.py` haalt elke keer alles op (de bron meldt geen verwijderde records) en
+overschrijft een set alleen als die volledig is binnengekomen. `convert_batavia.py` zoekt per
+wrakaanduiding de vindplaats in MaSS. De uitkomst staat in
+[model/batavia_wrakken.csv](model/batavia_wrakken.csv) en is daar te corrigeren:
+
+| Zekerheid | Betekenis | In de RDF |
+|---|---|---|
+| `hoog` | De MaSS-code staat in de aanduiding, of naam en koppeltabel van de beeldbank geven dezelfde vindplaats. | ja |
+| `middel` | Alleen een naam in de aanduiding is gelijk aan een naam in MaSS. | alleen met `--ook middel` |
+| `laag` | Alleen via de koppeltabel van de beeldbank. | alleen met `--ook laag` |
+| `strijdig` | De manieren geven verschillende vindplaatsen. | nee |
+
+De kolom `beoordeling` gaat voor: `ja` of `akkoord` telt altijd mee, `nee` nooit. Een
+aanduiding die nog niet in de tabel staat, wordt bij het omzetten gemeld.
+
 ## Omzetten, controleren en publiceren
 
 ```
 python convert_mass.py                          # data/ -> out/mass.trig
-python validate_mass.py                         # controleert out/mass.trig
-node upload_ldv.mjs out/mass.trig --dry-run     # laat zien wat er zou gebeuren
-node upload_ldv.mjs out/mass.trig               # token in TRIPLYDB_TOKEN
+python convert_batavia.py                       # data/batavia/ -> out/batavia.trig
+python validate_mass.py                         # controleert beide bestanden samen
+node upload_ldv.mjs out/mass.trig out/batavia.trig --dry-run     # laat zien wat er zou gebeuren
+node upload_ldv.mjs out/mass.trig out/batavia.trig               # token in TRIPLYDB_TOKEN
 ```
 
-Het uploadscript vervangt in de dataset alleen de graphs die in het bestand staan
-(`…/rce/mass/graphs/sites` en `…/rce/mass/graphs/typen`). Andere graphs blijven staan, tenzij
+Het uploadscript vervangt in de dataset alleen de graphs die in de bestanden staan
+(`…/rce/mass/graphs/sites`, `…/typen` en `…/batavialand`). Andere graphs blijven staan, tenzij
 ze met `--remove-graph` worden genoemd. Het weigert zolang niet alle records in alle talen
 zijn opgehaald.
 
@@ -88,6 +124,10 @@ zijn opgehaald.
 **De workflow commit en pusht zelf de map `data/`.** Daarna zet hij om en controleert hij;
 voldoet de RDF niet aan de regels, dan mislukt de run. Het resultaat is 30 dagen te
 downloaden als artifact `mass-rdf`.
+
+`.github/workflows/batavia-ophalen.yml` haalt elke zondag de foto's en tekeningen van
+Batavialand op en legt `data/batavia/` vast. Omzetten en uploaden daarvan gebeurt in de
+dagelijkse workflow. De twee workflows draaien nooit tegelijk.
 
 Uploaden gebeurt alleen als beide zijn ingesteld (Settings → Secrets and variables → Actions):
 

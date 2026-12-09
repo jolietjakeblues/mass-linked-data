@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Controleert de uitvoer van convert_mass.py (en convert_beeldbank.py) tegen model/shapes.ttl.
+"""Controleert de uitvoer van convert_mass.py (en convert_batavia.py, convert_beeldbank.py) tegen model/shapes.ttl.
+
+Zonder --data worden out/mass.trig en, als het bestaat, out/batavia.trig samen gecontroleerd.
 
 Nodig: rdflib en pyshacl (pip install rdflib pyshacl).
 """
@@ -17,7 +19,10 @@ from rdflib.namespace import SH
 def main(argv=None) -> int:
     here = Path(__file__).resolve().parent
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    p.add_argument("--data", nargs="+", default=[str(here / "out" / "mass.trig")],
+    standaard = [str(here / "out" / "mass.trig")]
+    if (here / "out" / "batavia.trig").exists():
+        standaard.append(str(here / "out" / "batavia.trig"))
+    p.add_argument("--data", nargs="+", default=standaard,
                    help="een of meer TriG-bestanden; ze worden samen gecontroleerd")
     p.add_argument("--shapes", default=str(here / "model" / "shapes.ttl"))
     p.add_argument("--max", type=int, default=25, help="aantal meldingen dat wordt getoond")
@@ -33,7 +38,8 @@ def main(argv=None) -> int:
 
     conforms, report, _ = validate(union, shacl_graph=shapes, inference="none")
     results = list(report.subjects(SH.resultSeverity, None))
-    print(f"{len(union)} triples gecontroleerd: {'voldoet' if conforms else 'voldoet NIET'}")
+    print(f"{len(union)} triples uit {len(args.data)} bestand(en) gecontroleerd: "
+          f"{'voldoet' if conforms else 'voldoet NIET'}")
     if not conforms:
         print(f"{len(results)} meldingen")
         for r in results[: args.max]:

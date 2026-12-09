@@ -5,3 +5,6 @@ node_modules/
 # Werkmateriaal van de koppeling met de beeldbank: mail, Memorix-export en koppeltabel.
 # Bevat persoonsgegevens en hoort niet in de repository.
 beeldbank/
+
+# Ruwe OAI-oogst van Batavialand via Collectie Nederland (bijna 100 MB per set): te groot voor de repository.
+/batavia/
