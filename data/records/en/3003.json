@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Martha werd gebouwd in 1917. Ze werd door de oorlogsomstandigheden geruime tijd opgelegd.</p> <p>Op 17 augustus vertrok ze van Rotterdam naar Helsing&oslash;r (Denemarken) met 476 ton gezouten groenten. Daarna is niets meer van het schip vernomen. Wel zijn twee reddingsboten aangespoeld. De negen opvarenden worden vermist.<br>&nbsp;<br>Volgens een bericht van de reederij is bij Thyboron, op de Westkust van Denemarken een boot aangespoeld, gemerkt &bdquo;Martha\". Daar ook veel mijnen op die plaats zijn aangespoeld, ligt het vermoeden voor de hand, dat het schip op een mijn gelopen en met de gehele bemanning gezonken is.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Type : 3 mast motorschoener<br>Gebouwd: N.V. Werf 'Zeeland', Hansweert, Zeeland<br>Eigenaar: Vrachtvaart mij. Hollandia, Rotterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Leeuwen, K.J. van</td></tr><tr><th scope=\"row\">People on board</th><td>9</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=4116\">marhisdata</a></li></ul></div>\n",
+ "code": "martha-1917",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-09-26 10:32:57",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1917",
+ "firstyearend": null,
+ "id": "3003",
+ "lastdate": "1918-08-19",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "56.8827390",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Thyboron, Denmark",
+ "lon": "6.7427949",
+ "modified_on": "2025-06-15 17:10:54",
+ "name": "Martha",
+ "type": "wreck"
+}

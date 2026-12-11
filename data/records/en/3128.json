@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Marstrand cannon is a medieval naval cannon that was found in 2001 on the seabed off the coast of Marstrand, Sweden.</p> <p>The cannon was found by an amateur diver at a depth of 20 meters. The cannon was in poor condition, but it was still recognizable as a cannon. Recent research has shown that the cannon dates from the 14th century. This makes the Marstrand cannon one of the oldest artillery pieces ever found in Europe.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"https://mass.cultureelerfgoed.nl/photos/l/00003586.jpg\" alt=\"A drawing of four large sailing ships side by side, full of crews with swords attacking each other\"> <div class=\"img-source\">MS Fr. 2643, Folio 72r</div> <figcaption class=\"img-description\">Battle of Sluis 1340. This was the first major battle between France and England in the 100 Years War. There are no firearms on board yet. (miniature 15th century) The ships depicted are of the hulk type.</figcaption> </figure> <p>There are few depictions of naval battles from the period. It is the period of the Hanseatic cities and the very beginning of guns on ships.</p> <figure class=\"img-wrapper\"><img src=\"https://mass.cultureelerfgoed.nl/photos/l/00003588.jpg\" alt=\"Four sailing ships at sea, with people wearing white robes inside\"> <div class=\"img-source\">Harley 1319, f. 18</div> <figcaption class=\"img-description\">The fleet of king Richard II in 1319. On a miniature made ca. 1400)</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p><strong>Research</strong><br>An international research team led by Staffan von Arbin recently examined the cannon. The cannon was part of the ship, not a cargo or ballast ship that was wrecked in the 14th century.</p> <p><strong>Specification</strong><br>The cannon is made of bronze. The exterior is heavily corroded.&nbsp;The length was 47.5 cm. The gun consists of a 27 cm powder chamber and a 20.5 cm barrel. The weight in its current form is 18.7 kg.<br>In the period before 1450 AD stone balls were fired . After 1450 iron shots became the norm.</p> <p><br><strong>Fire power</strong><br>For this 47.5 cm short cannon (caliber 205 mm) firing a stone ball of about 12 kg, a realistic effective range would be in the order of &asymp; 0.8&ndash;1.4 km, depending on the strength of the powder charge (average chamber pressure) and the elevation angle.</p> <p>Historically, the lower end of that range (&asymp; 0.8&ndash;1.2 km) is the most plausible, especially given how short the barrel is.</p> <p><strong>Dating</strong><br>Without environmental finds and/or inscriptions, cannons can only be roughly dated. A piece of textile was found in the cannon. Organic material can be dated using the radiocarbon method.* The outcome of the analysis gave a date somewhere between 1300-1400 AD.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003589.png\" alt=\"Photograph of the bore of a barrel, showing the presumed remains of a cartouche located in the mouth of the powder chamber. \"> <figcaption class=\"img-description\">Photograph of the bore of the barrel, showing the presumed remains of a cartouche in the mouth of the powder chamber. The mouth is 4.5 centimetres in diameter. (Staffan von Arbin)</figcaption> </figure> <p><strong>Cartridge</strong><br>A piece of textile was found in the mouth of the powder chamber. This comes from a cardouse. A cartridge is a bag with a measured load of powder in it. Preparing powder in advance in a standard size bag has many advantages for final use.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Staffan von Arbin, Kay Douglas Smith &amp; Tobias B. Skowronek  (2023)<br /><a href=\"https://www.tandfonline.com/doi/full/10.1080/00253359.2023.2225311\">The Marstrand Cannon: The earliest evidence of shipboard artillery in Europe?,</a><br />The Mariner's Mirror, 109:3<br />pp 260-282</li></ul></div>\n",
+ "code": "marstrand",
+ "country": "Sweden",
+ "countrycode": "SE",
+ "created_on": "2023-09-15 18:21:51",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1300",
+ "firstyearend": "1400",
+ "id": "3128",
+ "lastdate": null,
+ "lastyear": "1300",
+ "lastyearend": "1400",
+ "lat": "57.8823979",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Marstrand, Sweden",
+ "lon": "11.5640882",
+ "modified_on": "2025-08-21 11:07:13",
+ "name": "Marstrand cannon",
+ "type": "other"
+}

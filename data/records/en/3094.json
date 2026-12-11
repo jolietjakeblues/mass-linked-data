@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><em><strong>De Gouda</strong></em> leed schipbreuk bij Ameland, slechts 13 opvarenden werden gered kptz. Arnold Manard verdronk.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Manard, A.</td></tr><tr><th scope=\"row\">People on board</th><td>400</td></tr></tbody></table></div>\n",
+ "code": "gouda-3",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-06-13 07:46:02",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1692",
+ "firstyearend": null,
+ "id": "3094",
+ "lastdate": null,
+ "lastyear": "1697",
+ "lastyearend": null,
+ "lat": "53.4541583",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ameland, Netherlands",
+ "lon": "5.6093449",
+ "modified_on": "2023-06-27 10:14:27",
+ "name": "Gouda",
+ "type": "wreck"
+}

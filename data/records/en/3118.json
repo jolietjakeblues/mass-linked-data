@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 17.45 hours on 16 April 1942 the unescorted Amsterdam (Master H. Schol) was hit simultaneously by two torpedoes from U-66, the first amidships, the second in the engine room. The most of the crew abandoned the ship in the two starboard lifeboats before the tanker sank 60 miles west of British Grenada. The survivors were picked up by the Yugoslavian steam merchant Ivan (Master F. Ilic) and were landed at Port of Spain, Trinidad less than a day later.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Schol, H.</td></tr><tr><th scope=\"row\">Length</th><td>439 &frac34; feet (134 m)</td></tr><tr><th scope=\"row\">Width</th><td>57 &frac12; feet (17.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>7329 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=413\">marhisdata.nl  id 413</a></li><li><a href=\"https://uboat.net/allies/merchants/ship/1545.html\">uboat.net</a></li></ul></div>\n",
+ "code": "amsterdam-6",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-08-03 11:28:39",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1922",
+ "firstyearend": null,
+ "id": "3118",
+ "lastdate": "1942-04-16",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "12.1454511",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Caribische zee,  Grenada t.h.v.",
+ "lon": "-62.5722641",
+ "modified_on": "2025-06-16 18:39:55",
+ "name": "Amsterdam",
+ "type": "wreck"
+}

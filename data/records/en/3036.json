@@ -1,0 +1,27 @@
+{
+ "author": "Marc Bakermans",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Yugoslavian motorship Vrmac (she had 11 owners), on a voyage from Bakar to Porto Marghere, capsized when her cargo of pyrites shifted and sank with the loss of 4 of her crew about 3 miles off Porto di Lido entrance, Venice.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Rotterdamsche Droogdok Mij. Rotterdam, Nederland, 1910<br>Owner 1: v.d. Eb &amp; Dresselhuys Scheepvaart Mij., Rotterdam (1910-1917)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>22</td></tr><tr><th scope=\"row\">Power</th><td>115 hp</td></tr><tr><th scope=\"row\">Length</th><td>212 &frac14; feet (64.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>33 &frac14; feet (10.1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>995 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.vo-drechtschepen.info/moordrecht/moordrecht-1/\">Moordrecht 1</a></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=4378\">marhisdata id 4378</a></li></ul></div>\n",
+ "code": "vrmac",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2022-12-14 22:39:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1910",
+ "firstyearend": null,
+ "id": "3036",
+ "lastdate": "1961-01-26",
+ "lastyear": "1961",
+ "lastyearend": null,
+ "lat": "45.4109212",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "porto di lido, Italy",
+ "lon": "12.4517522",
+ "modified_on": "2025-06-15 16:52:28",
+ "name": "VrMac",
+ "type": "wreck"
+}

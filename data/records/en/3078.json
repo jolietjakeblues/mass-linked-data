@@ -1,0 +1,27 @@
+{
+ "author": "Amber Krooder",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>In Muiden zijn resten gevonden van een boomstamkano. Het vaartuig, dat uit de ijzertijd stamt, werd aangetroffen tijdens archeologisch veldonderzoek op het Brediusterrein, in het kader van de voorbereidende werkzaamheden voor de zandophoging voor de voetbalvelden.</p> <p>De overblijfselen van de boot zijn aangetroffen in een groenstrook buiten het ontwikkelgebied van Bredius, naast de toekomstige zandophoging voor de voetbalvelden.</p> <p>De vondst van de kano mag uniek genoemd worden: In heel Nederland zijn er overblijfselen van slechts tien boomstamboten</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>21 &frac14; feet (6.5 m)</td></tr><tr><th scope=\"row\">Width</th><td>2 &frac12; feet (0.8 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://bezoekerscentrum.rijkswaterstaat.nl/SchipholAmsterdamAlmere/news/vondst-zeldzame-boomstamboot-levert-geen-bouwvertraging-op/\">Vondst zeldzame boomstamboot</a></li></ul></div>\n",
+ "code": "muiden",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-05-31 18:47:46",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-700",
+ "firstyearend": null,
+ "id": "3078",
+ "lastdate": null,
+ "lastyear": "600",
+ "lastyearend": null,
+ "lat": "52.3302860",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sportpark Bredius, Muiden, Netherlands",
+ "lon": "5.0576245",
+ "modified_on": "2025-06-15 21:06:53",
+ "name": "Muiden",
+ "type": "wreck"
+}

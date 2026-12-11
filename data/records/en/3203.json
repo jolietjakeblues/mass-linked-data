@@ -1,0 +1,27 @@
+{
+ "author": "Gendra Lacle",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On 16 Feb 1942, the German marine commenced <em>Operation Neuland*</em> with an attack of the <em>U 156</em> on Aruba in the Caribbean.<br>Around 08.00 hours, the German <em>U 156</em> attacked two tankers lying at anchor in the roads of San Nicholas harbour, hitting <em>Pedernales</em> and <em><strong>Oranjestad</strong></em>.<br>The Oranjestad was hit amidships by one torpedo. She caught fire and sank after about one hour. 15 crew members were lost. Oranjestad was the first tanker to be torpedoed and sunk by the Germans in the western hemisphere.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003850.jpg\" alt=\"\"> <div class=\"img-source\">National Museums Northern Ireland (NMNI)</div> </figure> <p class=\"note\">* <a href=\"https://en.wikipedia.org/wiki/Operation_Neuland\">Operation Neuland</a> (New Land) was the code name for the extension of unrestricted submarine warfare into the Caribbean Sea during World War II. U-boats demonstrated range to disrupt United Kingdom petroleum supplies and United States aluminum supplies.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Harland &amp; Wolff, Ltd., Belfast</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Herbert Morgan</td></tr><tr><th scope=\"row\">People on board</th><td>25</td></tr><tr><th scope=\"row\">Length</th><td>305 &frac34; feet (93.2 m)</td></tr><tr><th scope=\"row\">Beam</th><td>50 &frac14; feet (15.3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2396 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>In 2008 is the wreck of the Oranjestad was founfd at a depth of 69 meter near Colony.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.uboat.net/allies/merchants/ship/1336.html\">uboat.net</a></li><li><a href=\"https://oorlogsgravenstichting.nl/zoeken?section%5B%5D=persons&amp;q=Oranjestad\">oorlogsgravenstichting.nl</a></li></ul></div>\n",
+ "code": "oranjestad",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2023-12-23 16:51:24",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1927",
+ "firstyearend": null,
+ "id": "3203",
+ "lastdate": "1942-02-16",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "12.4108592",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Sero Colorado, Aruba",
+ "lon": "-69.8630377",
+ "modified_on": "2026-05-08 17:47:17",
+ "name": "Oranjestad (+1942)",
+ "type": "wreck"
+}

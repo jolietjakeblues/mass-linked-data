@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>De vondst van dit wrak aan het Ruttenspad in de Noordoostpolder werd oorspronkelijk gemeld in 1949. Het is ergens daarna verkend en vervolgens nogmaals in 1985. Onderzoek wees uit dat het een overnaads gebouwd vrachtschip is, waarschijnlijk een praam. Bij de laatste verkenning is ook een aantal vondsten geborgen, waaronder scherven van twee majolica bordjes.</p> <p>Op dezelfde kavel werd in 1954 ook het skelet van een drenkeling gevonden. Het leek aannemelijk dat de twee vondsten gerelateerd zouden zijn, en dat we met een opvarende (misschien wel de schipper?) te maken konden hebben. Bij het skelet werden echter ook 92 muntjes aangetroffen, die allen geslagen waren tussen 1534 en 1580. Ze waren voornamelijk geslagen in Overijssel en Gelderland en waren alle van geringe waarde (Van Gelder, 1955). De eind 16de-eeuwse drenkeling lijkt daarmee een stuk ouder te zijn dan de ondergangsdatering van het schip, die werd gesteld op ca. 1770. Het skelet van de drenkeling maakt deel uit van de collectie van het Provinciaal Archeologisch Depot Flevoland, de munten zijn opgenomen in Het Nationaal Scheepsarcheologisch Depot te Lelystad.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-z9r-avx8\">Opgravingsdocumentatie scheepswrak NA31</a></li></ul></div>\n",
+ "code": "na31",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1760",
+ "firstyearend": "1770",
+ "id": "4001",
+ "lastdate": null,
+ "lastyear": "1770",
+ "lastyearend": "1800",
+ "lat": "52.8158580",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Rutten, Netherlands",
+ "lon": "5.6675470",
+ "modified_on": "2025-06-15 14:14:23",
+ "name": "NA31",
+ "type": "wreck"
+}

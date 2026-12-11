@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The barque Japara (home port Rotterdam) was ready to sail on October 13, 1855, with a new captain, Coenraad S. Kleij, on board. The ship departed for Asia. A cargo of rice was loaded in Burma. Captain Kleij died there of illness on March 2, 1856. He was buried in the port city of Moulmain<br>(now Mawlamvine), Burma.* Navigating officer Petrus Andries Gijsbers became acting captain.</p> <p>On October 2, 1856, the Japara&mdash;en route to Europe&mdash;was near Cape Agulhas at the southernmost tip of Africa. The ship sank near Quoint Point.</p> <p>Eleven crew members did not survive the disaster.</p> <p>The bodies were buried on the shore near the wreck site.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Petrus Andries Gijsberts</td></tr><tr><th scope=\"row\">Tonnage</th><td>442 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J. (2024). (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</a><br />SAHRA</li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=8681\">marhisdata id 8681</a></li><li>delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?query=Japara&amp;coll=ddd&amp;page=2&amp;facets%5Bperiode%5D%5B%5D=2%7C19e_eeuw%7C1850-1859%7C1856%7C&amp;facets%5Btype%5D%5B%5D=artikel&amp;sortfield=datedesc&amp;identifier=ddd:010544970:mpeg21:a0011&amp;resultsidentifier=ddd:010544970:m\">Opregte Haarlemsche Courant 17-12-1856</a></li></ul></div>\n",
+ "code": "japara",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-23 13:27:12",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1846",
+ "firstyearend": null,
+ "id": "3178",
+ "lastdate": "1856-10-01",
+ "lastyear": "1856",
+ "lastyearend": null,
+ "lat": "-34.7835000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Off of Quion Point, Western Cape, South Africa",
+ "lon": "19.6374000",
+ "modified_on": "2025-10-20 10:42:45",
+ "name": "Japara",
+ "type": "wreck"
+}

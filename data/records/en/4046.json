@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Betreft de vondst van kleine scheepsresten in het tochttalud van kavel G45 in de Noordoostpolder. Correspondentie van(maritiem) archeoloog Gerrit (G.D.) van der Heide vermeldt dat deze resten als 'zijnde van geen archeologische waarde' zijn opgegeven, maar er zijn wel enige schetsen van gemaakt. Er zijn geen objecten uit het wrak opgenomen in het Nationaal Scheepsarcheologisch Depot te Lelystad.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n",
+ "code": "ng45",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4046",
+ "lastdate": null,
+ "lastyear": "1250",
+ "lastyearend": "1850",
+ "lat": "52.7450280",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Emmeloord, Netherlands",
+ "lon": "5.7372430",
+ "modified_on": "2024-03-20 10:18:25",
+ "name": "NG45",
+ "type": "wreck"
+}

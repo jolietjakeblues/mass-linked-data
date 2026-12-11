@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Gouda strandde in oktober 1692 in een hevige storm bij Ameland Slechts 3 opvarenden werden gered. De rest waaronder kptz. Arnold Manard verdronk.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Manard, A.</td></tr><tr><th scope=\"row\">People on board</th><td>400</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><em>NIMH scheepsdocumentatie nr 309</em></li></ul></div>\n",
+ "code": "gouda-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-06-13 07:16:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1692",
+ "firstyearend": null,
+ "id": "3093",
+ "lastdate": null,
+ "lastyear": "1697",
+ "lastyearend": null,
+ "lat": "53.4816334",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ameland, Netherlands",
+ "lon": "5.6706934",
+ "modified_on": "2023-06-13 07:24:27",
+ "name": "Gouda",
+ "type": "wreck"
+}

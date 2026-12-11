@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>In 1949 kwam een melding binnen van een scheepswrak dwars in de sloot tussen de kavels H71 en H72 in de Noordoostpolder. In verband met de grote hoeveelheid andere nog te onderzoeken wrakken kon op korte termijn geen archeologische verkenning plaatsvinden. Dit geschiedde uiteindelijk in 1955, waarbij werd opgemerkt dat het waarschijnlijk een onder slagzij in de grond liggend vissersscheepje betrof. Daarna is het wrak pas in 1999 opnieuw onderzocht. Het middendeel was, afgezien van het vlak, volledig verwijderd door de aanleg van de kavelsloot. Doordat in het talud alleen de kimgang nog aanwezig was, kon moeilijk vastgesteld worden of het inderdaad om een vissersschip ging of toch een vrachtschip. De grootste lengte is 12 meter en de breedte is, gemeten in de sleuf, 2,4 meter. Dit keer werden ook enkele vondsten geborgen waaronder scherven rood aardewerk, een uienfles, fragmenten van een pijpenkopje en een incomplete tinnen lepel. De mogelijke ondergangsdatering, in de eerste helft van de 19de eeuw, is gebaseerd op het merk en de initialen bovenop de schroefdeksel van een gevonden tinnen boterpot. Na afloop van het onderzoek is de scheepsrest weer afgedekt.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-xs8-cvw7\">Opgravingsdocumentatie scheepswrak NH71/NH72</a></li></ul></div>\n",
+ "code": "nh71-nh72",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4055",
+ "lastdate": null,
+ "lastyear": "1800",
+ "lastyearend": "1850",
+ "lat": "52.7149610",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Emmeloord, Netherlands",
+ "lon": "5.7107200",
+ "modified_on": "2024-01-12 12:03:29",
+ "name": "NH71/NH72",
+ "type": "wreck"
+}

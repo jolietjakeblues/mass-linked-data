@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Op 12 mei 1915 vertrok <strong>de Oceaan</strong> met een lading mijnstutten van Figueira da Foz (Portugal) naar Cardiff.</p> <p>Het schip werd op 21 mei.1915 tijdens dichte mist- naar gissing 7 mijl ten noorden van Longships, Cornwall, (Lands End) - door het Engelse ss &ldquo;Voltaire&rdquo; overvaren. De Oceaan verdween binnen twee minuten naar de diepte. De bemanning werd door een sloep van de \"Voltaire\" opgepikt. De vrouw van de kapitein verdronk.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003348.png\" alt=\"De afbeelding toont een groep mensen op een vissersvaartuig\"> <figcaption class=\"img-description\">De opvarenden van de Oceaan in 1907. Op de eerste rij van links naar rechts kapitein/eigenaar Gerrit Mulder, zijn vrouw Alida Mulder-Mooi, met zoontje Jan Gerrit Mulder, (toen vijf maanden oud) en daarnaast waarschijnlijk stuurman Johannes T&ouml;nnis Bogeholt. De overige personen zijn onbekend. (foto: marhisdata)</figcaption> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Type: stalen gaffelschoener</p> <p>Eigenaar: Gerrit Mulder</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Mulder, Gerrit</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=4814\">marhisdata id 4814</a></li></ul></div>\n",
+ "code": "oceaan",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-09-26 12:45:39",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1899",
+ "firstyearend": null,
+ "id": "3006",
+ "lastdate": "1915-05-21",
+ "lastyear": "1915",
+ "lastyearend": null,
+ "lat": "50.0668684",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Longships, United Kingdom",
+ "lon": "-5.7468597",
+ "modified_on": "2025-07-18 16:59:25",
+ "name": "Oceaan",
+ "type": "wreck"
+}

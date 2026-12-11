@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 09.26 hours on 18 Feb 1940 the Ameland had just passed the Maasbank-buoy and was hit by a torpedo from U-10. She began to sink and the 48 crew members (3 of them injured) abandonded the ship. The master A. Kokk&eacute; returned to rescue the documents and the ship sank later by the stern.<br>The survivors were picked up by the Dutch merchant Montferland and were transferred to the tug Zwarte Zee. The wounded men were brought to Vlissingen and the crew was put ashore in Maassluis.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>A. Kokké</td></tr><tr><th scope=\"row\">People on board</th><td>48</td></tr><tr><th scope=\"row\">Length</th><td>387 &frac14; feet (118 m)</td></tr><tr><th scope=\"row\">Width</th><td>53 &frac14; feet (16.2 m)</td></tr><tr><th scope=\"row\">Draft</th><td>25 &frac12; feet (7.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>4536 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>marhisdata.nl<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=338\">id 338</a></li><li>Uboat.net<br /><a href=\"https://uboat.net/allies/merchants/ship/269.html\">U 10</a></li><li>Delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=Ameland&amp;cql%5B%5D=%28date+_gte_+%2218-02-1940%22%29&amp;cql%5B%5D=%28date+_lte_+%2201-04-1940%22%29&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bspatial%5D%5B%5D=Landelijk&amp;redirect=true&amp;sortfield=date&amp;page\">Volkskrkrant 19-2-1940</a></li></ul></div>\n",
+ "code": "ameland",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-02-09 09:33:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1930",
+ "firstyearend": null,
+ "id": "3050",
+ "lastdate": "1940-02-18",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "51.9328730",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Netherlands",
+ "lon": "3.0304094",
+ "modified_on": "2025-06-15 20:50:54",
+ "name": "Ameland",
+ "type": "wreck"
+}

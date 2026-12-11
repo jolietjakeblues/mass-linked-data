@@ -1,0 +1,27 @@
+{
+ "author": "Henry Keyter",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Krimpenwaard</em></strong> was wrecked in Algoa Bay in a south-easterly gale. When the ship grounded, its cargo of tin, sugar and coffee were also lost. Fortunately, no lives were lost during the event.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Kluit, Hendrik Pieter</td></tr><tr><th scope=\"row\">Length</th><td>132 feet (40.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>24 &frac12; feet (7.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>18 &frac14; feet (5.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>612 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>It is thought that the shipwreck lies beneath reclaimed land.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=15321\">marhisdata id 15321</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li><em>SAHRA Database</em></li><li>George Lourens Kiers<br /><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/George_Lourens_Kiers_-_Een_gestrand_barkschip_-_S.4069%28a%29_-_Het_Scheepvaartmuseum.jpg/640px-George_Lourens_Kiers_-_Een_gestrand_barkschip_-_S.4069%28a%29_-_Het_Scheepvaartmuseum.jpg\">Een Gestrand Barkschip</a></li></ul></div>\n",
+ "code": "krimpenerwaard",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-23 13:45:09",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1857",
+ "firstyearend": null,
+ "id": "3181",
+ "lastdate": "1867-08-12",
+ "lastyear": "1867",
+ "lastyearend": null,
+ "lat": "-33.9643965",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Near Baakens river mouth, Algoa Bay, South Africa",
+ "lon": "25.6321949",
+ "modified_on": "2025-06-16 20:05:32",
+ "name": "Krimpenerwaard",
+ "type": "wreck"
+}

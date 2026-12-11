@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 22.13 hours on 25 May 1941 the unescorted <em><strong>Wangi Wangi</strong></em> (Master Cornelius Schoen) was hit in the bow by one G7a torpedo from U-103 and sank by the bow after 25 minutes in fine weather about 90 miles southwest of Monrovia, Liberia. One Lascar fireman was lost. The master, 87 crew members and four passengers abandoned ship in a motorboat and a lifeboat, made landfall on the Cape Mount peninsula on 27 May and were taken to Robertsport, from where they were transported to Freetown. The survivors in one boat had been questioned by the Germans, provided the course to Monrovia and offered food and water, but this was declined.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Cornelis Schoen</td></tr><tr><th scope=\"row\">People on board</th><td>92</td></tr><tr><th scope=\"row\">Length</th><td>491 &frac12; feet (149.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>44 feet (13.4 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>7789 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=7176\">marhisdata id 7176</a></li><li><a href=\"https://www.uboat.net/allies/merchants/ship/948.html\">uboat.net</a></li></ul></div>\n",
+ "code": "wangi-wangi",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-12-30 15:12:40",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1927",
+ "firstyearend": null,
+ "id": "3216",
+ "lastdate": "1941-05-25",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "4.8255956",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": "-14.0303024",
+ "modified_on": "2025-06-16 20:28:15",
+ "name": "Wangi Wangi",
+ "type": "wreck"
+}

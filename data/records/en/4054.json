@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>In december 1959 kwam een melding binnen van een mogelijk scheepswrak op kavel H60 aan de Tarpanweg. In juni 1960 vond een verkenning plaats. Het bleek te gaan om het tamelijk complete wrak van een karveel gebouwd vaartuig, de zijden nog grotendeels in de bodem aanwezig, en oorspronkelijk gebruikt voor het vervoer van een lading huishoudelijk afval dan wel compost. In oktober 1972 werd een sleuf uitgegraven, ongeveer midscheeps dwars over de lengte van het schip, en werd een vijftal grote plasticzakken met compost gestoken ten behoeve van nader onderzoek van de compostlading.</p> <p><strong>Herverkenning</strong><br>Van 16 tot en met 22 mei 1989 vond een herverkenning van het wrak plaats. Hierbij werd opnieuw vondstmateriaal geborgen, waaronder een zestal muntjes. Het oudste herkenbare exemplaar dateerde uit 1766, de jongste drie exemplaren droegen allen het jaartal 1788. Nog iets jonger was een bakenloodje voorzien van het jaartal 1803, waardoor een ondergang wordt verondersteld ergens in de eerste helft van de 19de eeuw. Het scheepswrak is na de herverkenning weer met grond toegedekt.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-zu4-ysz5\">Opgravingsdocumentatie scheepswrak OH60</a></li></ul></div>\n",
+ "code": "oh60",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1775",
+ "firstyearend": "1800",
+ "id": "4054",
+ "lastdate": null,
+ "lastyear": "1800",
+ "lastyearend": "1850",
+ "lat": "52.5760990",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Swifterbant, Netherlands",
+ "lon": "5.6619630",
+ "modified_on": "2026-10-15 09:27:15",
+ "name": "OH60",
+ "type": "wreck"
+}

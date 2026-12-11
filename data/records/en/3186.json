@@ -1,0 +1,27 @@
+{
+ "author": "Henry Keyter",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Vrijheid</em> </strong>foundered some 24 miles from the Mbizane River after the vessel had sprung a leak, however the exact location of the wreck site is unknown. Fortunately, the entire crew was saved.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Nadort</td></tr><tr><th scope=\"row\">Tonnage</th><td>232 ton (116 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Jan de Haan<br /><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Brik%2C_Geschiedenis_der_scheepvaart%2C_Jan_de_Haan%2C_1875_-_1903.jpg/640px-Brik%2C_Geschiedenis_der_scheepvaart%2C_Jan_de_Haan%2C_1875_-_1903.jpg\">Brik, Geschiedenis der scheepvaart</a></li><li> La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives</a><br />SAHRA</li></ul></div>\n",
+ "code": "vrijheid",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-23 15:33:21",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "3186",
+ "lastdate": "1883-04-30",
+ "lastyear": "1883",
+ "lastyearend": null,
+ "lat": "-30.9115968",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Mbizane river, near Port Shepstone, South Africa",
+ "lon": "30.3626463",
+ "modified_on": "2025-08-14 12:57:54",
+ "name": "Vrijheid",
+ "type": "wreck"
+}

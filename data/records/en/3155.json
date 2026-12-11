@@ -1,0 +1,27 @@
+{
+ "author": "Henry Keyter",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Juno</em></strong> was wrecked on a voyage from Banyuwangi to Dordrecht while carrying a cargo of coffee, sugar, tin and rattans. She was sailing in dense fog directly below the point of Cape Agulhas when she wrecked. Sadly, five passengers drowned during the incident.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>W J Chevalier</td></tr><tr><th scope=\"row\">Tonnage</th><td>700 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Some artefacts from the <em>Juno</em> are on display at the Shipwreck Museum in Bredasdorp. It has been reported that there are also artefacts from this wreck in a private collection, however, this work was not done under permit.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li>Vleggeert Nico<br /><a href=\"https://www.wrecksite.eu/wreck.aspx?233260\">SV Juno (+1852)</a></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=13593\">marhisdata id 13593</a></li></ul></div>\n",
+ "code": "juno-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-16 09:58:24",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1842",
+ "firstyearend": null,
+ "id": "3155",
+ "lastdate": "1852-03-02",
+ "lastyear": "1852",
+ "lastyearend": null,
+ "lat": "-34.8339000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cape Agulhas, Western Cape, South Africa",
+ "lon": "20.0124000",
+ "modified_on": "2025-06-16 19:13:39",
+ "name": "Juno",
+ "type": "wreck"
+}

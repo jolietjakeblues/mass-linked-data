@@ -1,0 +1,27 @@
+{
+ "author": "Henry Keyter",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>The Hollandia</strong></em> was a 3 mast barque traveling from Mauritius to New York with a cargo of sugar. The vessel was lost during this journey but the exact location of the wreck site is not known.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>M.A. Jansen</td></tr><tr><th scope=\"row\">People on board</th><td>11</td></tr><tr><th scope=\"row\">Length</th><td>86 feet (26.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>14 &frac34; feet (4.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>8 &frac12; feet (2.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>459 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Jan Lettens<br /><a href=\"https://www.wrecksite.eu/wreck.aspx?224580\">SV Hollandia (+1891)</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives</a><br />Cape Town: South African Heritage Resources Agency</li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=Hollandia&amp;cql%5B%5D=%28date+_gte_+%2227-05-1891%22%29&amp;cql%5B%5D=%28date+_lte_+%2215-07-1891%22%29&amp;redirect=true&amp;sortfield=date&amp;page=4&amp;facets%5Btype%5D%5B%5D=artikel&amp;identifier=ddd:010146687:mpeg21\">Algemeen Handelsblad (24-6-1891)</a></li><li>Willem Hendrik Eickelberg<br /><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Willem_Hendrik_Eickelberg_-_Study_of_the_Dutch_Barque.jpg/640px-Willem_Hendrik_Eickelberg_-_Study_of_the_Dutch_Barque.jpg\">Study of the Dutch Barque</a></li></ul></div>\n",
+ "code": "hollandia-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-23 15:50:32",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1858",
+ "firstyearend": null,
+ "id": "3190",
+ "lastdate": "1891-05-27",
+ "lastyear": "1891",
+ "lastyearend": null,
+ "lat": "-35.1090409",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Off the coast of Simonstown , South Africa",
+ "lon": "18.0116370",
+ "modified_on": "2025-07-25 13:03:55",
+ "name": "Hollandia",
+ "type": "wreck"
+}

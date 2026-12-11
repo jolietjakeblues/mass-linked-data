@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Hoop </em></strong>commenced her last long voyage on 15 December 1783, when it was sent back to the Cape. It arrived in Table Bay in the second half of April, but was found to be in a bad state and it came to light that the cargo had become damaged due to the intake of seawater and mechanical damage from sailing the rough seas. Some cargo was even missing, the value of which exceeded the VOC&rsquo;s set limit of acceptable losses, the cost of which had to be borne by Captain Sijbrand Sax and the first officer.</p> <p>Then, in the early morning of 8 June 1784, the ship was pushed into Table Bay by &ldquo;strong currents and a heavy western swell&rdquo; (Belder 2018: 16), positioning the vessel in between Robben Island and Lion&rsquo;s Head. With the absence of wind, the vessel was pushed further and further towards the shore. Captain Sax ordered the dropping of three anchors, but all three anchors were lost, while the vessel had meanwhile already hit a rock on which one of the anchor ropes had snapped. The Hoop was then driven onto the rocks near Mouille Point and was smashed to pieces. All but one crewman managed to get off safely.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Tonnage</th><td>800 ton (400 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/10803/file/NL-HaNA_1.04.02_10803_0101?eadID=1.04.02&amp;unitID=10803&amp;query=\">Dagregister Kaap, 8-7-1784</a></li></ul></div>\n",
+ "code": "hoop-3",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-23 14:43:38",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1772",
+ "firstyearend": null,
+ "id": "3170",
+ "lastdate": null,
+ "lastyear": "1784",
+ "lastyearend": null,
+ "lat": "-33.8987155",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Mouille point, Cape town, South Africa",
+ "lon": "18.4081080",
+ "modified_on": "2025-07-25 12:53:32",
+ "name": "Hoop",
+ "type": "wreck"
+}

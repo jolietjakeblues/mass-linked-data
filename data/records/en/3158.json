@@ -1,0 +1,27 @@
+{
+ "author": "Henry Keyter",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>The <em><strong>Schapenjacht</strong></em> was a wooden ship that was constructed in the Cape and was wrecked by a north-westerly gale on Robben Island.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The ship was completely dismantled after it wrecked.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.dbnl.org/tekst/rieb001dagv02_01/rieb001dagv02_01_0009.php?q=Schapenjacht#hl2\">Dagverhaal Jan van Riebeeck</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives</a><br />Cape Town: South African Heritage Resources Agency</li></ul></div>\n",
+ "code": "schapenjacht",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-26 18:50:59",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1660",
+ "firstyearend": null,
+ "id": "3158",
+ "lastdate": "1660-08-01",
+ "lastyear": "1660",
+ "lastyearend": null,
+ "lat": "-33.8023811",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Robben Island, South Africa",
+ "lon": "18.3565701",
+ "modified_on": "2025-06-16 19:17:02",
+ "name": "Schapenjacht",
+ "type": "wreck"
+}

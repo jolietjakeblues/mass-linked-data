@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Het motorschip <strong>Alioth</strong> was op 21 mei 1942 vertrokken van Birkenhead (Liverpool UK) naar Kaapstad met oorlogsmaterieel. Als onderdeel van het Britse konvooi OS 29.</p> <p>Op de Atlantische Oceaan (ca. 850 mijl van de west Afrikaanse kust) was het konvooi zeer verspreid. Op 10 juni werd de Alioth bij zonsondergang door de Italiaanse onderzee&euml;r <em>Leonardo da Vinci </em>aangevallen<em>.&nbsp;</em> Ze werd bestookt met drie torpedo's die alle doel misten. Omdat de Alioth bijdraaide en recht op de Da Vinci af koerste, brak deze de aanval af. In de nacht van de 11e juni hervatte de Da Vinci de aanval en wist de Alioth met een torpedo te stoppen. Met het boordkanon werd de Alioth vervolgens tot zinken gebracht.</p> <p>De bemanning wist zich te redden in twee reddingboten. De overlevenden bereikten na 10 dagen Freetown in Liberia.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: Deutsche Werft AG Hamburg</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Dik,K.E.</td></tr><tr><th scope=\"row\">People on board</th><td>36</td></tr><tr><th scope=\"row\">Length</th><td>451 &frac12; feet (137.6 m)</td></tr><tr><th scope=\"row\">Width</th><td>58 &frac34; feet (17.9 m)</td></tr><tr><th scope=\"row\">Draft</th><td>35 feet (10.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>3246 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=253\">marhisdata id 253</a></li><li><a href=\"https://www.marina.difesa.it/noi-siamo-la-marina/mezzi/mezzi-storici/Pagine/Smg/marconi_01_vinci.aspx\">Leonardo da Vinci</a></li><li><a href=\"https://www.oorlogsbronnen.nl/thema/Scheepsramp%20Alioth\">de scheepsramp met de Alioth</a></li></ul></div>\n",
+ "code": "alioth",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-07-12 12:00:06",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1937",
+ "firstyearend": null,
+ "id": "3108",
+ "lastdate": "1942-06-11",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "1.1660368",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": "-17.0251222",
+ "modified_on": "2025-06-15 21:24:03",
+ "name": "Alioth",
+ "type": "wreck"
+}

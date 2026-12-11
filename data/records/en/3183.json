@@ -1,0 +1,27 @@
+{
+ "author": "Henry Keyter",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Petronella</em> </strong>came into service as the <em>Trijntrje Fenna</em> in 1854. She was sold three times. Finally, in 1863, she was sold with the new name Petronella.</p> <p>At the time that she wrecked, the <em>Petronella</em> was traveling from Macassar to the Netherlands. According to a telegram from Port Elizabeth, dated July 16, 1878: The <em>Petronella</em> had entered Algoa Bay with a clean deck and some damage after having endured a heavy storm on June 19th.</p> <p>In a heavy storm, which was unusual for the time of year, the <em>Petronella</em> was knocked off its anchors and become a wreck.&nbsp;Fortunately, no lives were lost during the incident.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Type: 3 mast bark</p> <p>Built: Willem &amp; Jan Hoogendijk &amp; Co., Capelle aan den IJssel,</p> <p>Owner 1: partenrederij, Rotterdam<br>Owner 2: Partenrederij onder boekhouderschap Arend Kuyper van Harpen en Egberts Sanders Amsterdam (1863-69)<br>Owner 3: R.F.P. Victor, Amsterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>W De Jong</td></tr><tr><th scope=\"row\">Length</th><td>119 &frac12; feet (36.4 m)</td></tr><tr><th scope=\"row\">Width</th><td>24 feet (7.3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>585 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><em>SAHRA Database</em></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=14783\">marhisdata id 14783</a></li><li>Willem Hendrik Eickelberg<br /><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Willem_Hendrik_Eickelberg_-_Study_of_the_Dutch_Barque.jpg/640px-Willem_Hendrik_Eickelberg_-_Study_of_the_Dutch_Barque.jpg\">Study of the Dutch Barque</a></li></ul></div>\n",
+ "code": "petronella-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2024-02-09 14:37:17",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1854",
+ "firstyearend": null,
+ "id": "3183",
+ "lastdate": "1878-07-16",
+ "lastyear": "1878",
+ "lastyearend": null,
+ "lat": "-33.8997808",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Algoa Bay, Eastern Cape, South Africa",
+ "lon": "25.6813108",
+ "modified_on": "2025-06-16 20:06:27",
+ "name": "Petronella",
+ "type": "wreck"
+}

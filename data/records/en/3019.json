@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong>J<em>ohanna Maria</em> (<em>Ida Aleida</em>)</strong> had four names and five ownership changes in its long existence. She was sold for the last time in 1817 and rebaptized as <em>Ida Aleida</em>.</p> <p>She left Texel for Batavia on September 21. There, in addition to the usual cargo (coffee, rice, etc.), she also took on board a collection of art treasures and a collection of plants and seeds for the University of Leiden.</p> <p>The return journey went well until the <em>Ida Aleida</em> was beset by a heavy storm off Algoa Bay in South Africa on 2 November 1818.The rudder was broken and the ship was taking on water. Eventually, the captain was forced to throw some bags of rice and 7 cannons overboard to help the ship reach a harbour for repairs.</p> <p>Captain Sipkes wanted to visit Simon's Bay to carry out the necessary repairs there. On the 10th of November, the ship passed Cape Hangklip with a strong wind.</p> <p>The ship sailed into False Bay and in his report, the captain stated that he mistook Muizenberg for the corner of Simon&rsquo;s Bay. Before he had a chance to correct the course of the ship, it beached. They tried to save the vessel, but the anchors dragged, further damaging the poop deck and resulting in the ship taking on more water. The captain and crew abandoned ship in small boats. Fortunately, there were no casualties.</p> <p>Over the following few days, attempts were made to salvage some of the cargo, which was valued at &pound;80 000, but these attempts were largely unsuccessful due to the dangerous sea conditions. After a short time, the wreck settled well into the sand and the ship was completely covered at high tide.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The <em>Ida Aleida</em> was originally called <em>Johanna Maria</em>, then <em>Ceres</em> (1813), <em>Three Friends</em> (1814) and finally <em>Lady Ida Aleida</em> (1817-1818).</p> <p>The ship was built in Amsterdam and had the following owners:</p> <p><br>Owner 1: Dirk Luden, Amsterdam (1783-1801)<br>Owner 2: Hendrik Lambertus Laurin, Amsterdam (1801-1813)<br>Owner 3: Jan van Heukelen Franszn. Amsterdam (1813-1817)<br>Owner 4: J. Van den Bosch (4/12th part), J.H. Bagman &amp; Son (1/12th part), J.W. Bagman (1/12th part), Roll &amp; Co. (1/12th part), C.J. Nieuwenhuijs (1/12th part)</p> <p>The <em>Ida Aleida</em> also reportedly was mounted with 8 guns (1800)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Klaas Sipkes</td></tr><tr><th scope=\"row\">Length</th><td>128 feet (39 m)</td></tr><tr><th scope=\"row\">Width</th><td>32 &frac14; feet (9.8 m)</td></tr><tr><th scope=\"row\">Draft</th><td>15 &frac34; feet (4.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>486 ton (243 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Work was undertaken by Gavin Clackworthy to try and locate the wreck site and map it. Despite numerous years of searching for the site and finding a possible location, it appears that he was unable to do enough work on the site to positively identify the wreck. It is currently thought that the wreck is situated opposite the St James Tidal pool in Kalk Bay, but this is contentious. Sand overburden and bad conditions meant that very little was uncovered that could be identified as a shipwreck.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip?id=10652\">Marhisdata ID 10652</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=Baai+Fals&amp;facets%5Bperiode%5D%5B%5D=1%7C19e_eeuw%7C1810-1819%7C&amp;facets%5BspatialCreation%5D%5B%5D=Rotterdam&amp;sortfield=date&amp;identifier=ddd:010976406:mpeg21:a0017&amp;resultsidentifier=ddd:010976406:mpe\">Rotterdamsche Courant(28-1-1819)</a></li><li><em>SAHRA Database</em></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li></ul></div>\n",
+ "code": "ida-aleida",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-10-21 11:32:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1783",
+ "firstyearend": null,
+ "id": "3019",
+ "lastdate": "1818-11-10",
+ "lastyear": "1818",
+ "lastyearend": null,
+ "lat": "-34.1186000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Near St James Tidal Pool, Kalk bay, South Africa",
+ "lon": "18.4583600",
+ "modified_on": "2025-07-18 17:02:30",
+ "name": "Ida Aleida",
+ "type": "wreck"
+}

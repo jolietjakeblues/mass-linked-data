@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>' HNL MS Wassenaar '&nbsp;</strong></em>was a ship of the line built for the French Imperial Navy. The original intended name was l'Audacieux (boldness). After the fall of Napoleon's Empire, the ship, which was under construction, was transferred to the Royal Netherlands Navy. In 1816, the ship was completed and entered service with the newly established Royal Netherlands Navy under the name HNLMS Wassenaar.<br>She served in the Mediterranean, among other places.</p> <p><strong>Java War Troop Transport</strong><br>On January 12, 1827, the Wassenaar departed for Java together with HNLMS Waterloo and HNLMS Zeeuw as a troop transport. There were 668 soldiers on board the Wassenaar (a volunteer battalion).</p> <p>The Netherlands had regained its 'possessions' in the Indies from Great Britain following the fall of Napoleon. From the time of the return, Dutch 'possessions' were expanded through constant wars throughout the entire 19th century. In 1825, an uprising broke out in central Java. Under the inspiring leadership of the Islamic Prince Diponegoro, large parts of Java were liberated.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003420.jpg?modifiedon=1705654485\" alt=\"\"> <div class=\"img-source\">Nationaal Reddingmuseum Dorus Rijkers</div> <figcaption class=\"img-description\">schilderij The National Lifeboat Museum Dorus Rijkers, Den Helder</figcaption> </figure> <p>The tide turned when KNIL General de Kock gained access to fresh troops brought in aboard the Waterloo and the Zeeuw. The war ended with the capture of Diponegoro in 1830</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Laurens Louis Spengler</td></tr><tr><th scope=\"row\">People on board</th><td>255</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://nl.wikipedia.org/wiki/Zr.Ms._Wassenaar_(1816)\">Zr.Ms._Wassenaar</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?facets%5Bperiode%5D%5B%5D=2%7C19e_eeuw%7C1820-1829%7C1827%7C&amp;facets%5Btype%5D%5B%5D=artikel&amp;query=Wassenaar&amp;coll=ddd&amp;sortfield=date&amp;page=2&amp;identifier=ddd:010517434:mpeg21:p002&amp;resultsidentifier=ddd:010517434:mpe\">Opregte Haarlemsche Courant      18-01-1827</a></li><li>Stapel, Henk<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000318.pdf\">Tweeluik De Wassenaar</a></li></ul></div>\n",
+ "code": "wassenaar-zr-ms",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-01-14 11:55:09",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1812",
+ "firstyearend": null,
+ "id": "3043",
+ "lastdate": "1827-01-16",
+ "lastyear": "1827",
+ "lastyearend": null,
+ "lat": "52.6697095",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Buitenbank, Bergen aan Zee, Netherlands",
+ "lon": "4.6133253",
+ "modified_on": "2026-05-19 11:14:18",
+ "name": "Wassenaar Zr. Ms.",
+ "type": "wreck"
+}

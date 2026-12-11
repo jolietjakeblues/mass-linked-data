@@ -1,0 +1,27 @@
+{
+ "author": "Amber Krooder",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De boomstamboot van <em><strong>Nieuwegein</strong></em> is aangetroffen in de bagger/slib in een wiel van de Lek bij Klaphek (Utrecht).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Het vaartuig is ruim 4,5 meter lang en heeft een breedte van 58-60 centimeter. Op basis van dendrologisch onderzoek is vastgesteld dat de boomstamboot gemaakt is van een uitheemse boomsoort, namelijk &ldquo;een tropische houtsoort, de houtsoort doet aan mahonie hout denken.&rdquo;</p> <p>Wat opmerkelijk is aan dit exemplaar is dat de zowel de voor- als achtereinde van de boot bedekt zijn met metalen platen (mogelijk van lood) en zijn vastgemaakt met vierkante hand gesmede spijkers.</p> <p>Gevonden op 6 oktober 1991 door de heer N.A. van Zuilen,<br>de vrij verse bagger bij het wiel bij de IJsseldam bij het&nbsp;Klaphek. Dit wiel is volgens H.J.A. Berendsen: De genese van het landschap in<br>het zuiden van de provincie Utrecht, 1982 blz. 208-209 mogelijk in 1374 of in&nbsp;1672 ontstaan.</p> <p>De linker en rechter bovenkant was op twee plaatsen verbonden met een plankje, waarvan de steunen nog aanwezig waren.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>4 &frac12; feet (1.4 m)</td></tr><tr><th scope=\"row\">Width</th><td>0 &frac34; feet (0.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-z5y-84kg\">Opgravingsdocumentatie scheepswrak Nieuwegein</a></li></ul></div>\n",
+ "code": "nieuwegein",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-05-31 20:30:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "3077",
+ "lastdate": null,
+ "lastyear": "1500",
+ "lastyearend": "1600",
+ "lat": "51.9743191",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ijsselstein Klaphek, Netherlands",
+ "lon": "4.9852378",
+ "modified_on": "2025-06-15 21:06:17",
+ "name": "Nieuwegein",
+ "type": "wreck"
+}

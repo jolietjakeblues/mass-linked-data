@@ -1,0 +1,27 @@
+{
+ "author": "Amber Krooder",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De boomstamboot van Molenaarsgraaf is aangetroffen in een gebied met hogere stroomruggen die er ten tijde van de ondergang aanwezig waren en mogelijk nog steeds deels zichtbaar/aanwezig zijn.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>In Molenaarsgraaf is door het Rijksmuseum van Oudheden een fragment van een boomstamboot aangetroffen die dateert uit de periode 2500-2400 voor Christus. Het fragment is 2,35 meter lang en 45 centimeter breed.</p> <p>Het fragment is opgegraven:</p> <p>Louwe Kooijmans, L.P.<br>Titel:&nbsp;Molenaarsgraaf, p. 123<br>Jaar:1966<br>Reeks:Bulletin van de (Koninklijke) Nederlandse Oudheidkundige</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>2 &frac14; feet (0.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>0 &frac34; feet (0.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div lang=\"nl\"><p>De boot is later verplaatst naar Ketelhaven.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://historiek.net/van-boom-tot-boot-boten-uit-de-prehistorie/128145/\">Van boom tot boot – Boten uit de prehistorie</a></li></ul></div>\n",
+ "code": "molenaarsgraaf",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-05-31 19:15:07",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-2500",
+ "firstyearend": null,
+ "id": "3076",
+ "lastdate": null,
+ "lastyear": "-2000",
+ "lastyearend": "2000",
+ "lat": "51.8672488",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Molenaarsgraaf, Netherlands",
+ "lon": "4.8495187",
+ "modified_on": "2025-06-15 21:06:01",
+ "name": "Molenaarsgraaf",
+ "type": "wreck"
+}

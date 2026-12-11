@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Left Durban November 17th, 11.00 hour, to England, via Suez Canal. Ship was loaded with 7091 tons of general cargo, like: platinum, copper, copper ore, tabacco, tea and brown sugar. On December 21st, commodore signalled an air attack had to be expected, so the guns were manned and fire was opened.<br>At 16.55 hour Alpherat was hit by a bomb near SB bridge. An explosion occured in hold II and water entered the hold. Watertight doors had to be closed but also water poured into hold I.</p> <p>The 23 passengers were ordered to prepare for leaving the ship. Despite pumping, the water in hold I and II was still raising. The ship held position in the convoy.</p> <p>On 17.25 hour it was clear the ship could not be kept afloat any longer and the speed was reduced. After being stopped, all the 23 passengers and the crew of 65 left the ship and waited at a save distance of the vessel. After being picked up by an escort vessel they stayed near the sinking ship so they were aware the ship broke in two and sank on 19.10 hour.</p> <p>The Alpherat sank 150 miles east of Malta, position 35&ordm;20' N and 14&ordm;04' E. All passengers an crew members were brought in safety by one or more escort vessels.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan Lucas</td></tr><tr><th scope=\"row\">Length</th><td>423 &frac12; feet (129.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>52 &frac14; feet (15.9 m)</td></tr><tr><th scope=\"row\">Draft</th><td>29 &frac12; feet (9 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>5659 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip?id=294\">marhisdata id 294</a></li><li>Haersolte, J.W.J. van (ed) (1947)<br /><em>Scheepsrampen in  oorlogstijd ,nr. 287</em><br />Amsterdam, J.F. Duwaer en zonen</li></ul></div>\n",
+ "code": "alpherat",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-07-24 17:21:48",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1928",
+ "firstyearend": null,
+ "id": "3111",
+ "lastdate": "1943-12-21",
+ "lastyear": "1943",
+ "lastyearend": null,
+ "lat": "35.2000000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Middellandse Zee t.z.o. van Malta",
+ "lon": "14.4000000",
+ "modified_on": "2025-08-20 10:17:24",
+ "name": "Alpherat",
+ "type": "wreck"
+}

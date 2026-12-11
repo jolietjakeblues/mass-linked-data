@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>In 1952 werd melding gedaan van een 'fragment van een scheepswrak' op kavel G98 in de Noordoostpolder. Na verkenning in datzelfde jaar werd het echter beschouwd als van geen belang en werd geadviseerd tot verwijdering. Er zijn geen vondsten in het Nationaal Scheepsarcheologisch Depot te Lelystad opgenomen.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-xfe-smq5\">Opgravingsdocumentatie scheepswrak NG98</a></li></ul></div>\n",
+ "code": "ng98",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4050",
+ "lastdate": null,
+ "lastyear": "1250",
+ "lastyearend": "1900",
+ "lat": "52.7151910",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Emmeloord, Netherlands",
+ "lon": "5.7436490",
+ "modified_on": "2024-03-20 10:17:10",
+ "name": "NG98",
+ "type": "wreck"
+}

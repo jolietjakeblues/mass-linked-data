@@ -1,0 +1,27 @@
+{
+ "author": "Henry Keyter",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><strong>The <em>Timor</em></strong> was headed from Batavia to Rotterdam while transporting 63 750 lbs of tin, 734 sugar cannisters, 1461 rattan bundles and 617 coffee bags.</p> <p>The <em>Timor</em> wrecked in a south easterly wind after missing her stays. The captain had ordered a depth sounding the prior evening, which gave a depth reading of 45m, after the wind changed direction during the evening. No further depth readings were taken before the ship grounded the following morning. Luckily, the crew abandoned ship on life rafts once the vessel had started taking on water.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>J.T. Agema</td></tr><tr><th scope=\"row\">Tonnage</th><td>441 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck and her cargo were sold for &pound;570 at an auction. A total of 117 bags of coffee were salvaged along with some of the ship's equipment. About 110 blocks of tin were also recovered from the wreck site.</p> <p>A survey in 1992 did not find significant wreckage that could be positively linked to the <em>Timor</em>. Some brass nails and ballast blocks as well as tin ingots that have been salvaged from the area do suggest the location of the <em>Timor</em> wreck site.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=8084\">Marhisdata ID 8084</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li>Allen Tony<br /><a href=\"https://wrecksite.eu/wreck.aspx?305678\">SV Timor (+1856)</a></li><li>George Lourens Kiers<br /><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/George_Lourens_Kiers_-_Een_gestrand_barkschip_-_S.4069%28a%29_-_Het_Scheepvaartmuseum.jpg/640px-George_Lourens_Kiers_-_Een_gestrand_barkschip_-_S.4069%28a%29_-_Het_Scheepvaartmuseum.jpg\">Een Gestrand Barkschip</a></li></ul></div>\n",
+ "code": "timor-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-22 23:59:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1840",
+ "firstyearend": null,
+ "id": "3156",
+ "lastdate": "1856-12-22",
+ "lastyear": "1856",
+ "lastyearend": null,
+ "lat": "-33.8317407",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Whale rock, Robben Island, South Africa",
+ "lon": "18.3863202",
+ "modified_on": "2025-07-25 12:47:22",
+ "name": "Timor",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><em><strong>De Ootmarsum</strong></em> was samen met <em><strong>de Trompenberg</strong></em> op weg van Penarth (bij Cardiff) naar Las Palmas, In het Engelse kanaal werden ze aangehouden door de Duitse onderzee&euml;r <em><strong>UC 66</strong></em>, en vervolgens met explosieven tot zinken gebracht. De 23 opvarenden verlieten het schip en konden op &eacute;&eacute;n persoon na gered worden.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: Wm. Gray &amp; Co. Ltd., West Hartlepool (UK)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>23</td></tr><tr><th scope=\"row\">Length</th><td>281 &frac12; feet (85.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>42 &frac34; feet (13 m)</td></tr><tr><th scope=\"row\">Draft</th><td>19 feet (5.8 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2313 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=4922\">marhisdata id 922</a></li><li><a href=\"https://uboat.net/wwi/ships_hit/4565.html\">UC66, hit by</a></li></ul></div>\n",
+ "code": "ootmarsum-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-09-27 10:39:33",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1900",
+ "firstyearend": null,
+ "id": "3007",
+ "lastdate": "1917-02-17",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "49.1520523",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "English Channel",
+ "lon": "-6.2836203",
+ "modified_on": "2022-09-27 10:49:58",
+ "name": "Ootmarsum",
+ "type": "wreck"
+}

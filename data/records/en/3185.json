@@ -1,0 +1,27 @@
+{
+ "author": "Henry Keyter",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The&nbsp;<strong><em>Zambesi</em> </strong>was in quarantine at the time that she wrecked. The vessel parted from her anchor cables in a strong easterly wind and wrecked. Fortunately, no lives were lost during the incident.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>There is some uncertainty about the exact tonnage of the vessel, though it may have been 131 tons.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Schlomer</td></tr><tr><th scope=\"row\">Length</th><td>86 feet (26.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>14 &frac34; feet (4.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>8 &frac12; feet (2.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>137 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stories and Archives [Unpublished]</em></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=18184\">marhisdata id18184</a></li><li>Rijksmuseum<br /><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Scheepsmodel_van_de_schoener_Banka_Model_van_de_schoener_Banka%2C_NG-NM-4161.jpg/640px-Scheepsmodel_van_de_schoener_Banka_Model_van_de_schoener_Banka%2C_NG-NM-4161.jpg\">Scheepsmodel van de schoener BankaModel van de schoener Bank</a></li><li><em>SAHRA Database</em></li></ul></div>\n",
+ "code": "zambesi",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-23 00:35:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1869",
+ "firstyearend": null,
+ "id": "3185",
+ "lastdate": "1882-12-10",
+ "lastyear": "1882",
+ "lastyearend": null,
+ "lat": "-29.8680000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Back Beach, Durban, South Africa",
+ "lon": "31.0493000",
+ "modified_on": "2025-06-16 20:08:06",
+ "name": "Zambesi",
+ "type": "wreck"
+}

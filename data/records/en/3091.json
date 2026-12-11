@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The remains of two medieval merchant vessels, known as cogs, were discovered over the summer in Varberg in Sweden during an archaeological excavation.</p> <p>Analyses show that the ships were built outside of Scandinavia in the mid-14th century.</p> <p>The cogs were discovered by a team from Arkeologerna, which is part of the National Historical Museums of Sweden, during the construction of a railway tunnel in the town of Varberg.</p> <p>Elisabet Schager, archaeologist and project leader of the excavation, with The Archaeologists, part of the National Historical Museums of Sweden, says:</p> <p>&ldquo;<em>These wrecks are a very special discovery, both in Sweden and abroad, so it has been fantastic to find them. Before these two wrecks were discovered, only 7 other cogs were known in Sweden, and only around 30 are known in the whole of Europe.&rdquo;</em></p> <p><strong>Dimensions<br></strong>Consists of the nearly complete port side that is about 20.5 meters long and 5 meters wide.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003493.png\" alt=\"The image shows a cog. It includes various views and details of this type of ship.\"> <div class=\"img-source\">RCE WB</div> </figure> <p><strong>Construction details<br></strong>Several construction details were noted during the excavation of the wrecks, all of which are characteristics identifiable with traditional cog construction.<br>For example, the bottom strakes of the vessels were built in the carvel style, while the sides are built in the more traditional clinker style. Furthermore, the caulking between the strakes was made with moss and secured with lathes.</p> <p>Also, the decks were supported with bulky crossbeams which stuck out the sides of the hull.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p><strong>Dating<br></strong>The first dendrochronological (tree-ring dating) samples show that Varbergskoggen 1 was constructed with lumber felled after 1346 AD in what is now the Netherlands, Belgium, and north-eastern France.</p> <p>Suggesting a Dutch or low country origin of the Varbergskoggen 1.</p> <p><strong>About the project</strong></p> <p>Since 2019 the Swedish Transport Administration has been overseeing the construction of a railway tunnel below Varberg. Arkeologerna, SHM (The Archaeologists, National Historical Museums of Sweden) have led the archaeological investigation and excavation of the area affected by the construction, in cooperation with archaeologists from Halland Museum of Cultural History as a partner. It was during this project, in the spring of 2022, that the wrecks of the two cogs were discovered.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00003458.jpg\" alt=\"The image shows a tapestry with a ship\"> <div class=\"img-source\">Museum Het Valkhof</div> </figure> <p><strong>Cog<br></strong>Cogs were medieval single-masted transport vessels that are often associated with the Hanseatic League but were also used across the whole of Northern Europe. Often seen as the successor the Viking Age Knarr, cogs were designed to maximize cargo space.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003494.jpg\" alt=\"photo of four sailing ships sailing in a row on the water\"> <div class=\"img-source\">Stichting Kamper Kogge</div> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p><strong>Artifacts</strong><br>Archaeologists have also discovered a variety of fascinating artifacts in the wrecks, such as leather shoes and wood and ceramic housewares. A rare cache of ship equipment and reserve parts were discovered aboard Varbergskoggen 1.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Arkeologerna, Elisabet Schager<br /><a href=\"https://arkeologerna.com/two-unique-medieval-shipwrecks-discovered-in-sweden/\">Two unique medieval shipwrecks discovered in Sweden</a></li></ul></div>\n",
+ "code": "varberg-cog-1",
+ "country": "Sweden",
+ "countrycode": "SE",
+ "created_on": "2023-04-22 09:12:53",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1345",
+ "firstyearend": null,
+ "id": "3091",
+ "lastdate": null,
+ "lastyear": "1360",
+ "lastyearend": null,
+ "lat": "57.1103885",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Varberg, Sweden",
+ "lon": "12.2437625",
+ "modified_on": "2025-07-18 20:55:07",
+ "name": "Varberg Cog 1",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The&nbsp;<strong><em>Willem de Zwijger</em></strong> was on a return trip from Batavia to the Netherlands with a cargo of hides, wool, spermaceti, aloes and sugar. The vessel never reached her destination, however, as she wrecked at Martha's Point with no loss of life.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Willem Lodewijk van den Dries</td></tr><tr><th scope=\"row\">Tonnage</th><td>753 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>It has been reported that numerous salvage operations took place, the main one of which was undertaken in 1978 when most of the cargo was salvaged. The salvaging was not done under permit and not much is known about the site. There were six guns removed from the wreck and some bronze carronades.</p> <p>There are cannons and the ship&rsquo;s figurehead on display at the Shipwreck Museum in Bredasdorp, Western Cape.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003803.jpg\" alt=\"A photo of a large iron mortar\"> <figcaption class=\"img-description\">A mortar from the Willem de Zwyger</figcaption> </figure></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=9453\">marhisdata id 9453</a></li><li><em>SAHRA Database</em></li></ul></div>\n",
+ "code": "willem-de-zwijger",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-23 16:37:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1857",
+ "firstyearend": null,
+ "id": "3157",
+ "lastdate": "1863-03-30",
+ "lastyear": "1863",
+ "lastyearend": null,
+ "lat": "-34.6111000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Marthas Point, Arniston, South Africa",
+ "lon": "20.3311000",
+ "modified_on": "2025-07-25 12:48:39",
+ "name": "Willem de Zwijger",
+ "type": "wreck"
+}

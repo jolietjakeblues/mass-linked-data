@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On 16 March 1941 U-106 was chasing convoy SL-68, when the unescorted Almkerkcrossed the path of convoy and the U-boat. The ship was hit near the bridge by two torpedoes fired from a distance of about 500 metres at 16.36 and 16.37 hours. The ship sank by the stern within 15 minutes after the crew of 62 men and four passengers abandoned ship in two lifeboats, witnessed by the ships of convoy. The 31 occupants in the port lifeboat were picked up by the British steam merchant Martand on 18 March and landed in Liverpool on 3 April. The starboard boat with 31 crew members and the four passengers made landfall near Conakry, French Guinea. They were briefly interned by the Vichy French authorities, but then allowed to proceed in their lifeboat and arrived in Freetown on 30 March.</p> <p>SL 68 lost six ships torpedoed by U-105 and U-106 in March 1941</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Romijn Ary</td></tr><tr><th scope=\"row\">People on board</th><td>66</td></tr><tr><th scope=\"row\">Length</th><td>460 feet (140.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>60 feet (18.3 m)</td></tr><tr><th scope=\"row\">Draft</th><td>27 &frac14; feet (8.3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>6609 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://uboat.net/allies/merchants/ship/821.html\">uboat.net</a></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=278\">marhisdata id 278</a></li><li>Haersolte, J.W.J. van (ed) (1947)<br /><em>Scheepsrampen in  oorlogstijd ,nr. 80</em></li></ul></div>\n",
+ "code": "almkerk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-07-24 16:17:08",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1934",
+ "firstyearend": null,
+ "id": "3110",
+ "lastdate": "1941-03-16",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "13.4623957",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": "-20.3718210",
+ "modified_on": "2025-07-18 20:59:11",
+ "name": "Almkerk",
+ "type": "wreck"
+}

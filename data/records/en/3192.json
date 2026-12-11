@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>In de Tweede Wereldoorlog bleef de <strong><em>Antares</em></strong> met de eigenaar onder Duits toezicht varen. Op 2 juni 1942, onderweg van Zweden naar Nederland, in de Store Belt bij Traneker Lichtschip (Denemarken) op een mijn gelopen en gezonken in pos. 54.58.N. - 10.57.O. <br><br>Een bemanningslid, stuurman J. Koopman, kwam om het leven, de andere 4 bemanningsleden werden gered door een Duits vrachtschip en in Holtenau aan wal gebracht.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: Scheepsbouw- &amp; Reparatiewerf J. Vos &amp; Zoon, Groningen</p> <p>Eigenaar: Lukas Boerma, Groningen</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>L. Boerma</td></tr><tr><th scope=\"row\">People on board</th><td>5</td></tr><tr><th scope=\"row\">Length</th><td>113 &frac34; feet (34.7 m)</td></tr><tr><th scope=\"row\">Width</th><td>20 &frac34; feet (6.3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>197 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=511\">marhisdata id 511</a></li></ul></div>\n",
+ "code": "antares",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-16 19:31:24",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1930",
+ "firstyearend": null,
+ "id": "3192",
+ "lastdate": "1942-06-02",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "54.5800000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Denmark",
+ "lon": "10.5700000",
+ "modified_on": "2025-06-16 20:12:37",
+ "name": "Antares",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Lek geraakt en gezonken. De Sidney was op weg van Bergen in Noorwegen naar Amsterdam met een lading haring.</p> <p>Om 02.00 uur 's nachts lek gesprongen en vergaan bij Obrestadt (Noorwegen). Zes bemanningsleden zijn daarbij omgekomen. Deze mannen durfden de sprong van het schip in de sloepen niet te wagen.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Eigenaar: Hollandsche Vrachtvaart Maatschappij, H. van Krieken &amp; Co., Rotterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>F. van der Made</td></tr><tr><th scope=\"row\">Length</th><td>129 &frac14; feet (39.4 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>268 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=5872\">marhisdata id 5872</a></li></ul></div>\n",
+ "code": "sidney",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-09-27 13:26:15",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1917",
+ "firstyearend": null,
+ "id": "3009",
+ "lastdate": "1918-11-08",
+ "lastyear": "1918",
+ "lastyearend": null,
+ "lat": "58.6572894",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Obrerstad fyr, Norway",
+ "lon": "5.5478740",
+ "modified_on": "2025-06-15 16:59:30",
+ "name": "Sidney",
+ "type": "wreck"
+}

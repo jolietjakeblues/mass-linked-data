@@ -1,0 +1,27 @@
+{
+ "author": "Henry Keyter",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>The Flora</strong></em> entered Table Bay on 16-11-1821 on its way to Cape Town harbour from Batavia. At about 01:00 am the following morning, the vessel wrecked in the shallows at the southern point of Robben Island.</p> <p>Fortunately, there were no casualties during the wreck. However, the survivors could not be immediately transported to the mainland because there had been a cholera epidemic in Batavia. As a result, the survivors had to be kept under quarantine on Robben Island first before finally being allowed passage on <em>the Perseverance</em>.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>W Blom</td></tr><tr><th scope=\"row\">Tonnage</th><td>700 ton (350 last)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck and its contents were sold on 23-11-1821 at the agents' offices on Church Street. Though most of the cargo could not be salvaged, what had been recovered was sold on 04-01-1822 at the Custom's house. This included: the ship's bell, salted meat, sail ropes, and cables.</p> <p>According to a survey by Werz and Deacon (1992), the rough ocean conditions at the suspected site of the wreck and the fact that the ship has been made out of wood has made it difficult to find the exact position of this wreck.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li>Vanessa Maitland,  (2010)<br /><a href=\"https://sahris.sahra.org.za/sites/default/files/heritagereports/NAS%20II%20Robben%20Island%20Report%202010%20%281%29.pdf\">Nas II Robben Island Report: 22 February-10 March 2010, p.23</a></li><li>Werz, B. E. J. S. and Deacon, J. (1992)<br /><em>Operation Sea Eagle. Final report on a survey of shipwrecks around Robben Island [Unpublished report].</em></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=+flora&amp;facets%5Bperiode%5D%5B%5D=2%7C19e_eeuw%7C1820-1829%7C1822%7C&amp;page=2&amp;sortfield=date&amp;coll=ddd&amp;identifier=ddd:011070586:mpeg21:a0017&amp;resultsidentifier=ddd:011070586:mpeg21:a0017&amp;rowid=8\">Bataviasche courant (16-2-1822)</a></li><li>Hendrik Abraham Klinkhamer<br /><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Schoener%2C_RP-T-1979-43-16%28R%29.jpg/640px-Schoener%2C_RP-T-1979-43-16%28R%29.jpg\">Schöner, 3 Mei</a></li></ul></div>\n",
+ "code": "flora-3",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-23 11:54:03",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "3175",
+ "lastdate": "1821-11-17",
+ "lastyear": "1821",
+ "lastyearend": null,
+ "lat": "-33.8186000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Robben Island, South Africa",
+ "lon": "18.3788000",
+ "modified_on": "2025-07-25 12:54:26",
+ "name": "Flora",
+ "type": "wreck"
+}

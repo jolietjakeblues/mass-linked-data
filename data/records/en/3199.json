@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 23.57, 23.58 and 24.00 hours on 27 June 1941, U-123 fired one torpedoes each at three ships in convoy SL-78 from between the columns west-southwest of the Canary Islands. The first torpedo sank P.L.M. 22, the second the Oberon and the third missed the intended target, but was thought to have hit another ship in convoy.</p> <p>The Oberon (Master E.O.J. Jans) was struck by a torpedo in the engine room, killing four men on watch below and a purser. The survivors were picked up by a British corvette, but one man later died of wounds.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>E.O.J. Jans</td></tr><tr><th scope=\"row\">People on board</th><td>16</td></tr><tr><th scope=\"row\">Tonnage</th><td>1996 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=4809\">marhisdata id 4809</a></li><li><a href=\"https://www.uboat.net/allies/merchants/ship/1009.html\">uboat.net</a></li></ul></div>\n",
+ "code": "oberon",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-12-20 12:29:24",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1911",
+ "firstyearend": null,
+ "id": "3199",
+ "lastdate": "1941-06-27",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "25.4194854",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische Oceaan",
+ "lon": "-22.0879010",
+ "modified_on": "2025-06-16 20:17:09",
+ "name": "Oberon",
+ "type": "wreck"
+}

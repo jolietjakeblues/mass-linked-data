@@ -1,0 +1,27 @@
+{
+ "author": "Henry Keyter",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The ship <em><strong>Betsy en Sarah</strong></em> was on a homeward voyage from Batavia with a cargo of sugar, arrack and coffee and general cargo. The vessel encountered a heavy storm and drifted onto Bird Island and from there came free and drifted onto the mainland. Sadly, the captain and 18 of the crew drowned during the shipwreck.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Build: Werf De Zwarte Rave, Jan Knol, Amsterdam<br><br>Owner: firma Trakranen &amp; Co., Amsterdam (Partenrederij)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>B. Blaauwpot</td></tr><tr><th scope=\"row\">People on board</th><td>51</td></tr><tr><th scope=\"row\">Length</th><td>130 &frac12; feet (39.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>22 feet (6.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>660 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Salvage work was undertaken by M Saunders in 1986 to 1987. The site was located by a magnetometer. A large group of approximately 13 cannons and a large anchor were found, all lying together.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li> La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J.  (2024)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stories and Archives</a><br />SAHRA</li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=9987\">marhisdata id 9987</a></li></ul></div>\n",
+ "code": "betsy-and-sarah",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-16 00:40:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1837",
+ "firstyearend": null,
+ "id": "3154",
+ "lastdate": "1839-04-19",
+ "lastyear": "1839",
+ "lastyearend": null,
+ "lat": "-33.7684000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "West of Cannon Rocks, Eastern Cape, South Africa, South Africa",
+ "lon": "26.4863000",
+ "modified_on": "2025-06-16 19:13:15",
+ "name": "Betsy and Sarah",
+ "type": "wreck"
+}

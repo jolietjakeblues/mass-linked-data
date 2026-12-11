@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Westergo</em> was a ship of the line of the Admiralty of Friesland.</p> <p>Built in 1653, the Westergo was present at all the major naval battles of the three Anglo-Dutch Wars.</p> <p><strong>Disastrous Year</strong><br>The year 1672 was a disastrous year for the Dutch Republic. It was attacked from all sides by enemies. The decision was forced at sea on June 7, 1672, at the Battle of Solebay.</p> <p>The combined French-English fleet intended to blockade the ports of the Dutch Republic and thus bring it to its knees. The fleet was hampered in its efforts by many sick ships on board. It was temporarily forced to withdraw to England for refreshments and replenishment.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00001676.jpg?modifiedon=1705654383\" alt=\"\"> <div class=\"img-source\">Royal Museums Greenwich</div> <figcaption class=\"img-description\">The Burning of the Royal James at the Battle of Solebay, 28 May 1672, Willem van de Velde the Younger, after 1672. ID: BHC0302</figcaption> </figure> <p>The much smaller fleet of the Republic, under Michiel de Ruiter, made a bold decision and crossed the Channel in pursuit of the Anglo-French fleet. The Dutch fleet engaged the surprised Anglo-French fleet off Solebay.</p> <p>Michiel de Ruiter managed to so severely impact the Anglo-French fleet that the blockade and even a feared invasion of Holland were averted. Thus, the destruction of the Republic (the disastrous year of 1672) was averted. On land, it took another year for Louis XIV's army to be driven out.</p> <p><strong>Westergo</strong><br>The Westergo fought bravely under Captain Yde Hylkesz. Collaert in the vanguard during the battle. The ship survived the battle but, due to an accident during the night of June 8th, caught fire and exploded</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: 1653<br>Complement: 200-236</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Yde Hylkesz. Collaert</td></tr><tr><th scope=\"row\">Length</th><td>134 Amsterdam&nbsp;feet (37.9 m)</td></tr><tr><th scope=\"row\">Width</th><td>36 Amsterdam&nbsp;feet (10.2 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Brandt, Geeraardt<br /><a href=\"https://www.dbnl.org/tekst/bran002leve01_01/bran002leve01_01_0019.php\">Het leven en het bedrijf van den Heere Michiel de Ruyter, XI 676</a></li><li><em>data NIMH nr. 1076</em></li><li><a href=\"https://nl.wikipedia.org/wiki/Slag_bij_Solebay\">Slag_bij_Solebay</a></li></ul></div>\n",
+ "code": "westergo",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-13 11:01:06",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1653",
+ "firstyearend": null,
+ "id": "3187",
+ "lastdate": "1672-06-08",
+ "lastyear": "1672",
+ "lastyearend": null,
+ "lat": "50.7226104",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Solebay, United Kingdom",
+ "lon": "-0.9406967",
+ "modified_on": "2026-11-24 15:37:18",
+ "name": "Westergo",
+ "type": "wreck"
+}

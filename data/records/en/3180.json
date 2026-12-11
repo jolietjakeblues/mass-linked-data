@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Not much is known about the wreck of the <em><strong>Atlas</strong></em> aside from the fact that no lives were lost during the incident.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Berend G. Bakker</td></tr><tr><th scope=\"row\">Length</th><td>132 feet (40.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>24 &frac12; feet (7.5 m)</td></tr><tr><th scope=\"row\">Draft</th><td>18 &frac14; feet (5.6 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>745 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=15073\">marhisdata id 15073</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li><em>SAHRA Database</em></li><li>George Lourens Kiers<br /><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/George_Lourens_Kiers_-_Een_gestrand_barkschip_-_S.4069%28a%29_-_Het_Scheepvaartmuseum.jpg/640px-George_Lourens_Kiers_-_Een_gestrand_barkschip_-_S.4069%28a%29_-_Het_Scheepvaartmuseum.jpg\">Een Gestrand Barkschip</a></li></ul></div>\n",
+ "code": "atlas-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-23 13:40:25",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1856",
+ "firstyearend": null,
+ "id": "3180",
+ "lastdate": "1859-01-18",
+ "lastyear": "1859",
+ "lastyearend": null,
+ "lat": "-34.6304092",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlas Reef, Arniston, South Africa",
+ "lon": "20.3427464",
+ "modified_on": "2024-02-09 14:20:56",
+ "name": "Atlas",
+ "type": "wreck"
+}

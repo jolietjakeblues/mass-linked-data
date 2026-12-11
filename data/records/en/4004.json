@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>In 1947 werd de vondst gemeld van een scheepswrak op kavel A59 in de Noordoostpolder. Onmiddellijk onderzoek was op dat moment niet mogelijk, dus bleef het wrak onaangeroerd. In 1953 kon een verkennend onderzoek plaatsvinden, waarna het echter van geen wetenschappelijke waarde werd geacht, en het wrak vervolgens is uitgegraven en verwijderd. Tekeningen zijn hierbij niet gemaakt. Wat voor type schip het geweest kan zijn is dan ook niet bekend, maar er werd gesteld dat het waarschijnlijk in de 18de of 19de eeuw is vergaan. Wel is enig vondstmateriaal geborgen, onder meer twee scheepsblokken en de resten van een kinderschoentje, dat naar Schokland is gebracht voor bewaring en thans deel uitmaakt van het Nationaal Scheepsarcheologisch Depot te Lelystad.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-zzc-ntyk\">Opgravingsdocumentatie scheepswrak NA59</a></li></ul></div>\n",
+ "code": "na59",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4004",
+ "lastdate": null,
+ "lastyear": "1700",
+ "lastyearend": "1900",
+ "lat": "52.8186350",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Rutten, Netherlands",
+ "lon": "5.7066660",
+ "modified_on": "2024-01-12 11:18:37",
+ "name": "NA59",
+ "type": "wreck"
+}

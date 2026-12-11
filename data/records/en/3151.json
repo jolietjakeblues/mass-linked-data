@@ -1,0 +1,27 @@
+{
+ "author": "Henry Keyter",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Zwarte Leeuw</strong></em> was initially a French warship called \"Droite\", but she was renamed upon being captured by the Dutch.</p> <p>Prior to being scuttled, the ship was permanently anchored in Table Bay and had been converted into a convalescent station for recovering sailors. However, she ran aground during a storm with a north-westerly gale. She was subsequently refloated, filled with stone and sunk to form a mole near the Castle.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Goedland, Pieter Andriesz. van Delft</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The <em>Zwaarte Leeuw</em> was eventually completely destroyed by a storm on the 27th of May 1697. The wreck site of this vessel currently lies under reclaimed land and has not yet been found.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>DAS 1602.1<br /><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/92662\">Zwarte Leeuw</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/5381/file/NL-HaNA_1.04.02_5381_0025?eadID=1.04.02&amp;unitID=5381&amp;query=\">NL-HaNA_1.04.02_5381_0025</a></li><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li>Willem van de Velde II<br /><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Willem_van_de_Velde_II_-_Dutch_men-o%27-war_and_other_shipping_in_a_calm.jpg/640px-Willem_van_de_Velde_II_-_Dutch_men-o%27-war_and_other_shipping_in_a_calm.jpg\">Dutch Men O' War and Other Shipping in a Calm</a></li></ul></div>\n",
+ "code": "zwarte-leeuw-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-16 11:14:31",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1690",
+ "firstyearend": null,
+ "id": "3151",
+ "lastdate": "1696-12-01",
+ "lastyear": "1696",
+ "lastyearend": null,
+ "lat": "-33.9219000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Near Castle Jetty, Table Bay, South Africa",
+ "lon": "18.4298000",
+ "modified_on": "2025-06-16 19:11:21",
+ "name": "Zwarte Leeuw",
+ "type": "wreck"
+}

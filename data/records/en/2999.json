@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Nederland II was op weg van Rotterdam naar Leith (Schotland) met een lading stukgoederen. Ze werd aangehouden op de Noordzee ter hoogte van het lichtschip Noord Hinder do0r de Duitse onderzee&euml;r U 53. De 20 koppige bemanning werd gered.</p> <p>Op de zelfde dag werd ook <a href=\"https://mass.cultureelerfgoed.nl/megrez\"><em><strong>de Megrez</strong></em> </a>door de U 53 tot zinken gebracht</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: Smit Jan - Scheepswerven Jan Smit, Alblasserdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>271 &frac34; feet (82.8 m)</td></tr><tr><th scope=\"row\">Width</th><td>40 feet (12.2 m)</td></tr><tr><th scope=\"row\">Draft</th><td>18 feet (5.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1832 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=4508\">marhisdata.nl</a></li><li>Münching, L.L. (1981)<br /><em>De verliezen van de Nederlandse koopvaardij in de Eerste Wereldoorlog 1914-1918 p.40</em><br />Haarlem, De Boer Maritiem</li></ul></div>\n",
+ "code": "nederland-1913",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-09-18 12:20:05",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1913",
+ "firstyearend": null,
+ "id": "2999",
+ "lastdate": "1917-11-21",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "51.6600000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee, Noord Hinder",
+ "lon": "2.5600000",
+ "modified_on": "2025-06-15 14:46:13",
+ "name": "Nederland",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>Op weg van Trinidad naar New York, onder kapitein W. v.d. Heuvel, op de Atlantische Oceaan (op positie 29.12&deg; N / 64.29&deg; W) door de Italiaanse onderzeeboot '<a href=\"https://en.wikipedia.org/wiki/Italian_submarine_Enrico_Tazzoli_(1935)\">Enrico Tazzoli'</a> met geschutsvuur tot zinken gebracht. Alle opvarenden konden worden gered.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: N.V. Lobithsche Scheepsbouw Maatschappij v/h Gebrs. Bodewes,</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>W. v.d. Heuvel</td></tr><tr><th scope=\"row\">Tonnage</th><td>1406 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=660\">marhisdata id 660</a></li></ul></div>\n",
+ "code": "astrea-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-13 14:09:56",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1921",
+ "firstyearend": null,
+ "id": "3188",
+ "lastdate": "1942-03-06",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "29.0547619",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische oceaan",
+ "lon": "-65.3907516",
+ "modified_on": "2023-11-13 14:22:32",
+ "name": "Astrea",
+ "type": "wreck"
+}

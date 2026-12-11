@@ -1,0 +1,27 @@
+{
+ "author": "Henry Keyter",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>The Haerlem</strong></em> was on an outward-bound voyage from Texel Roads, which she had left on 7 February 1728 with 13 chests of specie and arrived at the Cape on the 7th of June 1728. The vessel was driven ashore near the Cape Castle in a north-westerly gale, at 3pm on Saturday 3 July 1728 after her cables had parted. She held together on the beach, which allowed all but two of her crew got ashore safely. The storm was so violent that two other vessels were driven ashore at the same time.</p> <p>The <em>Haerlem</em> was refloated shortly thereafter and sent to Saldanha Bay for repairs. Having been repaired she returned to Table Bay, only to be driven ashore at 10 pm in another gale on the same day that she arrived: the 4th of December. She went aground on the beach near the mouth of the Salt River and immediately started to break apart.</p> <p>Tragically, only 16 of her approximately 107 strong crew managed to reach the shore safely. 91 sailors lost their lives when the Haerlem wrecked.</p> <p>Another <a href=\"https://mass.cultureelerfgoed.nl/haarlem-nieuw-haarlem\">Haarlem</a> (Nieuwe) had previously wrecked in Table Bay in 1647</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Anthonie Biermans</td></tr><tr><th scope=\"row\">People on board</th><td>107</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Lorenzo Castro<br /><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/A_Castro%2C_Lorenzo_-_A_Dutch_East-Indiaman_off_Hoorn_-_Google_Art_Project.jpg/640px-A_Castro%2C_Lorenzo_-_A_Dutch_East-Indiaman_off_Hoorn_-_Google_Art_Project.jpg\">A Duch East-Indiaman off Hoorn</a></li><li>Lesa la Grange (2024)<br /><a href=\"https://www.sahra.org.za/publication-on-dutch-shipwrecks-in-south-africa-sites-stories-and-archives/\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</a></li><li>Lorenzo Castro<br /><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/A_Castro%2C_Lorenzo_-_A_Dutch_East-Indiaman_off_Hoorn_-_Google_Art_Project.jpg/640px-A_Castro%2C_Lorenzo_-_A_Dutch_East-Indiaman_off_Hoorn_-_Google_Art_Project.jpg\">A Dutch East-Indiaman off Hoorn</a></li></ul></div>\n",
+ "code": "haarlem",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-16 10:09:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1720",
+ "firstyearend": null,
+ "id": "3169",
+ "lastdate": "1728-12-04",
+ "lastyear": "1728",
+ "lastyearend": null,
+ "lat": "-33.9108000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Salt River Beach, Table Bay, South Africa",
+ "lon": "18.4686000",
+ "modified_on": "2025-04-17 16:18:30",
+ "name": "Haarlem",
+ "type": "wreck"
+}

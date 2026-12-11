@@ -1,0 +1,27 @@
+{
+ "author": "Henry Keyter",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>Zaltbommel</strong></em> left Hellevoetsluis on September 4, 1856. On board were 93 orphans, who left for South Africa as emigrants. Also on board was the world-famous traveler: Ida Pfeiffe.*</p> <p>The <em>Zaltbommel</em> arrived safely in Table Bay at the Cape on November 18, 1856. During this stop, she offloaded some of the orphans, who stayed on at the Cape.</p> <p>Following her departure to Algoa Bay on the morning of December 3, the barque foundered at Green Point, Cape Town.</p> <p class=\"note\">*The Viennese globetrotter went to Madagascar via Mauritius. She describes her journey on the <em>Zaltbommel</em> in her posthumously published book <a title=\"Reise nach Madagaskar\" href=\"https://books.google.nl/books?id=7yROAAAAcAAJ&amp;printsec=frontcover#v=onepage&amp;q&amp;f=false\"><em>Reise nach Madagaskar</em></a></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Cornelis Smit, Alblasserdam<br>Owner: Firma Van Overzee &amp; Co., Rotterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>C J Juta</td></tr><tr><th scope=\"row\">Tonnage</th><td>600 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Lesa la Grange, Martijn Manders, Briege Williams, John Gribble and Leon Derksen (2024)<br /><em>Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stores and Archives [Unpublished]</em></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=14716\">marhisdata id 14716</a></li></ul></div>\n",
+ "code": "zaltbommel",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-23 13:31:29",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1854",
+ "firstyearend": null,
+ "id": "3179",
+ "lastdate": "1856-12-03",
+ "lastyear": "1856",
+ "lastyearend": null,
+ "lat": "-33.8972135",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Green point, Cape town, South Africa",
+ "lon": "18.4082081",
+ "modified_on": "2025-07-25 12:58:48",
+ "name": "Zaltbommel",
+ "type": "wreck"
+}

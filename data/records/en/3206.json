@@ -1,0 +1,27 @@
+{
+ "author": "Gendra Lacle",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>SS Troja</strong></em> was a German merchant ship.<br>On 25 August 1939, all German merchant ships worldwide received a radio message from the German ministry of transport which has the code word &ldquo;<em>Essberger</em>&rdquo;. This meant that they had to get back to Germany or seek refuge in a neutral harbour.&nbsp;<br><br>On 31 August 1939 the German freighter <em><strong>Troja, Heidelberg, Antilla </strong></em>and <em><strong>Consul Horn</strong></em> to seek refuge in the neutral Dutch Caribian waters near San Nicolas Aruba. The next day Germany has invaded Poland, the start of World War II. <br>Two weeks later the German ships are allowed to anchor on the North West side of the Island opposite Malmok beach.</p> <p>Early January 1940 the captain of the Consul Horn Johannes Roer decides it&rsquo;s time to try a daring escape to Germany. In the night they set course to open sea. After the captain is convinced his escape has not been detected he orders his crew to repaint the ship with markings making it look like a Russian freighter with the name &ldquo;Molodets&rdquo; and home-port Odessa, and sets course for Europe. On 8 February 1940 the Consul Horn reaches the neutral waters of Norway. She is the fourth of five ships which succeeded in escaping from Central America.</p> <p>Despite the fact that the allies increase their naval presence in the area the captains of the Heidelberg and Troja decide, in accordance with the directive of the German Ministry of Transportation, to attempt an escape on the evening of 29 February 1940. Both ships leave Aruban neutral waters under the cover of darkness.<br><br>But the allies where allert this time. The Troja was intercepted by the British Cruiser <em>HMS Despatch</em> 11 nautical miles West of Aruba. As soon as the captain of the Troja realizes there is no escape he orders the crew to set fire to the ship to avoid capture of his ship and abandon her.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Built: Howaldtswerke, Kiel<br>Owner: Hamburg Amerikanische Packetfahrt Actien Gesellschaft</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Adolf Boendel</td></tr><tr><th scope=\"row\">Power</th><td>228 hp</td></tr><tr><th scope=\"row\">Length</th><td>309 &frac12; feet (94.3 m)</td></tr><tr><th scope=\"row\">Width</th><td>44 feet (13.4 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2390 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://willemsubmerged.wordpress.com/2008/03/08/prelude-for-the-scuttling-of-the-antilla-the-lost-wreck-of-the-troja/\">History of Aruban shipwrecks</a></li></ul></div>\n",
+ "code": "troja-1940",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2023-12-23 20:27:19",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1922",
+ "firstyearend": null,
+ "id": "3206",
+ "lastdate": "1940-03-01",
+ "lastyear": "1940",
+ "lastyearend": null,
+ "lat": "12.5954391",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Aruba",
+ "lon": "-70.0887335",
+ "modified_on": "2026-05-08 17:48:30",
+ "name": "Troja (+1940)",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Local divers discovered the wreck in the late 1960s. Artefacts, including large brass guns, were removed from the site at the time of its<br>discovery, with some of the smaller items being handed over to the National Museum.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Kelleher, C. (2012)<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000097.pdf\">Santa Ana Maria: 1628 wreck of the Capitana of La Flota de la Nueva España,</a><br />KUWA 3: Beyond boundaries: proceedings of the 3rd International Congress on Underwater Archaeology, 9th to the 12th July 2008, London</li></ul></div>\n",
+ "code": "santa-ana-maria",
+ "country": "Spain",
+ "countrycode": "ES",
+ "created_on": "2023-10-18 09:23:25",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1625",
+ "firstyearend": null,
+ "id": "3144",
+ "lastdate": null,
+ "lastyear": "1627",
+ "lastyearend": null,
+ "lat": "51.5146311",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Castlehaven, Ireland",
+ "lon": "-9.1777526",
+ "modified_on": "2025-08-12 17:35:10",
+ "name": "Santa Ana Maria",
+ "type": "wreck"
+}

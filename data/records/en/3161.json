@@ -1,0 +1,27 @@
+{
+ "author": "Henry Keyter",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <strong><em>Amy</em></strong> wrecked in the Great Gale of 1722. During this storm, 10 vessels were destroyed, 8 of which were Dutch vessels. This was the single most deadly storm in the Cape's history, with at least 660 casualties.&nbsp;<br><br></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003722.jpg\" alt=\"painting of Woodstock beach looking toward Milnerton\"> <div class=\"img-source\">Thomas Baines</div> <figcaption class=\"img-description\">Woodstock beach looking toward Milnerton</figcaption> </figure> <p>The painting of Woodstock Beach by Thomas Baines shown here is from the early 19th century, but it shows the rough area where the Amy had wrecked.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The <em>Amy</em> was seized by the Dutch authorities in Saldanha Bay in 1693, upon being suspected of piracy. She was subsequently used at the Cape as a packet, before being wrecked on 17 June 1722.</p> <p>She came ashore under the Cape Castle and had broken up by dawn. The crew got ashore safely, and no lives were lost.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The <em>Amy</em> wreck is located on what is now reclaimed land but has not yet been found.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.06.18/invnr/72/file/NL-HaNA_1.11.06.18_72_0102?eadID=1.11.06.18&amp;unitID=72&amp;query=Dagregisters%20Kaap%20de%20goede%20hoop\">Dagregister Kaap 17-6-1722</a></li><li>La Grange, L., Williams, B.L., Gribble, J. Manders, M.R., Derksen, L.F., Brouwers, W.F.G.J. (2024)<br /><a href=\"\thttps://cultureelerfgoed.info/mass/?file=00000288.pdf\">Dutch Shipwrecks in South African Waters: A Brief History of Sites, Stories and Archives [Unpublished]</a></li><li>Thomas Baines<br /><a href=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Thomas_Baines-Woodstock_beach_looking_toward_Milnerton-0643.jpg/640px-Thomas_Baines-Woodstock_beach_looking_toward_Milnerton-0643.jpg\">Woodstock beach looking toward Milnerton</a></li></ul></div>\n",
+ "code": "amy",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-11-14 09:40:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1693",
+ "firstyearend": null,
+ "id": "3161",
+ "lastdate": "1722-06-17",
+ "lastyear": "1722",
+ "lastyearend": null,
+ "lat": "-33.9244000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Woodstock Beach, South Africa",
+ "lon": "18.4286000",
+ "modified_on": "2025-04-30 09:34:55",
+ "name": "Amy",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>In 1948 werd melding gedaan van de vondst van een schip of boot aan de zuidkant van kavel G60 in de Noordoostpolder. Een kort onderzoekje datzelfde jaar wees op een wrak uit waarschijnlijk de 17de eeuw, met genoeg redenen om het advies te geven het wrak te bewaren voor nader onderzoek. Dat was toen niet op korte termijn mogelijk, vanwege het grote aantal scheepswrakken dat nog op archeologisch onderzoek wachtte. Slechts een paar vondsten werden meegenomen, waaronder enkele tegels en fragmenten van kleipijpen. Uiteindelijk kwam het in 1955 tot een verkenning, waaruit bleek dat het ging om een vrij gaaf schip, diep in het veen weggezonken. Opgraving werd destijds wenselijk geacht, mede ten behoeve van de datering van bepaalde bodemlagen, maar hiertoe is het tot op heden niet gekomen.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-z72-jdek\">Opgravingsdocumentatie scheepswrak NG60</a></li></ul></div>\n",
+ "code": "ng60",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4047",
+ "lastdate": null,
+ "lastyear": "1600",
+ "lastyearend": "1700",
+ "lat": "52.7313110",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Emmeloord, Netherlands",
+ "lon": "5.7291830",
+ "modified_on": "2024-01-12 11:57:23",
+ "name": "NG60",
+ "type": "wreck"
+}

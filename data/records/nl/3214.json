@@ -1,6 +1,6 @@
 {
  "author": "Gendra Lacle",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In 1989 is een opgraving uitgevoerd bij een pre-colombiaanse begraafplaats te <em><strong>Malmok</strong></em> noord Aruba.</p> <p>Malmok staat bekend als de nieuwste pre-keramische vindplaats op de ABC-eilanden en dateert uit 300-900 na Christus, in een tijd dat er ook op deze eilanden al populaties uit het keramische tijdperk bestonden.</p> <p>Daar werden de overblijfselen van veertig individuen opgegraven en onderzocht; het verslag, is in 1990 bij het Arubaanse archeologische museum verschenen.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>A. H. Versteeg, J. Tacoma, P. van de Velde (1990).<br /><em>Archaeological Investigations on Aruba: The Malmok Cemetery.</em><br />Archaeological Museum Aruba.</li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>In 1989 is een opgraving uitgevoerd bij een pre-colombiaanse begraafplaats te <em><strong>Malmok</strong></em> noord Aruba.</p> <p>Malmok staat bekend als de nieuwste pre-keramische vindplaats op de ABC-eilanden en dateert uit 300-900 na Christus, in een tijd dat er ook op deze eilanden al populaties uit het keramische tijdperk bestonden.</p> <p>Daar werden de overblijfselen van veertig individuen opgegraven en onderzocht; het verslag, is in 1990 bij het Arubaanse archeologische museum verschenen.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li>A. H. Versteeg, J. Tacoma, P. van de Velde (1990)<br /><em>Archaeological Investigations on Aruba: The Malmok Cemetery</em><br />Archaeological Museum Aruba</li></ul></div>\n",
  "code": "malmok-cemetery",
  "country": "Nederland",
  "countrycode": "NL",
@@ -20,7 +20,7 @@
  },
  "location": "Malmok, Aruba",
  "lon": "-70.0512230",
- "modified_on": "2025-06-16 20:27:14",
+ "modified_on": "2026-05-08 17:56:23",
  "name": "Malmok cemetery",
  "type": "site"
 }

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><em><strong>De Trompenberg</strong></em> was samen met <a href=\"https://mass.cultureelerfgoed.nl/ootmarsum-2\"><strong>De Ootmarsum</strong></a> onderweg van Cardif naar Las Palmas. Ze werden aangehouden door de Duitse onderzee&euml;r UC 66 en met springladingen tot zinken gebracht. Alle 21 opvarenden kwamen veilig aan land..</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: A. Vuijk &amp; Zonen, Capelle a/d Yssel <br>Eigenaar: N.V. Stoomboot Mij. &ldquo;Hillegersberg&rdquo; (Vinke &amp; Co.), Amsterdam</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>21</td></tr><tr><th scope=\"row\">Length</th><td>269 &frac34; feet (82.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>39 feet (11.9 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1608 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://uboat.net/wwi/ships_hit/6134.html\">uboat.net ships_hit/6134</a></li><li><a href=\"https://www.marhisdata.nl/schip&amp;id=6706\">marhisdata id 6706</a></li></ul></div>\n",
+ "code": "trompenberg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-09-27 10:56:08",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1906",
+ "firstyearend": null,
+ "id": "3008",
+ "lastdate": "1917-02-17",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "48.8403726",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "English Channel",
+ "lon": "-6.9643901",
+ "modified_on": "2022-09-27 11:16:52",
+ "name": "Trompenberg",
+ "type": "wreck"
+}

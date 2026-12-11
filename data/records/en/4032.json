@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 1956 a report of a shipwreck was made near the present-day village of Creil on lot E72 in the Noordoostpolder region of the Netherlands. This region is a polder (land claimed from the sea or a lake by surrounding it with dikes and pumping it dry) that had only recently been established. The tenant thought he found a loose piece of wood that he could remove, but when he dug it out he found a complete ship. This find was followed up by a reconnaissance/excavation in the same year. It turned out to be the wreck of a small fishing vessel of the schokker type, with a maximum length of ca. 10 metres, a width of ca. 4 metres and a depth of 1,3 metres, which had ended up in the soil under a great angle. It turned out that a drainage pipe had been put in though the wreck before.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Dimensions based on the excavation:</p> <p>Lenght: ca. 10 metres</p> <p>Width: ca. 4 metres</p> <p>Depth: 1.3 metres</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004214.jpg\" alt=\"Rijksmuseum, RP-P-OB-6.69. Een 'schokker' met daarop vissersgerei en drie figuren, waarvan er een aan het roer zit. Deze prent maakt deel uit van een serie van twaalf prenten met verschillende zeilschepen. Gerrit Groenewegen, 1791.\"> <div class=\"img-source\">Rijksmuseum</div> </figure> <p>A fishing vessel of the <em>schokker</em> type, with fishing gear and three figures. Gerrit Groenewegen, 1791.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck was not deemed of a high importance and thus was not systematically excavated. Yet during the exploration, several dimensions were taken and in the ship a quite complete inventory was found, ranging from pottery and iron tools to several spoons and leather shoes. based on this, the date of the demise could be put in the first half of the 19th century, but after 1820, because of the presence of a lead sigil indicating the skipper had paid toll fees for the tidal inlet of Ameland from that year. Another remarkable find was an engraved tobacco case and a hollow bamboo shaft, marked with the letters 'WW'.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004009.jpg?modifiedon=1705654519\" alt=\"Een scheepsarcheologische tekening uit de documentatie van wrak NE72.\"> <div class=\"img-source\">Batavialand Lelystad, Maritiem Archeologisch Depot</div> </figure> <p>An archaeological drawing belonging to the documentation of wreck NE72.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-xvk-x44v\">Opgravingsdocumentatie scheepswrak NE72</a></li><li><a href=\"http://www.schoklanddoordeeeuwenheen.nl/schokkers-korver-1811.htm\">Schokland door de Eeuwen heen</a></li></ul></div>\n",
+ "code": "ne72",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4032",
+ "lastdate": null,
+ "lastyear": "1820",
+ "lastyearend": null,
+ "lat": "52.6300760",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nagele, Netherlands",
+ "lon": "5.6769960",
+ "modified_on": "2025-06-15 14:33:00",
+ "name": "NE72",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>In 1952 werd melding gedaan van de vondst van een wrak van een mogelijk vissersscheepje tijdens het greppelploegen. Na bezoek van de locatie werd de scheepsrest echter van geen belang geacht en werd geadviseerd tot verwijdering. Als (omgevings) vondst werd enkel een, waarschijnlijk 19de-eeuws, porseleinen melkkannetje geborgen (objectnr. Z1952-VII148).</p> <p>Opgravingsverslag vermeldt:&nbsp;Scheepstype: vermoedelijk een vissersschip. Ondergangsdatering schip: onzeker, vermoedelijk tussen 1500 en 1650 (Nieuwe tijd A (NTA), 1500-1650 nC).</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-zvd-um7x\">Opgravingsdocumentatie scheepswrak NB11</a></li></ul></div>\n",
+ "code": "nb11",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4006",
+ "lastdate": null,
+ "lastyear": "1650",
+ "lastyearend": null,
+ "lat": "52.7823450",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Rutten, Netherlands",
+ "lon": "5.6224970",
+ "modified_on": "2025-06-15 14:41:11",
+ "name": "NB11",
+ "type": "wreck"
+}

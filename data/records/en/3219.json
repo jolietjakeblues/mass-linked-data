@@ -1,0 +1,26 @@
+{
+ "author": "Gendra Lacle",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In literature and oral tradition, the village of Savaneta is considered the oldest European settlement on Aruba. The Spanish stationed their administrators there between about 1501 and 1636 and after the takeover by the West India Company, the Dutch rulers also established their administrative center on the bay, which automatically acquired the name <em><strong>Commandeursbaai</strong></em>.</p> <p>The Archaic Ceramic Age site at&nbsp;<em><strong>Savaneta</strong></em>. comprised a large habitation site with a main period of use during ad 950&ndash;1250, although they are thought to have been inhabited up to the arrival of the Spaniards in the early 16th century.</p> <p>In the eighteenth century the Commandeurs and other employees of the West India Company were the only Europeans allowed on the island. <br>Colonial settlement in Aruba was not permitted until June 17, 1754. The residence of the Commandeur was located in a coastal area called Commandeurs Baai (Commanders&rsquo; Bay), in an area known today as Savaneta.</p></div>\n",
+ "code": "commandeursbaai-harbor",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2023-12-30 16:23:54",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1500",
+ "firstyearend": null,
+ "id": "3219",
+ "lastdate": null,
+ "lastyear": "1950",
+ "lastyearend": null,
+ "lat": "12.4447360",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Savaneta, Aruba",
+ "lon": "-69.9418769",
+ "modified_on": "2026-05-08 17:58:42",
+ "name": "Commandeursbaai harbor",
+ "type": "site"
+}
