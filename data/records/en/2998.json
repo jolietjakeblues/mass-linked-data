@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Noordpool sloeg tijdens een zware storm te pletter op de Schotse kust. De 11 koppige bemanning verdronk.</p> <p>In Fraserburgh Schotland is in The Fishermans Mission een memoriam Room waarin de omgekomen opvarenden middels een plaquette worden herinnerd.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004171.jpg?modifiedon=1714850511\" alt=\"Herdenking omgekomen zeelieden IJM 132\"> <div class=\"img-source\">Egbert Visser</div> </figure></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">People on board</th><td>9</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.scheveningen-haven.nl/info/schepen/index_ijm.php?nummer=132&amp;lijst=75&amp;af=IJM\">Noordpool IJM 132</a></li><li><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40031640\">Centraal_Visserijregister-40031640</a></li></ul></div>\n",
+ "code": "noordpool-ijm-132",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-09-15 15:40:02",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "2998",
+ "lastdate": "1931-03-01",
+ "lastyear": "1931",
+ "lastyearend": null,
+ "lat": "57.7023730",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Rosehearty, United Kingdom",
+ "lon": "-2.1215317",
+ "modified_on": "2025-06-15 14:45:17",
+ "name": "Noordpool (IJM 132)",
+ "type": "wreck"
+}

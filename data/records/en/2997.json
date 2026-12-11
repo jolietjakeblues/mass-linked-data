@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p><em><strong>De Wilhelmina</strong></em> Cornelia is op ca. 30 mijl NW van Ijmuiden aangevaren door een andere visserschip de<em> Dordrecht</em>. De Wilhelmina zonk en de Dordrecht (IJM 52) raakte zwaar beschadigd. De bemanning bleef ongedeerd.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Eigenaar: J. en W. Engelhart, Vlaardingen</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40031636\">Centraall visserijregister-40031636</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?query=%22Wilhelmina+Cornelia%22&amp;coll=ddd&amp;sortfield=date&amp;facets%5Btype%5D%5B%5D=artikel&amp;facets%5Bperiode%5D%5B%5D=2%7C20e_eeuw%7C1910-1919%7C1915%7C&amp;page=6&amp;identifier=MMSAVL02:000481084:mpeg21:a00058&amp;resultsident\">Nieuwe Vlaardingse Courant (5-6-1915)</a></li></ul></div>\n",
+ "code": "wilhelmina-cornelia",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2022-09-15 15:26:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1891",
+ "firstyearend": null,
+ "id": "2997",
+ "lastdate": "1915-06-03",
+ "lastyear": "1915",
+ "lastyearend": null,
+ "lat": "52.5288098",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee , Netherlands",
+ "lon": "4.0476767",
+ "modified_on": "2025-06-15 14:44:59",
+ "name": "Wilhelmina Cornelia (IJM 132)",
+ "type": "wreck"
+}
