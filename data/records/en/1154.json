@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Archaeological classification:</p> <p>Canmore ID 237132</p> <p>Site Number HU44SE 8011</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.htrhub.nl/document/admiraliteiten/r-Jm_0yE?query=Haan&amp;page=1&amp;position=4&amp;spelling=0&amp;sensitivities=0&amp;semantic=1&amp;collections=voc%2Cadmiraliteiten&amp;also=haen&amp;periodFrom=1639&amp;periodTo=1643\">Request aan de adm. Maze</a></li><li><a href=\"https://canmore.org.uk/site/237132/de-haan-alexandra-wharf-lerwick-harbour-bressay-sound\">De Haan in Canmore</a></li><li><a href=\"https://canmore.org.uk/site/237132/de-haan-alexandra-wharf-lerwick-harbour-bressay-sound\">De Haan: Alexandra Wharf, Lerwick Harbour, Bressay Sound</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Cornelis Jacobsz Meij</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Archaeological classification:</p> <p>Canmore ID 237132</p> <p>Site Number HU44SE 8011</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.htrhub.nl/document/admiraliteiten/r-Jm_0yE?query=Haan&amp;page=1&amp;position=4&amp;spelling=0&amp;sensitivities=0&amp;semantic=1&amp;collections=voc%2Cadmiraliteiten&amp;also=haen&amp;periodFrom=1639&amp;periodTo=1643\">Request aan de adm. Maze</a></li><li><a href=\"https://canmore.org.uk/site/237132/de-haan-alexandra-wharf-lerwick-harbour-bressay-sound\">De Haan in Canmore</a></li><li><a href=\"https://canmore.org.uk/site/237132/de-haan-alexandra-wharf-lerwick-harbour-bressay-sound\">De Haan: Alexandra Wharf, Lerwick Harbour, Bressay Sound</a></li></ul></div>\n",
  "code": "haan-2",
  "country": "Netherlands",
  "countrycode": "NL",
@@ -11,7 +11,7 @@
  "firstyear": "1640",
  "firstyearend": null,
  "id": "1154",
- "lastdate": "1640-06-15",
+ "lastdate": "1640-06-16",
  "lastyear": "1640",
  "lastyearend": null,
  "lat": "60.1577169",
@@ -21,7 +21,7 @@
  },
  "location": "Alexandra warf, Lerwick, Shetland, United Kingdom",
  "lon": "-1.1439697",
- "modified_on": "2026-12-07 19:06:30",
+ "modified_on": "2026-12-11 15:05:13",
  "name": "Haan",
  "type": "wreck"
 }

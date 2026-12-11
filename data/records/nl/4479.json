@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het schip <em><strong>De Jonas</strong></em> was een particulier oorlogsschip dat ingehuurd werd door de VOC kamer Enkhuizen. De opdracht was om samen met De Haan, De Reiger en de Enkhuizen naar Hitland te varen en daar de VOC retourvloot op te vangen en naar Nederland te begeleiden.</p> <p>Om dat De Reiger en De Enhuizen reparatie nodig hadden liep het smaldeel de rede van Lerwick binnen. Een dag later, op 16 juni 1640, werden de schepen daar verrast door een Duinkerker kapereskader.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004836.webp\" alt=\"\"> <div class=\"img-source\">WB</div> </figure> <p>De Reiger en De Haan werden snel ter plekke vernietigd. De Jonas probeerde te ontkomen via de Noorderlijke uitgang. Ze werd gevolgd door twee Duinkerker schepen die veel sneller bleken te zijn.&nbsp;Kapitein Zeger besloot De Jonas op het strand te zetten en het schip in brand tre steken. Zijn opzet lukte zijn schip vile niet in vijandelijke handen en de bemanning kwam veilig aan land.</p> <p>klik voor meer details <em>Het gevecht bij Hitland</em>.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Seger</td></tr></tbody></table></div>\n",
+ "code": "jonas",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2026-12-11 12:06:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1635",
+ "firstyearend": null,
+ "id": "4479",
+ "lastdate": "1640-06-16",
+ "lastyear": "1640",
+ "lastyearend": null,
+ "lat": "60.1725597",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lerwick, Verenigd Koninkrijk",
+ "lon": "-1.1518290",
+ "modified_on": "2026-12-11 14:35:28",
+ "name": "Jonas",
+ "type": "wreck"
+}

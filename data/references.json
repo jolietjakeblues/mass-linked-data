@@ -12203,9 +12203,10 @@
   "archive": null,
   "author": "Breeman van der Hagen, W.",
   "backlinks": [
+   "https://mass.cultureelerfgoed.nl/gevecht-bij-hitland",
    "https://mass.cultureelerfgoed.nl/koning-radboud"
   ],
-  "csv_ids": "5736",
+  "csv_ids": "5736,6324",
   "institute": null,
   "inventorynumber": null,
   "is_concept": "0",
@@ -48913,6 +48914,23 @@
  },
  {
   "archive": null,
+  "author": "via  htrhub.nl",
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/gevecht-bij-hitland"
+  ],
+  "csv_ids": "6322",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": "Amsterdams notarieel archief Inv. nr. 557B · scan 52",
+  "type": "webpage",
+  "url": "https://www.htrhub.nl/document/amsnotarial/dc43be4c?query=magnus%20marius&page=1&position=2&spelling=1&sensitivities=1,1&semantic=1&near=1&collections=all&periodFrom=1640&periodTo=1642"
+ },
+ {
+  "archive": null,
   "author": "visserijschepen van Scheveningen",
   "backlinks": [
    "https://mass.cultureelerfgoed.nl/clara-sch-69"
@@ -73333,6 +73351,23 @@
   "title": "DAS 0704.2",
   "type": "webpage",
   "url": "http://resources.huygens.knaw.nl/das/detailVoyage/91857"
+ },
+ {
+  "archive": null,
+  "author": null,
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/reiger-2"
+  ],
+  "csv_ids": "6323",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": "Archief van de Staten-Generaal Inv. nr. 5525 · scan 43",
+  "type": "webpage",
+  "url": "https://www.htrhub.nl/document/statengeneraal/f3pYsT1gFgc?query=Reiger&page=1&position=3&spelling=1&sensitivities=1&semantic=1&collections=statengeneraal%2Cvoc%2Camsnotarial%2Cvroedschap-amsterdam%2Cclassis-amsterdam%2Cadmiraliteiten%2Cconfessieboeke"
  },
  {
   "archive": null,
