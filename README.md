@@ -129,6 +129,10 @@ downloaden als artifact `mass-rdf`.
 Batavialand op en legt `data/batavia/` vast. Omzetten en uploaden daarvan gebeurt in de
 dagelijkse workflow. De twee workflows draaien nooit tegelijk.
 
+Wordt de repository gewijzigd terwijl een run loopt, dan haalt de workflow die wijzigingen
+eerst op voordat hij de data vastlegt. De rest van de run werkt dan met de nieuwe scripts.
+Alleen als iemand tegelijk dezelfde bestanden in `data/` heeft gewijzigd, mislukt de run.
+
 Uploaden gebeurt alleen als beide zijn ingesteld (Settings → Secrets and variables → Actions):
 
 | Soort | Naam | Waarde |

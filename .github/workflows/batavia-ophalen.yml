@@ -52,5 +52,13 @@ jobs:
             echo "Geen wijzigingen."
           else
             git commit -m "Batavialand-gegevens bijgewerkt ($(date -u +%F))"
-            git push
+            # Is de repository tijdens de run gewijzigd, dan eerst die wijzigingen ophalen;
+            # anders weigert GitHub de push en is de opgehaalde data verloren.
+            for poging in 1 2 3; do
+              if git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push; then exit 0; fi
+              git rebase --abort 2>/dev/null || true
+              sleep 10
+            done
+            echo "Vastleggen is niet gelukt: de wijzigingen in de repository botsen met de opgehaalde data."
+            exit 1
           fi
