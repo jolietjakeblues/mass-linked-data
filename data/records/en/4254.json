@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Completed 1912 as <em>Juno</em> for N.I.T. 1942 damaged by Japanese air attack in the Moesi Estuary while serving a Navy auxiliary tanker. 2-3-1942 scuttled Soerabaya. 10-10-1942 refloated and reused by Japanese. Renamed Yuno Maru. 30-3-1945 mined and sunk Berhala Straits.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>type: Chemical / Oil Product Tanker</p> <p>Sailed: for Shell Tankers Rotterdam / La Corona / C.S.M. / N.I.T.</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>257 &frac12; feet (78.5 m)</td></tr><tr><th scope=\"row\">Width</th><td>43 feet (13.1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2345 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>marhisdata.nl<br /><a href=\"https://www.marhisdata.nl/schip&amp;id=3327\">ID 3327</a></li><li>helderline.com<br /><a href=\"https://www.helderline.com/tanker/juno\">Juno</a></li></ul></div>\n",
+ "code": "juno-3",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-03-12 10:39:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1912",
+ "firstyearend": null,
+ "id": "4254",
+ "lastdate": "1945-05-30",
+ "lastyear": "1945",
+ "lastyearend": null,
+ "lat": "-0.8150200",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Selat Berhala, Indonesia",
+ "lon": "104.3714898",
+ "modified_on": "2025-03-12 11:02:25",
+ "name": "Juno",
+ "type": "wreck"
+}

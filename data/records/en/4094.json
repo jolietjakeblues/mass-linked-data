@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>In 1946 werd de vondst gemeld van een scheepswrak op de grens van de kavels N30 en N31. In de Tweemaandelijkse Berichten van mei/juni van dat jaar wordt het wrak echter vermeld als zijnde door onbevoegden vergraven, waarna het is afgeschreven voor nader onderzoek. De ondergangsdatum wordt gesteld als vermoedelijk in de 19de eeuw. Toch zijn schijnbaar enkele vondsten geborgen, waarvan het merendeel echter niet in de maritieme archeologische rijkscollectie bewaard is gebleven. Aan het wrak worden tenminste een rond tinnen inktstel incl. zandstrooier en een wit glazen fles met een bandje en sterretjes als versiering toegeschreven.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-x2a-cqx5\">Opgravingsdocumentatie scheepswrak NN30/NN31</a></li></ul></div>\n",
+ "code": "nn30-nn31",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4094",
+ "lastdate": null,
+ "lastyear": "1800",
+ "lastyearend": "1900",
+ "lat": "52.7141760",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Marknesse, Netherlands",
+ "lon": "5.8526170",
+ "modified_on": "2024-01-12 15:40:12",
+ "name": "NN30/NN31",
+ "type": "wreck"
+}

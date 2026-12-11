@@ -1,0 +1,27 @@
+{
+ "author": "Kimon Papadimitriou",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>Ermine, built by Fairfield SB. &amp; Eng. Co., Ltd., Glasgow in 1912 and operated at the time of her loss by the Royal Navy, was a British fleet messenger of 1777 tons. On August 2nd, 1917, Ermine was sunk by a mine from the German submarine UC-23 (Volkhard von Bothmer) in the Aegean Sea between Saros and Mudros (Greece). 24 persons were lost.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p><em>References</em></p> <ul> <li>Dounis Ch. Shipwrecks in the Greek Seas [&Nu;&alpha;&upsilon;ά&gamma;&iota;&alpha; &sigma;&tau;&iota;&sigmaf; &Epsilon;&lambda;&lambda;&eta;&nu;&iota;&kappa;έ&sigmaf; &Theta;ά&lambda;&alpha;&sigma;&sigma;&epsilon;&sigmaf;]. 1900-1950 (vol. A). Athens: Finatec S.A., 2000, p. 531</li> <li>Fleet messenger Ermine - Ships hit by U-boats - German and Austrian U-boats of World War One - Kaiserliche Marine - uboat.net [WWW Document], n.d. URL https://uboat.net/wwi/ships_hit/2001.html (accessed 27.7.21)</li> <li>WRECKSITE - ERMINE PASSENGER SHIP 1912-1917 [WWW Document], n.d. URL https://wrecksite.eu/wreck.aspx?58520 (accessed 27.7.21)</li> <li>EL.I.N.IS. - Wrecks of the First World War in the Strymonic Gulf (Diving on the passenger ship HMS Ermine and the minesweeper HMT By George) [&Nu;&alpha;&upsilon;&alpha;&gamma;&iota;&alpha; &Alpha;&rsquo; &Pi;&alpha;&gamma;&kappa;&omicron;&sigma;&mu;&iota;&omicron;&upsilon; &pi;&omicron;&lambda;&epsilon;&mu;&omicron;&upsilon; &sigma;&tau;&omicron; &Sigma;&tau;&rho;&upsilon;&mu;&omicron;&nu;&iota;&kappa;&omicron; &kappa;&omicron;&lambda;&pi;&omicron; (&Kappa;&alpha;&tau;&alpha;&delta;&upsilon;&sigma;&eta; &sigma;&tau;&omicron; &epsilon;&pi;&iota;&beta;&alpha;&tau;&iota;&kappa;&omicron; MFA Ermine &kappa;&alpha;&iota; &sigma;&tau;&omicron; &nu;&alpha;&rho;&kappa;&alpha;&lambda;&iota;&epsilon;&upsilon;&tau;&iota;&kappa;&omicron; HMT By George)] [WWW Document], n.d. URL https://elinis.gr/%CE%BD%CE%B1%CF%85%CE%AC%CE%B3%CE%B9%CE%B1-%CE%B1-%CF%80%CE%B1%CE%B3%CE%BA%CE%BF%CF%83%CE%BC%CE%AF%CE%BF%CF%85-%CF%80%CE%BF%CE%BB%CE%AD%CE%BC%CE%BF%CF%85-%CF%83%CF%84%CE%BF-%CF%83%CF%84/ (accessed 4-10-24)</li> <li>InDEPTH - A Greek JJ-Palooza on HMS Ermine [WWW Document], n.d. URL https://indepthmag.com/diving-hms-ermine/ (accessed 4-10-24)</li> </ul><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>299 &frac34; feet (91.4 m)</td></tr><tr><th scope=\"row\">Width</th><td>40 &frac14; feet (12.3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1777 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The shipwreck was designated as a monument in 2024, according to the Law 4858/2021 (<a href=\"https://diavgeia.gov.gr/doc/65%CE%A4%CE%9946%CE%9D%CE%9A%CE%9F%CE%A4-5%CE%A8%CE%A0?inline=true\">https://diavgeia.gov.gr/doc/65%CE%A4%CE%9946%CE%9D%CE%9A%CE%9F%CE%A4-5%CE%A8%CE%A0?inline=true</a>).</p></div>\n",
+ "code": "hms-ermine",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2024-09-05 21:18:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1913",
+ "firstyearend": null,
+ "id": "4214",
+ "lastdate": "1917-08-02",
+ "lastyear": "1917",
+ "lastyearend": null,
+ "lat": "40.6562300",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Στρυμονικός, Greece",
+ "lon": "23.9157300",
+ "modified_on": "2024-10-04 09:13:10",
+ "name": "HMS Ermine",
+ "type": "wreck"
+}

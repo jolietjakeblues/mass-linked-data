@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>A late 16th century Dutch shipwreck was recently found near Cape Kamenjak in Kroatia. The merchant ship, armed with iron cannons, probably sunk due to an unexpected storm.<br>The ship&rsquo;s cargo included grain beads and ceramic vessels, likely en route to Venice, which was suffering from famine during that period.</p> <p>But the most extraordinary find on the ship consist of 10 brass trumpets:</p> <p>&ldquo;The trumpets were being transported in pieces. We can see that when looking at the number of these parts, and we know that there were more than ten of them. There are only less than 10 trumpets from the 16th century in well-known museums across the entire world,&rdquo; said Luka Bekić PhD from the International Centre for Underwater Archaeology in Zadar.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004234.jpg\" alt=\"A photo of someone holding a small arch of rusty bronze\"> <div class=\"img-source\">International Centre for Underwater Archaeology, Kroatia</div> <figcaption class=\"img-description\">Part of a bronze trumpet from the shipwreck</figcaption> </figure> <p><strong>Inscription</strong></p> <p>Archaeologists from the UNESCO category 2 center in Zadar have determined</p> <p>the origin based on inscriptions on the trumpets. The inscription 'LVGDVNY BATAVORVM' is the Latin name for the city of Leiden in the Netherlands.</p> <p>Given the cargo and specific details, it seems likely that the ship in question was of Dutch origin and traded between the Netherlands and the Mediterranean. In this case Venice.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004236.jpg\" alt=\"Black and white illustration of a sailing ship on a rough sea\"> <div class=\"img-source\">CC BY-NC &copy; Fondation Custodia, Collection</div> <figcaption class=\"img-description\">Pieter Breugel ca. 1565</figcaption> </figure> <p class=\"figcaption\"><br>A comparable ship from a slightly earlier period (engraving Pieter Breugel the Elder, ca 1565)</p> <p>Dutch ships that traded with cities around the Mediterranean Sea were called 'Straatvaarders' at that time. It was a new type of ship developed in Holland at the end of the 16th century. The so-called fluyt ship.</p> <p><strong>Research</strong><br>Currently, underwater archaeologists from Zadar, together with members of the Pula Police Intervention Unit and collaborators from Slovakia, Germany, Slovenia and Spain, are investigating the wooden ship structure.</p> <p>Fragments of the ship's equipment, including wooden pulleys and ropes, were also discovered during the investigation besides four iron cannons.</p> <p>The research is funded by the Ministry of Culture and Media of the Republic of Croatia.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Flut-like ship?</p> <p>In Holland a ship from the same period was excavated between 1987-1997. The <a href=\"https://mass.cultureelerfgoed.nl/scheurrak-so1?language=en\">Scheurrak SO1 wreck</a> was a flute-like Dutch merchant ship from the same period as the Kamenjak ship. She may represent a similar shiptype as the Kamenjak wreck.</p> <p>Besides this there is another interesting similarity. The oldest example of a trumpet to date was found in the Scheurrak SO1 wreck. The instrument in question was made in Italy, in Genoa 1589.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004240.jpg\" alt=\"a bronze long trumpet on a white background\"> <div class=\"img-source\">RCE</div> </figure> <p>Replica of the trumpet found in the Scheurrak SO1 wreck. Inscription on the beaker <em>Lissandro Milanese me fecit Genua 1589</em> (Lissandro Milanese heeft mij gemaakt te Genua in 1589</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004239.jpg\" alt=\"A model drawing of how a particular trumpet is constructed\"> <div class=\"img-source\">RCE</div> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://arkeonews.net/rare-400-year-old-bronze-trumpets-discovered-on-a-shipwreck-in-croatia/\">Arkeonews.net</a></li><li>International Centre for Underwater Archaeology in Zadar<br /><a href=\"https://www.icua.hr/en/article/2024-franina-near-premantura-underwater-archaeological-investigation/615\">2024 Franina near Premantura Underwater Archaeological Investigation</a></li></ul></div>\n",
+ "code": "kamenjak-shipwreck",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2024-07-12 14:28:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1550",
+ "firstyearend": "1600",
+ "id": "4207",
+ "lastdate": null,
+ "lastyear": "1575",
+ "lastyearend": "1600",
+ "lat": "44.7659000",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pt. Kemenjak , Croatia",
+ "lon": "13.9244312",
+ "modified_on": "2026-08-06 13:38:33",
+ "name": "Kamenjak shipwreck",
+ "type": "wreck"
+}

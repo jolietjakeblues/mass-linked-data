@@ -1,0 +1,27 @@
+{
+ "author": "Vossail",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Hopman</td></tr><tr><th scope=\"row\">People on board</th><td>2</td></tr><tr><th scope=\"row\">Power</th><td>20 hp</td></tr><tr><th scope=\"row\">Length</th><td>36 feet (11 m)</td></tr><tr><th scope=\"row\">Width</th><td>12 feet (3.7 m)</td></tr><tr><th scope=\"row\">Draft</th><td>3 feet (0.9 m)</td></tr><tr><th scope=\"row\">Beam</th><td>12 feet (3.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>6 ton</td></tr><tr><th scope=\"row\">Displacement</th><td>14 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Pieter de Vos<br /><a href=\"http://www.dedarp.nl/wvs\">wrakken van Spakenburg</a></li><li>zuiderzeecollectie.nl<br /><a href=\"https://www.zuiderzeecollectie.nl/object/cvr/Centraal_Visserijregister-40003461\">Zuiderzeecollectie</a></li></ul></div>\n",
+ "code": "bu22",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-07-15 00:05:34",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1895",
+ "firstyearend": "1895",
+ "id": "4301",
+ "lastdate": null,
+ "lastyear": "1952",
+ "lastyearend": "1963",
+ "lat": "52.2642634",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Randmeer, Netherlands",
+ "lon": "5.3698489",
+ "modified_on": "2025-07-15 00:05:34",
+ "name": "BU22",
+ "type": "wreck"
+}

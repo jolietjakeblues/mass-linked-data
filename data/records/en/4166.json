@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De <em><strong>Zwanenburg</strong></em> was een fregat gebouwd in Veere door scheepsbouwer Geleyn Keyser. Het was een particuliere koopvaardij schip.</p> <p><strong>Lowestoft</strong></p> <p>Het schip werd ingehuurd in het voorjaar van 1665 door de admiraliteit van Zeeland om de vloot te versterken De Zwanenburg kwam pas op 12 juni 1665 bij de Nederlandse vloot aan.&nbsp;Een dag voor de zeeslag die bekend zou worden als slag bij Lowestoft. (<a href=\"https://cultureelerfgoed.info/mass/?file=00000069.jpg\">lijst van schepen</a>).</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004100.png\" alt=\"Een zwart-wit tekening van een zeeslag met veel rookwolken die van de schepen afkomen.\"></figure> <p class=\"figcaption\">Detail van <a href=\"https://archive.org/details/gri_33125011133994/page/253/mode/1up?view=theater\">prent (fol: 252)</a> met de verbranding van de Zwanenburg, Ter Goes en de Maarseveen (4) door de Engelse brander (5) uit Leven en bedrijf van Cornelis Tromp.</p> <p><strong>Einde<br></strong>Toen het vlaggenschip de Eendracht ontplofte keerde de krijgskansen en nam de wanorde in de Nederlandse gelederen toe. De Zwanenburg ikwam vast te zitten in de boegspriet van de Maarseveen en de Ter Goes.</p> <p>De drie schepen dreven als <em>verloren schapen</em>. De Britten zagen dit ook en stuurden een brander. De net beteerde Zwanenburg en Ter Goes vatten meteen vlam waardoor ook de Maarseveen in brand raakte. Alle drie ontploften. (Tromp, 252)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gebouwd: Veere 1661<br>Bewapening: 4 x12, 24 x 6, 2 x3 ponders</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Cornelis Cuyper</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://threedecks.org/index.php?display_type=show_ship&amp;id=1653\">threedecks.org</a></li><li><a href=\"https://archive.org/details/gri_33125011133994/page/252/mode/2up?view=theater\">Leven en bedrijf van den vermaarde zeeheld Cornelis Tromp, 252</a></li></ul></div>\n",
+ "code": "zwanenburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2024-02-17 18:57:16",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1661",
+ "firstyearend": null,
+ "id": "4166",
+ "lastdate": "1665-06-13",
+ "lastyear": "1665",
+ "lastyearend": null,
+ "lat": "52.2246110",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "New Anchorage, Noorzee",
+ "lon": "2.8023460",
+ "modified_on": "2026-11-18 14:49:07",
+ "name": "Zwanenburg",
+ "type": "wreck"
+}

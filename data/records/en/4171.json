@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>In 2019 divers from S&oslash;gne Diving club found the wreck of Juffrau Elisabedt. Some of the artifacts were taken in to conservation at the Norwegian Maritime Museum. The wreck site is a protected cultural heritage site.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004146.jpg?modifiedon=1710687058\" alt=\"A rusty ship's bell on a white background\"> <div class=\"img-source\">Jar Norsk Maritimt Museum</div> <figcaption class=\"img-description\">Shipbell of the Juffrau Elisabeth</figcaption> </figure> <p>Three of the crewmembers also testified that the ship belonged to Amsterdam and left the city on the 2nd of March. Their destination was Dr&oslash;bak in Norway and they carried only ballast in their hold. Ballast was sand and stones used to stabilize the ship by giving the hull extra weight. They didn&rsquo;t bring any merchandise to sell but were about to buy timber.</p> <p>According to testimonies, before the ship sank the ballast had gathered in the front of the vessel, so that the bow had sunk and was pointing towards the sea bottom. It was deemed impossible to salvage anything from the ship. Further testimony described how they had managed to sail through the swells, but inshore they went aground and abandoned the ship there. People living locally had come out to help but they didn&rsquo;t have enough rope to reach the ship. The crew said that the ropes were under deck so the attempt to save the ship was abandoned.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00003367.jpg\" alt=\"A large sailing ship being loaded by people.\"> <div class=\"img-source\">NMM</div> <figcaption class=\"img-description\">A Noordsvaarder with two loading ports.</figcaption> </figure> <p><strong>Noordsvaarder</strong><br>The Juffrau Elisabeth was a so-called <em>Noordsvaarder (in Dutch)</em>. These were fluyte ships specially designed to transport beams. Before this, these ships had a loading port in the hull.<br>Noordsvaaerders were generally unarmed because the route to Norway was considered safe. No canons meant more cargo space.</p> <p><strong>Crew</strong><br>Two crew members came from Hindelopen. We know that this city had a large community of Anabaptists. They were generally pacifist. Hindelopers were often found on the Noordsvaarders. See also the flute&nbsp;<a href=\"https://mass.cultureelerfgoed.nl/vrede-van-nijmegen\">Peace of Nijmegen</a></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00004153.jpg\" alt=\"Laat 18e eeuwse noordsvaarder\"> <div class=\"img-source\">FSM-1986-390-1_</div> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>https://marmuseum.no<br /><a href=\"https://marmuseum.no/en/juffrau-elisabedt-1760\">Juffrau elisabedt 1760</a></li><li><a href=\"https://cultureelerfgoed.info/mass/?file=00000220.pdf\">Mandals Tingbok</a></li><li>Frode Kvalø, Norsk Maritimt Museum<br /><a href=\"https://cultureelerfgoed.info/mass/?file=00000221.pdf\">Dokumentasjon og opptak av utvalgte gjenstander</a></li></ul></div>\n",
+ "code": "juffrau-elisabeth",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2024-03-17 15:44:43",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1750",
+ "firstyearend": null,
+ "id": "4171",
+ "lastdate": "1760-03-22",
+ "lastyear": "1760",
+ "lastyearend": null,
+ "lat": "58.0293793",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nordre Vassøy , Norway",
+ "lon": "7.7039546",
+ "modified_on": "2025-07-25 14:51:13",
+ "name": "Juffrau Elisabeth",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Middelhoven</p> <p>The Middelhoven was a Dutch frigate that was attacked and set ablaze by English fireships on 19 August 1666 during a British assault near Terschelling.</p> <p><strong>Holmes&rsquo; Bonfire<br></strong>On that day, during the Second Anglo-Dutch War (1665&ndash;1667), an English fleet under the command of Rear-Admiral Robert Holmes launched a surprise attack on a Dutch merchant fleet of around 150 ships anchored in the Vlie &mdash; the tidal inlet between the islands of Vlieland and Terschelling.</p> <p>To protect the merchantmen, two Dutch frigates &mdash; the Vollenhoven and the Middelhoven &mdash; were stationed near the Robbegat. Both vessels were lost in the assault.</p> <p>Several English fireships were sent toward the frigates. Some were destroyed by cannon fire, but eventually both Dutch warships caught fire and were lost. According to eyewitnesses, the Vollenhoven was the first to be struck. Her captain, Adelaar, drowned after abandoning his burning ship. Captain Van Tol of the Middelhoven survived the attack.</p> <p>With the convoy escorts destroyed, the now-defenceless merchant fleet became easy prey. Holmes ordered the ships to be systematically set on fire and destroyed.</p> <p>\"Meanwhile, the English continued burning the ships on the tide, expending all their fireships, and carried on the work from their boats and tenders, throwing hand grenades into the vessels; not resting until the entire fleet had been consumed, save for 13 or 14, or perhaps more, that managed to sail upriver.\"<br>After annihilating the fleet, Holmes landed on Terschelling and razed the village of West-Terschelling to the ground.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Tol, Hendrick van</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Anne Doedens en Jan Houter.<br /><a href=\"https://www.annedoedens.com/wp-content/uploads/2017/05/De-Brand-van-1666-Bijlagen.pdf\">1666: de Brand van Terschelling en Vlieland. Bijlage 11</a></li><li><a href=\"https://archive.org/details/gri_33125011133994/page/352/mode/1up?view=theater\">Leven en bedrijf van den vermaarde zeeheld Cornelis Tromp, 350</a></li><li><a href=\"https://archief.amsterdam/inventarissen/scans/5075/70.2.60/start/240/limit/10/highlight/10\">Amsterdam archief, S.A.A</a></li></ul></div>\n",
+ "code": "middelhoven",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-07-14 13:15:08",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1665",
+ "firstyearend": null,
+ "id": "4300",
+ "lastdate": "1666-08-19",
+ "lastyear": "1666",
+ "lastyearend": null,
+ "lat": "53.3599692",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "West Terschelling, Netherlands",
+ "lon": "5.1539259",
+ "modified_on": "2025-07-17 17:45:06",
+ "name": "Middelhoven",
+ "type": "wreck"
+}

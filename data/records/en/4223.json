@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>&lt;a href=\"http://ncap.org.uk/NCAP-000-000-039-973\"&gt;Gennep; North Brabant; The Netherlands&lt;/a&gt;</p> <p>&nbsp;F. Bolton, is buried at Jonkerbos cemetery Nijmegen ; grave 17 G 1.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>The Mustang Mk.I (NAA Model NA-73) was a single-place, single-engine fighter primarily of metal construction with fabric control surfaces. It was 32 feet, 3 inches (9.830 meters) long with a wingspan of 37 feet, 5/16-inches (11.373 meters) and height of 12 feet, 2&frac12; inches (3.721 meters). The airplane&rsquo;s empty weight was 6,280 pounds (2,849 kilograms) and loaded weight was 8,400 pounds (3,810 kilograms).</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>ASN Aviation Safety WikiBase<br /><a href=\"https://asn.flightsafety.org/wikibase/49879\">North American P-51 Mustang Mk</a></li><li>Peter Seinen, J A Van Den Besselaar, J H Van Arensbergen, M Pennings<br /><a href=\"https://www.researchgate.net/publication/270162135_De_Mustang_in_de_Maas_bij_Gennep\">De Mustang in de Maas bij Gennep</a></li><li><a href=\"https://www.mergorinmosam.nl/mustangp51.html\">mergorinmosam.nl</a></li></ul></div>\n",
+ "code": "mustang",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2024-09-09 10:49:23",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1943",
+ "firstyearend": null,
+ "id": "4223",
+ "lastdate": "1944-09-26",
+ "lastyear": "1944",
+ "lastyearend": null,
+ "lat": "51.6940443",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Gennep, Netherlands",
+ "lon": "5.9584376",
+ "modified_on": "2025-07-25 15:18:52",
+ "name": "Mustang Mk I AM101",
+ "type": "plane"
+}

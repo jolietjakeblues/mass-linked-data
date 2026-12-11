@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>On May 12th, 1940, the Dutch cargo ship Henrica (ex-Neptunus, 1931- 1937), built in 1931 by Smit J. &amp; Zoon and owned by Hammerstein A., was lost after a collision with British ship RUNO, while being attacked in a German air raid, off Le Havre.</p> <p>The crew was rescued. The wreck was later recovered by the Germans and put into use by the Deutsche Kriegsmarine as 'FP.03 Hafenschutz La Pallice, (La Rochelle) in France Frankreich.</p> <p>FP-03 was lost to a British mine on November 6th, 1942 near La Rochelle.*</p> <p>_______________________</p> <p>* Under the Nazi Occupation of France, La Pallice was used as a U-boat base (Base sous-marine de La Rochelle) from October 1941 when the 3rd U-boat Flotilla was moved there from its base in Kiel.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>149 &frac14; feet (45.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>420 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=4586\">marhisdata id 4586</a></li><li><a href=\"http://oceania.pbworks.com/w/page/8458239/German%20Auxiliary%20Patrol%20Ships\">german auxiliary patrolships</a></li></ul></div>\n",
+ "code": "henrica",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-02-15 17:27:49",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1931",
+ "firstyearend": null,
+ "id": "4164",
+ "lastdate": "1942-11-06",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "46.0961656",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "La Pallice, t.h.v., France",
+ "lon": "-1.4468964",
+ "modified_on": "2025-06-16 20:43:51",
+ "name": "Henrica",
+ "type": "wreck"
+}

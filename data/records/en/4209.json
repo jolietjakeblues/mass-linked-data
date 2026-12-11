@@ -1,0 +1,27 @@
+{
+ "author": "Kimon Papadimitriou",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em><strong>SS Patris</strong></em> was a small steamer employed in Greek coastal passenger traffic. She sunk after being rammed by another passenger coaster the Moschanthi Togia in 1927.</p> <p>The position was obtained by divers around 2011.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p><em>References</em></p> <ul> <li>Dounis Ch. Shipwrecks in the Greek Seas [&Nu;&alpha;&upsilon;ά&gamma;&iota;&alpha; &sigma;&tau;&iota;&sigmaf; &Epsilon;&lambda;&lambda;&eta;&nu;&iota;&kappa;έ&sigmaf; &Theta;ά&lambda;&alpha;&sigma;&sigma;&epsilon;&sigmaf;]. 1900-1950 (vol. A). Athens: Finatec S.A., 2000, p. 402</li> <li>WRECKSITE - PATRIS PASSENGER/CARGO SHIP 1902-1927 [WWW Document], n.d. URL <a href=\"https://www.wrecksite.eu/wreck.aspx?192304\">https://www.wrecksite.eu/wreck.aspx?192304</a> (accessed 6.10.24)</li> <li>GrafasDIVING - Shipwreck of Passenger Ship &ldquo;Patris&rdquo; (ex name &ldquo;Saint Remi&rdquo;) [WWW Document], n.d. URL&nbsp;<a href=\"https://www.grafasdiving.gr/shipwrecks/passenger-ship-patris/\">https://www.grafasdiving.gr/shipwrecks/passenger-ship-patris/</a> (accessed 6.10.24)</li> <li>wreckDiving - S/S Patris [WWW Document], n.d. URL <a href=\"https://www.wreckdiving.gr/wreck/patris\">https://www.wreckdiving.gr/wreck/patris</a> (accessed 6.10.24)</li> <li>ADDICTED2H2O - Patris (St Remi) [WWW Document], n.d. URL&nbsp;<a href=\"https://addicted2h2o.com/patris/\">https://addicted2h2o.com/patris/</a> (accessed 6.10.24)</li> </ul><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>104 &frac34; feet (31.9 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>150 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The shipwreck was designated as a monument in 2024, according to the Law 4858/2021 (<a href=\"https://diavgeia.gov.gr/doc/65%CE%A4%CE%9946%CE%9D%CE%9A%CE%9F%CE%A4-5%CE%A8%CE%A0?inline=true\">https://diavgeia.gov.gr/doc/65%CE%A4%CE%9946%CE%9D%CE%9A%CE%9F%CE%A4-5%CE%A8%CE%A0?inline=true</a>).</p></div>\n",
+ "code": "patris",
+ "country": "Greece",
+ "countrycode": "GR",
+ "created_on": "2024-09-05 19:51:21",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1920",
+ "firstyearend": null,
+ "id": "4209",
+ "lastdate": "1927-06-15",
+ "lastyear": "1927",
+ "lastyearend": null,
+ "lat": "37.6474400",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Πάτροκλος, Σαρωνικός, Greece",
+ "lon": "23.9671100",
+ "modified_on": "2024-10-06 12:58:27",
+ "name": "Patris",
+ "type": "wreck"
+}

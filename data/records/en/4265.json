@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De <em>Nereus</em> voer in konvooi FS 464 van Dundee via Methil naar Londen. Met aan boord een lading stukgoederen en aardappelen. Op 17 april 1941 werd het konvooi op de Noordzee aangevallen door Duitse motortorpedoboten. De Nereus werd tot zinken gebracht . Alle opvarenden kwamen veilig aan land.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>226 feet (68.9 m)</td></tr><tr><th scope=\"row\">Width</th><td>33 &frac34; feet (10.3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1298 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=4594\">marhisdata.nl  schip id 4594</a></li></ul></div>\n",
+ "code": "nereus",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-04-10 12:00:03",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1921",
+ "firstyearend": null,
+ "id": "4265",
+ "lastdate": "1941-04-17",
+ "lastyear": "1941",
+ "lastyearend": null,
+ "lat": "53.6756333",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Noordzee ",
+ "lon": "2.6120450",
+ "modified_on": "2025-04-10 12:05:29",
+ "name": "Nereus",
+ "type": "wreck"
+}

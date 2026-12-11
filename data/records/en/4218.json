@@ -1,0 +1,27 @@
+{
+ "author": "Kimon Papadimitriou",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p><em>References</em></p> <ul> <li>WRECKSITE - CARINTHIA V YACHT 1971 [WWW Document], n.d. URL&nbsp;<a href=\"https://www.wrecksite.eu/wreck.aspx?98736\">https://www.wrecksite.eu/wreck.aspx?98736</a> (accessed 4.10.24)</li> <li>BLUE MANTA Diving &amp; Aquatic Club - Carinthia V wreck [WWW Document], n.d. URL <a href=\"https://www.bluemantadiving.gr/carinthia-v-wreck/\">https://www.bluemantadiving.gr/carinthia-v-wreck/</a> (accessed 4.10.24)</li> </ul><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Speed</th><td>27 knots ~ 31 mph (50 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>226 feet (68.9 m)</td></tr><tr><th scope=\"row\">Width</th><td>29 &frac34; feet (9.1 m)</td></tr><tr><th scope=\"row\">Draft</th><td>8 &frac34; feet (2.7 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The shipwreck was designated as a monument in 2024, according to the Law 4858/2021 (<a href=\"https://diavgeia.gov.gr/doc/65%CE%A4%CE%9946%CE%9D%CE%9A%CE%9F%CE%A4-5%CE%A8%CE%A0?inline=true\">https://diavgeia.gov.gr/doc/65%CE%A4%CE%9946%CE%9D%CE%9A%CE%9F%CE%A4-5%CE%A8%CE%A0?inline=true</a>).</p></div>\n",
+ "code": "mv-carinthia-v",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2024-09-05 21:40:14",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4218",
+ "lastdate": "1971-11-01",
+ "lastyear": "1971",
+ "lastyearend": null,
+ "lat": "38.0275600",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Κεφαλονιά, Greece",
+ "lon": "20.7909600",
+ "modified_on": "2024-10-04 09:28:09",
+ "name": "MV Carinthia V",
+ "type": "wreck"
+}

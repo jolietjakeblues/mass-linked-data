@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>In 1957 en nogmaals in 1963 werd een verkenning verricht naar een gemeld scheepswrak op kavel Q57 in Oostelijk Flevoland, die sindsdien met bos is beplant. Er werd een deel van een vlak gevonden van een platbodem met enkele leggers. Het werd vanwege de ernstige beschadigingen die het had ondergaan beschouwd als niet meer van belang voor nader archeologisch onderzoek en is derhalve verwijderd.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-25j-gqa2\">Opgravingsdocumentatie scheepswrak OQ57</a></li></ul></div>\n",
+ "code": "oq57",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1250",
+ "firstyearend": "1850",
+ "id": "4122",
+ "lastdate": null,
+ "lastyear": "1250",
+ "lastyearend": "1850",
+ "lat": "52.4415410",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Biddinghuizen, Netherlands",
+ "lon": "5.7742240",
+ "modified_on": "2024-03-20 10:10:39",
+ "name": "OQ57",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div lang=\"nl\"><p>De Vrede was een transsport schip. Ze vertrok 20-11-1802 uit Texel met bestemming Batavia. Een paar dagen later lag het schip wegens windstilte op de rede van Duins (The Downs VK). 's avonds trok de wind aan en de Vrede ging onder zeil. De wind groeide uit tot een hevige storm. In de vroege ochtend verloor de Vrede zeil en mast. Voorts dreef ze naar de zandbanken voor de kust en kwam vast te zitten in het zand. Vervolgens werd het schip binnen de kortste keren versplinterd door de golven. Volgens ooggetuigen bleven er geen twee planken van het schip aan elkaar zitten. Op het strand spoelden honderden lijken aan.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004362.png\" alt=\"illustratie van een tafereel van een verdronken jonge moeder met aan haar boezem een jong kind\"> <div class=\"img-source\">prent 1803</div> <figcaption class=\"img-description\">Dit wrede tafereel van een verdronken jonge moeder met aan haar boezem een jong kind aangespoeld op het strand van Dymchurch sprak enorm tot de verbeelding in 1803.</figcaption> </figure> <p>De Leeuwarder Courant spreekt van 320 soldaten, 42 officieren, 61 matrozen 22 vrouwen , 7 kinderen en 20 passagiers.</p> <p>Van de equipage kwamen slechts 16 personen heelhuids terug in Nederland.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Scheeler, Gerrit</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=Vrede&amp;cql%5B%5D=%28date+_gte_+%2210-11-1802%22%29&amp;cql%5B%5D=%28date+_lte_+%2202-06-1803%22%29&amp;facets%5Btype%5D%5B%5D=artikel&amp;redirect=true&amp;sortfield=date&amp;page=4&amp;identifier=ddd:010122090:mpeg21:a00\">Rotterdamsche Courant 4-12-1802</a></li><li><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;query=Vrede&amp;cql%5B%5D=%28date+_gte_+%2210-11-1802%22%29&amp;cql%5B%5D=%28date+_lte_+%2202-06-1803%22%29&amp;facets%5Btype%5D%5B%5D=artikel&amp;redirect=true&amp;sortfield=date&amp;page=5&amp;identifier=ddd:010172016:mpeg21:a00\">Bataafsche Leeuwarder courant (7-12-1802)</a></li></ul></div>\n",
+ "code": "vrede-2",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-02-03 16:55:38",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4242",
+ "lastdate": "1802-11-23",
+ "lastyear": "1802",
+ "lastyearend": null,
+ "lat": "51.0235019",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dymchurch, t.h.v., United Kingdom",
+ "lon": "1.0077056",
+ "modified_on": "2025-08-12 18:01:01",
+ "name": "Vrede",
+ "type": "wreck"
+}

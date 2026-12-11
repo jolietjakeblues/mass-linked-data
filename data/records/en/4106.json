@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>In 1957 is na een mondelinge melding een scheepswrak verkend op kavel O65 in Oostelijk Flevoland. Bij ontginningswerkzaamheden was een greppel gegraven over het schip. Hierdoor kwam het wrak van een praamachtig vrachtschip aan het licht. Uit het onderzoek kon worden vastgesteld dat het waarschijnlijk rond 1850 is vergaan, en dat het qua bouw en vondsten veel leek op een eerder onderzocht wrak, dat op kavel H49 in de Noordoostpolder was gevonden (wrak NH49, met als lading zwerfstenen). Mede vanwege de sterke overeenkomsten is wrak OO50 niet aangemerkt als relevant voor verder onderzoek en is het wrak uiteindelijk verwijderd. Toch zijn nog wel allerlei voorwerpen uit het wrak geborgen, waaronder diverse gereedschappen, aardewerk, een wollen kous en, opvallend genoeg, een kalkei. Dergelijke nepeieren worden gebruikt om een kip op een geschikte plek te laten broeden. Hoewel schip als vrachtschip is gebouwd, is niet opgemerkt of in het wrak nog resten van een lading zijn aangetroffen, en zo ja, wat deze geweest is.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-zdw-r5ss\">Opgravingsdocumentatie scheepswrak OO65</a></li></ul></div>\n",
+ "code": "oo65",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4106",
+ "lastdate": null,
+ "lastyear": "1840",
+ "lastyearend": "1860",
+ "lat": "52.5224940",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Dronten, Netherlands",
+ "lon": "5.8488260",
+ "modified_on": "2024-01-12 15:53:23",
+ "name": "OO65",
+ "type": "wreck"
+}

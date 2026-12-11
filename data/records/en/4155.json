@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 01.23 hours on 9 Oct 1942 the unescorted <em><strong>Flensburg</strong></em> (Master W.G. de Neef) was hit by one torpedo from U-201 about 500 miles from Surinam. The ship had already been hit by a dud torpedo at 19.46 hours on 8 October, but the U-boat had first to reload from the upper deck containers before they could attack again. The torpedo struck on the starboard side amidships and caused a heavy list to port. All crew members safely abandoned ship in two lifeboats before the ship broke in two and sank rapidly after being hit amidships by a coup de gr&acirc;ce at 07.35 hours.</p> <p>At dawn the boats set sail for Surinam keeping course with a compass at a speed of 3 to 4 knots. On 13 October, the survivors were spotted by a Yugoslavian merchant that picked them up along with their boats. When they learned that the ship was en route unescorted to Durban they preferred to be again lowered in their boats than to make another Atlantic crossing. They were provided with fresh water and provisions and set sail for Surinam. After two days the boats were sighted by an American aircraft that dropped a packet with emergency rations. Already the next day they reached the mouth of the river Marowijne in Surinam, where they met the Dutch landing craft Prinses Juliana that towed the boats to Albina.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>W.G. de Neef,</td></tr><tr><th scope=\"row\">People on board</th><td>48</td></tr><tr><th scope=\"row\">Length</th><td>472 &frac12; feet (144 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>6421 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=2210\">marhisdata id 2210</a></li><li><a href=\"https://www.uboat.net/allies/merchants/ship/2255.html\">uboat.net</a></li><li>Haersolte, J.W.J. van (ed) (1947)<br /><em>Scheepsrampen in  oorlogstijd, nr. 226</em></li></ul></div>\n",
+ "code": "flensburg",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2024-02-07 13:13:04",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1922",
+ "firstyearend": null,
+ "id": "4155",
+ "lastdate": "1942-10-09",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "12.3088040",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Atlantische oceaan",
+ "lon": "-45.1440634",
+ "modified_on": "2025-06-16 20:39:10",
+ "name": "Flensburg",
+ "type": "wreck"
+}

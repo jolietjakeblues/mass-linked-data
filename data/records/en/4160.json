@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em><strong>Genota (Ose)</strong></em> was built in Hamburg, Germany for the Dutch firm La Corona of the Hague. She was completed in 1935 and named GENOTA. Later, she saw service as a tanker for Royal Dutch Shell.</p> <p>In 1942, Genota was captured in the Indian Ocean by Japanese armed merchant cruisers'Aikoku Maru' en 'Hokoku Maru. Later that year, she was converted to a fleet oiler, renamed OSE and commissioned in the IJN. In March 1944, OSE was bombed and sunk at Palau by Task Force 58 carrier-based aircraft.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p>Gebouwd: Deutsche Werft A.G., Hamburg</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>483 feet (147.2 m)</td></tr><tr><th scope=\"row\">Width</th><td>59 &frac12; feet (18.1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>7987 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=2441\">marhisdata id 2441</a></li><li><a href=\"https://marshall.csu.edu.au/Marshalls/html/SCRU/micro1.pdf\">Micronesia, submerged cultural resources, 323</a></li><li><a href=\"https://www.helderline.com/tanker/genota-1\">Helderline</a></li></ul></div>\n",
+ "code": "genota",
+ "country": "Japan",
+ "countrycode": "JP",
+ "created_on": "2024-02-08 11:49:06",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1934",
+ "firstyearend": "1935",
+ "id": "4160",
+ "lastdate": "1944-03-30",
+ "lastyear": "1944",
+ "lastyearend": null,
+ "lat": "7.3150689",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Palau, Palau",
+ "lon": "134.4524659",
+ "modified_on": "2025-06-16 20:41:46",
+ "name": "Genota (Ose)",
+ "type": "wreck"
+}

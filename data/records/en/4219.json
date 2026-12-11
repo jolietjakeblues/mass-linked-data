@@ -1,0 +1,27 @@
+{
+ "author": "Kimon Papadimitriou",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>CHRISTOFOROS was a Greek steel hulled cargo steamer owned from 1920 by Industrial Enterprises Co., Piraeus, Greece. On the 2nd January 1921 when on route in ballast from Sulina for Corfu to load olive oil, CHRISTOFORUS foundered in heavy weather, off Cape Papas (west of Patras). Previously called KOLLUND 1889-1899, ALIDE 1899-1911, CHRISTOFOROS 1911-1921.</p> <p>Read more at wrecksite: <a href=\"https://www.wrecksite.eu/wreck.aspx?307166\">https://www.wrecksite.eu/wreck.aspx?307166</a></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p><em>References</em></p> <ul> <li>WRECKSITE - CHRISTOFOROS CARGO SHIP 1889-1921 [WWW Document], n.d. URL <a href=\"https://wrecksite.eu/wreck.aspx?58520\">https://wrecksite.eu/wreck.aspx?58520</a> (accessed 4.10.24)</li> <li>Stichting Maritiem-Historische Databank - ALIDE - ID 250 [WWW Document], n.d. URL https://www.marhisdata.nl/schip&amp;id=250 (accessed 4.10.24</li> <li>wreckDiving - S/S Christoforos [WWW Document], n.d. URL <a href=\"http://www.wreckdiving.gr/wreck/christoforos\">http://www.wreckdiving.gr/wreck/christoforos</a> (accessed 4.10.24)</li> </ul><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Power</th><td>84 hp</td></tr><tr><th scope=\"row\">Speed</th><td>9 knots ~ 10 mph (16 km/h)</td></tr><tr><th scope=\"row\">Length</th><td>194 feet (59.1 m)</td></tr><tr><th scope=\"row\">Width</th><td>30 &frac14; feet (9.2 m)</td></tr><tr><th scope=\"row\">Draft</th><td>12 &frac34; feet (3.9 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>816 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The shipwreck was designated as a monument in 2024, according to the Law 4858/2021 (<a href=\"https://diavgeia.gov.gr/doc/65%CE%A4%CE%9946%CE%9D%CE%9A%CE%9F%CE%A4-5%CE%A8%CE%A0?inline=true\">https://diavgeia.gov.gr/doc/65%CE%A4%CE%9946%CE%9D%CE%9A%CE%9F%CE%A4-5%CE%A8%CE%A0?inline=true</a>).</p></div>\n",
+ "code": "ss-christoforos",
+ "country": "Greece",
+ "countrycode": "GR",
+ "created_on": "2024-09-05 21:42:45",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1889",
+ "firstyearend": null,
+ "id": "4219",
+ "lastdate": "1921-01-13",
+ "lastyear": "1921",
+ "lastyearend": null,
+ "lat": "38.2456600",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Πατραϊκός, Greece",
+ "lon": "21.2061600",
+ "modified_on": "2024-11-26 09:38:15",
+ "name": "SS Christoforos",
+ "type": "wreck"
+}

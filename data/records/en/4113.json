@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Op kavel P4 in de Noordoostpolder zijn twee scheepsresten aangetroffen. Wrak I betrof een visserschip, wrak II een scheef in de grond gelegen vrachtschip. Dit tweede wrak bleek bleek een gekapseisd, vrij sterk vergaan vaartuig te zijn van 19,5 meter lang, dat een lading houten kniestukken vervoerde (afmetingen: 50 x 45 centimeter dik, 3 meter lang, en met voet van ca. 1 meter). Een stookplaats was bij dit schip voorin ingericht, met een rookgat tussen de spil en voorsteven. De ondergang wordt geplaatst laat in de 17de eeuw. Enkele van de weinige uit het wrak geborgen vondsten zijn een bolle koperen pan met hengsel, een geglazuurd aardewerken kannetje en enkele kleipijpen.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-xxa-d7jv\">Opgravingsdocumentatie scheepswrak NP4-II</a></li></ul></div>\n",
+ "code": "np4-ii",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4113",
+ "lastdate": null,
+ "lastyear": "1675",
+ "lastyearend": "1700",
+ "lat": "52.6645240",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Nagele, Netherlands",
+ "lon": "5.7907470",
+ "modified_on": "2024-01-12 16:30:56",
+ "name": "NP4-II",
+ "type": "wreck"
+}

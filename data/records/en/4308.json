@@ -1,0 +1,26 @@
+{
+ "author": "Bas Kreuger",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Douglas C-47A/RD4D 'Dakota' with registration number <em>079 </em>had been purchased by the Dutch 'Navy Airforce Service' (MLD) from the Dutch Royal Air Force as one of four planes that were intended to serve in Dutch New Guinea until new P2V-7B Lockheed Neptune patrol planes were available.</p> <p>The <em>079 </em>was deployed in a nighttime training mission on January 2nd, 1961, to drop parachute torches near the Navy Flight Camp Biak.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004517.jpg?modifiedon=1755091218\" alt=\"A photo in colour of the front of the plane with the number 079 visible.\"> <div class=\"img-source\">MLD</div> <figcaption class=\"img-description\">The C-47 Dakota 079 of the MLD at flight camp Biak.</figcaption> </figure> <p>The aircraft was not fitted with a special dropping installation for parachute torches. Therefore, the torches were manually dropped from the cargo hatch of the Dakota.</p> <p>Under the command of second class navy lieutenant pilot Bernard (Benno) Smits, the aircraft left the Biak flight camp at 18.37. After three practice take-offs and landings, they reported that they would start with dropping the torches and the aircraft turned towards the sea. Something must have gone wrong with the fifth torch after dropping the fourth torch in the first series of of torches and a fire broke out on board of the Dakota.</p> <p>At first it seemed that the aircraft would make an emergency landing on Biak flight camp, but it turned sharply to sea and descended quickly. At 20.17 it crashed into the sea and the fuel exploded.</p> <p>All crew members died. Three of the five men on board were found during the searches for the bodies. They were buried on Biak and were transported to the honorary burial site Kembang Kuning in Surabaya in 1974.</p> <p>Crew:</p> <ul> <li>B. Smits, navy lieutenant/pilot of the second class, old category, first pilot - plane commander</li> <li>R. Mulder, sergeant-pilot - second pilot (missing)</li> <li>G.H. Bontius, sergeant-general airplane technician - first mechanic and loadmaster</li> <li>M.H. van de Wiel, corporal - airplane technician, constable and gunner</li> <li>G.F.G. Immers, corporal airplane technician - 2nd mechanic (missing)</li> </ul> <p>A controversy arose around the accident with the 079 concerning the background and the responsibility of the Dutch Royal Navy (see the piece by D.F.C. Kuperus under references).</p></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>On January 2nd, 2011, a plaquette honoring the memory of the accident was revealed at the national monument for the Dutch East Indies 1945-162 in Roermond, the Netherlands.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>D.F.C. Kuperus<br /><a href=\"http://www.west-papua.nl/Bezoekersbijdragen/Dakota_079/Dakota_079.html\">Dakota 079 - de weggemoffelde vliegramp van Biak</a></li><li>MLD<br /><a href=\"https://www.traditiekamermld.nl/nieuwsarchief-2011/\">Onthulling plaquette nagedachtenis verongelukte Dakota 079 van VSQ321 te NNG</a></li></ul></div>\n",
+ "code": "douglas",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-08-13 15:17:11",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "1942",
+ "firstyearend": "1947",
+ "id": "4308",
+ "lastdate": "1961-01-02",
+ "lastyear": "1961",
+ "lastyearend": null,
+ "lat": "-1.1788990",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Biak, Indonesia",
+ "lon": "136.0349881",
+ "modified_on": "2025-11-05 12:18:08",
+ "name": "Douglas C-47A/R4D 079",
+ "type": "plane"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Moesi was a tanker in service of the KNSM in the Dutch East Indies. She was requisitioned by the Royal Navy in 1939 as Hr. Ms. Ben 2.</p> <p>In February 1942 the ship was used as a ammunition transport ship. During the invasion of Japan, the Moesi attempted to escape from Surabaya to Australia. She was spotted just outside the Bali Strait by the Japanese submarine 'I 53' (later ! 153). She was torpedoed and sunk with gunfire. The load consisted of 150 mm artillery shells.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Goslinga, H.A. LtZ 1</td></tr><tr><th scope=\"row\">Tonnage</th><td>913 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=4361\">Marhisdata ID 4361</a></li><li><a href=\"https://en.wikipedia.org/wiki/Japanese_submarine_I-53_(1925)\">wikipedia</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/2.12.51\">Rapport van  de gezagvoerder van de MS Moesi</a></li></ul></div>\n",
+ "code": "moesi",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-01-29 13:39:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1930",
+ "firstyearend": null,
+ "id": "4240",
+ "lastdate": "1942-02-27",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-8.4725774",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Banyuwangi, t.z.v. , Indonesia",
+ "lon": "114.4803205",
+ "modified_on": "2025-01-29 17:54:04",
+ "name": "Moesi",
+ "type": "wreck"
+}

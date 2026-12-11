@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>According to experts, the structure near <strong><em>Campo di Mare</em></strong> is a pavilion belonging to a Roman villa, the extent of which is yet to be uncovered.</p> <p>Excavations by the Underwater Archaeology Service of the Superintendency, in collaboration with CSR Restauro Beni Culturali, have identified two belts of brick walls built with a double layer of triangular bricks and mortar.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004198.webp\" alt=\"Underwater photo of a small section of brick laid in a herringbone floor pattern\"> <div class=\"img-source\">Soprintendenza Archeologia Belle Arti Paesaggio Etruria Meridionale</div> </figure> <p>The team have uncovered opus spicatum (&ldquo;spiked work&rdquo;) flooring, a type of masonry construction of bricks laid in a herringbone pattern. During the Roman period, this pattern was primarily decorative and was typically used for paving, though it was also occasionally employed as infill in walls.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.heritagedaily.com/2024/06/submerged-roman-structure-found-in-the-waters-near-campo-di-mare/152133\">Heritage daily</a></li></ul></div>\n",
+ "code": "campo-di-mare",
+ "country": "Italy",
+ "countrycode": "IT",
+ "created_on": "2024-06-04 13:28:08",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": "-100",
+ "firstyearend": null,
+ "id": "4191",
+ "lastdate": null,
+ "lastyear": "50",
+ "lastyearend": "300",
+ "lat": "41.9726617",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Campo di mare, Italy",
+ "lon": "12.0348266",
+ "modified_on": "2025-07-25 15:05:23",
+ "name": "Campo di Mare",
+ "type": "site"
+}

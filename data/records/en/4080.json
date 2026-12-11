@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>In 1942 werd een scheepswrak gevonden en deels opgegraven op kavel M10 in de Noordoostpolder. Een scheepstype werd niet vastgesteld, maar volgens de documentatie betrof het een 'smal, vrij lang wrak in het uiterste zuiden van kavel M10'. De ondergang werd gesteld op circa 1800-1825 op basis van gedane vondsten.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-zw5-cxdz\">Opgravingsdocumentatie scheepswrak NM10</a></li></ul></div>\n",
+ "code": "nm10",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4080",
+ "lastdate": null,
+ "lastyear": "1800",
+ "lastyearend": "1825",
+ "lat": "52.7547800",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Bant, Netherlands",
+ "lon": "5.8089080",
+ "modified_on": "2024-01-12 12:46:41",
+ "name": "NM10",
+ "type": "wreck"
+}

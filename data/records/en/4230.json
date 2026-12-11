@@ -1,0 +1,27 @@
+{
+ "author": "Thomas Dresscher",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>Wreck found by a minesweeper</h2> <p>In 1995, a wreck was found by the Swedisch minesweeper <em>Koster</em> near &Auml;lvsnabben island in the southern Stockholm archipelago. The wreck was named after the ship that found it, which at the time was searching for a missing exercise torpedo in the area.</p> <p>The fact that the ship had two masts and a transom suggested that it was a galleas. In the early 2000's, research was done by archaeologists with the aid of sports divers. The wreck was mapped and artefacts and parts of the cargo were recovered. This, combined with a dendrochronological analysis, led the researchers to believe that this wreck was the <em>Concordia</em>, uprooting an older theory by Christian Ahlstr&ouml;m who believed that the nearby <a title=\"&Auml;lvsnabben wreck\" href=\"https://mass.cultureelerfgoed.nl/concordia-alvsnabben-wreck\">&Auml;lvsnabben wreck</a> was the <em>Concordia</em>.</p> <p>The ship type (galleas), dating, size and cargo (barley and wheat) all point to the <em>Concordia</em>, whereas the &Auml;lvsnabben wreck was a galiot, quite a different ship type.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004337.jpg?modifiedon=1733748875\" alt=\"Model of a Swedish galeas from the 17th century, SMTM collection, inventory number Fo183027. Foto: Karolina Kristensson, Sj&ouml;historiska museet/SMTM\"> <div class=\"img-source\">SMTM</div> <figcaption class=\"img-description\">Model of a Swedish galleas from the 17th century, photo by Karolina Kristensson.</figcaption> </figure> <p>The historian Christian Ahlstr&ouml;m had searched in the archives after shipwrecks in the area around &Auml;lvsnabben. Ahlstr&ouml;m had the task of identifying the &Auml;lvsnabben wreck. Despite that none of the various shipwreck records he found in the archives really matched the &Auml;lvsnabben wreck he judged that the wreckage could be identified as the galiot<em> Concordia</em>, even though the ship type did not match (Ahlstr&ouml;m 1995:109f). This one theory has since been cemented among sport divers, be it probably false.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><figure class=\"img-wrapper\"><img src=\"/photos/l/00004336.jpg?modifiedon=1733748531\" alt=\"Side view of the wreck after video images from 1996, drawing by G&ouml;ran Ullrich\"> <div class=\"img-source\">SMTM</div> <figcaption class=\"img-description\">A drawing of the wreck by G&ouml;ran Ullrich made after video footage taken in 1996.</figcaption> </figure><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The wreck lies at a depth of 35 metres and is very well preserved. An anchor lies on the bottom next to the wreck along with what remains of the rigging. The transom has fallen off, showing ornate furniture in the interior of the aft cabin. Parts of the rigging, along with the remains of a dinghy, lie over the large cargo hatch.</p> <p>The deckhouse where the crew lived has collapsed, exposing its contents. The remains of a bricked galley with wooden cladding are still visible, next to what was once the front wall of the deckhouse.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004338.png\" alt=\"Blocks and rigging lying on the deck of the Koster wreck. Photo Marco Al&iacute;\"> <div class=\"img-source\">VRAK-Museum of Wrecks</div> <figcaption class=\"img-description\">Blocks and rigging lying on the deck, photo by Marco Al&iacute;.</figcaption> </figure> <p>The cargo consisted of grains, barley and wheat - consistent with the cargo list of the <em>Concordia</em>.</p> <p>The Koster wreck&rsquo;s dating to the 18th century is also confirmed by dendrochronological analyses. This reveals that it was built from timber from trees felled sometime during the period 1752&ndash;1767 in Northern Germany or Denmark.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Digitaltmuseum<br /><a href=\"https://digitaltmuseum.se/0211811358176/kostervraket\">koster wwreck</a></li><li>HÅKAN ALTROCK<br /><a href=\"https://www.vrak.se/globalassets/dokument/marinarkeologi/rapporter/2020/t_vrak_rapport_2020_3_kostervraket---haninge-kommun.pdf\">KOSTERVRAKET MARINARKEOLOGISK FORSKNINGSUNDERSÖKNING</a></li><li>GÖRAN EKBERG<br /><a href=\"https://www.vrak.se/globalassets/dokument/marinarkeologi/rapporter/2019/t_vrak_rapport_2019_14_kostervraket-vard--och-skyddsplan.pdf\">KOSTERVRAKET VÅRD- OCH SKYDDSPLAN</a></li><li>VRAK<br /><a href=\"https://www.vrak.se/en/wrecks-and-remains/alvsnabbenvraket/\">Älvsnabbenvraket - with rye and oats in the cargo</a></li><li>VRAK<br /><a href=\"https://www.vrak.se/en/wrecks-and-remains/kostervraket/\">Kostervraket - Probably Concordia</a></li><li>Christian Ahlström (1997)<br /><em>Looking for Leads</em><br />Helsinki</li></ul></div>\n",
+ "code": "concordia-koster-wreck",
+ "country": "Germany",
+ "countrycode": "DE",
+ "created_on": "2024-12-10 09:58:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4230",
+ "lastdate": null,
+ "lastyear": "1754",
+ "lastyearend": null,
+ "lat": "58.9558613",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Älvsnabben island, Sweden",
+ "lon": "18.1744962",
+ "modified_on": "2025-12-13 10:03:15",
+ "name": "Concordia (Koster Wreck)",
+ "type": "wreck"
+}

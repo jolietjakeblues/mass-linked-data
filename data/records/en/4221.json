@@ -1,0 +1,27 @@
+{
+ "author": "Kimon Papadimitriou",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>HELMSTEDT SS was a British cargo steamer of 1,586 grt that was wrecked on the 22nd March 1880 when 6nm SE of the Mandali Islands, Doro Channel when on route from Livorno for Nicolaieff in ballast.</p> <p>Read more at wrecksite: <a href=\"https://www.wrecksite.eu/wreck.aspx?151754\">https://www.wrecksite.eu/wreck.aspx?151754</a></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p><em>References</em></p> <ul> <li>WRECKSITE - HELMSTEDT CARGO SHIP 1877-1890 [WWW Document], n.d. URL <a href=\"https://www.wrecksite.eu/wreck.aspx?151754\">https://www.wrecksite.eu/wreck.aspx?151754</a> (accessed 4.10.24)</li> <li>GrafasDIVING - Shipwreck S/S HELMSTEDT [WWW Document], n.d. URL <a href=\"https://www.grafasdiving.gr/shipwrecks/ss-helmstedt/\">https://www.grafasdiving.gr/shipwrecks/ss-helmstedt/</a> (accessed 4.10.24)</li> <li>wreckDiving - S/S Helmstedt [WWW Document], n.d. URL<a href=\"http://www.wreckdiving.gr/wreck/helmstedt\"> http://www.wreckdiving.gr/wreck/helmstedt</a> (accessed 4.10.24)</li> </ul><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Power</th><td>140 hp</td></tr><tr><th scope=\"row\">Length</th><td>267 feet (81.4 m)</td></tr><tr><th scope=\"row\">Width</th><td>33 &frac12; feet (10.2 m)</td></tr><tr><th scope=\"row\">Draft</th><td>9 &frac34; feet (3 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>1586 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The shipwreck was designated as a monument in 2024, according to the Law 4858/2021 (<a href=\"https://diavgeia.gov.gr/doc/65%CE%A4%CE%9946%CE%9D%CE%9A%CE%9F%CE%A4-5%CE%A8%CE%A0?inline=true\">https://diavgeia.gov.gr/doc/65%CE%A4%CE%9946%CE%9D%CE%9A%CE%9F%CE%A4-5%CE%A8%CE%A0?inline=true</a>).</p></div>\n",
+ "code": "ss-helmstedt",
+ "country": "United Kingdom",
+ "countrycode": "GB",
+ "created_on": "2024-09-05 21:49:29",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1877",
+ "firstyearend": null,
+ "id": "4221",
+ "lastdate": "1880-03-22",
+ "lastyear": "1880",
+ "lastyearend": null,
+ "lat": "37.9402300",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Μαντίλι, Κάρυστος, Greece",
+ "lon": "24.4669800",
+ "modified_on": "2024-10-04 16:24:15",
+ "name": "SS Helmstedt",
+ "type": "wreck"
+}

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The <em>Godavaya shipwreck</em> was discovered in 2003 by local Sinhalese fishermen B.G. Preminda and Sunil Ratnaweerapatabandige. It includes a concreted mound of corroded metal bars and a scattering of other ancient cargo, including glass ingots and pottery, that have tumbled around on the seafloor for hundreds of years amid strong currents.&nbsp;The wreck is probably the oldest known shipwreck in the Indian Ocean.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p><iframe src=\"https://www.youtube-nocookie.com/embed/7qVK0s9AnEc\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p><strong>Research history<br></strong>A short preliminary campaign caried out in 2010 brought to light the remains of a sunken cargoship dated between 1st century B.C. and the 1st century AD.</p> <p>It was caried out by an international team comprised of experts in diving and underwater archaeology from Sri Lanka, India, Indonesia, Malaysia and the Philippines. The main objective of the exploration was to make assessment of the wreck site based on the data generated during the fieldwork. A.D.<a href=\"https://www.archaeology.lk/preliminary-assessment-of-an-early-historic-2000-year-old-shipwreck-at-godawaya-sri-lanka/\">&sup1;</a><br><br></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004320.png?modifiedon=1732108993\" alt=\" Site plan during the excavation \"> <div class=\"img-source\">INA, Susanna H. Snowden/ Omniophoto.com</div> </figure> <p class=\"figcaption\"><br>Site plan during the excavation of 2014</p> <p>The first season of full-scale excavation of the Godavaya shipwreck was launched in 2012-2013 with a collaborative, multinational team of two dozen students and maritime archaeologists from the United States, France, Sri Lanka (DOA and CCF*) and Turkey who worked under the guidance of field directors Matthews and Trethewey.</p> <p>In the spring of 2014, with financial support from the National Endowment for the Humanities (NEH), INA launched its longest ever archaeological field season at Godavaya.<a href=\"https://nauticalarch.org/wp-content/uploads/2018/04/INA_42.2_v16_JM_press.pdf\">&sup2;</a><br><br></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004319.png\" alt=\"two divers on the bottom of the sea conducting research\"> <div class=\"img-source\">INA, Susanna H. Snowden/ Omniophoto.com</div> </figure> <p class=\"note\">The&nbsp;<a href=\"https://archaeology.gov.lk/index.php\">DOA</a> is the governmentally-sanctioned archaeological authority in Sri Lanka. CCF was established in 1982 with funding from UNESCO, tasked with preservation of the country&rsquo;s historical monuments.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>DEBORAH CARLSON, ORKAN KÖYAĞASIOĞLU, AND STACI WILLI (2015)<br /><a href=\"https://nauticalarch.org/wp-content/uploads/2018/04/INA_42.2_v16_JM_press.pdf\">The ancient shipwreck excavation at Godavaya Sri Lanka</a><br />The INA Quarterly volume 42, 2</li><li>Muthucumarana,R. (2011)<br /><a href=\"https://www.archaeology.lk/preliminary-assessment-of-an-early-historic-2000-year-old-shipwreck-at-godawaya-sri-lanka/\">Preliminary assessment of an early historic (2000 year old) shipwreck at Godawaya, Sri Lanka</a><br />Bulletin of the Australasian Institute for Maritime Archaeology, 35</li></ul></div>\n",
+ "code": "godavaya-shipwreck",
+ "country": "Sri Lanka",
+ "countrycode": "LK",
+ "created_on": "2024-11-20 11:55:18",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4227",
+ "lastdate": null,
+ "lastyear": "-100",
+ "lastyearend": "100",
+ "lat": "6.1067418",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Godavaya, Sri Lanka",
+ "lon": "81.0507100",
+ "modified_on": "2025-08-12 17:48:42",
+ "name": "Godavaya shipwreck",
+ "type": "wreck"
+}

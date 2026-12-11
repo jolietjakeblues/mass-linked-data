@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><h2>WIC ship near a Dutch island</h2> <p>The <em>Witte Haas</em> was a ship of the Dutch West India Company (WIC). On September 27th, 1674, the ship was lost at half a mile north of the Dutch coastal island of Schiermonnikoog. According to a source it was on the reef \"Paardemarkt by bad visibility and negligence of the pilot\". The ship had departed on May 4th from Elmina (on the Gold Coast of Africa, now Ghana), together with the <em>Eendracht</em>.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004358.jpg?modifiedon=1738168028\" alt=\"A painting of a fortress on the African coast, with a ship and several boats.\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">View of Fort Elmina by Gerard van Keulen, 17th century.</figcaption> </figure> <p>The Witte Haas had a difficult journey. On September 5th, the ship was between the Azores and Ireland. At the height of the Shetland islands, the skipper Jan Muyssen Huyg died (because of the Anglo-Dutch War they were forced to take the longer, but less dangerous route 'around the back'*).</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004360.png\" alt=\"A historic map of part of the North Sea.\"> <div class=\"img-source\">Nationaal Archief</div> <figcaption class=\"img-description\">Part of a chart of the North Sea, by Joannes van Keulen. The reef Paardemarkt is depicted between the islands of Ameland and Schiermonnikoog.</figcaption> </figure> <p>The outgoing director general of the Gold Coast, Dirck Wilree (1635-1674) was also on board. On that fateful day, when the ship got stuck on the reef, he drowned with a part of the crew and the ship was smashed to pieces by the waves (see Binder, p. 20 under references).</p> <p>Fishermen from the island salvaged part of the goods on board. The WIC received the goods back in exchange for a salvage fee.</p> <p>36 years after the accident with the Witte Haas, on June 3rd 1710, a wooden box filled with gold was found on the beach of Schiermonnikoog. The people who found the box, brought it to Henrica Helmhout, the regent of Schiermonnikoog. This news on the valuable find did not go unnoticed. In the end, there were three parties that laid claim to the ownership of the box of gold. The first party that entered a plea for restitution with the Court of Friesland was Maria Wilree, the daughter of Dirck Wilree. In the end, the ownership of the box was awarded to the WIC (see de Jong under references).</p> <p class=\"note\"><em>* The 'route around the back' avoided the English Channel and went past the west coast of Ireland and North of Scotland to the North Sea. This was thought safer in times of war.</em></p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan Muyssen Huygh</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>According to Slavevoyages.org, a WIC ship called the <em>Haas</em> transported enslaved people in 1669. It is not clear if this concerns the <em>Witte Haas</em>. The voyage went from New Calabar in Nigeria to Suriname and of the 429 people transported on board, 300 survived the voyage. The captain then was Theunis Post.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>Hylkje de Jong (2021)<br /><a href=\"https://www.aup-online.com/content/journals/10.5117/PM2021.1.002.JONG?crawler=true\">Het quaestieuse verdronkene goud</a><br />Amsterdam University Press</li><li><a href=\"https://dekok.xyz/htrsearch/transcriptie?scan=482&amp;query=HAas&amp;varianten=2&amp;archief=WIC\">NL-HaNA_1.05.01.02_2_0011</a></li><li>Binder, F., Norbert Schneeloc<br /><a href=\"https://bulletin.rijksmuseum.nl/article/view/20898/22536\">Dirck Dircksz.Wilre en Willem Godschalk van Focquenbroch</a><br />Bulletin rijksmuseum 29,1<br />pp 13-29</li><li>slavevoyages.org<br /><a href=\"https://www.slavevoyages.org/voyage/all-voyages#voyages\">Slavevoyages</a></li></ul></div>\n",
+ "code": "witte-haas",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-01-24 16:45:54",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4236",
+ "lastdate": "1674-09-27",
+ "lastyear": "1674",
+ "lastyearend": null,
+ "lat": "53.5068499",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Schiermonnikoog, Netherlands",
+ "lon": "6.1206314",
+ "modified_on": "2026-08-09 09:09:44",
+ "name": "Witte Haas",
+ "type": "wreck"
+}

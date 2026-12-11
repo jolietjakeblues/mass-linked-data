@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>&nbsp;Four days later, while patrolling off Mindoro, the submarine sighted a large, heavily laden tanker escorted by two destroyers. She fired all of her bow torpedoes and heard and felt the hits on the 2,068 ton Japanese ship Anjo Maru. Bonefish tracked the target whose rapidly falling speed indicated her distress until the crippled tanker's escorts forced the boat to retire. A postwar examination of Japanese records confirmed that Anio Maru sank later that day.</p> <p>From the Shell company, 11 ships were sunk. Most of them were sunk in the harbour in shallow waters and were an easy job to lift. Eight in total were lifted by the Japanese. These were the PAULA (ARARE MARU), POSEIDON (HOSEI MARU), ALDEGONDA (AITEN MARU), AMBO (TEIKA MARU), ANASTASIA (TAKEKUNI MARU), ANGELINA (ANJO MARU), JOSEFINA (YOSEI MARU) and the JUNO (YUNO MARU).</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>260 &frac14; feet (79.3 m)</td></tr><tr><th scope=\"row\">Width</th><td>48 feet (14.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2086 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=440\">marhisdata id 440</a></li><li><a href=\"http://www.combinedfleet.com/Anjo_t.htm\">Japanese oilers</a></li><li><a href=\"https://www.helderline.com/tanker/angelina\">Shell tankers</a></li><li><a href=\"https://uboat.net/allies/warships/ship/2969.html\">uboat.net</a></li></ul></div>\n",
+ "code": "angelina",
+ "country": "Japan",
+ "countrycode": "JP",
+ "created_on": "2025-02-05 12:15:35",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1931",
+ "firstyearend": null,
+ "id": "4247",
+ "lastdate": "1944-09-28",
+ "lastyear": "1944",
+ "lastyearend": null,
+ "lat": "13.3694652",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cape Calavite, Mindoro, Philippines",
+ "lon": "120.2609234",
+ "modified_on": "2025-02-06 17:24:12",
+ "name": "Angelina",
+ "type": "wreck"
+}

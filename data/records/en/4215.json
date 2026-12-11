@@ -1,0 +1,27 @@
+{
+ "author": "Kimon Papadimitriou",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p><em>In the spring of 1960, the freighter ALEXANDROS struck the southern coast of Cape Poseidi, also known as the Kassandra headland, due to poor visibility. It had started plying the Greek seas at the beginning of the century, not very far from where it came to grief. But having survived both World Wars and even the process of scrapping, 91 years of seafaring were finally to come to an end. Interestingly, the ship and the nearby lighthouse which signals the entrance to the Thermaikos Gulf were built around the same time.</em></p> <p>More details at <a href=\"https://www.wreckhistory.com/kathleen/?lang=en\">https://www.wreckhistory.com/kathleen/?lang=en</a>.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Length</th><td>154 feet (47 m)</td></tr><tr><th scope=\"row\">Width</th><td>21 &frac14; feet (6.5 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>231 ton</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>The shipwreck was designated as a monument in 2024, according to the Law 4858/2021 (<a href=\"https://diavgeia.gov.gr/doc/65%CE%A4%CE%9946%CE%9D%CE%9A%CE%9F%CE%A4-5%CE%A8%CE%A0?inline=true\">https://diavgeia.gov.gr/doc/65%CE%A4%CE%9946%CE%9D%CE%9A%CE%9F%CE%A4-5%CE%A8%CE%A0?inline=true</a>).</p></div>\n",
+ "code": "mv-alexandros",
+ "country": "Greece",
+ "countrycode": "GR",
+ "created_on": "2024-09-05 21:22:22",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1869",
+ "firstyearend": null,
+ "id": "4215",
+ "lastdate": "1960-05-24",
+ "lastyear": "1960",
+ "lastyearend": null,
+ "lat": "39.9550900",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ποσείδι, Χαλκιδική, Greece",
+ "lon": "23.3580500",
+ "modified_on": "2024-10-04 09:16:40",
+ "name": "MV Alexandros",
+ "type": "wreck"
+}

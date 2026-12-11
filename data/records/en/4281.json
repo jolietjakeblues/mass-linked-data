@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The Sint Paulus was an ammunition supply ship attached to the squadron of English and Dutch ships that had to escort a convoy of approximately 200 merchantmen (Smyrna fleet) to the Mediterranean in June 1693.<br>The English and Dutch had been at war with Louis XIV's France since 1688 (9 years' war).</p> <p>The allied squadron consisted of 8 English and 5 Dutch warships, a number of fireships and supply ships under the command of Vice Admiral George Rooke and Rear Admiral Philips van der Goes.</p> <p>The convoy was met at Lagos on the south coast of Portugal by the French fleet of 70 ships of the line under the command of Admiral De Tourville.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004468.jpg\" alt=\"painting of four sailing ships on fire with a lot of smoke coming from them\"> <div class=\"img-source\">Palace de Versailles, Th&eacute;odore Gudin</div> <figcaption class=\"img-description\">At Lagos in 1693, Tourville attacked a convoy defended by 21 Anglo-Dutch ships of the line heading to the Spanish front of the war of the Spanish succession. 90 merchantmen were lost, leading to a financial disaster and the worst logistical defeat in English/British naval History.</figcaption> </figure> <p><strong>Battle of Lagos</strong><br>Rooke could not avoid the battle. The battle began around 20:00 hours, 27 June 1693 when the Dutch rearguard was overtaken by the French vanguard. Two Dutch ships, the Zeeland (64, Philip Schrijver) and the Wapen van Medemblik (64, Jan van der Poel), clashed with the French and sacrificed themselves. They fought bravely and gave some of the allied ships enough time to escape.*</p> <p>It was a great defeat; 50 British and Dutch merchantmen were sunk and 40 merchantmen captured. The rest tried to reach safe harbours or turned back to Ireland.</p> <p>The ammunition ship 'Sint Paulus' was chased by two French warships. Captain Gerrit van Leeuwen beached the ship 3 miles below Cadiz and set the ship on fire. This caused the gunpowder cargo and the ship to explode. The crew managed to escape in the sloop. (The Young III 360)</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Gerrit van Leeuwen van Amsterdam</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.dbnl.org/arch/jong102gesc07_01/pag/jong102gesc07_01.pdf\">Geschiedenis van Het Nederlandsche Zeewezen, III, 360</a></li><li><a href=\"https://books.google.nl/books?id=1ac1AAAAMAAJ&amp;printsec=frontcover&amp;lr=#v=onepage&amp;q&amp;f=false\">Europische mercurius</a><br />Europische mercurius</li><li>Wikipedia<br /><a href=\"https://en.wikipedia.org/wiki/Battle_of_Lagos_(1693)\">Battle of Lagos</a></li></ul></div>\n",
+ "code": "sint-paulus",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2025-06-04 17:24:45",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4281",
+ "lastdate": "1693-06-28",
+ "lastyear": "1693",
+ "lastyearend": null,
+ "lat": "36.4589172",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Cadiz, 3 mijl t.z.v., Spain",
+ "lon": "-6.2545493",
+ "modified_on": "2026-08-06 13:33:00",
+ "name": "Sint Paulus",
+ "type": "wreck"
+}

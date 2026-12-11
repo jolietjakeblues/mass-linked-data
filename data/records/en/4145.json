@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Gemeld in 1947 en nogmaals in 1952, naast enkele losse vondsten. Het betrof een klein scheepsfragment op kavel T88 in de Noordoostpolder met veel los hout. Als enige vondst werd een roodaardewerken steel van een steelpan in het Nationaal Scheepsarcheologisch Depot te Lelystad opgenomen, maar op de meldingsbriefjes uit 1952 worden ook de vondsten van een 'scheepshaak met fragm. steel' en een 'schaar met veer' genoemd. Datering of scheepstype werden niet vastgesteld en er werd afgezien van verder onderzoek.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-zrw-kpq3\">Opgravingsdocumentatie scheepswrak NT88</a></li></ul></div>\n",
+ "code": "nt88",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4145",
+ "lastdate": null,
+ "lastyear": "1500",
+ "lastyearend": "1600",
+ "lat": "52.6606200",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kraggenburg, Netherlands",
+ "lon": "5.9489220",
+ "modified_on": "2024-02-28 09:19:28",
+ "name": "NT88",
+ "type": "wreck"
+}

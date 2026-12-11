@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>The 115 men aboard the HORSTENDAAL included 11 impotenten and 5 passengers. On 18-09-1742 the ship ran ashore between Callantsoog and Huisduinen in the Buizegat</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Jan Kelder</td></tr><tr><th scope=\"row\">People on board</th><td>115</td></tr><tr><th scope=\"row\">Tonnage</th><td>850 ton (425 last)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0081?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01_551_008</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/6095/file/NL-HaNA_1.04.02_6095_0007?eadID=1.04.02&amp;unitID=6095&amp;query=Horstendaal\">Grootboek Horstendaal</a></li><li>Lemmers, G.L.<br /><a href=\"https://studenttheses.universiteitleiden.nl/access/item%3A2606611/view\">thesis, Responsabiliteit van het Redden, p 45 e.v. Leiden  2017</a></li></ul></div>\n",
+ "code": "horstendaal",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2024-12-02 14:02:04",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1739",
+ "firstyearend": null,
+ "id": "4228",
+ "lastdate": "1742-10-16",
+ "lastyear": "1742",
+ "lastyearend": null,
+ "lat": "52.9514650",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Huisduinen , Netherlands",
+ "lon": "4.7177564",
+ "modified_on": "2024-12-02 18:55:53",
+ "name": "Horstendaal",
+ "type": "wreck"
+}

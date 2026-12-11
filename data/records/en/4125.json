@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Betreft het wrak van een vrachtschip, aangetroffen in de sloot tussen de kavels Q80 en Q81 in de Noordoostpolder. Opgegraven in 1943 met onder meer de vermelding dat er 'een grote hoeveelheid aardewerk' uit het wrak tevoorschijn kwam. De vondsten werden destijds aangemerkt als 17de- dan wel 18de-eeuws. Het schip werd omschreven als zijnde voorzien van steile wanden, een vermoedelijk platte bodem en een stompe voor- en achtersteven. De totale lengte van het wrak bedroeg 19 meter, met een vlakbreedte van 5,5 m, een breedte over het dek van 6 meter en een diepte van 1,6 m.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-28u-557e\">Opgravingsdocumentatie scheepswrak NQ80/NQ81</a></li></ul></div>\n",
+ "code": "nq80-nq81",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4125",
+ "lastdate": null,
+ "lastyear": "1750",
+ "lastyearend": "1800",
+ "lat": "52.6692430",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Ens, Netherlands",
+ "lon": "5.8521410",
+ "modified_on": "2024-01-12 16:39:21",
+ "name": "NQ80/NQ81",
+ "type": "wreck"
+}

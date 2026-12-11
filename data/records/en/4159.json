@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>At 03.46 hours on 8 Oct 1942 the unescorted Gaasterkerk (Master Francois Maas) was hit on the port side aft of amidships in the engine room by one of two torpedoes from U-68 while steaming with dimmed navigational lights set on a non-evasive course at 14 knots about 15 miles west of the Cape of Good Hope. The crew sent distress signals and immediately abandoned ship in the lifeboats. At 04.16 hours, a coup de gr&acirc;ce was fired as she only settled slowly and the torpedo hit aft, igniting the magazine for the stern gun (the ship was armed with one 4.7 in, two 20mm and four machine guns). The resulting explosion completely blew off the stern and caused the Gaasterkerk to sink rapidly.</p> <p>The U-boat had to retreat without questioning the survivors when debris from the explosion fell all around it and some even hit its deck. All survivors were picked up shortly afterwards by HMAS Nizam (G 38) (Cdr M.J. Clark, DSO, RAN) and landed in Capetown.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Maas , F.</td></tr><tr><th scope=\"row\">Length</th><td>465 &frac34; feet (142 m)</td></tr><tr><th scope=\"row\">Width</th><td>58 &frac14; feet (17.8 m)</td></tr><tr><th scope=\"row\">Draft</th><td>31 &frac34; feet (9.7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>8373 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=2352\">marhisdata id 2352</a></li><li><a href=\"https://uboat.net/allies/merchants/ship/2246.html\">Uboat.net U  68</a></li><li>Haersolte, J.W.J. van (ed) (1947)<br /><em>Scheepsrampen in  oorlogstijd, nr. 225</em></li></ul></div>\n",
+ "code": "gaasterkerk",
+ "country": "Netherlands",
+ "countrycode": "NL",
+ "created_on": "2024-02-07 19:38:00",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "1922",
+ "firstyearend": null,
+ "id": "4159",
+ "lastdate": "1942-10-08",
+ "lastyear": "1942",
+ "lastyearend": null,
+ "lat": "-34.3340245",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Kaap de goede Hoop, South Africa",
+ "lon": "18.2696706",
+ "modified_on": "2025-06-16 20:41:04",
+ "name": "Gaasterkerk",
+ "type": "wreck"
+}

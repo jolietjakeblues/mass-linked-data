@@ -1,0 +1,26 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>A small Roman harbor has excavated in the North Adriatic Sea in Slovenia. <br>At the excavation site near the pier of the Faculty of Maritime Studies and Transport of the University of Ljubljana, the final phase of the field research took place between November 2023 and February 2024.</p> <p>Excavations at this location were conducted in multiple campaigns between 2017 and 2023. The 2023 excavations were of a smaller scale and confirmed the findings of previous years. Following their conclusion, the construction excavation of layers indicating minor archaeological potential began, accompanied by archaeological supervision during construction. This year&rsquo;s excavations again took place in poor visibility.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004125.jpg\" alt=\"A man on an inflatable boat next to a diver who is on the water's surface.\"> <div class=\"img-source\">Zavod za Podvodno Arheologijo &ndash; ZaPA</div> </figure> <p>The intact roman layers at the site contained a larger quantity of ceramic fragments &ndash; according to current findings, mostly imported late antique vessels such as amphorae, coarseware, and sigillata. Additionally, elements of rigging, two exceptional discoveries of ship masts, and a larger number of wooden stakes were uncovered at the site.</p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004124.jpg\" alt=\"An underwater photo of part of a pot with a handle. A 21 centimeter ruler lies next to it.\"> <div class=\"img-source\">Zavod za Podvodno Arheologijo &ndash; ZaPA</div> </figure> <p>The existing discoveries, in the context of the exceptional sheltered location along the coast and other nearby sites, suggest that in late antiquity, there was a small harbor with mooring and wooden structures &ndash; either a breakwater or communication with the shore. The verification and evaluation of the mentioned hypothesis now follows &ndash; the post-fieldwork phase of the research, where various scientists and archaeologists will examine specific aspects of the site. Subsequently, the site will be evaluated in light of the results of all investigations.</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li>ZAPA<br /><a href=\"https://zapa.si/en/projects/zakljucek-izkopavanj-v-fizinah/\">Conclusion of underwater excavation at Fizin</a></li></ul></div>\n",
+ "code": "portoroz",
+ "country": "Slovenia",
+ "countrycode": "SI",
+ "created_on": "2024-03-08 17:47:59",
+ "deleted_on": null,
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4169",
+ "lastdate": null,
+ "lastyear": "100",
+ "lastyearend": "400",
+ "lat": "45.5151305",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Portorož, Slovenia",
+ "lon": "13.5788590",
+ "modified_on": "2025-07-25 13:31:45",
+ "name": "Portorož",
+ "type": "site"
+}

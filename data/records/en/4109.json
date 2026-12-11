@@ -1,0 +1,27 @@
+{
+ "author": "Joran Smale",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div lang=\"nl\"><p>Een eerste verkenning naar een gemeld scheepswrak ('wrak 90') in de Oostvaardersplassen vond plaats in augustus 1989. Hierbij werd toen geen scheepshout gevonden. Bij een herverkenning in oktober 1989 vond men echter een vrij intact scheepswrak. Omdat het wrak in een moerassig gebied ligt is de vindplaats moeilijk begaanbaar, hetgeen ook datering van het schip op dat moment niet mogelijk maakte. De grootte van het is schip is 17 bij 4 meter. Het wrak ligt in een dik en zacht kleipakket en wordt op zijn huidige locatie onder normale omstandigheden goed beschermd. Er is een overzichtstekening gemaakt van datgene wat op dat moment van de scheepsconstructie zichtbaar was. Tijdens de verkenning zijn in of bij het wrak geen vondsten aangetroffen.</p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div lang=\"nl\"><ul><li>Batavialand te Lelystad, Maritiem Archeologisch Depot<br /><a href=\"https://archaeology.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/dans-259-v3d8\">Opgravingsdocumentatie scheepswrak Oostvaardersplassen wrak 90</a></li></ul></div>\n",
+ "code": "oostvaardersplassen-wrak-90",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2024-01-12 10:47:13",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": null,
+ "firstyearend": null,
+ "id": "4109",
+ "lastdate": null,
+ "lastyear": "1500",
+ "lastyearend": "1550",
+ "lat": "52.4537190",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Lelystad, Netherlands",
+ "lon": "5.3145340",
+ "modified_on": "2024-01-12 15:56:37",
+ "name": "Oostvaardersplassen wrak 90",
+ "type": "wreck"
+}

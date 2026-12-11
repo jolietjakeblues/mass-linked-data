@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>An archaic (Greek?) wreck dating from the period between the 6th and 5th centuries BC was discovered in the waters off <em>Santa Maria del Focallo</em> in southeastern Sicily. The location was reported to the Soprintendenza del Mare in 2022. This was followed by a short investigation in June 2023.</p> <p><strong>Kaukane project</strong><br>This discovery is part of the ongoing Kaukana Project, initiated in 2017, which aims to reconstruct the coastal and underwater landscape between Ispica, Kaukana, and Kamarina.* The Kaukana program is implemented, among others, by the University of Udine in collaboration with the Soprintendenza del Mare<a href=\"https://www2.regione.sicilia.it/beniculturali/archeologiasottomarina/index.htm\">&sup1;</a></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00001463.jpg\" alt=\"The image shows two different shipbuilding techniques: Clinker-built and Carvel-built\"></figure> <p><strong>Research</strong><br>The site at Santa Maria del Focallo is buried under a layer of sand and boulders. In June 2023, a preliminary survey was carried out by Soprintendenza del Mare and underwater archaeologist Prof Massimo Capulli from the University of Udine. A three-week excavation was carried out in September 2024. The excavation was led by an interdisciplinary team from the University of Udine&rsquo;s Department of Humanities and Cultural Heritage Studies and Sicily&rsquo;s Superintendency of the Sea (Soprintendenza del Mare). Supported by the Messina Coast Guard Diving Unit and the Port Authority of Pozzallo, the team documented the site using advanced underwater photogrammetry, creating a 3D model of the wreck for precise analysis.</p> <p><strong>Construction technology</strong><br>The preliminary results of the construction research seem to point to a Mediterranean construction method. The 'shell first' method. The hull is built first and then the trusses are placed in it. The side planks are carvel-built and connected with mortise and tenon joints as we know from other ancient Mediterranean wrecks (Kyrenia wreck).</p> <p>The shipwreck and its associated artifacts are valuable pieces of the puzzle in understanding ancient Mediterranean trade. During the Archaic to Classical transition, Sicily&rsquo;s colonies were pivotal in the exchange of goods and ideas. This vessel, a silent witness to that era, offers clues about the commodities traded and the cultural connections forged across the Mediterranean.</p> <p class=\"note\">*) In Sicily, from the 8th and 7th centuries BC. the Greeks founded a series of colonies. In the 6th century BC. The last in the series, the cities of Akragas and Kamarina were founded on the southern coast of Sicily. Akragas (Agrigento) grew into one of the largest cities of antiquity.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><p><iframe src=\"https://www.youtube-nocookie.com/embed/6_nW75JFufI\" width=\"440\" height=\"248\" frameborder=\"0\" allowfullscreen=\"allowfullscreen\"></iframe></p><table class=\"metavalues\"><tbody></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://qui.uniud.it/ricerca-e-innovazione/sicilia-nelle-acque-di-ispica-ritrovato-un-relitto-arcaico-vi-v-ac-e-sei-ancore-bizantine-e-litiche/\">E magazine Università degli studi di Udine</a></li><li><a href=\"https://www.facebook.com/sopmare\">sopmare</a></li></ul></div>\n",
+ "code": "santa-maria-del-focallo",
+ "country": "Italy",
+ "countrycode": "IT",
+ "created_on": "2025-01-26 13:42:36",
+ "deleted_on": null,
+ "feet": "feet",
+ "firstdate": null,
+ "firstyear": "-600",
+ "firstyearend": null,
+ "id": "4237",
+ "lastdate": null,
+ "lastyear": "-600",
+ "lastyearend": "-400",
+ "lat": "36.7049286",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Santa Maria del Focallo, Italy",
+ "lon": "14.9370058",
+ "modified_on": "2025-08-12 17:59:43",
+ "name": "Santa Maria del Focallo",
+ "type": "wreck"
+}

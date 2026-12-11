@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Op weg van Maracaibo naar Cura&ccedil;ao, gezonken in de Caribische Zee, op positie 12.08&deg; N / 69.26&deg; W, na een aanvaring met de Amerikaanse tanker <em>Jyam Hill</em>. E&eacute;n bemanningslid kwam hierbij om het leven.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: N.V. Nederlandsche Scheepsbouw-Maatschappij, Amsterdam</p> <p>Eigenaar: N.V. Cura&ccedil;aosche Scheepvaart Maatschappij, Willemstad (NA)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Lengte</th><td>305 &frac34; voet (93,2 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>50 &frac14; voet (15,3 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>20 voet (6,1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2700 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=3336\">https://www.marhisdata.nl/schip&amp;id=3336.</a></li><li>Kees Helder.<br /><a href=\"https://www.helderline.com/tanker/justina\">helderline.com.</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Op weg van Maracaibo naar Cura&ccedil;ao, gezonken in de Caribische Zee, op positie 12.08&deg; N / 69.26&deg; W, na een aanvaring met de Amerikaanse tanker <em>Jyam Hill</em>. E&eacute;n bemanningslid kwam hierbij om het leven.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: N.V. Nederlandsche Scheepsbouw-Maatschappij, Amsterdam</p> <p>Eigenaar: N.V. Cura&ccedil;aosche Scheepvaart Maatschappij, Willemstad (NA)</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Lengte</th><td>305 &frac34; voet (93,2 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>50 &frac14; voet (15,3 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>20 voet (6,1 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>2700 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.marhisdata.nl/schip&amp;id=3336\">https://www.marhisdata.nl/schip&amp;id=3336</a></li><li>Kees Helder<br /><a href=\"https://www.helderline.com/tanker/justina\">helderline.com</a></li></ul></div>\n",
  "code": "justina",
  "country": "Nederland",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Caribische zee t.w.v. Curaçao",
  "lon": "-69.2600000",
- "modified_on": "2025-06-16 20:53:22",
+ "modified_on": "2026-05-08 17:49:44",
  "name": "Justina",
  "type": "wreck"
 }
