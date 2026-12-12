@@ -868,6 +868,23 @@
   "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.01.46/invnr/1423/file?eadID=1.01.46&unitID=1423&query="
  },
  {
+  "archive": "Amsterdams notarieel archief (1641)",
+  "author": null,
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/zeeland-2"
+  ],
+  "csv_ids": "6325",
+  "institute": "Stadsarchief Amsterdam (via htrhub.dekok.xyz)",
+  "inventorynumber": "inv. nr. 557B",
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": null,
+  "type": "archival",
+  "url": "https://www.htrhub.nl/document/amsnotarial/dc43be4c?query=magnus%20marius&page=1&position=2&spelling=1&sensitivities=1,1&semantic=1&near=1&collections=all&periodFrom=1640&periodTo=1642"
+ },
+ {
   "archive": "Amsterdams notarieel archief",
   "author": null,
   "backlinks": [
@@ -2940,6 +2957,23 @@
   "title": "De slag om Tarakan",
   "type": "webpage",
   "url": "https://www.tracesofwar.nl/articles/7032/Operatie-DE-Slag-om-Tarakan-11-12-januari-1942.htm"
+ },
+ {
+  "archive": null,
+  "author": "(via htr.hub",
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/haan-2"
+  ],
+  "csv_ids": "6328",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": "Staten-Generaal Inv. nr. 5525 scan 44",
+  "type": "webpage",
+  "url": "https://www.htrhub.nl/document/statengeneraal/N6dRr8oQy_i?query=Jonas&page=1&position=1&spelling=0&sensitivities=0&semantic=1&collections=statengeneraal%2Cadmiraliteiten&periodFrom=1640&periodTo=1642"
  },
  {
   "archive": null,
@@ -12204,9 +12238,10 @@
   "author": "Breeman van der Hagen, W.",
   "backlinks": [
    "https://mass.cultureelerfgoed.nl/gevecht-bij-hitland",
-   "https://mass.cultureelerfgoed.nl/koning-radboud"
+   "https://mass.cultureelerfgoed.nl/koning-radboud",
+   "https://mass.cultureelerfgoed.nl/zeeland-2"
   ],
-  "csv_ids": "5736,6324",
+  "csv_ids": "5736,6324,6326",
   "institute": null,
   "inventorynumber": null,
   "is_concept": "0",
@@ -48914,20 +48949,38 @@
  },
  {
   "archive": null,
-  "author": "via  htrhub.nl",
+  "author": "via HTR Hub ",
   "backlinks": [
+   "https://mass.cultureelerfgoed.nl/enkhuizen",
    "https://mass.cultureelerfgoed.nl/gevecht-bij-hitland"
   ],
-  "csv_ids": "6322",
+  "csv_ids": "6321,6329",
   "institute": null,
   "inventorynumber": null,
   "is_concept": "0",
   "journal": null,
   "publicationyear": null,
   "publisher": null,
-  "title": "Amsterdams notarieel archief Inv. nr. 557B · scan 52",
+  "title": "Archief van de Staten-Generaal (Inv. nr. 5525 · scan 43) ",
   "type": "webpage",
-  "url": "https://www.htrhub.nl/document/amsnotarial/dc43be4c?query=magnus%20marius&page=1&position=2&spelling=1&sensitivities=1,1&semantic=1&near=1&collections=all&periodFrom=1640&periodTo=1642"
+  "url": "https://www.htrhub.nl/document/statengeneraal/f3pYsT1gFgc?query=Jonas&page=1&position=1&spelling=0&sensitivities=0&semantic=1&collections=statengeneraal%2Cadmiraliteiten&periodFrom=1640&periodTo=1642"
+ },
+ {
+  "archive": null,
+  "author": "via HTR Hub ",
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/enkhuizen"
+  ],
+  "csv_ids": "6327",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": "Staten-Generaal Inv. nr. 4842 ",
+  "type": "webpage",
+  "url": "https://www.htrhub.nl/document/statengeneraal/34wbBL7ugJg?query=Hoen&page=1&position=3&spelling=0&sensitivities=0&semantic=1&sort=relevance&kind=besluiten&invFrom=1&invTo=12547&periodFrom=1640&periodTo=1642"
  },
  {
   "archive": null,
@@ -59621,6 +59674,23 @@
   "title": "NL-HaNA_1.04.02_4932_0020",
   "type": "webpage",
   "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0021?query="
+ },
+ {
+  "archive": null,
+  "author": null,
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/gevecht-bij-hitland"
+  ],
+  "csv_ids": "6322",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": "Amsterdams notarieel archief Inv. nr. 557B · scan 52",
+  "type": "webpage",
+  "url": "https://www.htrhub.nl/document/amsnotarial/dc43be4c?query=magnus%20marius&page=1&position=2&spelling=1&sensitivities=1,1&semantic=1&near=1&collections=all&periodFrom=1640&periodTo=1642"
  },
  {
   "archive": null,
