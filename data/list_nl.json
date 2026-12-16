@@ -41158,5 +41158,20 @@
   "name": "Zeeland (+1640)",
   "subtype": "Fregat",
   "type": "wreck"
+ },
+ {
+  "code": "zaporozja-tsjaika",
+  "discovery": "1999",
+  "firstyear": "1730",
+  "firstyearend": null,
+  "id": "4482",
+  "lastyear": "1739",
+  "lastyearend": null,
+  "lat": "47.8626437",
+  "location": "Khortytsia, Oekraïne",
+  "lon": "35.0765229",
+  "name": "Zaporozja-tsjaika (+1739)",
+  "subtype": "Oorlogsschip ",
+  "type": "wreck"
  }
 ]
