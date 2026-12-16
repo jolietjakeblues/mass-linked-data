@@ -1,6 +1,6 @@
 {
  "author": "Jandaan Berkhout",
- "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Op weg van Londen naar de Verenigde Staten in de baai van Oban (Schotland) als gevolg van een luchtaanval door enkele Duitse Heinkel bommenwerpers tot zinken gebracht.</p> <p>De bemanning en 12 passagiers weten zich te redden. 10 racepaarden (waarschijnlijk bestemd voor de Aga Khan), die in boxen aan dek stonden kunnen nog worden losgelaten en weten de Schotse kust zwemmend te bereiken. In 1951 werd het wrak deels gelicht en gesloopt.</p> <p>Op dit moment ligt er nog genoeg van de Breda op de zeebodem om voor duikers 'interessant' te zijn als wrak.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Fooy</td></tr><tr><th scope=\"row\">Snelheid</th><td>15 knopen ~ 28 km/u (17 mijl per uur)</td></tr><tr><th scope=\"row\">Lengte</th><td>402 voet (122,5 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>58 voet (17,7 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>24 voet (7,3 m)</td></tr><tr><th scope=\"row\">Grootste wijdte</th><td>58 voet (17,7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>6941 ton</td></tr><tr><th scope=\"row\">Deplacement</th><td>14024 ton</td></tr></tbody></table></div>\n",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Scheepsramp met de <strong>Breda</strong> vond plaats op 23 december 1940. De Breda lag in december 1940 in Ardmucknish Bay nabij Oban (Schotland).</p> <p>Op 23 december vond er een bombardement plaats van Duitse gevechtsvliegtuigen die o.a. de Breda raakten en tot zinken brachten.</p>  <p>Alle opvarenden wisten zicht te redden Aan boord waren 42 bemanningsleden en 12 passagiers.</p> <p>Er waren ook 10 volbloed renpaarden aan boord. Volgens meerdere bronnen waren deze eigendom van de Aga Khan III, een van de belangrijkste fokkers van renpaarden van die tijd. De paarden waren onderweg naar Mombasa in Kenia, waar de Aga Khan bezittingen en stallen had.</p> <p>Toen de Breda na het bombardement zonk, werden de paarden losgelaten. De meeste wisten zwemmend de Schotse kust te bereiken. Een lokaal verhaal vertelt zelfs hoe een meisje een vastzittend paard uit een drijvende paardenbox bevrijdde.</p> <p>Naast de paarden vervoerde de Breda ook oorlogsmaterieel voor Oost-Afrika, waaronder Tiger Moth-trainingsvliegtuigen, voertuigen en andere militaire voorraden die bestemd waren voor de Britse oorlogsinspanning in Kenia en de campagne tegen Itali&euml; in Oost-Afrika.</p> <p>Op dit moment ligt er nog genoeg van de Breda op de zeebodem om voor duikers 'interessant' te zijn als wrak.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Fooy, Johannis</td></tr><tr><th scope=\"row\">Aantal opvarenden</th><td>54</td></tr><tr><th scope=\"row\">Snelheid</th><td>15 knopen ~ 28 km/u (17 mijl per uur)</td></tr><tr><th scope=\"row\">Lengte</th><td>402 voet (122,5 m)</td></tr><tr><th scope=\"row\">Breedte</th><td>58 voet (17,7 m)</td></tr><tr><th scope=\"row\">Diepgang</th><td>24 voet (7,3 m)</td></tr><tr><th scope=\"row\">Grootste wijdte</th><td>58 voet (17,7 m)</td></tr><tr><th scope=\"row\">Tonnage</th><td>6941 ton</td></tr><tr><th scope=\"row\">Deplacement</th><td>14024 ton</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.oorlogsbronnen.nl/thema/Scheepsramp%20Breda\">Scheepsramp Breda</a></li><li><a href=\"https://coast.scot/stories/the-sinking-of-the-s-s-breda/\">The Sinking of the S S Breda</a></li></ul></div>\n",
  "code": "breda-1921",
  "country": "Nederland",
  "countrycode": "NL",
@@ -14,14 +14,14 @@
  "lastdate": "1940-12-23",
  "lastyear": "1940",
  "lastyearend": null,
- "lat": "56.2378553",
+ "lat": "56.4785148",
  "license": {
   "href": "https://creativecommons.org/licenses/by-sa/4.0/",
   "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
  },
- "location": "Oban, Verenigd Koninkrijk",
- "lon": "-5.8145142",
- "modified_on": "2025-06-14 21:50:18",
+ "location": "Ardmucknish bay, Verenigd Koninkrijk",
+ "lon": "-5.4265981",
+ "modified_on": "2026-12-16 11:59:39",
  "name": "Breda",
  "type": "wreck"
 }

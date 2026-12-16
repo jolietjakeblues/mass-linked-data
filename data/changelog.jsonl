@@ -9,3 +9,4 @@
 {"run": "2026-12-11T21:07:06Z", "nieuw": ["4477", "4478", "4479", "4481"], "gewijzigd": [{"id": "4427", "reden": "inhoud"}, {"id": "4439", "reden": "inhoud"}, {"id": "750", "reden": "inhoud"}, {"id": "1154", "reden": "inhoud"}, {"id": "437", "reden": "inhoud"}, {"id": "455", "reden": "inhoud"}], "verwijderd": [], "niet_in_lijst": []}
 {"run": "2026-12-12T19:53:35Z", "nieuw": ["4480"], "gewijzigd": [{"id": "641", "reden": "inhoud"}], "verwijderd": [], "niet_in_lijst": []}
 {"run": "2026-12-16T00:34:13Z", "nieuw": ["4482"], "gewijzigd": [], "verwijderd": [], "niet_in_lijst": []}
+{"run": "2026-12-16T15:30:05Z", "nieuw": [], "gewijzigd": [{"id": "2776", "reden": "lijst"}, {"id": "4478", "reden": "inhoud"}, {"id": "4479", "reden": "inhoud"}, {"id": "4481", "reden": "inhoud"}, {"id": "4475", "reden": "inhoud"}, {"id": "1154", "reden": "inhoud"}], "verwijderd": [], "niet_in_lijst": []}

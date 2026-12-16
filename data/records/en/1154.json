@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Cornelis Jacobsz Meij</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Archaeological classification:</p> <p>Canmore ID 237132</p> <p>Site Number HU44SE 8011</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.htrhub.nl/document/admiraliteiten/r-Jm_0yE?query=Haan&amp;page=1&amp;position=4&amp;spelling=0&amp;sensitivities=0&amp;semantic=1&amp;collections=voc%2Cadmiraliteiten&amp;also=haen&amp;periodFrom=1639&amp;periodTo=1643\">Request aan de adm. Maze</a></li><li><a href=\"https://canmore.org.uk/site/237132/de-haan-alexandra-wharf-lerwick-harbour-bressay-sound\">De Haan in Canmore</a></li><li><a href=\"https://canmore.org.uk/site/237132/de-haan-alexandra-wharf-lerwick-harbour-bressay-sound\">De Haan: Alexandra Wharf, Lerwick Harbour, Bressay Sound</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Cornelis Jacobsz Meij</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>Archaeological classification:</p> <p>Canmore ID 237132</p> <p>Site Number HU44SE 8011</p></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://www.htrhub.nl/document/admiraliteiten/r-Jm_0yE?query=Haan&amp;page=1&amp;position=4&amp;spelling=0&amp;sensitivities=0&amp;semantic=1&amp;collections=voc%2Cadmiraliteiten&amp;also=haen&amp;periodFrom=1639&amp;periodTo=1643\">Request aan de adm. Maze</a></li><li><a href=\"https://canmore.org.uk/site/237132/de-haan-alexandra-wharf-lerwick-harbour-bressay-sound\">De Haan in Canmore</a></li><li><a href=\"https://canmore.org.uk/site/237132/de-haan-alexandra-wharf-lerwick-harbour-bressay-sound\">De Haan: Alexandra Wharf, Lerwick Harbour, Bressay Sound</a></li><li>(via htr.hub<br /><a href=\"https://www.htrhub.nl/document/statengeneraal/N6dRr8oQy_i?query=Jonas&amp;page=1&amp;position=1&amp;spelling=0&amp;sensitivities=0&amp;semantic=1&amp;collections=statengeneraal%2Cadmiraliteiten&amp;periodFrom=1640&amp;periodTo=1642\">Staten-Generaal Inv. nr. 5525 scan 44</a></li></ul></div>\n",
  "code": "haan-2",
  "country": "Netherlands",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Alexandra warf, Lerwick, Shetland, United Kingdom",
  "lon": "-1.1439697",
- "modified_on": "2026-12-11 15:05:13",
+ "modified_on": "2026-12-12 11:32:29",
  "name": "Haan",
  "type": "wreck"
 }
