@@ -5262,6 +5262,24 @@
  },
  {
   "archive": null,
+  "author": "Backer Dirks, F.C.",
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/anna-3",
+   "https://mass.cultureelerfgoed.nl/bellatrix"
+  ],
+  "csv_ids": "6335,6334",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": "1986",
+  "publisher": null,
+  "title": "De Gouvernements Marine Deel III",
+  "type": "book",
+  "url": null
+ },
+ {
+  "archive": null,
   "author": "Baehr, S.",
   "backlinks": [
    "https://mass.cultureelerfgoed.nl/kayt",
@@ -48587,6 +48605,23 @@
   "title": "Weldam",
   "type": "webpage",
   "url": "https://threedecks.org/index.php?display_type=show_ship&id=26379"
+ },
+ {
+  "archive": null,
+  "author": "tracesofwar.nl",
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/anna-3"
+  ],
+  "csv_ids": "6333",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": "fuhri hans herbert moritz",
+  "type": "webpage",
+  "url": "https://www.tracesofwar.nl/persons/52533/fuhri-hans-herbert-moritz"
  },
  {
   "archive": null,

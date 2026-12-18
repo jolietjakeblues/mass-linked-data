@@ -41173,5 +41173,35 @@
   "name": "Zaporozja-tsjaika (+1739)",
   "subtype": "Oorlogsschip ",
   "type": "wreck"
+ },
+ {
+  "code": "anna-3",
+  "discovery": null,
+  "firstyear": null,
+  "firstyearend": null,
+  "id": "4483",
+  "lastyear": "1942",
+  "lastyearend": null,
+  "lat": "-0.8636890",
+  "location": "Manokwari, Indonesië",
+  "lon": "134.0691961",
+  "name": "Anna (+1942)",
+  "subtype": "Sleepboot",
+  "type": "wreck"
+ },
+ {
+  "code": "bantam-hmv-4",
+  "discovery": null,
+  "firstyear": "1938",
+  "firstyearend": null,
+  "id": "4484",
+  "lastyear": "1945",
+  "lastyearend": null,
+  "lat": "-5.6855944",
+  "location": "Massalima, Indonesië",
+  "lon": "114.2265592",
+  "name": "Bantam (HMV 4). (+1945)",
+  "subtype": "Mijnenveger",
+  "type": "wreck"
  }
 ]
