@@ -7702,11 +7702,11 @@
   "id": "797",
   "lastyear": "1758",
   "lastyearend": null,
-  "lat": "-5.6363912",
-  "location": "liukangloe, SPhaere mundi eiland, Indonesië",
-  "lon": "120.4439169",
+  "lat": "-4.7231076",
+  "location": "Pulau Pandangan, Indonesië",
+  "lon": "118.9834429",
   "name": "Ouwerkerk (+1758)",
-  "subtype": "Fluit",
+  "subtype": "Spiegelretourschip",
   "type": "wreck"
  },
  {
@@ -9892,9 +9892,9 @@
   "id": "949",
   "lastyear": "1748",
   "lastyearend": null,
-  "lat": "-5.8118151",
-  "location": "Selayar, Indonesië",
-  "lon": "120.5963726",
+  "lat": "-6.0232941",
+  "location": "Selayar ten oosten van, Indonesië",
+  "lon": "120.6408730",
   "name": "Leeuwerik (+1748)",
   "subtype": "Hekboot",
   "type": "wreck"
@@ -37562,7 +37562,7 @@
  {
   "code": "patris",
   "discovery": "2011",
-  "firstyear": "1920",
+  "firstyear": "1902",
   "firstyearend": null,
   "id": "4209",
   "lastyear": "1927",
