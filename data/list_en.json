@@ -41203,5 +41203,35 @@
   "name": "Bantam (HMV 4). (+1945)",
   "subtype": "Minesweeper",
   "type": "wreck"
+ },
+ {
+  "code": "bleiswijk",
+  "discovery": null,
+  "firstyear": "1757",
+  "firstyearend": null,
+  "id": "4485",
+  "lastyear": "1777",
+  "lastyearend": null,
+  "lat": "-5.7374321",
+  "location": "Pulau Pasitanete, Indonesia",
+  "lon": "120.4896772",
+  "name": "Bleiswijk (+1777)",
+  "subtype": "East Indiaman",
+  "type": "wreck"
+ },
+ {
+  "code": "belvliet",
+  "discovery": null,
+  "firstyear": "1783",
+  "firstyearend": null,
+  "id": "4486",
+  "lastyear": "1789",
+  "lastyearend": null,
+  "lat": "20.0131202",
+  "location": "Myingun island, Myanmar",
+  "lon": "92.9394968",
+  "name": "Belvliet (+1789)",
+  "subtype": null,
+  "type": "wreck"
  }
 ]

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>De Belvliet vertrok 10-6-1787 van Texel naar Indie en bleef daar dienst doen.</p> <p>Op 3 juni 1789 vertrok de Belvliet van Batavia naar Bengalen met aan boord 64 Europeanen en 25 Chinese opvarenden.&nbsp;De Belvliet kwam tere hoogte van de rivier Aracan (huidige Mayanmar) in een zware storm terrecht. Daarbij verloor het schip haar masten. Op 25 juli 1789 bevond het nog drijvende wrak zich bij de kust van Aracan. De bemanning kon het wrak verlaten, vier opvarenden kwamen om. <br><br><strong>Locatie<br></strong>Het schip strandde vervolgens op een van de zogenaamde <em>Gebrooken Eilanden</em>.&nbsp;De Gebrooken Eilanden waren drie langerekte eilanden net ten zuiden van de monding van de rivier Arakan.</p> <figure class=\"img-wrapper\"><img class=\"enlarge\" src=\"/photos/l/00004864.jpg\" alt=\"\"> <div class=\"img-source\">Laurie &amp; Wittle</div> <figcaption class=\"img-description\">A Chart of the Coast of Pegu with the Adjacent Coast of Arakan and Tanasserim. by Laurie &amp; Wittle</figcaption> </figure> <p><em>Ze staan hier als Broken Islands op een Engelse kaart uit 1798 (detail).</em></p> <p><br>Kapitein Montagne werd later veroordeeld voor het verlies van zijn schip en ontslagen uit dienst.<br><br></p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Gebouwd: Hoorn</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Kapitein</th><td>Montanje, Jan</td></tr><tr><th scope=\"row\">Lengte</th><td>140 Amsterdamse&nbsp;voet (39,6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/95601\">DAS 4563.1</a></li><li>Nationaal Archief, VOC 1.04.02<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/3828/file/NL-HaNA_1.04.02_3828_0182\">ref. no. 3828, pp 182</a></li><li>delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;identifier=ddd:010915078:mpeg21:a0001\">Leidsche courant 14-5-1790</a></li><li>Pietersz. C. (1791)<br /><a href=\"https://books.google.nl/books?id=SYRYAAAAcAAJ&amp;printsec=frontcover&amp;hl=nl&amp;source=gbs_ge_summary_r&amp;cad=0#v=onepage&amp;q&amp;f=false\">Handleiding, tot het practicale of werkdadige gedeelte van de stuurmanskunst</a><br />pp 70</li></ul></div>\n",
+ "code": "belvliet",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2026-12-21 13:46:26",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1783",
+ "firstyearend": null,
+ "id": "4486",
+ "lastdate": "1789-07-25",
+ "lastyear": "1789",
+ "lastyearend": null,
+ "lat": "20.0131202",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Myingun island, Myanmar",
+ "lon": "92.9394968",
+ "modified_on": "2026-12-21 17:01:11",
+ "name": "Belvliet",
+ "type": "wreck"
+}

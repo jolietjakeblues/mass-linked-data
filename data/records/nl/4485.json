@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">Historie</h1>\n<div><p>Het VOC retourschip <em><strong>De Bleiswijk</strong></em> maakte 5 retour reizen naar Indie tussen 1758 en 1771. Na de zesde uitreis (15-11-1772) bleef het schip in Azie dienst doen.*</p> <p>De Bleiswijk vertrok 11 januari 1777 uit Batavia naar Banda. Aan boord waren 75 soldaten, 1 sergeant en 20 matrozen uitgezonden voor dienst op Banda. De lading bestond voornamelijk uit rijst.</p> <p>Het schip nam de gebruikelijke route door de straat Selayar. Daar ging het mis. Het schip werd door stilte en zware stromen tegen de wal van het eiland gedrukt en kwam vast te zitten: <br><em>23e January Jongst Leeden des avonds om seeven Uuren door Stilte en teegen Stroomen tegen genoemde Eyland aan]gedreeven vast geraakt verongelukt was, sonder dat den Schipper die met Zyn volk daar na op Salyer was aangekoomen uyt dies lading iets anders als de geld kisten en papieren hadde kunnen bergen.</em></p> <figure class=\"img-wrapper\"><img src=\"/photos/l/00004863.jpg\" alt=\"\"> <div class=\"img-source\">Rijksmuseum _NG-74</div> </figure> <p><em>De Woestduinen een vergelijkbaar VOC retourschip als de Bleiswijk</em></p> <p>Na nauwkeurig onderzoek naar de toedracht werden (de overheden) schipper en officieren vrijgesproken van onachtzaamheid of plichtsverzuim.</p> <p class=\"note\">*) Wanneer oude spiegelretourschepen (en andere grote Oost-Indi&euml;vaarders) te zwak, te lek of te zwaar door paalworm waren aangetast om de zware thuisreis via de Kaap de Goede Hoop nog veilig te volbrengen, werden ze door de VOC in Azi&euml; afgekeurd voor de retourvaart en bleven ze daar vaak nog jaren in dienst voor ze werden gesloopt.</p></div>\n<h1 id=\"h-description\">Beschrijving</h1>\n<div><p>Bewapening: 12 ijzeren kanonnen, 4 draaibassen</p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Lengte</th><td>140 Amsterdamse&nbsp;voet (39,6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-status\">Status</h1>\n<div><p>De ondergang van de Blijswijk is door Tim Quist uitvoerig onderzocht. Dankzij zijn onderzoek is de locatie van de ondergang van de Bleiswijk bekend:</p> <p>de noordhoek van het zuidelijkste der boerfsoen eilanden in de straat Selayar.</p></div>\n<h1 id=\"h-references\">Referenties</h1>\n<div><ul><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/@7583/file/NL-HaNA_1.04.02_7583_0286?query=voc&amp;search-type=inventory&amp;start=0&amp;searchAfter=22%2C%40Deel+I%7EDeel+I%2FA%7E19&amp;searchField=unitid&amp;searchTerm=7583\">NA 1.04.02 inv. nr. 7583 0286</a></li></ul></div>\n",
+ "code": "bleiswijk",
+ "country": "Nederland",
+ "countrycode": "NL",
+ "created_on": "2026-12-17 21:33:22",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1757",
+ "firstyearend": null,
+ "id": "4485",
+ "lastdate": "1777-01-23",
+ "lastyear": "1777",
+ "lastyearend": null,
+ "lat": "-5.7374321",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Pulau Pasitanete, Indonesië",
+ "lon": "120.4896772",
+ "modified_on": "2026-12-21 13:43:36",
+ "name": "Bleiswijk",
+ "type": "wreck"
+}

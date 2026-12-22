@@ -2056,6 +2056,23 @@
   "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1099/file/NL-HaNA_1.04.02_1099_0068"
  },
  {
+  "archive": "VOC 1.04.02",
+  "author": null,
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/belvliet"
+  ],
+  "csv_ids": "6340",
+  "institute": "Nationaal Archief",
+  "inventorynumber": "3828",
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": null,
+  "type": "archival",
+  "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/3828/file/NL-HaNA_1.04.02_3828_0182"
+ },
+ {
   "archive": "VOC NA_1.04.02",
   "author": null,
   "backlinks": [
@@ -36317,6 +36334,23 @@
  },
  {
   "archive": null,
+  "author": "Pietersz. C.",
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/belvliet"
+  ],
+  "csv_ids": "6342",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": "1791",
+  "publisher": null,
+  "title": "Handleiding, tot het practicale of werkdadige gedeelte van de stuurmanskunst ",
+  "type": "book",
+  "url": "https://books.google.nl/books?id=SYRYAAAAcAAJ&printsec=frontcover&hl=nl&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false"
+ },
+ {
+  "archive": null,
   "author": "Pitchfork, G. ",
   "backlinks": [
    "https://mass.cultureelerfgoed.nl/t61-destroyer"
@@ -47106,6 +47140,23 @@
   "archive": null,
   "author": "delpher.nl ",
   "backlinks": [
+   "https://mass.cultureelerfgoed.nl/belvliet"
+  ],
+  "csv_ids": "6341",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": "Leidsche courant 14-5-1790",
+  "type": "webpage",
+  "url": "https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=ddd:010915078:mpeg21:a0001"
+ },
+ {
+  "archive": null,
+  "author": "delpher.nl ",
+  "backlinks": [
    "https://mass.cultureelerfgoed.nl/draak"
   ],
   "csv_ids": "5657",
@@ -52492,7 +52543,7 @@
   "publisher": null,
   "title": " Generale missiven Deel VI, 185 ",
   "type": "webpage",
-  "url": "https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=200&accessor=search_in_text&view=imagePane&accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D0%26source%3"
+  "url": "https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=6&page=200&view=imagePane&accessor=search_in_text&accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D1%2"
  },
  {
   "archive": null,
@@ -53180,6 +53231,23 @@
   "archive": null,
   "author": null,
   "backlinks": [
+   "https://mass.cultureelerfgoed.nl/belvliet"
+  ],
+  "csv_ids": "6339",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": "DAS 4563.1",
+  "type": "webpage",
+  "url": "https://resources.huygens.knaw.nl/das/detailVoyage/95601"
+ },
+ {
+  "archive": null,
+  "author": null,
+  "backlinks": [
    "https://mass.cultureelerfgoed.nl/benakat"
   ],
   "csv_ids": "4026",
@@ -53772,6 +53840,23 @@
   "title": "1.11.01.01.551 Lijst van alle zoodanige Schepen, fol. 14",
   "type": "webpage",
   "url": "https://cultureelerfgoed.info/mass/?file=00000174.jpg"
+ },
+ {
+  "archive": null,
+  "author": null,
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/bleiswijk"
+  ],
+  "csv_ids": "6337",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": "NA 1.04.02 inv. nr. 7583 0286",
+  "type": "webpage",
+  "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/@7583/file/NL-HaNA_1.04.02_7583_0286?query=voc&search-type=inventory&start=0&searchAfter=22%2C%40Deel+I%7EDeel+I%2FA%7E19&searchField=unitid&searchTerm=7583"
  },
  {
   "archive": null,
@@ -71192,6 +71277,23 @@
   "title": "NL-HaNA_1.04.02_2964_0420",
   "type": "webpage",
   "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/@2964/file/NL-HaNA_1.04.02_2964_0420?query=voc&search-type=inventory&start=0&searchAfter=22%2C%40Deel+I%7EDeel+I%2FA%7E19&searchField=unitid&searchTerm=2964"
+ },
+ {
+  "archive": null,
+  "author": null,
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/ouwerkerk-1758"
+  ],
+  "csv_ids": "6338",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": "1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 135",
+  "type": "webpage",
+  "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0138?eadID=1.11.01.01&unitID=551&query=551"
  },
  {
   "archive": null,

@@ -1,0 +1,27 @@
+{
+ "author": "Will Brouwers",
+ "body": "<h1 id=\"h-history\">History</h1>\n<div><p>By Renken's journal, written from memory, the Belvliet left Batavia on 3 June 1789 with 64 Europeans and 25 Chinese aboardB2. The Belvliet's lading included 550,000 lb of Japanese bar copper, valued with the charges at &fnof;142,715:19:8B10.</p> <p>The Belvliet was lost at the Broken Islands (in the papers 't gebrooke Eiland or de gebrooke Eilanden), just south of the mouth of the Arakan river, on the Arakan coast of the Bay of Bengal. The gebrooke Eiland or gebrooke Eilanden of the 1789 papers are the Broken Islands of Horsburgh's India Directory, the three long and narrow islands called Western, Middle and Eastern Borongo, immediately south of the Arakan river. After the crew left her on 25 July 1789 the Belvliet stayed afloat and whole at her anchor for some days, then stranded on the rocks and broke up.</p></div>\n<h1 id=\"h-description\">Description</h1>\n<div><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Montanje, Jan</td></tr><tr><th scope=\"row\">Length</th><td>140 Amsterdam&nbsp;feet (39.6 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/95601\">DAS 4563.1</a></li><li>Nationaal Archief, VOC 1.04.02<br /><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/3828/file/NL-HaNA_1.04.02_3828_0182\">ref. no. 3828, pp 182</a></li><li>delpher.nl<br /><a href=\"https://www.delpher.nl/nl/kranten/view?coll=ddd&amp;identifier=ddd:010915078:mpeg21:a0001\">Leidsche courant 14-5-1790</a></li><li>Pietersz. C. (1791)<br /><a href=\"https://books.google.nl/books?id=SYRYAAAAcAAJ&amp;printsec=frontcover&amp;hl=nl&amp;source=gbs_ge_summary_r&amp;cad=0#v=onepage&amp;q&amp;f=false\">Handleiding, tot het practicale of werkdadige gedeelte van de stuurmanskunst</a><br />pp 70</li></ul></div>\n",
+ "code": "belvliet",
+ "country": null,
+ "countrycode": null,
+ "created_on": "2026-12-21 13:46:26",
+ "deleted_on": null,
+ "feet": "adam_feet",
+ "firstdate": null,
+ "firstyear": "1783",
+ "firstyearend": null,
+ "id": "4486",
+ "lastdate": "1789-07-25",
+ "lastyear": "1789",
+ "lastyearend": null,
+ "lat": "20.0131202",
+ "license": {
+  "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "title": "Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)"
+ },
+ "location": "Myingun island, Myanmar",
+ "lon": "92.9394968",
+ "modified_on": "2026-12-21 17:01:11",
+ "name": "Belvliet",
+ "type": "wreck"
+}
