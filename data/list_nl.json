@@ -7200,21 +7200,6 @@
   "type": "wreck"
  },
  {
-  "code": "bambeek",
-  "discovery": "1995",
-  "firstyear": "1696",
-  "firstyearend": null,
-  "id": "761",
-  "lastyear": "1702",
-  "lastyearend": null,
-  "lat": "2.5486700",
-  "location": "Bambek Shoal, Tanjung Tuan, Maleisië",
-  "lon": "101.6687600",
-  "name": "Bambeek (+1702)",
-  "subtype": "Jacht",
-  "type": "wreck"
- },
- {
   "code": "barneveld",
   "discovery": null,
   "firstyear": "1706",

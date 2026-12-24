@@ -52514,58 +52514,6 @@
   "archive": null,
   "author": null,
   "backlinks": [
-   "https://mass.cultureelerfgoed.nl/bambeek",
-   "https://mass.cultureelerfgoed.nl/oegstgeest-1719"
-  ],
-  "csv_ids": "3841,4068",
-  "institute": null,
-  "inventorynumber": null,
-  "is_concept": "0",
-  "journal": null,
-  "publicationyear": null,
-  "publisher": null,
-  "title": "NL-HaNA_1.04.02_4932_0179",
-  "type": "webpage",
-  "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0179?eadID=1.04.02&unitID=4932&query=4932"
- },
- {
-  "archive": null,
-  "author": null,
-  "backlinks": [
-   "https://mass.cultureelerfgoed.nl/bambeek"
-  ],
-  "csv_ids": "3840",
-  "institute": null,
-  "inventorynumber": null,
-  "is_concept": "0",
-  "journal": null,
-  "publicationyear": null,
-  "publisher": null,
-  "title": " Generale missiven Deel VI, 185 ",
-  "type": "webpage",
-  "url": "https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#source=6&page=200&view=imagePane&accessor=search_in_text&accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D1%2"
- },
- {
-  "archive": null,
-  "author": null,
-  "backlinks": [
-   "https://mass.cultureelerfgoed.nl/bambeek"
-  ],
-  "csv_ids": "746",
-  "institute": null,
-  "inventorynumber": null,
-  "is_concept": "0",
-  "journal": null,
-  "publicationyear": null,
-  "publisher": null,
-  "title": "DAS 1829.2",
-  "type": "webpage",
-  "url": "https://resources.huygens.knaw.nl/das/detailVoyage/92889"
- },
- {
-  "archive": null,
-  "author": null,
-  "backlinks": [
    "https://mass.cultureelerfgoed.nl/ban-ho-guan"
   ],
   "csv_ids": "3986",
@@ -70375,6 +70323,23 @@
   "title": " Nieuwe Vlaardingsche courant      29-3-1916",
   "type": "webpage",
   "url": null
+ },
+ {
+  "archive": null,
+  "author": null,
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/oegstgeest-1719"
+  ],
+  "csv_ids": "4068",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": "NL-HaNA_1.04.02_4932_0179",
+  "type": "webpage",
+  "url": "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/4932/file/NL-HaNA_1.04.02_4932_0179?eadID=1.04.02&unitID=4932&query=4932"
  },
  {
   "archive": null,
