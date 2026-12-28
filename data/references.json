@@ -36744,6 +36744,57 @@
  },
  {
   "archive": null,
+  "author": "Quist, P.D.",
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/belvliet"
+  ],
+  "csv_ids": "6339",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": "Belvliet, bronnen en transcripties",
+  "type": "webpage",
+  "url": "https://timquist.github.io/belvliet-1789"
+ },
+ {
+  "archive": null,
+  "author": "Quist, P.D.",
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/bleiswijk"
+  ],
+  "csv_ids": "6348",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": "Blijswijk, bronnen en transcripties",
+  "type": "webpage",
+  "url": "https://timquist.github.io/blijswijk-1777"
+ },
+ {
+  "archive": null,
+  "author": "Quist, P.D.",
+  "backlinks": [
+   "https://mass.cultureelerfgoed.nl/ouwerkerk-1758"
+  ],
+  "csv_ids": "6349",
+  "institute": null,
+  "inventorynumber": null,
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": "Ouwerkerk",
+  "type": "webpage",
+  "url": "https://timquist.github.io/ouwerkerk-1758"
+ },
+ {
+  "archive": null,
   "author": "R. Bruijn, F.S. Gaastra, I. Schöffer",
   "backlinks": [
    "https://mass.cultureelerfgoed.nl/eendracht-1778"
@@ -53174,23 +53225,6 @@
   "title": "marhisdata id 878",
   "type": "webpage",
   "url": "https://www.marhisdata.nl/schip&id=878"
- },
- {
-  "archive": null,
-  "author": null,
-  "backlinks": [
-   "https://mass.cultureelerfgoed.nl/belvliet"
-  ],
-  "csv_ids": "6339",
-  "institute": null,
-  "inventorynumber": null,
-  "is_concept": "0",
-  "journal": null,
-  "publicationyear": null,
-  "publisher": null,
-  "title": "DAS 4563.1",
-  "type": "webpage",
-  "url": "https://resources.huygens.knaw.nl/das/detailVoyage/95601"
  },
  {
   "archive": null,
