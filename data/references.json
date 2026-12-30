@@ -276,6 +276,23 @@
   "archive": "18",
   "author": null,
   "backlinks": [
+   "https://mass.cultureelerfgoed.nl/uitdam"
+  ],
+  "csv_ids": "6350",
+  "institute": "Stadsarchief Rotterdam",
+  "inventorynumber": "950",
+  "is_concept": "0",
+  "journal": null,
+  "publicationyear": null,
+  "publisher": null,
+  "title": null,
+  "type": "archival",
+  "url": "https://hdl.handle.net/21.12133/A834B082AEA449D1A495D1D3F40C8097"
+ },
+ {
+  "archive": "18",
+  "author": null,
+  "backlinks": [
    "https://mass.cultureelerfgoed.nl/velsen-1627"
   ],
   "csv_ids": "6277",
