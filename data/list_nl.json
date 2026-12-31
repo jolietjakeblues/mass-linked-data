@@ -750,6 +750,21 @@
   "type": "wreck"
  },
  {
+  "code": "mauritius",
+  "discovery": "1985",
+  "firstyear": "1600",
+  "firstyearend": null,
+  "id": "155",
+  "lastyear": "1610",
+  "lastyearend": null,
+  "lat": "-5.5702332",
+  "location": "Cape Lopez, Gabon",
+  "lon": "12.0997824",
+  "name": "Mauritius (+1610)",
+  "subtype": "Spiegelretourschip",
+  "type": "wreck"
+ },
+ {
   "code": "kolding-cog",
   "discovery": null,
   "firstyear": "1180",
