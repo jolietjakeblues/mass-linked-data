@@ -1,6 +1,6 @@
 {
  "author": "Will Brouwers",
- "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: VOC yard Middelburg, VOC Chamber Zeeland<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Chevalier, Jacob</td></tr><tr><th scope=\"row\">Length</th><td>136 Amsterdam&nbsp;feet (38.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/94630\">DAS 3568.5</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=383&amp;accessor=search_in_text&amp;source=13&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%2\">Generale missiven Deel 13, 372</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/@2964/file/NL-HaNA_1.04.02_2964_0420?query=voc&amp;search-type=inventory&amp;start=0&amp;searchAfter=22%2C%40Deel+I%7EDeel+I%2FA%7E19&amp;searchField=unitid&amp;searchTerm=2964\">NL-HaNA_1.04.02_2964_0420</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0138?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 135</a></li></ul></div>\n",
+ "body": "<h1 id=\"h-description\">Description</h1>\n<div><p>Yard: VOC yard Middelburg, VOC Chamber Zeeland<br><br></p><table class=\"metavalues\"><tbody><tr><th scope=\"row\">Master</th><td>Chevalier, Jacob</td></tr><tr><th scope=\"row\">Length</th><td>136 Amsterdam&nbsp;feet (38.5 m)</td></tr></tbody></table></div>\n<h1 id=\"h-references\">References</h1>\n<div><ul><li><a href=\"https://resources.huygens.knaw.nl/das/detailVoyage/94630\">DAS 3568.5</a></li><li><a href=\"https://resources.huygens.knaw.nl/retroboeken/generalemissiven/#page=383&amp;accessor=search_in_text&amp;source=13&amp;accessor_href=https%3A%2F%2Fresources.huygens.knaw.nl%2Fretroboeken%2Fgeneralemissiven%2Fsearch_in_text%2Findex_html%3Fpage%3D22%26source%3D5%2\">Generale missiven Deel 13, 372</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/@2964/file/NL-HaNA_1.04.02_2964_0420?query=voc&amp;search-type=inventory&amp;start=0&amp;searchAfter=22%2C%40Deel+I%7EDeel+I%2FA%7E19&amp;searchField=unitid&amp;searchTerm=2964\">NL-HaNA_1.04.02_2964_0420</a></li><li><a href=\"https://www.nationaalarchief.nl/onderzoeken/archief/1.11.01.01/invnr/551/file/NL-HaNA_1.11.01.01_551_0138?eadID=1.11.01.01&amp;unitID=551&amp;query=551\">1.11.01.01.551 Lijst van alle zoodanige Schepen , fol 135</a></li><li>Quist, P.D.<br /><a href=\"https://timquist.github.io/ouwerkerk-1758\">Ouwerkerk</a></li></ul></div>\n",
  "code": "ouwerkerk-1758",
  "country": "Netherlands",
  "countrycode": "NL",
@@ -21,7 +21,7 @@
  },
  "location": "Pulau Pandangan, Indonesia",
  "lon": "118.9834429",
- "modified_on": "2026-12-21 13:40:46",
+ "modified_on": "2026-12-27 14:48:32",
  "name": "Ouwerkerk",
  "type": "wreck"
 }
